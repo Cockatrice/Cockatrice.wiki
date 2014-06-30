@@ -12,7 +12,9 @@ Install compile dependencies, run `brew install qt cmake protobuf`.
 If you are compiling servatrice, also install `libgcrypt`.
 
 #### Compiling with Macports
-Macports has cockatrice present officially, and you can simply `sudo port install cockatrice`.
+Macports has an unofficially-submitted cockatrice portfile in the native tree, and you can simply `sudo port install cockatrice`. Any issues should be directed to the macports maintainer before being raised here.
+
+Note: For troubleshooting failed port installs due to Qt4 on OSX 10.6, check #132 
 
 For manual compiling, install dependencies `sudo port install qt4-mac protobuf-cpp cmake`.
 
