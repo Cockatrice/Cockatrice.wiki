@@ -1,5 +1,3 @@
-# Installing Cockatrice
-
 ## On Windows
 TODO - See [the user manual pdf](https://github.com/Daenyth/Cockatrice/blob/master/doc/usermanual/Usermanual.pdf)
 
