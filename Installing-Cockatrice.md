@@ -34,7 +34,7 @@ Problems will occur if you don’t install the first four steps (all the Microso
 2. Apply the Visual C++ 2010 SP 1 Compiler Update for Windows SDK 7.1
 3. Install Visual C++ 2010 Express (Start the web installer, you may disable Silverlight)
 4. Apply Visual C++ 2010 Express Service Pack 1
-5. Install Qt4 VS 2010 edition.
+5. Install Qt libraries.
 6. Install NSIS.
 7. Install cmake. (Choose to add CMake to the System path.)
 8. Install git. (Choose Run Git from Windows Command Prompt.)
