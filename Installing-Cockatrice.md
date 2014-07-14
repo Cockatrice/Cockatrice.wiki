@@ -1,4 +1,45 @@
 ## On Windows
+
+
+### Compiling with Visual C++ 2010
+To build Cockatrice, we need the Cockatrice source code, its dependencies and build
+tools of course. Everything is freely available. 
+
+### Prerequisites
+1. Microsoft Windows SDK for Windows 7
+2. Visual C++ 2010 SP 1 Compiler Update for Windows SDK 7.1 
+3. Microsoft Visual C++ 2010 Express 
+4. Microsoft Visual Studio 2010 Service Pack 1 
+5. Qt libraries 
+6. CMake 
+7. Git 
+8. Protobuf 
+9. Nullsoft Scriptable Install System 
+
+### Download location of the Prerequisites
+1. http://www.microsoft.com/en-us/download/details.aspx?id=8279
+2. http://www.microsoft.com/en-us/download/details.aspx?displaylang=en&id=4422
+3. http://go.microsoft.com/?linkid=9709949
+4. http://www.microsoft.com/en-us/download/details.aspx?id=23691
+5. http://download.qt-project.org/official_releases/qt/4.8/4.8.6/qt-opensource-windows-x86-vs2010-8.6.exe
+6. http://www.cmake.org/files/v2.8/cmake-2.8.12.2-win32-x86.exe
+7. http://git-scm.com/download/win
+8. http://protobuf.googlecode.com/files/protobuf-2.5.0.zip
+9. http://nsis.sourceforge.net/Download
+
+### Installation of the Prerequisites
+Problems will occur if you don’t install the first four steps (all the Microsoft SDK and Visual Studio packages) in the exact order listed here.
+
+1. Install Microsoft Windows SDK for Windows 7.
+2. Apply the Visual C++ 2010 SP 1 Compiler Update for Windows SDK 7.1
+3. Install Visual C++ 2010 Express (Start the web installer, you may disable Silverlight)
+4. Apply Visual C++ 2010 Express Service Pack 1
+5. Install Qt4 VS 2010 edition.
+6. Install NSIS.
+7. Install cmake. (Choose to add CMake to the System path.)
+8. Install git. (Choose Run Git from Windows Command Prompt.)
+
+### Compile from source
 TODO - See [the user manual pdf](https://github.com/Daenyth/Cockatrice/blob/master/doc/usermanual/Usermanual.pdf)
 
 ## On OS X
