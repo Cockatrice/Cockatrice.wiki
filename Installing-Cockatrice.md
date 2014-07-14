@@ -45,7 +45,8 @@ Problems will occur if you don’t install the first four steps (all the Microso
 
 **Compile from source**
 
-TODO - See [the user manual pdf](https://github.com/Daenyth/Cockatrice/blob/master/doc/usermanual/Usermanual.pdf)
+TODO - See [the user manual pdf](https://github.com/Daenyth/Cockatrice/blob/master/doc/usermanual/Usermanual.pdf) 
+_See page #9._
 
 ## On OS X
 You can compile cockatrice manually following the instructions in the [README](https://github.com/Daenyth/Cockatrice/blob/master/README.md) after installing the dependencies.
