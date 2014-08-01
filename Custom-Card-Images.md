@@ -1,21 +1,22 @@
-**The *recommended* way of adding custom images to cards is through the use of the `CUSTOM` folder** by follow the steps below:
+### Follow these steps if you do want to use the `CUSTOM` folder to manually add custom card images (in the `cards.xml` or `tokens.xml` files):
+* **The option is the *recommended* way of adding your own custom images to cards**
 
 1) Get the path for the pictures on your computer at: `Settings -> General -> Pictures directory`
 
 2) Go to the path specified by "Pictures directory."
 
 3) You should see 2 folders, `downloadedPics` and `CUSTOM`. Place your custom images in the `CUSTOM` folder.
-* **NOTE:** If you don't see a `CUSTOM` folder, simply create one in this location.
+* If you don't see a `CUSTOM` folder, simply create it in this location.
 * You should name the picture `Card name.full.jpg`
 * For example, if you want to use the [promo image for Polukranos, World Eater](http://new.tinygrab.com/fbab5a54fc009eeefc1d0cbd2bcc880e033a8b2c26.png), then you'd name the new image you'd like to see instead of the [default version](http://new.tinygrab.com/fbab5a54fc67eff352bb716d56176b7beda9425328.png) '`Polukranos, World Eater.full.jpg`' and place this new image in the `CUSTOM` folder.
 
 4) Restart Cockatrice to enable the changes you made
 
 ***
+### Follow these steps if you don't want to use the `CUSTOM` folder, but still want to manually add custom card images:
+* **This option is *not recommended* because you run the risk of corrupting your card databases.**
 
-If you don't want to use the `CUSTOM` folder and still want to manually add cards (in the `cards.xml` or `tokens.xml` files), you can follow the steps below:
 
-**Note: This option is *not recommended* because you run the risk of corrupting your card databases.**
 
 1) Get the path for the database(s) on your computer at: `Settings -> General -> Path to card database`
 
@@ -45,10 +46,11 @@ If you don't want to use the `CUSTOM` folder and still want to manually add card
 5) Restart Cockatrice to enable the changes you made
 
 ***
+### Follow the steps if you'd like to add your own custom card to the database (maybe a card that was spoiled for a future set or a card that you made yourself):
 
-If you'd like to add your own card to the database, maybe a card that was spoiled for a future set or a card that you made yourself, simply follow these steps below:
+* **This option is **not recommended for beginners** because you run the risk of corrupting your card databases and should only be done by individuals who know what they're doing.
 
-**Note:** This option is **not recommended for beginners** because you run the risk of corrupting your card databases and should only be done by individuals who know what they're doing.
+
 
 1) Get the path for the database(s) on your computer at: `Settings -> General -> Path to card database`
 
