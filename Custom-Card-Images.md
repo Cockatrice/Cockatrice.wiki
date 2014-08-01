@@ -14,7 +14,7 @@
 
 ***
 ### Follow these steps if you don't want to use the `CUSTOM` folder, but still want to manually add custom card images:
-* **This option is *not recommended* because you run the risk of corrupting your card databases.**
+* **This option is *not recommended* because you may corrupt your database.**
 
 
 
