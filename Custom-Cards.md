@@ -61,9 +61,7 @@ If you'd like to add your own card to the database, maybe a card that was spoile
             <manacost>3G</manacost>
             <type>Instant</type>
             <tablerow>3</tablerow>
-            <text>Put a 2/2 green Wolf creature token onto the battlefield.
-
-Morbid — Put three 2/2 green Wolf creature tokens onto the battlefield instead if a creature died this turn.</text>
+            <text>Test Text</text>
         </card>
     </cards>
 ```
