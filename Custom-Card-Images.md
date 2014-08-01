@@ -1,4 +1,4 @@
-**The *recommended* way of adding custom images to cards is through the use of the `CUSTOM` folder.** In order to do this, follow the steps below:
+**The *recommended* way of adding custom images to cards is through the use of the `CUSTOM` folder** by follow the steps below:
 
 1) Get the path for the pictures on your computer at: `Settings -> General -> Pictures directory`
 
@@ -13,7 +13,7 @@
 
 ***
 
-If you don't want to use the `CUSTOM` folder and still want to manually add cards (in the `cards.xml` or `tokens.xml` files), you can follow the steps below.
+If you don't want to use the `CUSTOM` folder and still want to manually add cards (in the `cards.xml` or `tokens.xml` files), you can follow the steps below:
 
 **Note: This option is *not recommended* because you run the risk of corrupting your card databases.**
 
@@ -25,6 +25,7 @@ If you don't want to use the `CUSTOM` folder and still want to manually add card
 * Lets say you want to edit the card `Noggle Bandit`, you'd `CTRL + F` for the name and you'll see the following:
 
 ```
+        ...
         <card>
             <name>Noggle Bandit</name>
             <set muId="157286">EVE</set>
@@ -36,6 +37,7 @@ If you don't want to use the `CUSTOM` folder and still want to manually add card
             <tablerow>2</tablerow>
             <text>Noggle Bandit can't be blocked except by creatures with defender.</text>
         </card>
+        ...
 ```
 4) In order to add a custom image, you'll want to edit the **set** field of the XML file. You should replace the option "MuId=" with the option "picURL=" and place the URL to the image you'd like to use.
 * You should change `<set muId="157286">EVE</set>` to `<set picURL="http://example.com/link/to/image.jpg">EVE</set>`
@@ -44,9 +46,9 @@ If you don't want to use the `CUSTOM` folder and still want to manually add card
 
 ***
 
-If you'd like to add your own card to the database, maybe a card that was spoiled for a future set or a card that you made yourself, follow the steps below.
+If you'd like to add your own card to the database, maybe a card that was spoiled for a future set or a card that you made yourself, simply follow these steps below:
 
-**Note:** This option is **not recommended for beginners** because you run the risk of corrupting your card databases.
+**Note:** This option is **not recommended for beginners** because you run the risk of corrupting your card databases and should only be done by individuals who know what they're doing.
 
 1) Get the path for the database(s) on your computer at: `Settings -> General -> Path to card database`
 
@@ -54,6 +56,7 @@ If you'd like to add your own card to the database, maybe a card that was spoile
 
 3) When you're in the file, scroll to the bottom where you'll see something similar to
 ```
+        ...
         <card>
             <name>Predator's Howl</name>
             <set muId="382333">CNS</set>
@@ -87,10 +90,10 @@ Things to fill in:
 * Place the color (1 letter) of your card between the `<color>` tag; Leave blank for colorless
 * Place the manacost between the `<manacost>` tags (ex: 5GG, XWBB)
 * Place the corresponding number, as found below, for your card between the `<tablerow>` tags
-  * 0 for lands
-  * 1 for non-creature, non-land permanents (like Planeswalkers, Enchantments, and Artifacts)
-  * 2 for creatures (this includes all cards that have the "creature" type like Enchantment Creatures)
-  * 3 for non-permanent cards (like Instants and Sorceries)
+  * **0** for lands
+  * **1** for non-creature, non-land permanents (like Planeswalkers, Enchantments, and Artifacts)
+  * **2** for creatures (this includes all cards that have the "creature" type like Enchantment Creatures)
+  * **3** for non-permanent cards (like Instants and Sorceries)
 * Place your card's text between the `<text>` tags
 * If your card comes into play tapped, replace the 0 with a '1' in the `<cipt>` field
 
