@@ -1,4 +1,4 @@
-The **recommended** way to add custom images is through the use of the `CUSTOM` folder. In order to do this, follow the steps below:
+**The *recommended* way of adding custom images to cards is through the use of the `CUSTOM` folder.** In order to do this, follow the steps below:
 
 1) Get the path for the pictures on your computer at: `Settings -> General -> Pictures directory`
 
