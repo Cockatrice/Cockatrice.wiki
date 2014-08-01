@@ -5,7 +5,7 @@
 2) Go to the path specified by "Pictures directory."
 
 3) You should see 2 folders, `downloadedPics` and `CUSTOM`. Place your custom images in the `CUSTOM` folder.
-* **NOTE: If you don't see a `CUSTOM` folder, simply create one in this location.**
+* **NOTE:** If you don't see a `CUSTOM` folder, simply create one in this location.
 * You should name the picture `Card name.full.jpg`
 * For example, if you want to use the [promo image for Polukranos, World Eater](http://new.tinygrab.com/fbab5a54fc009eeefc1d0cbd2bcc880e033a8b2c26.png), then you'd name the new image you'd like to see instead of the [default version](http://new.tinygrab.com/fbab5a54fc67eff352bb716d56176b7beda9425328.png) '`Polukranos, World Eater.full.jpg`' and place this new image in the `CUSTOM` folder.
 
