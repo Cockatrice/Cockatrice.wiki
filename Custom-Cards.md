@@ -41,3 +41,56 @@ If you don't want to use the `CUSTOM` folder and still want to manually add card
 * You should change `<set muId="157286">EVE</set>` to `<set picURL="http://example.com/link/to/image.jpg">EVE</set>`
 
 5) Restart Cockatrice to enable the changes you made
+
+***
+
+If you'd like to add your own card to the database, maybe a card that was spoiled for a future set or a card that you made yourself, follow the steps below.
+
+**Note:** This option is **not recommended for beginners** because you run the risk of corrupting your card databases.
+
+1) Get the path for the database(s) on your computer at: `Settings -> General -> Path to card database`
+
+2) Open the file specified by the "Path to card database" field
+
+3) When you're in the file, scroll to the bottom where you'll see something similar to
+```
+        <card>
+            <name>Predator's Howl</name>
+            <set muId="382333">CNS</set>
+            <color>G</color>
+            <manacost>3G</manacost>
+            <type>Instant</type>
+            <tablerow>3</tablerow>
+            <text>Put a 2/2 green Wolf creature token onto the battlefield.
+
+Morbid — Put three 2/2 green Wolf creature tokens onto the battlefield instead if a creature died this turn.</text>
+        </card>
+    </cards>
+```
+
+4) Just above the `</cards>` tag, add the following block of code to create your custom card:
+```
+        <card>
+            <name></name>
+            <set picURL="">TK</set>
+            <color></color>
+            <manacost></manacost>
+            <type></type> 
+            <tablerow></tablerow>
+            <text></text>
+        </card>
+```
+
+Things to fill in:
+* Place your card name between the `<name>` tags
+* Place the URL to your image in the `picURL=""` field
+* Place the color (1 letter) of your card between the `<color>` tag; Leave blank for colorless
+* Place the manacost between the `<manacost>` tags (ex: 5GG, XWBB)
+* Place the corresponding number, as found below, for your card between the `<tablerow>` tags
+  * 0 for lands
+  * 1 for non-creature, non-land permanents (like Planeswalkers, Enchantments, and Artifacts)
+  * 2 for creatures (this includes all cards that have the "creature" type like Enchantment Creatures)
+  * 3 for non-permanent cards (like Instants and Sorceries)
+* Place your card's text between the `<text>` tags
+
+5) Once you place your custom card into the `cards.xml` file, save the file, and restart Cockatrice
