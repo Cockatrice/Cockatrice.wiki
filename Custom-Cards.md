@@ -92,6 +92,6 @@ Things to fill in:
   * 2 for creatures (this includes all cards that have the "creature" type like Enchantment Creatures)
   * 3 for non-permanent cards (like Instants and Sorceries)
 * Place your card's text between the `<text>` tags
-* If your card has to come into play tapped, put a '1' in the `<cipt>` field
+* If your card comes into play tapped, replace the 0 with a '1' in the `<cipt>` field
 
 5) Once you place your custom card into the `cards.xml` file, save the file, and restart Cockatrice
