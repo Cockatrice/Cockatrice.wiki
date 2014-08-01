@@ -64,6 +64,7 @@ If you'd like to add your own card to the database, maybe a card that was spoile
             <text>Test Text</text>
         </card>
     </cards>
+</cockatrice_carddatabase>
 ```
 
 4) Just above the `</cards>` tag, add the following block of code to create your custom card:
