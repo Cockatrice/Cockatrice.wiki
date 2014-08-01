@@ -1,4 +1,4 @@
-### Follow these steps if you do want to use the `CUSTOM` folder to manually add custom card images (in the `cards.xml` or `tokens.xml` files):
+### Follow these steps if you do want to use the `CUSTOM` folder to manually add custom card images:
 * **The option is the *recommended* way of adding your own custom images to cards**
 
 1) Get the path for the pictures on your computer at: `Settings -> General -> Pictures directory`
