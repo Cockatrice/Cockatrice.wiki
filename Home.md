@@ -1,4 +1,4 @@
-#Welcome to the Cockatrice wiki
+#Welcome to the Cockatrice Wiki
 
 [Custom Card Images](https://github.com/Daenyth/Cockatrice/wiki/Custom-Card-Images)
 
