@@ -3,7 +3,7 @@ If you're trying to debug Cockatrice, but need to know how to properly log the r
 # WINDOWS
 
 # MAC OSX
-1) Get the location of your `Cockatrice.app` application (usually in /Applications)
+1) Get the location of your `Cockatrice.app` application (usually in `/Applications`)
 
 2) Open `Terminal.app`
 * If `Cockatrice.app` is in your `Applications` folder, type ``/Applications/cockatrice.app/Contents/MacOS/cockatrice 2> ~/Desktop/Cockatrice.log``
