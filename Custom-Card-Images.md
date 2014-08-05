@@ -48,7 +48,7 @@
 ***
 ### Follow the steps if you'd like to add your own custom card to the database (maybe a card that was spoiled for a future set or a card that you made yourself):
 
-* **This option is *not recommended for beginners* because you may corrupt your card database.
+* **This option is *not recommended for beginners* because you may corrupt your card database.**
 * Only attempt this if you know what you're doing!
 
 
