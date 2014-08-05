@@ -48,7 +48,7 @@
 ***
 ### Follow the steps if you'd like to add your own custom card to the database (maybe a card that was spoiled for a future set or a card that you made yourself):
 
-* **This option is *not recommended for beginners* because you may corruptyour card database.
+* **This option is *not recommended for beginners* because you may corrupt your card database.
 * Only attempt this if you know what you're doing!
 
 
@@ -101,3 +101,22 @@ Things to fill in:
 * If your card comes into play tapped, replace the 0 with a '1' in the `<cipt>` field
 
 5) Once you place your custom card into the `cards.xml` file, save the file, and restart Cockatrice
+
+### I modified my cards.xml, how can i ensure it won't create problems?
+* **The following procedure can execute a formal validation of a cards.xml card database file**
+
+1) Get the path for the database(s) on your computer at: `Settings -> General -> Path to card database`
+
+2) Grab the "cards.xsd" schema file from the "doc" subdirectory of your Cockatrice installation directory. An updated copy is also available [here](https://raw.githubusercontent.com/Daenyth/Cockatrice/master/doc/cards.xsd).
+
+3) You'll need xmllint:
+* under Linux, it's available on the libxm2 package;
+* under OSX, it's available in the developer tools;
+* under Windows, you can download a binary package [here](http://xmlsoft.org/downloads.html);
+
+4) Run xmllint from a terminal (Command Prompt under windows) with the following parameters, adjusting the paths as needed:
+```
+xmllint --schema cards.xsd cards.xml
+```
+
+5) The command should print a nicely formatted version of the file and report any error found.
