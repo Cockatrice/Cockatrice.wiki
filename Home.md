@@ -1,6 +1,6 @@
 #Welcome to the Cockatrice Wiki
 
-[Custom Cards / Card Images](https://github.com/Daenyth/Cockatrice/wiki/Custom-Card-Images)
+[Custom Cards / Images](https://github.com/Daenyth/Cockatrice/wiki/Custom-Card-Images)
 
 [How to Enable Debugging](https://github.com/Daenyth/Cockatrice/wiki/Debug---Logging)
 
