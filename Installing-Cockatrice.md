@@ -44,15 +44,16 @@ Problems will occur if you don’t install the first four steps (all the Microso
 8. Install git. (Choose Run Git from Windows Command Prompt.)
 
 **Compile from source**
+
 As protobuf does neither provide an installer nor the libraries needed for Cockatrice, you have to build
 those with Visual Studio from the protobuf sources. 
 
 Begin by downloading the cockatrice source.
-1. Right click into a folder, select Git Gui, then Clone Existing Directory,
+1. Right click into a folder, select Git Gui, then Clone Existing Directory
 2. Enter Source Location https://github.com/Daenyth/Cockatrice
-3. Enter target directory (from now on called Cockatrice), click clone and wait until the sources have
-been downloaded,
+3. Enter target directory (from now on called Cockatrice), click clone and wait until the sources have been downloaded
 4. Close Git Gui.
+
 
 Now prepare protobuf:
 1. Create a build directory inside the Cockatrice directory.
