@@ -43,6 +43,8 @@ Problems will occur if you don’t install the first four steps (all the Microso
 7. Install cmake. (Choose to add CMake to the System path.)
 8. Install git. (Choose Run Git from Windows Command Prompt.)
 
+ > There is a known issue right now that the Qt4 DLLs are not properly copied from the correct path during the build of the PACKAGE project.  To resolve this, copy all the DLLs listed under the 'C:\Qt\4.8.6\bin' directory into the 'C:\Qt\4.8.6\lib' directory before proceeding to compile.
+
 **Compile from source**
 
 As protobuf does neither provide an installer nor the libraries needed for Cockatrice, you have to build
