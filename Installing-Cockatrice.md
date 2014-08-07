@@ -87,7 +87,8 @@ Now everything is ready to compile Cockatrice.
 1. Start CMake GUI, locate the Cockatrice directory and locate the Cockatrice/build directory. Then
 click Configure and choose Visual Studio 10. An error will occur during the Configure process
 because CMake does not know the location of the protobuf library.
-2. To satisfy CMake, check Advanced, enter “protobuf” in the Search field,
+2. Located the WITH_QT4 cmake option by typing in QT4 in the search field, make sure the checkbox is checked.
+3. To satisfy CMake, check Advanced, enter “protobuf” in the Search field,
 * Set PROTOBUF_INCLUDE_DIR to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/src/
 * Set PROTOBUF_LIBRARY to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release/libprotobuf.lib
 * Set PROTOBUF_PROTOC_EXECUTABLE to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release/protoc.exe
@@ -98,6 +99,8 @@ because CMake does not know the location of the protobuf library.
 Cockatrice/build directory and choose Cockatrice.sln.
 6. Select Release or Debug in the toolbar exactly as you did for protobuf. We suggest Release.
 7. Right click on PACKAGE, choose Build.
+
+If all goes well, the installer for the Cockatrice client will be located in the build directory with he naming convention of Cockatrice_win32_git-{buildnumber}.exe .
 
 ## On OS X
 You can compile cockatrice manually following the instructions in the [README](https://github.com/Daenyth/Cockatrice/blob/master/README.md) after installing the dependencies.
