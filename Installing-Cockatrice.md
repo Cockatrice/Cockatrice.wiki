@@ -49,6 +49,7 @@ As protobuf does neither provide an installer nor the libraries needed for Cocka
 those with Visual Studio from the protobuf sources. 
 
 Begin by downloading the cockatrice source.
+
 1. Right click into a folder, select Git Gui, then Clone Existing Directory
 
 2. Enter Source Location https://github.com/Daenyth/Cockatrice
