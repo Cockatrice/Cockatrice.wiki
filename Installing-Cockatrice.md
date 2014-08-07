@@ -100,7 +100,7 @@ Cockatrice/build directory and choose Cockatrice.sln.
 6. Select Release or Debug in the toolbar exactly as you did for protobuf. We suggest Release.
 7. Right click on PACKAGE, choose Build.
 
-If all goes well, the installer for the Cockatrice client will be located in the build directory with he naming convention of Cockatrice_win32_git-{buildnumber}.exe .
+If all goes well, the installer for the Cockatrice client will be located in the build directory with the naming convention of Cockatrice_win32_git-{buildnumber}.exe .
 
 ## On OS X
 You can compile cockatrice manually following the instructions in the [README](https://github.com/Daenyth/Cockatrice/blob/master/README.md) after installing the dependencies.
