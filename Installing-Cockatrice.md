@@ -59,35 +59,25 @@ Begin by downloading the cockatrice source.
 Now prepare protobuf:
 
 1. Create a build directory inside the Cockatrice directory.
-
 2. Copy the protobuf-2.5.0.zip into the build directory.
-
 3. Right click the zip, choose Extract all. (This uses the Windows included zip unpacker to extract the archive.) To be clear: you will have a Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0 directory hierarchy after that!
 
 Build protobuf dependencies for Cockatrice:
 
 1. Start Visual C++ 2010 Express and from the File menu Open Project/Solution, move to the
 Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects directory and choose protobuf.sln.
-
 2. Let you guide through the Conversion Wizard, you don’t need to create a backup.
-
 3. After the conversion is finished, open the projects (uncheck “Ask me for every project in this
 solution” and click OK).
-
 4. You don’t need to look at the conversion report.
-
 5. Select Release or Debug in the toolbar. Release optimizes the code for size and speed, while
 Debug creates larger, slower binaries, used for development. You need to use the same setting for
 Cockatrice later! We suggest to use Release.
-
 6. Right click on libprotobuf, choose Build. Note that the output should say: Build started: Project
 libprotobuf, Configuration: Release Win32
-
 7. Then right click on protoc, choose Build. This will build libprotoc and the protoc executable, also as
 Release Win32.
-
 8. After the build succeeded, close Visual C++.
-
 
 The Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release directory now contains libprotobuf.
 dll, libprotobuf.lib and protoc.exe which are needed for Cockatrice.
@@ -97,28 +87,17 @@ Now everything is ready to compile Cockatrice.
 1. Start CMake GUI, locate the Cockatrice directory and locate the Cockatrice/build directory. Then
 click Configure and choose Visual Studio 10. An error will occur during the Configure process
 because CMake does not know the location of the protobuf library.
-
 2. To satisfy CMake, check Advanced, enter “protobuf” in the Search field,
-
 * Set PROTOBUF_INCLUDE_DIR to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/src/
-
 * Set PROTOBUF_LIBRARY to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release/libprotobuf.lib
-
 * Set PROTOBUF_PROTOC_EXECUTABLE to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release/protoc.exe
-
 * Set PROTOBUF_PROTOC_LIBRARY to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release/libprotoc.lib
-
 * Click Configure again.
-
 4. Click Generate, then close CMake GUI. The project files have been generated.
-
 5. Start Visual C++ 2010 Express and from the File menu select Open Project/Solution, point to the
 Cockatrice/build directory and choose Cockatrice.sln.
-
 6. Select Release or Debug in the toolbar exactly as you did for protobuf. We suggest Release.
-
 7. Right click on PACKAGE, choose Build.
-
 
 ## On OS X
 You can compile cockatrice manually following the instructions in the [README](https://github.com/Daenyth/Cockatrice/blob/master/README.md) after installing the dependencies.
