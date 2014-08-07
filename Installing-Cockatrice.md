@@ -66,7 +66,7 @@ Build protobuf dependencies for Cockatrice:
 
 1. Start Visual C++ 2010 Express and from the File menu Open Project/Solution, move to the
 Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects directory and choose protobuf.sln.
-2. Let you guide through the Conversion Wizard, you don’t need to create a backup.
+2. Navigate throught the Conversion Wizard, you don’t need to create a backup.
 3. After the conversion is finished, open the projects (uncheck “Ask me for every project in this
 solution” and click OK).
 4. You don’t need to look at the conversion report.
