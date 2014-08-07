@@ -51,15 +51,13 @@ those with Visual Studio from the protobuf sources.
 Begin by downloading the cockatrice source.
 
 1. Right click into a folder, select Git Gui, then Clone Existing Directory
-
 2. Enter Source Location https://github.com/Daenyth/Cockatrice
-
 3. Enter target directory (from now on called Cockatrice), click clone and wait until the sources have been downloaded
-
 4. Close Git Gui.
 
 
 Now prepare protobuf:
+
 1. Create a build directory inside the Cockatrice directory.
 
 2. Copy the protobuf-2.5.0.zip into the build directory.
