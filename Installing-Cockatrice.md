@@ -111,14 +111,14 @@ because CMake does not know the location of the protobuf library.
 
 * Click Configure again.
 
-3. Click Generate, then close CMake GUI. The project files have been generated.
+4. Click Generate, then close CMake GUI. The project files have been generated.
 
-4. Start Visual C++ 2010 Express and from the File menu select Open Project/Solution, point to the
+5. Start Visual C++ 2010 Express and from the File menu select Open Project/Solution, point to the
 Cockatrice/build directory and choose Cockatrice.sln.
 
-5. Select Release or Debug in the toolbar exactly as you did for protobuf. We suggest Release.
+6. Select Release or Debug in the toolbar exactly as you did for protobuf. We suggest Release.
 
-6. Right click on PACKAGE, choose Build.
+7. Right click on PACKAGE, choose Build.
 
 
 ## On OS X
