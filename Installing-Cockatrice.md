@@ -58,9 +58,7 @@ Begin by downloading the cockatrice source.
 Now prepare protobuf:
 1. Create a build directory inside the Cockatrice directory.
 2. Copy the protobuf-2.5.0.zip into the build directory.
-3. Right click the zip, choose Extract all. (This uses the Windows included zip unpacker to extract the
-archive.) To be clear: you will have a Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0 directory hierarchy
-after that!
+3. Right click the zip, choose Extract all. (This uses the Windows included zip unpacker to extract the archive.) To be clear: you will have a Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0 directory hierarchy after that!
 
 Build protobuf dependencies for Cockatrice:
 1. Start Visual C++ 2010 Express and from the File menu Open Project/Solution, move to the
