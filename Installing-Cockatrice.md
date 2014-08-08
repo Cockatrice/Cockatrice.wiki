@@ -133,39 +133,35 @@ Cockatrice is available in the AUR as [cockatrice-git](https://aur.archlinux.org
 ### CentOS 6 Linux
 Start by installing the EPEL repository requirements
 
-`cd /etc/yum.repos.d/`
-
-`sudo wget http://kdeforge.unl.edu/apt/kde-redhat/epel/kde.repo`
-
-
-
+```
+cd /etc/yum.repos.d/
+sudo wget http://kdeforge.unl.edu/apt/kde-redhat/epel/kde.repo
+```
 
 Next Install the dependencies
 
-`cd ~`
+```
+cd ~
+sudo yum -y groupinstall "development tools"
+sudo rpm -Uvh http://dl.fedoraproject.org/pub/epel/6/${PROCARC}/epel-release-6-8.noarch.rpm
+```
 
-`sudo yum -y groupinstall "development tools"`
-
-`sudo rpm -Uvh http://dl.fedoraproject.org/pub/epel/6/$PROCARC/epel-release-6-8.noarch.rpm`
 > Where $PROCARC is either x86 (for 32bit) or x86_64 (for 64bit)
 
-`sudo yum -y install qt-mysql qt-devel qt-mobility-devel protobuf-devel protobuf-compiler cmake28 libgcrypt-devel`
+```
+sudo yum -y install qt-mysql qt-devel qt-mobility-devel protobuf-devel protobuf-compiler cmake28 libgcrypt-devel
+```
 
-Pull down the Cockatrice source
+Download the Cockatrice source and compile
 
-`git clone https://github.com/Daenyth/Cockatrice`
-
-Compile the Cockatrice client from source
-
-`cd Cockatrice`
-
-`mkdir build`
-
-`cd build`
-
-`cmake28 ..`
-
-`make`
+```
+git clone https://github.com/Daenyth/Cockatrice
+cd Cockatrice
+mkdir build
+cd build
+cmake28 ..
+make
+```
 
 Install the client
 
