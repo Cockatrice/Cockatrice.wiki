@@ -132,7 +132,7 @@ Cockatrice is available in the AUR as [cockatrice-git](https://aur.archlinux.org
 
 ### CentOS 6 Linux
 Start by installing the EPEL repository requirements
-`cd /etc/yum.repos.d/`
+`cd /etc/yum.repos.d/s`
 `sudo wget http://kdeforge.unl.edu/apt/kde-redhat/epel/kde.repo`
 `cd ~`
 
