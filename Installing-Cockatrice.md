@@ -171,5 +171,5 @@ Install the client
 
 `sudo make install`
 
-The client will install to the /usr/local/bin/ folder
+The client will install to the /usr/local/bin/ folder. 
 Icons for the client *should* be created in your Gnome Desktop as well.
