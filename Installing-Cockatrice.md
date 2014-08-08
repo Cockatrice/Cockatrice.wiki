@@ -131,28 +131,28 @@ Install dependencies with `sudo apt-get install qtmobility-dev libprotobuf-dev p
 Cockatrice is available in the AUR as [cockatrice-git](https://aur.archlinux.org/packages/cockatrice-git/)
 
 ### CentOS 6 Linux
+Start by installing the EPEL repository requirements
 `cd /etc/yum.repos.d/`
-
 `sudo wget http://kdeforge.unl.edu/apt/kde-redhat/epel/kde.repo`
-
 `cd ~`
 
+Next Install the dependecies
 `sudo yum -y groupinstall "development tools"`
-
 `sudo rpm -Uvh http://dl.fedoraproject.org/pub/epel/$MAJORVER/$PROCARC/epel-release-6-8.noarch.rpm`
-
 `sudo yum -y install qt-mysql qt-devel qt-mobility-devel protobuf-devel protobuf-compiler cmake28 libgcrypt-devel`
 
+Pull down the Cockatrice source
 `git clone https://github.com/Daenyth/Cockatrice`
 
+Compile the Cockatrice client from source
 `cd Cockatrice`
-
 `mkdir build`
-
 `cd build`
-
 `cmake28 ..`
-
 `make`
 
+Install the client
 `sudo make install`
+
+The client will install to the /usr/local/bin/ folder
+Icons for the client *should* be created in your Gnome Desktop as well.
