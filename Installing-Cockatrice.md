@@ -169,3 +169,15 @@ Install the client
 
 The client will install to the /usr/local/bin/ folder. 
 Icons for the client *should* be created in your Gnome Desktop as well.
+
+### Debian Linux
+(lines starting with '#' must be executed as root, while the ones starting with '$' can be executed as normal users)
+```
+# apt-get install build-essential qt4-dev-tools qtmobility-dev libprotobuf-dev libqtmultimediakit1 cmake git 
+$ cd
+$ git clone git://github.com/jdangerx/Cockatrice.git
+$ cd Cockatrice
+$ cmake .
+$ make
+# make install
+```
