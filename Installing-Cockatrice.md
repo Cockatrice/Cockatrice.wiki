@@ -175,7 +175,7 @@ Icons for the client *should* be created in your Gnome Desktop as well.
 ```
 # apt-get install build-essential qt4-dev-tools qtmobility-dev libprotobuf-dev libqtmultimediakit1 cmake git 
 $ cd
-$ git clone git://github.com/jdangerx/Cockatrice.git
+$ git clone git://github.com/Daenyth/Cockatrice
 $ cd Cockatrice
 $ cmake .
 $ make
