@@ -7,8 +7,8 @@
 
 3) You should see 2 folders, `downloadedPics` and `CUSTOM`. Place your custom images in the `CUSTOM` folder.
 * If you don't see a `CUSTOM` folder, simply create it in this location.
-* You should name the picture `Card name.full.jpg`
-* For example, if you want to use the [promo image for Polukranos, World Eater](http://new.tinygrab.com/fbab5a54fc009eeefc1d0cbd2bcc880e033a8b2c26.png), then you'd name the new image you'd like to see instead of the [default version](http://new.tinygrab.com/fbab5a54fc67eff352bb716d56176b7beda9425328.png) '`Polukranos, World Eater.full.jpg`' and place this new image in the `CUSTOM` folder.
+* You should name the picture `Card name.full.jpg` **OR** `Card name.full.png` based on the image type.
+* For example, if you want to use the [promo image for Polukranos, World Eater](http://new.tinygrab.com/fbab5a54fc009eeefc1d0cbd2bcc880e033a8b2c26.png), then you'd name the new image you'd like to see instead of the [default version](http://new.tinygrab.com/fbab5a54fc67eff352bb716d56176b7beda9425328.png) '`Polukranos, World Eater.full.png`' and place this new image in the `CUSTOM` folder.
 
 4) Restart Cockatrice to enable the changes you made
 
