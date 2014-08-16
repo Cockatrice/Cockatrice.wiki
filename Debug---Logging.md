@@ -12,3 +12,4 @@ If you're trying to debug Cockatrice, but need to know how to properly log the r
 
 # LINUX
 
+Run cockatrice from the command line and the logs will be generated to stdout; you can redirect them to a file to upload to the bug tracker if you have problems.
