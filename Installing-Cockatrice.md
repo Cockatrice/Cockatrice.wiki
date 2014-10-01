@@ -1,7 +1,7 @@
 ## On Windows
 
 
-**Compiling with Visual C++ 2010**
+**Compiling with Visual C++ 2010 using Qt4**
 
 To build Cockatrice, we need the Cockatrice source code, its dependencies and build
 tools of course. Everything is freely available. 
