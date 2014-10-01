@@ -104,6 +104,119 @@ Cockatrice/build directory and choose Cockatrice.sln.
 
 If all goes well, the installer for the Cockatrice client will be located in the build directory with the naming convention of Cockatrice_win32_git-{buildnumber}.exe .
 
+**Compiling with Visual C++ 2010 using Qt5**
+
+To build Cockatrice, we need the Cockatrice source code, its dependencies and build
+tools of course. Everything is freely available. 
+
+**Prerequisites**
+
+1. Microsoft Windows SDK for Windows 7
+2. Visual C++ 2010 SP 1 Compiler Update for Windows SDK 7.1 
+3. Microsoft Visual C++ 2010 Express 
+4. Microsoft Visual Studio 2010 Service Pack 1 
+5. Qt libraries 
+6. CMake 
+7. Git 
+8. Protobuf 
+9. Nullsoft Scriptable Install System 
+
+**Download location of the Prerequisites**
+
+1. http://www.microsoft.com/en-us/download/details.aspx?id=8279
+2. http://www.microsoft.com/en-us/download/details.aspx?displaylang=en&id=4422
+3. http://go.microsoft.com/?linkid=9709949
+4. http://www.microsoft.com/en-us/download/details.aspx?id=23691
+5. http://download.qt-project.org/official_releases/online_installers/qt-opensource-windows-x86-1.6.0-5-online.exe
+6. http://www.cmake.org/files/v3.0/cmake-3.0.2-win32-x86.exe
+7. http://git-scm.com/download/win
+8. http://protobuf.googlecode.com/files/protobuf-2.5.0.zip
+9. http://nsis.sourceforge.net/Download
+
+**Installation of the Prerequisites**
+
+Problems will occur if you don’t install the first four steps (all the Microsoft SDK and Visual Studio packages) in the exact order listed here.
+
+1. Install Microsoft Windows SDK for Windows 7.
+2. Apply the Visual C++ 2010 SP 1 Compiler Update for Windows SDK 7.1
+3. Install Visual C++ 2010 Express (Start the web installer, you may disable Silverlight)
+4. Apply Visual C++ 2010 Express Service Pack 1
+5. Install Qt libraries.
+6. Install NSIS.
+7. Install cmake. (Choose to add CMake to the System path.)
+8. Install git. (Choose Run Git from Windows Command Prompt.)
+ 
+**Compile from source**
+
+As protobuf does neither provide an installer nor the libraries needed for Cockatrice, you have to build
+those with Visual Studio from the protobuf sources. 
+
+Begin by downloading the cockatrice source.
+
+1. Right click into a folder, select Git Gui, then Clone Existing Directory
+2. Enter Source Location https://github.com/Daenyth/Cockatrice
+3. Enter target directory (from now on called Cockatrice), click clone and wait until the sources have been downloaded
+4. Close Git Gui.
+
+
+Now prepare protobuf:
+
+1. Create a build directory inside the Cockatrice directory.
+2. Copy the protobuf-2.5.0.zip into the build directory.
+3. Right click the zip, choose Extract all. (This uses the Windows included zip unpacker to extract the archive.) To be clear: you will have a Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0 directory hierarchy after that!
+
+Build protobuf dependencies for Cockatrice:
+
+1. Start Visual C++ 2010 Express and from the File menu Open Project/Solution, move to the
+Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects directory and choose protobuf.sln.
+2. Navigate throught the Conversion Wizard, you don’t need to create a backup.
+3. After the conversion is finished, open the projects (uncheck “Ask me for every project in this
+solution” and click OK).
+4. You don’t need to look at the conversion report.
+5. Select Release or Debug in the toolbar. Release optimizes the code for size and speed, while
+Debug creates larger, slower binaries, used for development. You need to use the same setting for
+Cockatrice later! We suggest to use Release.
+6. Right click on libprotobuf, choose Build. Note that the output should say: Build started: Project
+libprotobuf, Configuration: Release Win32
+7. Then right click on protoc, choose Build. This will build libprotoc and the protoc executable, also as
+Release Win32.
+8. After the build succeeded, close Visual C++.
+
+The Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release directory now contains libprotobuf.
+dll, libprotobuf.lib and protoc.exe which are needed for Cockatrice.
+
+Now everything is ready to compile Cockatrice.
+
+1. Start CMake GUI, locate the Cockatrice directory and locate the Cockatrice/build directory. Then click Configure and choose Visual Studio 10 2010. An error will occur during the Configure process because CMake does not know the location of a number of the dependencies.
+2. Locate the Qt5Widgets cmake option and double click the value field allowing you to change its location. Locate the path the Qt5Widgets were installed in.  Typically this is located in the directory (C:/Qt/Qt5.3.2/5.3/msvc2010_opengl/lib/cmake/Qt5Widgets)
+3. Once the Qt5Widgets value is defined, click configure button once again.  Another error will occur in the configure process.  Repeat the same process in steps 2 & 3 till all the following  dependency requirements are met (they can be located in the same folder paths):
+* Qt5Concurrent
+* Qt5Core
+* Qt5Gui
+* Qt5LinguistTools
+* Qt5Multimedia
+* Qt5Network
+* Qt5PrintSupport
+* Qt5Svg
+* Qt5Xml
+4. Locate the QT_QMAKE_EXECUTABLE option and locate the qmake.exe file.  (Typically this is located in C:/Qt/Qt5.3.1/5.3/msvc2010_opengl/bin/qmake.exe)
+5. Locate and define the protobuf cmake requirements, to do so check Advanced, enter “protobuf” in the Search field,
+* Set PROTOBUF_INCLUDE_DIR to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/src/
+* Set PROTOBUF_LIBRARY to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release/libprotobuf.lib
+* Set PROTOBUF_PROTOC_EXECUTABLE to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release/protoc.exe
+* Set PROTOBUF_PROTOC_LIBRARY to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release/libprotoc.lib
+6. If you want to compile the servatrice (server) component, locate the WITH_SERVER option and check the checkbox located in the value field.
+
+ > If you choose to compile the server you will also need to configure the dependency path for the Qt5Sql component by following steps 2 and locating the appropriate folder path.
+
+7. Click Generate, then close CMake GUI. The project files have been generated.
+8. Start Visual C++ 2010 Express and from the File menu select Open Project/Solution, point to the
+Cockatrice/build directory and choose Cockatrice.sln.
+9. Select Release or Debug in the toolbar exactly as you did for protobuf. We suggest Release.
+10. Right click on PACKAGE, choose Build.
+
+If all goes well, the installer for the Cockatrice client will be located in the build directory with the naming convention of Cockatrice_win32_git-{buildnumber}.exe .
+
 ## On OS X
 You can compile cockatrice manually following the instructions in the [README](https://github.com/Daenyth/Cockatrice/blob/master/README.md) after installing the dependencies.
 
