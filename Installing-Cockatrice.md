@@ -208,7 +208,7 @@ Now everything is ready to compile Cockatrice.
 
 7. Click Generate, then close CMake GUI. The project files have been generated.
 
- > Pro Tip: Once the required cmake files are generated there is a file named CMakeCache.txt file that contains all the settings you just defined.  If you plan on compiling again at a later date and don't want to constantly locate the required dependency paths, copy this file out some were and put it back in the root of the build directory during your next compile time and when you open cmake it will pull in all the settings from the cache file.
+ > **Pro Tip**: Once the required cmake files are generated there is a file named CMakeCache.txt file located in the build directory that contains all the settings you just defined.  If you plan on compiling again at a later date and don't want to constantly locate the required dependency paths, copy this file out some were and put it back in the root of the build directory during your next compile time and when you open cmake it will pull in all the settings from the cache file.
 
 8. Start Visual C++ 2010 Express and from the File menu select Open Project/Solution, point to the
 Cockatrice/build directory and choose Cockatrice.sln.
