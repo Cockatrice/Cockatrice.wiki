@@ -196,7 +196,7 @@ Now everything is ready to compile Cockatrice.
  > Qt5Concurrent,Qt5Core,Qt5Gui,Qt5LinguistTools,Qt5Multimedia,Qt5Network,Qt5PrintSupport,Qt5Svg,Qt5Xml
 4. Locate the QT_QMAKE_EXECUTABLE option and locate the qmake.exe file.  
 
- > (Typically this is located in C:/Qt/Qt5.3.1/5.3/msvc2010_opengl/bin/qmake.exe)
+ > Typically this is located in C:/Qt/Qt5.3.1/5.3/msvc2010_opengl/bin/qmake.exe
 5. Locate and define the protobuf cmake requirements, to do so check Advanced, enter “protobuf” in the Search field,
 * Set PROTOBUF_INCLUDE_DIR to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/src/
 * Set PROTOBUF_LIBRARY to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release/libprotobuf.lib
@@ -204,7 +204,7 @@ Now everything is ready to compile Cockatrice.
 * Set PROTOBUF_PROTOC_LIBRARY to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release/libprotoc.lib
 6. If you want to compile the servatrice (server) component, locate the WITH_SERVER option and check the checkbox located in the value field.
 
- > If you choose to compile the server you will also need to configure the dependency path for the Qt5Sql component by following steps 2 and locating the appropriate folder path.
+ > If you choose to compile the server you will also need to configure the dependency path for the Qt5Sql component by following steps 2 and locating the appropriate folder path. 
 
 7. Click Generate, then close CMake GUI. The project files have been generated.
 8. Start Visual C++ 2010 Express and from the File menu select Open Project/Solution, point to the
