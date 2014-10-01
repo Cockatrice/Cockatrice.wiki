@@ -191,7 +191,7 @@ Now everything is ready to compile Cockatrice.
 2. Locate the Qt5Widgets cmake option and double click the value field allowing you to change its location. Locate the path the Qt5Widgets were installed in.
 
  > Typically this is located in the directory (C:/Qt/Qt5.3.2/5.3/msvc2010_opengl/lib/cmake/Qt5Widgets)
-3. Once the Qt5Widgets value is defined, click configure button once again.  Another error will occur in the configure process.  Repeat the same steps as describe in #2 & #3 till all the following Qt dependency requirements are met (they can be located in the same folder paths).
+3. Once the Qt5Widgets value is defined, click configure button once again.  Another error will occur in the configure process.  Repeat the same steps as describe in #2 & #3 till all the following Qt dependency requirements are met.
 
  > Qt5Concurrent,Qt5Core,Qt5Gui,Qt5LinguistTools,Qt5Multimedia,Qt5Network,Qt5PrintSupport,Qt5Svg,Qt5Xml
 4. Locate the QT_QMAKE_EXECUTABLE option and locate the qmake.exe file.  
