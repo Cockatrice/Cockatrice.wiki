@@ -189,6 +189,7 @@ Now everything is ready to compile Cockatrice.
 
 1. Start CMake GUI, locate the Cockatrice directory and locate the Cockatrice/build directory. Then click Configure and choose Visual Studio 10 2010. An error will occur during the Configure process because CMake does not know the location of a number of the dependencies.
 2. Locate the Qt5Widgets cmake option and double click the value field allowing you to change its location. Locate the path the Qt5Widgets were installed in.
+
  > Typically this is located in the directory (C:/Qt/Qt5.3.2/5.3/msvc2010_opengl/lib/cmake/Qt5Widgets)
 3. Once the Qt5Widgets value is defined, click configure button once again.  Another error will occur in the configure process.  Repeat the same steps as describe in #2 & #3 till all the following Qt dependency requirements are met (they can be located in the same folder paths).
 
