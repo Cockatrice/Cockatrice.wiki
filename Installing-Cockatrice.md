@@ -194,7 +194,9 @@ Now everything is ready to compile Cockatrice.
 3. Once the Qt5Widgets value is defined, click configure button once again.  Another error will occur in the configure process.  Repeat the same steps as describe in #2 & #3 till all the following Qt dependency requirements are met (they can be located in the same folder paths).
 
  > Qt5Concurrent,Qt5Core,Qt5Gui,Qt5LinguistTools,Qt5Multimedia,Qt5Network,Qt5PrintSupport,Qt5Svg,Qt5Xml
-4. Locate the QT_QMAKE_EXECUTABLE option and locate the qmake.exe file.  (Typically this is located in C:/Qt/Qt5.3.1/5.3/msvc2010_opengl/bin/qmake.exe)
+4. Locate the QT_QMAKE_EXECUTABLE option and locate the qmake.exe file.  
+
+ > (Typically this is located in C:/Qt/Qt5.3.1/5.3/msvc2010_opengl/bin/qmake.exe)
 5. Locate and define the protobuf cmake requirements, to do so check Advanced, enter “protobuf” in the Search field,
 * Set PROTOBUF_INCLUDE_DIR to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/src/
 * Set PROTOBUF_LIBRARY to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release/libprotobuf.lib
