@@ -190,6 +190,7 @@ Now everything is ready to compile Cockatrice.
 1. Start CMake GUI, locate the Cockatrice directory and locate the Cockatrice/build directory. Then click Configure and choose Visual Studio 10 2010. An error will occur during the Configure process because CMake does not know the location of a number of the dependencies.
 2. Locate the Qt5Widgets cmake option and double click the value field allowing you to change its location. Locate the path the Qt5Widgets were installed in.  Typically this is located in the directory (C:/Qt/Qt5.3.2/5.3/msvc2010_opengl/lib/cmake/Qt5Widgets)
 3. Once the Qt5Widgets value is defined, click configure button once again.  Another error will occur in the configure process.  Repeat the same process in steps 2 & 3 till all the following Qt dependency requirements are met (they can be located in the same folder paths).
+
  > Qt5Concurrent,Qt5Core,Qt5Gui,Qt5LinguistTools,Qt5Multimedia,Qt5Network,Qt5PrintSupport,Qt5Svg,Qt5Xml
 4. Locate the QT_QMAKE_EXECUTABLE option and locate the qmake.exe file.  (Typically this is located in C:/Qt/Qt5.3.1/5.3/msvc2010_opengl/bin/qmake.exe)
 5. Locate and define the protobuf cmake requirements, to do so check Advanced, enter “protobuf” in the Search field,
