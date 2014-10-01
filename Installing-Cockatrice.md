@@ -207,6 +207,9 @@ Now everything is ready to compile Cockatrice.
  > If you choose to compile the server you will also need to configure the dependency path for the Qt5Sql component by following steps 2 and locating the appropriate folder path. 
 
 7. Click Generate, then close CMake GUI. The project files have been generated.
+
+ > Pro Tip: Once the required cmake files are generated there is a file named CMakeCache.txt file that contains all the settings you just defined.  If you plan on compiling again at a later date and don't want to constantly locate the required dependency paths, copy this file out some were and put it back in the root of the build directory during your next compile time and when you open cmake it will pull in all the settings from the cache file.
+
 8. Start Visual C++ 2010 Express and from the File menu select Open Project/Solution, point to the
 Cockatrice/build directory and choose Cockatrice.sln.
 9. Select Release or Debug in the toolbar exactly as you did for protobuf. We suggest Release.
