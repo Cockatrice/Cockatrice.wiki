@@ -5,8 +5,11 @@ If you're trying to debug Cockatrice, but need to know how to properly log the r
 2. In CMAKE set PROTOBUF_LIBRARY_DEBUG to protobuf-2.5.0/protobuf-2.5.0/vsprojects/Debug/libprotobuf.lib
 3. To debug the client, in VS switch to DEBUG configuration and build, you will get missing dll errors
 4. Navigate to {QT_INSTALLPATH}\{QT_VERSION}\msvc2010\bin
-> Where {QT_INSTALLPATH} is the path were Qt is installed on your PC
-> Where {QT_VERSION} is the Qt version number installed (ie: 5.3)
+
+ > Where {QT_INSTALLPATH} is the path were Qt is installed on your PC
+
+ > Where {QT_VERSION} is the Qt version number installed (ie: 5.3)
+
 5. Copy all .dll files to Cockatrice\build\cockatrice\Debug folder
 6. Begin debugging from with in VC.
 
