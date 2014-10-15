@@ -243,21 +243,34 @@ Install dependencies with `sudo apt-get install qtmobility-dev libprotobuf-dev p
 ### Arch Linux
 Cockatrice is available in the AUR as [cockatrice-git](https://aur.archlinux.org/packages/cockatrice-git/)
 
-### CentOS 6 Linux
+### CentOS Linux
 Start by installing the EPEL repository requirements
-
+CentOS 6:
 ```
 cd ~
 sudo yum -y groupinstall "development tools"
 sudo rpm -Uvh http://dl.fedoraproject.org/pub/epel/6/${PROCARC}/epel-release-6-8.noarch.rpm
 ```
+> Where $PROCARC is either x86 (for 32bit) or x86_64 (for 64bit)
+
+CentOS 7:
+```
+cd ~
+sudo yum -y groupinstall "development tools"
+sudo rpm -Uvh http://dl.fedoraproject.org/pub/epel/7/${PROCARC}/e/epel-release-7-2.noarch.rpm
+```
 
 > Where $PROCARC is either x86 (for 32bit) or x86_64 (for 64bit)
 
 Next Install the dependencies
-
+CentOS 6:
 ```
 sudo yum -y install qt5* protobuf-devel protobuf-compiler cmake28 libgcrypt-devel
+```
+
+CentOS 7:
+```
+sudo yum -y install qt5* protobuf-devel protobuf-compiler cmake libgcrypt-devel
 ```
 
 Download the Cockatrice source and compile
