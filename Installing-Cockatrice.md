@@ -245,6 +245,7 @@ Cockatrice is available in the AUR as [cockatrice-git](https://aur.archlinux.org
 
 ### CentOS Linux
 Start by installing the EPEL repository requirements
+
 CentOS 6:
 ```
 cd ~
@@ -263,6 +264,7 @@ sudo rpm -Uvh http://dl.fedoraproject.org/pub/epel/7/${PROCARC}/e/epel-release-7
 > Where $PROCARC is either x86 (for 32bit) or x86_64 (for 64bit)
 
 Next Install the dependencies
+
 CentOS 6:
 ```
 sudo yum -y install qt5* protobuf-devel protobuf-compiler cmake28 libgcrypt-devel
