@@ -270,13 +270,14 @@ cd build
 cmake28 ..
 make
 ```
+> If you would like to install the server along with the client replace the "cmake .." line above with "cmake -DWITH_SERVER=1 .."
 
 Install the client
 
 `sudo make install`
 
 The client will install to the /usr/local/bin/ folder. 
-Icons for the client *should* be created in your Gnome Desktop as well.
+Icons for the client *should* be created in your Gnome Menu as well.
 
 ### Debian Linux
 (lines starting with '#' must be executed as root, while the ones starting with '$' can be executed as normal users)
