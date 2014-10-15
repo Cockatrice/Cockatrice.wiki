@@ -248,6 +248,7 @@ Start by installing the EPEL repository requirements
 
 ```
 cd ~
+sudo yum -y groupinstall "development tools"
 sudo rpm -Uvh http://dl.fedoraproject.org/pub/epel/6/${PROCARC}/epel-release-6-8.noarch.rpm
 ```
 
@@ -256,7 +257,6 @@ sudo rpm -Uvh http://dl.fedoraproject.org/pub/epel/6/${PROCARC}/epel-release-6-8
 Next Install the dependencies
 
 ```
-sudo yum -y groupinstall "development tools"
 sudo yum -y install qt5* protobuf-devel protobuf-compiler cmake28 libgcrypt-devel
 ```
 
