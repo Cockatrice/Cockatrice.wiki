@@ -12,7 +12,7 @@ If you're trying to debug Cockatrice, but need to know how to properly log the r
 
 5. Copy all .dll files to {COCKATRICE_SOURCE}\build\cockatrice\Debug folder
 
- > Where {COCKATRICE_SOURCE} folder is the location you git cloned the source to
+ > Where {COCKATRICE_SOURCE} folder is the location you cloned the source to
 
 6. Begin debugging from with in VC.
 
