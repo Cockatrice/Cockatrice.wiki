@@ -1,6 +1,13 @@
 If you're trying to debug Cockatrice, but need to know how to properly log the results, follow the steps below for your proper OS:
 
 # WINDOWS
+1. When compiling protobuf, compile BOTH RELEASE AND DEBUG, this will give you the debug files needed for debugging.
+2. In CMAKE set PROTOBUF_LIBRARY_DEBUG to protobuf-2.5.0/protobuf-2.5.0/vsprojects/Debug/libprotobuf.lib
+3. To debug the client, in VS switch to DEBUG configuration and build, you will get missing dll errors
+4. Navigate to {QTINSTALLPATH}\5.3\msvc2010\bin
+5. Copy all .dll files to Cockatrice\build\cockatrice\Debug folder
+6. Begin debugging from with in VC.
+
 
 # MAC OSX
 1) Get the location of your `Cockatrice.app` application (usually in `/Applications`)
