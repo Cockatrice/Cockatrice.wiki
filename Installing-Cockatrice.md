@@ -272,7 +272,7 @@ make
 ```
 > If you would like to install the server along with the client replace the "cmake28 .." line above with "cmake28 -DWITH_SERVER=1 .."
 
-Install the client
+Install the client/server components
 
 `sudo make install`
 
