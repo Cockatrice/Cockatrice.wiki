@@ -10,7 +10,10 @@ If you're trying to debug Cockatrice, but need to know how to properly log the r
 
  > Where {QT_VERSION} is the Qt version number installed (ie: 5.3)
 
-5. Copy all .dll files to Cockatrice\build\cockatrice\Debug folder
+5. Copy all .dll files to {COCKATRICE_SOURCE}\build\cockatrice\Debug folder
+
+ > Where {COCKATRICE_SOURCE} folder is the location you git cloned the source to
+
 6. Begin debugging from with in VC.
 
 
