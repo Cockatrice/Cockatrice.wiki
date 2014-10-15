@@ -247,13 +247,6 @@ Cockatrice is available in the AUR as [cockatrice-git](https://aur.archlinux.org
 Start by installing the EPEL repository requirements
 
 ```
-cd /etc/yum.repos.d/
-sudo wget http://kdeforge.unl.edu/apt/kde-redhat/epel/kde.repo
-```
-
-Next Install the dependencies
-
-```
 cd ~
 sudo yum -y groupinstall "development tools"
 sudo rpm -Uvh http://dl.fedoraproject.org/pub/epel/6/${PROCARC}/epel-release-6-8.noarch.rpm
@@ -261,8 +254,10 @@ sudo rpm -Uvh http://dl.fedoraproject.org/pub/epel/6/${PROCARC}/epel-release-6-8
 
 > Where $PROCARC is either x86 (for 32bit) or x86_64 (for 64bit)
 
+Next Install the dependencies
+
 ```
-sudo yum -y install qt-mysql qt-devel qt-mobility-devel protobuf-devel protobuf-compiler cmake28 libgcrypt-devel
+sudo yum -y install qt5* protobuf-devel protobuf-compiler cmake28 libgcrypt-devel
 ```
 
 Download the Cockatrice source and compile
