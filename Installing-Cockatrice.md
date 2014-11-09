@@ -238,7 +238,7 @@ For servatrice, you also need to install `libgcrypt`.
 ### Ubuntu
 You can compile cockatrice manually following the instructions in the [README](https://github.com/Daenyth/Cockatrice/blob/master/README.md) after installing the dependencies.
 
-Install dependencies with `sudo apt-get install qtmobility-dev libprotobuf-dev protobuf-compiler libqt4-dev`
+Install dependencies with `sudo apt-get install build-essential g++ qtmobility-dev libprotobuf-dev protobuf-compiler libqt4-dev`
 
 ### Arch Linux
 Cockatrice is available in the AUR as [cockatrice-git](https://aur.archlinux.org/packages/cockatrice-git/)
