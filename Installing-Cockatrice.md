@@ -1,3 +1,5 @@
+
+
 ## On Windows
 
 
@@ -238,10 +240,14 @@ For servatrice, you also need to install `libgcrypt`.
 ### Ubuntu
 You can compile cockatrice manually following the instructions in the [README](https://github.com/Daenyth/Cockatrice/blob/master/README.md) after installing the dependencies.
 
-Install dependencies with `sudo apt-get install build-essential g++ qtmobility-dev libprotobuf-dev protobuf-compiler libqt4-dev`
+Install dependencies for the Qt4 version with `sudo apt-get install build-essential g++ qtmobility-dev libprotobuf-dev protobuf-compiler libqt4-dev`
+
+On Ubuntu precise you will need a PPA for the Qt5 and cmake packages, `sudo add-apt-repository ppa:ubuntu-sdk-team/ppa && apt-get update`.
+
+The dependencies for Qt5 on ubuntu are `libprotobuf-dev protobuf-compiler qtbase5-dev qtdeclarative5-dev libqt5webkit5-dev libsqlite3-dev qt5-default qttools5-dev-tools qttools5-dev cmake` You need cmake >= 2.8.9 in order to compile with Qt5.
 
 ### Arch Linux
-Cockatrice is available in the AUR as [cockatrice-git](https://aur.archlinux.org/packages/cockatrice-git/)
+Cockatrice is available compiled with Qt5 in the AUR as [cockatrice-git](https://aur.archlinux.org/packages/cockatrice-git/)
 
 ### CentOS Linux
 Start by installing the EPEL repository requirements
@@ -254,7 +260,7 @@ sudo rpm -Uvh http://dl.fedoraproject.org/pub/epel/6/${PROCARC}/epel-release-6-8
 ```
 > Where $PROCARC is either x86 (for 32bit) or x86_64 (for 64bit)
 
-CentOS 7:
+CentOS 7 with Qt5:
 ```
 cd ~
 sudo yum -y groupinstall "development tools"
