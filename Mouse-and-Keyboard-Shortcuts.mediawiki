@@ -278,4 +278,4 @@
 
 <h2>OS X</h2>
 
-[https://github.com/Cockatrice/Cockatrice/issues/130 None implemented.]
+[https://github.com/Cockatrice/Cockatrice/issues/130 Mostly broken, sorry.]
