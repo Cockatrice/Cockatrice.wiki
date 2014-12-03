@@ -199,7 +199,7 @@
 </tr>
 <tr><th colspan="2">Miscellaneous</th></tr>
 <tr>
-  <th>Middle-click and hold</th>
+  <th>Middle-click card and hold</th>
   <td>Open card detail popup window</td>
 </tr>
 <tr>
