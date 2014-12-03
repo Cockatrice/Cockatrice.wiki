@@ -1,4 +1,4 @@
-<h1>Mouse and Keyboard Shortcuts for Cockatrice</h1>
+
 
 <h2>Windows</h2>
 
