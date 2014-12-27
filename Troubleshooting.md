@@ -4,7 +4,13 @@
 
 Your installation of windows is missing the `vc_redist` package required by Cockatrice.
 
-This can be solved for 32bit installs using the [installer from Microsoft](http://www.microsoft.com/en-us/download/details.aspx?id=5555). More details if needed: [#160](https://github.com/Daenyth/Cockatrice/issues/160)
+This can be solved for 32bit installs using the [installer from Microsoft](http://www.microsoft.com/en-us/download/details.aspx?id=5555). More details if needed: [#160](https://github.com/Cockatrice/Cockatrice/issues/160)
+
+## "Application failed to initiate correctly (0xc000001d)"
+
+Your computer processor is missing some instructions needed to run modern software: you should stick with a Cockatrice version built with older libraries, still compatible with your computer's processor.
+
+Technical details: since version 5.3, the Qt libraries used by Cockatrice are compiled by default with [SSE2](http://en.wikipedia.org/wiki/SSE2) support enabled. More details if needed: [#219](https://github.com/Cockatrice/Cockatrice/issues/219)
 
 ## I don't have sounds using the Summer Magic client release.
 
