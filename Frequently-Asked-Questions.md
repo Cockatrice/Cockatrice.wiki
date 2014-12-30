@@ -117,3 +117,7 @@ Yes! Check out [the shortcuts wiki page](https://github.com/Cockatrice/Cockatric
  * [What it should look like](http://grab.by/CQl0)
 
 4. Restart Cockatrice
+
+##Where are replay files saved?
+ * **Windows**: `Users/appdata/local/Cocaktrice/Cockatrice/replays`
+ * **Mac**: `~/Library/Application Support/Cockatrice/Cockatrice/replays`
