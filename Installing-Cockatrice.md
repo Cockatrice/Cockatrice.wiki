@@ -227,6 +227,13 @@ Install compile dependencies, run `brew install qt cmake protobuf`.
 
 If you are compiling servatrice, also install `libgcrypt`.
 
+If you are compiing with Qt5 (recommended), you need to tell `cmake` where it lives.
+Use
+```
+QT5_DIR=$(brew info --installed qt5 | grep "^$(brew --cellar qt5)" | cut -d' ' -f1)
+cmake .. -DWITH_QT5=1 -DCMAKE_PREFIX_PATH=$QT5_DIR/
+```
+
 #### Compiling with Macports
 Macports has an unofficially-submitted cockatrice portfile in the native tree, and you can simply `sudo port install cockatrice`. Any issues should be directed to the macports maintainer before being raised here.
 
