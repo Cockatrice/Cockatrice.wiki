@@ -231,7 +231,7 @@ If you are compiing with Qt5 (recommended), you need to tell `cmake` where it li
 Use
 ```
 QT5_DIR=$(brew info --installed qt5 | grep "^$(brew --cellar qt5)" | cut -d' ' -f1)
-cmake .. -DWITH_QT5=1 -DCMAKE_PREFIX_PATH=$QT5_DIR/
+cmake .. -DWITH_QT4=0 -DCMAKE_PREFIX_PATH=$QT5_DIR/
 ```
 
 #### Compiling with Macports
