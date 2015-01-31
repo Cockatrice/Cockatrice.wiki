@@ -26,8 +26,9 @@ Currently, drafting is not supported in client. Here's a guide for [Drafts.in](h
 4. Once your draft is complete, type a deck name in the `deckname` slot
  * [Here's where to type the deckname you'd like](http://grab.by/CLl4)
 
-5. a) Click **"download"** and save the file 
+5. a) Click **"download"** and save the file
    b) Click **"copy"**, go to deck editor, CTRL+V and save the results.
+
 6. Go into Cockatrice, and when you're prompted to select your deck, select this file
 
 ##How do I update my database to have the latest cards?
