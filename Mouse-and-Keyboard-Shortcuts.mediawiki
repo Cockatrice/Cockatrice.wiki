@@ -50,9 +50,6 @@
 <tr><th>Ctrl+U</th>
 <td>Untap all cards on your table</td>
 </tr>
-<tr><th>Ctrl+R</th>
-<td>Remove all local arrows</td>
-</tr>
 <tr><th>Ctrl+T</th>
 <td>Brings up menu to Create a token</td>
 </tr>
