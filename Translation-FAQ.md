@@ -38,8 +38,9 @@ The Transifex Editor in the browser automatically displays them if you hit `Ente
 
 
 ##### Q: How can I test my translation?
-**A:** You'll have to wait for someone providing a cockatrice build that includes your translation. We currently have a weekly build available, so it should just be a matter of waiting some days.<br>
-We might review it first before including it in the app, though.
+**normal A:** You'll have to wait for someone providing a cockatrice build that includes your updated translation. You can get a weekly build from [woogerworks.com](www.woogerworks.com), so it should just be a matter of waiting some days.<br>
+We might review it first before including it in the app, though.<br>
+**advanced A:** You can [compile your own binaries](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice) - make sure to integrate your changed .ts files downloaded from transifex in `/cockatrice/translations/` and `/oracle/translations/`!
 
 
 More Information, Guides and Tutorials can be found here: [Transifex Documentation](http://docs.transifex.com/).
