@@ -1,3 +1,9 @@
+* [Windows](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice#on-windows)
+* [Mac](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice#on-os-x)
+* [Linux](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice#on-linux)
+
+
+***
 
 
 ## On Windows
