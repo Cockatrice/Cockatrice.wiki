@@ -1,6 +1,19 @@
 # Frequently Asked Questions (F.A.Q.)
 This page will list all frequently asked questions by the players of Cockatrice with appropriate answers
 
+* [Some of my cards don't have art](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#some-of-my-cards-dont-have-art)
+* [How do I draft on Cockatrice?](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#how-do-i-draft-on-cockatrice)
+* [How do I update my database to have the latest cards?](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#how-do-i-update-my-database-to-have-the-latest-cards)
+  * [To Automatically Update](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#to-automatically-update)
+  * [To Manually Update](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#to-manually-update)
+  * [To Revert from Manual to Automatic](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#to-revert-from-manual-to-automatic)
+* [How do I update my tokens to have the latest ones?](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#how-do-i-update-my-tokens-to-have-the-latest-ones)
+* [I can't see a game another player made](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#i-cant-see-a-game-another-player-made)
+* [I'm not sure what just happened and need a judge](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#im-not-sure-what-just-happened-and-need-a-judge)
+* [Are there shortcuts for Cockatrice?](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#are-there-shortcuts-for-cockatrice)
+* [How do I add custom art for a single card?](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#how-do-i-add-custom-art-for-a-single-card)
+* [Where are replay files saved?](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#where-are-replay-files-saved)
+
 ##Some of my cards don't have art
 1. Make sure you're on the [latest build of Cockatrice](http://www.woogerworks.com/files/cockatrice_weeklybuilds/), if you are already, go to step 2
 
@@ -12,7 +25,11 @@ This page will list all frequently asked questions by the players of Cockatrice 
 
 5. Restart Cockatrice. If the issue still occurs, go to step 6
 
-6. [Open a ticket](https://github.com/Cockatrice/Cockatrice/issues/new)
+6. Go to `Cockatrice -> Settings` and see if **"Download high-quality card pictures"** is checked. If not, check it and press **"Reset/Clear Downloaded Pictures"**
+
+7. Restart Cockatrice. If the issue still occurs, go to step 8
+
+8. [Open a ticket](https://github.com/Cockatrice/Cockatrice/issues/new)
 
 ##How do I draft on Cockatrice?
 Currently, drafting is not supported in client. Here's a guide for [Drafts.in](http://drafts.in)
@@ -61,7 +78,7 @@ During spoilers season, you may want to use another tool to generate the XML fil
 
 4. [Open a ticket](https://github.com/Cockatrice/Cockatrice/issues/new)
 
-###**To Revert From Manual to Automatic**
+###**To Revert from Manual to Automatic**
 If you'd like to go from updating the XML file yourself to using the Oracle
 
 1. Go to `Settings -> Card Database` and update it to the default Oracle path
@@ -89,7 +106,7 @@ If you'd like to go from updating the XML file yourself to using the Oracle
 
 3. Click OK
 
-4. If you still can't see your friend's game, please contact an in-client moderator (Black-White shirt)
+4. If you still can't see your friend's game, please contact an in-client moderator (they have a black & white user icon, and are at the top of the user list).
 
 ##I'm not sure what just happened and need a judge
 The ***recommended*** way to ask for a judge ruling is through the Judge channel
@@ -100,7 +117,7 @@ The ***recommended*** way to ask for a judge ruling is through the Judge channel
 
 3. Ask your question in the chat and wait for a response from a RA or Judge
 
-* In addition, you may also ask in the Cockatrice main chat as we have a number of players who are certified RA's or Judges
+* In addition, you may also ask in the Cockatrice main chat as we have a number of players who are certified Rules Advisors or Judges.
 
 ##Are there shortcuts for Cockatrice?
 Yes! Check out [the shortcuts wiki page](https://github.com/Cockatrice/Cockatrice/wiki/Mouse-and-Keyboard-Shortcuts) which has all of the shortcuts available
