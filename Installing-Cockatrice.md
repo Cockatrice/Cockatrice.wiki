@@ -38,7 +38,7 @@ tools of course. Everything is freely available.
 07. http://git-scm.com/download/win
 08. http://protobuf.googlecode.com/files/protobuf-2.5.0.zip
 09. http://nsis.sourceforge.net/Download
-10. http://gnuwin32.sourceforge.net/packages/zlib.htm
+10. http://gnuwin32.sourceforge.net/downlinks/zlib.php
 
 **Installation of the Prerequisites**
 
@@ -155,7 +155,7 @@ tools of course. Everything is freely available.
 07. http://git-scm.com/download/win
 08. http://protobuf.googlecode.com/files/protobuf-2.5.0.zip
 09. http://nsis.sourceforge.net/Download
-10. http://gnuwin32.sourceforge.net/packages/zlib.htm
+10. http://gnuwin32.sourceforge.net/downlinks/zlib.php
 
 **Installation of the Prerequisites**
 
