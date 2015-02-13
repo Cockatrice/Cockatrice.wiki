@@ -303,7 +303,7 @@ CentOS 7 with Qt5:
 ```
 cd ~
 sudo yum -y groupinstall "development tools"
-sudo rpm -Uvh http://dl.fedoraproject.org/pub/epel/7/${PROCARC}/e/epel-release-7-2.noarch.rpm
+sudo rpm -Uvh http://dl.fedoraproject.org/pub/epel/7/${PROCARC}/e/epel-release-7-5.noarch.rpm
 ```
 
 > Where $PROCARC is either x86 (for 32bit) or x86_64 (for 64bit)
