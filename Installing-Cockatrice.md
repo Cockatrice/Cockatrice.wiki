@@ -220,13 +220,13 @@ Now everything is ready to compile Cockatrice.
 
  > Typically this is located in C:/Qt/Qt5.3.1/5.3/msvc2010_opengl/bin/qmake.exe
 5. Locate and define the protobuf cmake requirements, to do so check Advanced, enter “protobuf” in the Search field,
+
 * Set PROTOBUF_INCLUDE_DIR to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/src/
 * Set PROTOBUF_LIBRARY to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release/libprotobuf.lib
 * Set PROTOBUF_PROTOC_EXECUTABLE to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release/protoc.exe
 * Set PROTOBUF_PROTOC_LIBRARY to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release/libprotoc.lib
 * Set ZLIIB_INCLUDE_DIR to C:/Program Files (x86)/GnuWin32/include
 * Set ZLIB_LIBRARY to C:/Program Files (x86)/GnuWin32/lib/zlib.lib
-* Click Configure again.
 
  > There's an known bug in the gnuwin32's zlib package. (http://sourceforge.net/p/gnuwin32/bugs/169/) To resolve edit c:\program files (x86)\GnuWin32\include\zconf.h line #287 and change "#if 1" to #ifdef HAVE_UNISTD_H
 
