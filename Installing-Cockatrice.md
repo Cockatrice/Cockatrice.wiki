@@ -109,6 +109,7 @@ because CMake does not know the location of the protobuf library.
 * Set PROTOBUF_PROTOC_LIBRARY to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release/libprotoc.lib
 * Set ZLIIB_INCLUDE_DIR to C:/Program Files (x86)/GnuWin32/include
 * Set ZLIB_LIBRARY to C:/Program Files (x86)/GnuWin32/lib/zlib.lib
+ > There's an known bug in the gnuwin32's zlib package. (http://sourceforge.net/p/gnuwin32/bugs/169/) To resolve edit c:\program files (x86)\GnuWin32\include\zconf.h line #287 and change "#if 1" to #ifdef HAVE_UNISTD_H
 * Click Configure again.
 4. Click Generate, then close CMake GUI. The project files have been generated.
 5. Start Visual C++ 2010 Express and from the File menu select Open Project/Solution, point to the
