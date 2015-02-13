@@ -104,18 +104,18 @@ because CMake does not know the location of the protobuf library.
 2. Locate the WITH_QT4 cmake option by typing in QT4 in the search field, make sure the checkbox is checked.
 3. To satisfy CMake, check Advanced, enter “protobuf” in the Search field,
 
-* Set PROTOBUF_INCLUDE_DIR to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/src/
-* Set PROTOBUF_LIBRARY to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release/libprotobuf.lib
-* Set PROTOBUF_PROTOC_EXECUTABLE to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release/protoc.exe
-* Set PROTOBUF_PROTOC_LIBRARY to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release/libprotoc.lib
+    * Set PROTOBUF_INCLUDE_DIR to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/src/
+    * Set PROTOBUF_LIBRARY to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release/libprotobuf.lib
+    * Set PROTOBUF_PROTOC_EXECUTABLE to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release/protoc.exe
+    * Set PROTOBUF_PROTOC_LIBRARY to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release/libprotoc.lib
 
-4. enter “zlib” in the Search field
+4. Enter “zlib” in the Search field
 
-* Set ZLIIB_INCLUDE_DIR to C:/Program Files (x86)/GnuWin32/include
-* Set ZLIB_LIBRARY to C:/Program Files (x86)/GnuWin32/lib/zlib.lib
-* Click Configure again.
+    * Set ZLIIB_INCLUDE_DIR to C:/Program Files (x86)/GnuWin32/include
+    * Set ZLIB_LIBRARY to C:/Program Files (x86)/GnuWin32/lib/zlib.lib
+    * Click Configure again.
 
- > There's an known bug in the gnuwin32's zlib package. (http://sourceforge.net/p/gnuwin32/bugs/169/) To resolve edit c:\program files (x86)\GnuWin32\include\zconf.h line #287 and change "#if 1" to #ifdef HAVE_UNISTD_H
+    > There's an known bug in the gnuwin32's zlib package. (http://sourceforge.net/p/gnuwin32/bugs/169/) To resolve edit c:\program files (x86)\GnuWin32\include\zconf.h line #287 and change "#if 1" to #ifdef HAVE_UNISTD_H
 
 
 5. Click Generate, then close CMake GUI. The project files have been generated.
@@ -224,25 +224,25 @@ Now everything is ready to compile Cockatrice.
  > Typically this is located in C:/Qt/Qt5.3.1/5.3/msvc2010_opengl/bin/qmake.exe
 5. Locate and define the protobuf cmake requirements, to do so check Advanced, enter “protobuf” in the Search field,
 
-* Set PROTOBUF_INCLUDE_DIR to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/src/
-* Set PROTOBUF_LIBRARY to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release/libprotobuf.lib
-* Set PROTOBUF_PROTOC_EXECUTABLE to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release/protoc.exe
-* Set PROTOBUF_PROTOC_LIBRARY to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release/libprotoc.lib
+    * Set PROTOBUF_INCLUDE_DIR to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/src/
+    * Set PROTOBUF_LIBRARY to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release/libprotobuf.lib
+    * Set PROTOBUF_PROTOC_EXECUTABLE to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release/protoc.exe
+    * Set PROTOBUF_PROTOC_LIBRARY to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release/libprotoc.lib
 
-6. enter “zlib” in the Search field
+6. Enter “zlib” in the Search field.
 
-* Set ZLIIB_INCLUDE_DIR to C:/Program Files (x86)/GnuWin32/include
-* Set ZLIB_LIBRARY to C:/Program Files (x86)/GnuWin32/lib/zlib.lib
+    + Set ZLIIB_INCLUDE_DIR to C:/Program Files (x86)/GnuWin32/include
+    + Set ZLIB_LIBRARY to C:/Program Files (x86)/GnuWin32/lib/zlib.lib
 
- > There's an known bug in the gnuwin32's zlib package. (http://sourceforge.net/p/gnuwin32/bugs/169/) To resolve edit c:\program files (x86)\GnuWin32\include\zconf.h line #287 and change "#if 1" to #ifdef HAVE_UNISTD_H
+    > There's an known bug in the gnuwin32's zlib package. (http://sourceforge.net/p/gnuwin32/bugs/169/) To resolve edit c:\program files (x86)\GnuWin32\include\zconf.h line #287 and change "#if 1" to #ifdef HAVE_UNISTD_H
 
 7. If you want to compile the servatrice (server) component, locate the WITH_SERVER option and check the checkbox located in the value field.
 
- > If you choose to compile the server you will also need to configure the dependency path for the Qt5Sql component by following steps 2 and locating the appropriate folder path. 
+    > If you choose to compile the server you will also need to configure the dependency path for the Qt5Sql component by following steps 2 and locating the appropriate folder path. 
 
 8. Click Generate, then close CMake GUI. The project files have been generated.
 
- > **Pro Tip**: Once the required cmake files are generated there is a file named CMakeCache.txt file located in the build directory that contains all the settings you just defined.  If you plan on compiling again at a later date and don't want to constantly locate the required dependency paths, copy this file out some were and put it back in the root of the build directory during your next compile time and when you open cmake it will pull in all the settings from the cache file.
+    > **Pro Tip**: Once the required cmake files are generated there is a file named CMakeCache.txt file located in the build directory that contains all the settings you just defined.  If you plan on compiling again at a later date and don't want to constantly locate the required dependency paths, copy this file out some were and put it back in the root of the build directory during your next compile time and when you open cmake it will pull in all the settings from the cache file.
 
 9. Start Visual C++ 2010 Express and from the File menu select Open Project/Solution, point to the
 Cockatrice/build directory and choose Cockatrice.sln.
