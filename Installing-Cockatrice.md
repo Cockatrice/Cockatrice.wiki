@@ -103,16 +103,18 @@ click Configure and choose Visual Studio 10. An error will occur during the Conf
 because CMake does not know the location of the protobuf library.
 2. Locate the WITH_QT4 cmake option by typing in QT4 in the search field, make sure the checkbox is checked.
 3. To satisfy CMake, check Advanced, enter “protobuf” in the Search field,
+
 * Set PROTOBUF_INCLUDE_DIR to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/src/
 * Set PROTOBUF_LIBRARY to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release/libprotobuf.lib
 * Set PROTOBUF_PROTOC_EXECUTABLE to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release/protoc.exe
 * Set PROTOBUF_PROTOC_LIBRARY to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release/libprotoc.lib
 * Set ZLIIB_INCLUDE_DIR to C:/Program Files (x86)/GnuWin32/include
 * Set ZLIB_LIBRARY to C:/Program Files (x86)/GnuWin32/lib/zlib.lib
+* Click Configure again.
 
  > There's an known bug in the gnuwin32's zlib package. (http://sourceforge.net/p/gnuwin32/bugs/169/) To resolve edit c:\program files (x86)\GnuWin32\include\zconf.h line #287 and change "#if 1" to #ifdef HAVE_UNISTD_H
 
-* Click Configure again.
+
 4. Click Generate, then close CMake GUI. The project files have been generated.
 5. Start Visual C++ 2010 Express and from the File menu select Open Project/Solution, point to the
 Cockatrice/build directory and choose Cockatrice.sln.
