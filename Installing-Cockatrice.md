@@ -16,27 +16,29 @@ tools of course. Everything is freely available.
 
 **Prerequisites**
 
-1. Microsoft Windows SDK for Windows 7
-2. Visual C++ 2010 SP 1 Compiler Update for Windows SDK 7.1 
-3. Microsoft Visual C++ 2010 Express 
-4. Microsoft Visual Studio 2010 Service Pack 1 
-5. Qt libraries 
-6. CMake 
-7. Git 
-8. Protobuf 
-9. Nullsoft Scriptable Install System 
+01. Microsoft Windows SDK for Windows 7
+02. Visual C++ 2010 SP 1 Compiler Update for Windows SDK 7.1 
+03. Microsoft Visual C++ 2010 Express 
+04. Microsoft Visual Studio 2010 Service Pack 1 
+05. Qt libraries 
+06. CMake 
+07. Git 
+08. Protobuf 
+09. Nullsoft Scriptable Install System 
+10. GnuWin zLib
 
 **Download location of the Prerequisites**
 
-1. http://www.microsoft.com/en-us/download/details.aspx?id=8279
-2. http://www.microsoft.com/en-us/download/details.aspx?displaylang=en&id=4422
-3. http://go.microsoft.com/?linkid=9709949
-4. http://www.microsoft.com/en-us/download/details.aspx?id=23691
-5. http://download.qt-project.org/official_releases/qt/4.8/4.8.6/qt-opensource-windows-x86-vs2010-4.8.6.exe
-6. http://www.cmake.org/files/v2.8/cmake-2.8.12.2-win32-x86.exe
-7. http://git-scm.com/download/win
-8. http://protobuf.googlecode.com/files/protobuf-2.5.0.zip
-9. http://nsis.sourceforge.net/Download
+01. http://www.microsoft.com/en-us/download/details.aspx?id=8279
+02. http://www.microsoft.com/en-us/download/details.aspx?displaylang=en&id=4422
+03. http://go.microsoft.com/?linkid=9709949
+04. http://www.microsoft.com/en-us/download/details.aspx?id=23691
+05. http://download.qt-project.org/official_releases/qt/4.8/4.8.6/qt-opensource-windows-x86-vs2010-4.8.6.exe
+06. http://www.cmake.org/files/v2.8/cmake-2.8.12.2-win32-x86.exe
+07. http://git-scm.com/download/win
+08. http://protobuf.googlecode.com/files/protobuf-2.5.0.zip
+09. http://nsis.sourceforge.net/Download
+10. http://gnuwin32.sourceforge.net/packages/zlib.htm
 
 **Installation of the Prerequisites**
 
@@ -52,6 +54,8 @@ Problems will occur if you don’t install the first four steps (all the Microso
 8. Install git. (Choose Run Git from Windows Command Prompt.)
 
  > There is a known issue right now that the Qt4 DLLs are not properly copied from the correct path during the build of the PACKAGE project.  To resolve this, copy all the DLLs listed under the 'C:\Qt\4.8.6\bin' directory into the 'C:\Qt\4.8.6\lib' directory before proceeding to compile.
+
+9. Install GnuWin zLib.
 
 **Compile from source**
 
@@ -103,6 +107,8 @@ because CMake does not know the location of the protobuf library.
 * Set PROTOBUF_LIBRARY to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release/libprotobuf.lib
 * Set PROTOBUF_PROTOC_EXECUTABLE to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release/protoc.exe
 * Set PROTOBUF_PROTOC_LIBRARY to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release/libprotoc.lib
+* Set ZLIIB_INCLUDE_DIR to C:/Program Files (x86)/GnuWin32/include
+* Set ZLIB_LIBRARY to C:/Program Files (x86)/GnuWin32/lib/zlib.lib
 * Click Configure again.
 4. Click Generate, then close CMake GUI. The project files have been generated.
 5. Start Visual C++ 2010 Express and from the File menu select Open Project/Solution, point to the
