@@ -130,27 +130,29 @@ tools of course. Everything is freely available.
 
 **Prerequisites**
 
-1. Microsoft Windows SDK for Windows 7
-2. Visual C++ 2010 SP 1 Compiler Update for Windows SDK 7.1 
-3. Microsoft Visual C++ 2010 Express 
-4. Microsoft Visual Studio 2010 Service Pack 1 
-5. Qt libraries 
-6. CMake 
-7. Git 
-8. Protobuf 
-9. Nullsoft Scriptable Install System 
+01. Microsoft Windows SDK for Windows 7
+02. Visual C++ 2010 SP 1 Compiler Update for Windows SDK 7.1 
+03. Microsoft Visual C++ 2010 Express 
+04. Microsoft Visual Studio 2010 Service Pack 1 
+05. Qt libraries 
+06. CMake 
+07. Git 
+08. Protobuf 
+09. Nullsoft Scriptable Install System 
+10. GnuWin zLib
 
 **Download location of the Prerequisites**
 
-1. http://www.microsoft.com/en-us/download/details.aspx?id=8279
-2. http://www.microsoft.com/en-us/download/details.aspx?displaylang=en&id=4422
-3. http://go.microsoft.com/?linkid=9709949
-4. http://www.microsoft.com/en-us/download/details.aspx?id=23691
-5. http://download.qt-project.org/official_releases/online_installers/qt-opensource-windows-x86-1.6.0-5-online.exe
-6. http://www.cmake.org/files/v3.0/cmake-3.0.2-win32-x86.exe
-7. http://git-scm.com/download/win
-8. http://protobuf.googlecode.com/files/protobuf-2.5.0.zip
-9. http://nsis.sourceforge.net/Download
+01. http://www.microsoft.com/en-us/download/details.aspx?id=8279
+02. http://www.microsoft.com/en-us/download/details.aspx?displaylang=en&id=4422
+03. http://go.microsoft.com/?linkid=9709949
+04. http://www.microsoft.com/en-us/download/details.aspx?id=23691
+05. http://download.qt-project.org/official_releases/online_installers/qt-opensource-windows-x86-1.6.0-5-online.exe
+06. http://www.cmake.org/files/v3.0/cmake-3.0.2-win32-x86.exe
+07. http://git-scm.com/download/win
+08. http://protobuf.googlecode.com/files/protobuf-2.5.0.zip
+09. http://nsis.sourceforge.net/Download
+10. http://gnuwin32.sourceforge.net/packages/zlib.htm
 
 **Installation of the Prerequisites**
 
@@ -164,6 +166,7 @@ Problems will occur if you don’t install the first four steps (all the Microso
 6. Install NSIS.
 7. Install cmake. (Choose to add CMake to the System path.)
 8. Install git. (Choose Run Git from Windows Command Prompt.)
+9. Install GnuWin zLib
  
 **Compile from source**
 
@@ -221,6 +224,12 @@ Now everything is ready to compile Cockatrice.
 * Set PROTOBUF_LIBRARY to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release/libprotobuf.lib
 * Set PROTOBUF_PROTOC_EXECUTABLE to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release/protoc.exe
 * Set PROTOBUF_PROTOC_LIBRARY to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release/libprotoc.lib
+* Set ZLIIB_INCLUDE_DIR to C:/Program Files (x86)/GnuWin32/include
+* Set ZLIB_LIBRARY to C:/Program Files (x86)/GnuWin32/lib/zlib.lib
+* Click Configure again.
+
+ > There's an known bug in the gnuwin32's zlib package. (http://sourceforge.net/p/gnuwin32/bugs/169/) To resolve edit c:\program files (x86)\GnuWin32\include\zconf.h line #287 and change "#if 1" to #ifdef HAVE_UNISTD_H
+
 6. If you want to compile the servatrice (server) component, locate the WITH_SERVER option and check the checkbox located in the value field.
 
  > If you choose to compile the server you will also need to configure the dependency path for the Qt5Sql component by following steps 2 and locating the appropriate folder path. 
