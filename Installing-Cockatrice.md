@@ -262,6 +262,7 @@ If you are compiling servatrice, also install `libgcrypt`.
 If you are compiing with Qt5 (recommended), you need to tell `cmake` where it lives.
 Use
 ```
+brew install qt5
 QT5_DIR=$(brew info --installed qt5 | grep "^$(brew --cellar qt5)" | cut -d' ' -f1)
 cmake .. -DWITH_QT4=0 -DCMAKE_PREFIX_PATH=$QT5_DIR/
 ```
