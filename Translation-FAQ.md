@@ -60,4 +60,6 @@ ___
 Feel always free to contact and join us at:<br>
 [GitHub](https://github.com/Cockatrice/Cockatrice) | [Gitter Chat](https://gitter.im/Cockatrice/Cockatrice) | [Reddit](http://www.reddit.com/r/Cockatrice/) | [woogerworks.com Cockatrice Server](http://www.woogerworks.com/) ...
 
-You can also write us a message on [Transifex](https://www.transifex.com/projects/p/cockatrice/) for sure!
+You can also write us a message on [Transifex](https://www.transifex.com/projects/p/cockatrice/) for sure.
+
+If you want to keep track of your and/or other languages we have some [charts](https://github.com/Cockatrice/Cockatrice#translation-status-) for you!
