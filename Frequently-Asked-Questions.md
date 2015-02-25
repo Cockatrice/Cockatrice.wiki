@@ -38,13 +38,19 @@ Currently, drafting is not supported in client. Here's a guide for [Drafts.in](h
 
 2. Once in a draft, single click on a card to add it to your main board
 
-3. You can move cards around to the sideboard from the main board by clicking on them and vice-versa
+3. You can move cards around to the sideboard from the main board by clicking on them and vice-versa.<br>
+   Moving cards to "junk" is done by shift-clicking cards .
 
 4. Once your draft is complete, type a deck name in the `deckname` slot
  * [Here's where to type the deckname you'd like](http://grab.by/CLl4)
 
-5. a) Click **"download"** and save the file
-   b) Click **"copy"**, go to deck editor, CTRL+V and save the results.
+5. a) Choose `cod` from the file type drop down menu<br>
+   b) Click **download** and save the file<br><br>
+   OR<br>
+   a) Click **copy** (deck list is created + selected), `CTRL+C`<br>
+   b) Go to deck editor within Cockatrice, click inside the empty deck list on the right, `CTRL+V` and save the results
+
+**Important:** Once you hit **download** or **copy** your deck hash is created and can't be changed by clicking again after making changes. So make sure that you're finished with everything and this is the deck you're going to present in game 1 to your opponent. (card count, sideboard cards, sideboard lands if needed, ...)
 
 6. Go into Cockatrice, and when you're prompted to select your deck, select this file
 
@@ -56,7 +62,8 @@ This is the ***recommended*** way to update your cards database and to avoid any
  * **Windows**: `Programs -> Cockatrice -> Oracle`
  * **Mac**: `Spotlight -> "Oracle"`
 
-2. In Oracle, make sure the URL is **http://mtgjson.com/json/AllSets.json**. If not, change it to this
+2. In Oracle, make sure the URL is **http://mtgjson.com/json/AllSets.json.zip**. If not, change it to this.<br>
+   (or http://mtgjson.com/json/AllSets.json if you have problems with zip support or an older client version)
 
 3. Click **continue** and Oracle will download the sets to your computer
 
