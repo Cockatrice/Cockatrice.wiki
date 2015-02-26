@@ -73,7 +73,7 @@ We might review it first before including it in the app, though.
 [Filing a GitHub issue](https://github.com/Cockatrice/Cockatrice/issues/new), [joining the Gitter chat](https://gitter.im/Cockatrice/Cockatrice) or writing a message to a Maintainer/Team Manager on [Transifex](https://www.transifex.com/projects/p/cockatrice/) might be best for this.
 
 <br><br>
-More Information, Guides and Tutorials can be found here: [Transifex Documentation](http://docs.transifex.com/).
+More information, guides and tutorials can be found here: [Transifex Documentation](http://docs.transifex.com/).
 
 ___
 
