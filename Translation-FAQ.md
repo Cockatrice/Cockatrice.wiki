@@ -56,6 +56,11 @@ Try to choose idiomatic wordings and orientate yourself towards other computer p
 **A:** Check out the guide about the [Transifex Editor](http://docs.transifex.com/guides/txeditor)!
 <br><br>
 
+##### Q: I want to get notified about source file updates etc. to adjust my translation strings as soon as possible.
+**A:** Go to "Account" --> "Notifications" and enable `Receive notifications for updates in files of a project.`<br>
+(Notifications for project announcements and messages from users might help with staying up to date, too) 
+<br><br>
+
 ##### Q: How can I test my translation?
 **normal A:** You'll have to wait for someone providing a cockatrice build that includes your updated translation. You can get a weekly build from [woogerworks.com](www.woogerworks.com), so it should just be a matter of waiting some time.<br>
 We might review it first before including it in the app, though.
