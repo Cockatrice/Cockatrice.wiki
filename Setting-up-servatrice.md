@@ -78,7 +78,7 @@ Once you have updated the configuration information listed above you should be a
 
 * _**Note**_: There is no built in client user management functionality when it comes to registering users or managing user account information.  The only thing available for this type of functionality is web management interface (Servatrice Web Admin UI) listed under the "Additional References" section listed below.
 
-Now that the servatrice applications is connected to the database and user authentication has been configured to authenticate users against the database the following command can be run to add the first admin user into the database with the username of "servatrice" and the password of "password".
+Now that the servatrice applications is connected to the database and user authentication has been configured to authenticate users against the database the following command can be run from with in the mysql client to add the first admin user into the database with the username of "servatrice" and the password of "password".
 ```
 insert into servatrice.cockatrice_users (admin,name,password_sha512,active) values (1,'servatrice','jbB4kSWDmjaVzMNdU13n73SpdBCJTCJ/JYm5ZBZvfxlzbISbXir+e/aSvMz86KzOoaBfidxO0s6GVd8t00qC0TNPl+udHfECaF7MsA==',1);
 ```
