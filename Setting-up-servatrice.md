@@ -105,5 +105,7 @@ TBD
 ### Ongoing Servatrice Server Maintenance
 TBD
 
+### Server Requirements and Scaling
+
 ### Additional References
 Servatrice Web Admin UI: https://github.com/woogerboy21/servatriceadminwebui
