@@ -14,7 +14,7 @@ The above commands first create a new database named servatrice and then creates
 ```
 mysql -u servatrice -ppassword servatrice < servatrice.sql
 ```
-* note: the servatrice.sql file can be located under the servatrice folder from the cockatrice github repo.
+* _**Note**_: the servatrice.sql file can be located under the servatrice folder from the cockatrice github repo.
 
 ### Updating Servatrice Configuration to use the Database
 
