@@ -68,7 +68,7 @@ password=password
 
 Once you have updated the configuration information listed above you should be able to start/restart your servatrice application and it will now be connected to the database defined.  Something to mention at this point.  Once the database information has been placed into the servatrice configuration file as described above you will want to make sure you have the correct file permissions defined on the servatrice.ini file for who can access it.  Since the mysql user account information is stored in clear text anyone with access to the file will be able to see the account information and potentially gain access to the database information.
 
-### User Registration and Management
+### User Authentication, Registration and Management
 
 ### Additional Servatrice Configuration Options
 
