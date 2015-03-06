@@ -18,6 +18,35 @@ mysql -u servatrice -ppassword servatrice < servatrice.sql
 
 Once the command completes you can log into the database server and verify that the database tables were created successfully.  Do so by issuing the following commands from with in the mysql client.
 ```
+use servatrice;
+show tables;
+```
+
+You should get a result similar to below.  If not the database table creation failed and there will need to be some investigation as to why.
+```
++-----------------------------+
+| Tables_in_servatrice        |
++-----------------------------+
+| cockatrice_bans             |
+| cockatrice_buddylist        |
+| cockatrice_decklist_files   |
+| cockatrice_decklist_folders |
+| cockatrice_games            |
+| cockatrice_games_players    |
+| cockatrice_ignorelist       |
+| cockatrice_log              |
+| cockatrice_news             |
+| cockatrice_replays          |
+| cockatrice_replays_access   |
+| cockatrice_rooms            |
+| cockatrice_rooms_gametypes  |
+| cockatrice_servermessages   |
+| cockatrice_servers          |
+| cockatrice_sessions         |
+| cockatrice_uptime           |
+| cockatrice_users            |
++-----------------------------+
+18 rows in set (0.00 sec)
 ```
 
 ### Updating Servatrice Configuration to use the Database
