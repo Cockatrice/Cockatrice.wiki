@@ -83,7 +83,7 @@ Now that the servatrice applications is connected to the database and user authe
 insert into servatrice.cockatrice_users (admin,name,password_sha512,active) values (1,'servatrice','jbB4kSWDmjaVzMNdU13n73SpdBCJTCJ/JYm5ZBZvfxlzbISbXir+e/aSvMz86KzOoaBfidxO0s6GVd8t00qC0TNPl+udHfECaF7MsA==',1);
 ```
 
-* _**Note**_: Passwords in the servatrice database are stored using an SHA hash. You can NOT simply add the users password in clear text into the database as it will not properly be hashed and result in user authentication failures.  Since there is no built in user registration system to the server or client software the following PHP based function can be used to convert usernames to hashed values that can then be used to insert into the user account information.
+* _**Note**_: Passwords in the servatrice database are stored using an SHA / salted hash. You can NOT simply add the users password in clear text into the database as it will not properly be hashed and result in user authentication failures.  Since there is no built in user registration system to the server or client software the following PHP based function can be used to convert usernames to hashed values that can then be used to insert into the user account information.
 ```
 function crypt_password($password, $salt = ''){
                 if ($salt == '') {
