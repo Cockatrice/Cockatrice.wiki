@@ -75,4 +75,6 @@ Once you have updated the configuration information listed above you should be a
 
 ### User Registration and Management
 
+### Additional Servatrice Configuration Options
+
 ### Additional References
