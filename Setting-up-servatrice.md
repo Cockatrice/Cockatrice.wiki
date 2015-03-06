@@ -52,7 +52,7 @@ You should get a result similar to below.  If not the database table creation fa
 ### Updating Servatrice Configuration to use the Database
 Once you have completed the database setup procedures under the "Initial Database Configuration" section above you will need to update your servatrice configuration file to connect to the database.  There is a number of sections in the servatrice.ini file that either need to be updated or can be updated to allow various functionality options.  This section only describes the portions of the configuration file that are required in order to connect the servatrice application to a database server.  Additional configuration options with in the servatrice.ini file will be described in other sections of this wiki as time allows the additions of the information.
 
-Llocate the section of the servatrice.ini labeled "[database]".
+Locate the section of the servatrice.ini labeled "[database]".
 Notice there are a number of options and a description of each.  Change the following values to the settings shown below.
 ```
 type=mysql
