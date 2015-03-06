@@ -16,6 +16,10 @@ mysql -u servatrice -ppassword servatrice < servatrice.sql
 ```
 * _**Note**_: the servatrice.sql file can be located under the servatrice folder from the cockatrice github repo.
 
+Once the command completes you can log into the database server and verify that the database tables were created successfully.  Do so by issuing the following commands from with in the mysql client.
+```
+```
+
 ### Updating Servatrice Configuration to use the Database
 
 ### User Registration and Management
