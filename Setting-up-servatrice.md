@@ -100,8 +100,10 @@ function crypt_password($password, $salt = ''){
 
 
 ### Additional Servatrice Configuration Options
+TBD
 
-### Ongoing Maintenance
+### Ongoing Servatrice Server Maintenance
+TBD
 
 ### Additional References
 Servatrice Web Admin UI: https://github.com/woogerboy21/servatriceadminwebui
