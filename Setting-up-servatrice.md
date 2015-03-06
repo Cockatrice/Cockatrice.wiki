@@ -1,1 +1,2 @@
-Work in progress....
+# Initial database configuration
+# User registration and management
