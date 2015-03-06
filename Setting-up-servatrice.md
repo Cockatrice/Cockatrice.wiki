@@ -1,2 +1,2 @@
-# Initial database configuration
-# User registration and management
+### Initial Database Configuration
+### User Registration and Management
