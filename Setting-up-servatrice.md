@@ -76,9 +76,10 @@ method=sql
 ```
 Once you have updated the configuration information listed above you should be able to start/restart your servatrice application and it will now be connected to the database and begin authenticating users against the database.
 
-* _**Note**_: There is no built in client user management functionality when it comes to registering users or managing user account information.  The only thing available for this type of functionality is a web management interface listed under the "Additional References" section listed below.
+* _**Note**_: There is no built in client user management functionality when it comes to registering users or managing user account information.  The only thing available for this type of functionality is web management interface (Servatrice Web Admin UI) listed under the "Additional References" section listed below.
 
 
 ### Additional Servatrice Configuration Options
 
 ### Additional References
+Servatrice Web Admin UI: https://github.com/woogerboy21/servatriceadminwebui
