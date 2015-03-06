@@ -69,6 +69,10 @@ password=password
 Once you have updated the configuration information listed above you should be able to start/restart your servatrice application and it will now be connected to the database defined.  Something to mention at this point.  Once the database information has been placed into the servatrice configuration file as described above you will want to make sure you have the correct file permissions defined on the servatrice.ini file for who can access it.  Since the mysql user account information is stored in clear text anyone with access to the file will be able to see the account information and potentially gain access to the database information.
 
 ### User Authentication, Registration and Management
+By default, even if you have connected the servatrice application to a database by following the various sections of this wiki page users are not authenticated against any user information stored in the database. This may sound odd but you can configure the servatrice application to connect to a database and use only the functionality of something like room / game type management and disregard user authentication against the database.  How ever, most people configuring a database connection are looking to actually authenticate and manage users using a database as a central storage for account information.  It's fairly simple to configure servatrice to authenticate users against the database.  Make sure you have completed the "Initial Database Configuration" section listed above as well as the "Updating Servatrice Configuration to use the Database" to connect servatrice to a database.  Once those two sections are completed successfully edit the servatrice.ini configuration file and change the following configuration option.
+
+```
+```
 
 ### Additional Servatrice Configuration Options
 
