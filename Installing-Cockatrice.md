@@ -336,6 +336,7 @@ cd build
 cmake28 ..
 make
 ```
+> On Fedora 21 and CentOS 7, replace "cmake28 .." line above with "cmake .."
 > If you would like to install the server along with the client replace the "cmake28 .." line above with "cmake28 -DWITH_SERVER=1 .."
 
 Install the client/server components
