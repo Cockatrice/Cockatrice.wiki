@@ -289,7 +289,7 @@ The dependencies for Qt5 on ubuntu are `libprotobuf-dev protobuf-compiler qtbase
 ### Arch Linux
 Cockatrice is available compiled with Qt5 in the AUR as [cockatrice-git](https://aur.archlinux.org/packages/cockatrice-git/)
 
-### CentOS Linux
+### Fedora / CentOS Linux
 Start by installing the EPEL repository requirements
 
 CentOS 6:
@@ -319,6 +319,11 @@ sudo yum -y install qt5* protobuf-devel protobuf-compiler cmake28 libgcrypt-deve
 CentOS 7:
 ```
 sudo yum -y install qt5* protobuf-devel protobuf-compiler cmake libgcrypt-devel
+```
+
+Fedora 21:
+```
+sudo yum -y install qt5* c-development protobuf-devel protobuf-compiler cmake libgcrypt-devel
 ```
 
 Download the Cockatrice source and compile
