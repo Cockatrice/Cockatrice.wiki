@@ -65,7 +65,7 @@ those with Visual Studio from the protobuf sources.
 Begin by downloading the cockatrice source.
 
 1. Right click into a folder, select Git Gui, then Clone Existing Directory
-2. Enter Source Location https://github.com/Daenyth/Cockatrice
+2. Enter Source Location https://github.com/Cockatrice/Cockatrice
 3. Enter target directory (from now on called Cockatrice), click clone and wait until the sources have been downloaded
 4. Close Git Gui.
 
@@ -179,7 +179,7 @@ those with Visual Studio from the protobuf sources.
 Begin by downloading the cockatrice source.
 
 1. Right click into a folder, select Git Gui, then Clone Existing Directory
-2. Enter Source Location https://github.com/Daenyth/Cockatrice
+2. Enter Source Location https://github.com/Cockatrice/Cockatrice
 3. Enter target directory (from now on called Cockatrice), click clone and wait until the sources have been downloaded
 4. Close Git Gui.
 
@@ -270,7 +270,7 @@ cmake .. -DWITH_QT4=0 -DCMAKE_PREFIX_PATH=$QT5_DIR/
 #### Compiling with Macports
 Macports has an unofficially-submitted cockatrice portfile in the native tree, and you can simply `sudo port install cockatrice`. Any issues should be directed to the macports maintainer before being raised here.
 
-Note: For troubleshooting failed port installs due to Qt4 on OSX 10.6, check [#132](https://github.com/Daenyth/Cockatrice/issues/132)
+Note: For troubleshooting failed port installs due to Qt4 on OSX 10.6, check [#132](https://github.com/Cockatrice/Cockatrice/issues/132)
 
 For manual compiling, install dependencies `sudo port install qt4-mac protobuf-cpp cmake`.
 
@@ -329,7 +329,7 @@ sudo yum -y install qt5* c-development protobuf-devel protobuf-compiler cmake li
 Download the Cockatrice source and compile
 
 ```
-git clone https://github.com/Daenyth/Cockatrice
+git clone https://github.com/Cockatrice/Cockatrice
 cd Cockatrice
 mkdir build
 cd build
@@ -353,7 +353,7 @@ Icons for the client *should* be created in your Gnome Menu as well.
 ```
 # apt-get install qt-sdk build-essential qt4-dev-tools qtmobility-dev libprotobuf-dev protobuf-compiler libqtmultimediakit1 cmake git 
 $ cd
-$ git clone git://github.com/Daenyth/Cockatrice
+$ git clone git://github.com/Cockatrice/Cockatrice
 $ cd Cockatrice
 $ cmake ..
 $ make
