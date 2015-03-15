@@ -355,6 +355,8 @@ Icons for the client *should* be created in your Gnome Menu as well.
 $ cd
 $ git clone git://github.com/Cockatrice/Cockatrice
 $ cd Cockatrice
+$ mkdir build
+$ cd build
 $ cmake ..
 $ make
 # make install
