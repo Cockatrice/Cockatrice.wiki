@@ -4,9 +4,10 @@
 
 Would you like to see Cockatrice translated in your own language?<br>
 Would you like to add that one missing word for your localization?<br>
-Would you like to edit some wrong spelling in your localization?
+Would you like to edit some wrong spelling in your localization?<br>
+Are the `ALT` Shortcuts for menus and buttons messed up for your language?<br>
 
-Do it yourself! You don't need to be a code monkey, just [join our Cockatrice team on Transifex](https://www.transifex.com/projects/p/cockatrice/) and check out the FAQ below!<br>
+Do it/fix it yourself! You don't need to be a code monkey, just [join our Cockatrice team on Transifex](https://www.transifex.com/projects/p/cockatrice/) and check out the FAQ below!<br>
 You'll be requested to login with an existing (github, gmail, linkedin, facebook, twitter) account or to create a new one.<br>
 Once you're logged in, join the translation team of your language and start translating or request a new language you want to work on.
 
