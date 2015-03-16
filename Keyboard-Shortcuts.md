@@ -44,4 +44,10 @@ F2 | Concede game
 
 > under construction<br>
 Ctrl + click on a user name in chat | Open private Chat (PM) with this user [info](https://github.com/Cockatrice/Cockatrice/pull/727)<br>
-F12 | Clear chat (only main?) [info](https://github.com/Cockatrice/Cockatrice/pull/836)
+F12 | Clear chat (only main?) [info](https://github.com/Cockatrice/Cockatrice/pull/836)<br>
+Tab | Cycle through phases [info](https://github.com/Cockatrice/Cockatrice/pull/63) [mac prob](https://github.com/Cockatrice/Cockatrice/issues/288)
+
+> todo<br>
+-add columns for all platforms if they differ much?<br>
+-check all platforms/shortcuts<br>
+-search client for other shortcuts
