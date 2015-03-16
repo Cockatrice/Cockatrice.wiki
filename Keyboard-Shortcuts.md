@@ -40,3 +40,8 @@ F8 | Beginning of combat step
 F9 | Second main phase
 F10 |End of turn step
 F2 | Concede game
+
+
+> under construction<br>
+Ctrl + click on a user name in chat | Open private Chat (PM) with this user [info](https://github.com/Cockatrice/Cockatrice/pull/727)<br>
+F12 | Clear chat (only main?) [info](https://github.com/Cockatrice/Cockatrice/pull/836)
