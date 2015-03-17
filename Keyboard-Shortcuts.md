@@ -46,6 +46,8 @@ F2 | Concede game
 Ctrl + click on a user name in chat | Open private Chat (PM) with this user [info](https://github.com/Cockatrice/Cockatrice/pull/727)<br>
 F12 | Clear chat (only main?) [info](https://github.com/Cockatrice/Cockatrice/pull/836)<br>
 Tab | Cycle through phases [info](https://github.com/Cockatrice/Cockatrice/pull/63) [mac prob](https://github.com/Cockatrice/Cockatrice/issues/288)<br>
+Middle-Click (mouse) on life total counter | show quick life change menu [info](https://github.com/Cockatrice/Cockatrice/pull/829#issuecomment-80892025)<br>
+
 
 > todo<br>
 -add columns for all platforms if they differ much?<br>
