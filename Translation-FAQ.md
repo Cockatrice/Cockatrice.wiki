@@ -19,17 +19,30 @@ Your contribution will be highly appreciated!
 
 ### FAQ:
 
+- [My language is not listed in the available ones, what can I do?](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-my-language-is-not-listed-in-the-available-ones-what-can-i-do)
+- [What are the `%1`, `%2`, `%3` etc. in translation strings about?](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-what-are-the-1-2-3-etc-in-translation-strings-about)
+- [What does the `&` characters in translations stand for?](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-what-are-the--characters-in-translations) new link needed
+- [What are the ⏎ symbols in translations?](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-what-are-the--symbols-in-translations)
+- [Which "You" should I go for? My language differs between informal and formal "You"!<br>(or other special characteristics related to your language)](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-which-you-should-i-go-for-my-language-differs-between-informal-and-formal-you)
+- [I don't know how to use the interface and the in-browser-editor...](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-i-dont-know-how-to-use-the-interface-and-the-in-browser-editor)
+- [I want to get notified about source file updates etc. to adjust my translation strings as soon as possible.](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-i-want-to-get-notified-about-source-file-updates-etc-to-adjust-my-translation-strings-as-soon-as-possible)
+- [How can I test my translation?](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-how-can-i-test-my-translation)
+- [I'm stuck with translations and need visual support to go on!](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-im-stuck-with-translations-and-need-visual-support-to-go-on)
+<br><br>
+- [Contact & Help](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-im-stuck-with-translations-and-need-visual-support-to-go-on)
+<br><br>
+
 ##### Q: My language is not listed in the available ones, what can I do?
 **A:** You can request a new language from the transifex interface, but you'll have to wait for a team member to approve that language first.
 <br><br>
 
-##### Q: What are the `%1`, `%2`, `%3` etc. in translation strings?
+##### Q: What are the `%1`, `%2`, `%3` etc. in translation strings about?
 **A:** Some strings contain dynamic text, for example `"You have %1 cards."`. The `%1` is a tag that will be replaced with the actual text when needed. In this case, it's the number of cards that will be inserted automatically: `"You have 6 cards."`<br>
 So take care of the grammar and syntax of your language when inserting placeholders!<br><br>
 More details can be found here: [Placeholder](http://qt-project.org/doc/qt-4.8/linguist-translators.html#handling-numbered-arguments-and-plurals)
 <br><br>
 
-##### Q: What are the `&` characters in translations?
+##### Q: What does the `&` characters in translations stand for?
 **A:** Menus and button labels can declare a hotkey that can be pressed to activate them. A classic example is the "File" menu in many programs that can be accessed by using the `Alt+F` hotkey. In this case, the translatable string is `"&File"`. The `&` needs to be placed in front of the character that should be the hotkey ("Fil&e" will activate Alt+E hotkey).<br>
 It's some kind of science, though. You need to design it for each window separately and care about uniqueness, while still keeping consistency.<br>
 If you are not completely sure it's ok to skip the `&` and go ahead without hotkey functionality first. If you review your work later in the client and use it a bit, you'll get a better feeling.<br><br>
