@@ -1,5 +1,14 @@
 By default, servatrice requires no database connection to allow game play.  How ever, adding a database and connecting servatrice to it increases the servers functionality.  Additional functionality when using a database includes server room / game type management, various server tab description / announcement functionality, user account management allowing for name reservations, customized user information, user banning, server side deck storage, game replay functionality, and chat logging. The various scripts and sample files included in the repository have been tested and used against the mysql/mariadb database server how ever as long as the DB understands the basic database calls made by servatrice and a driver for the db exists you should be able to use any other type of database server.  The steps described below assume the use of the mysql database server.  If your using a different database server you will need to translate the various commands into your database server's command syntax.
 
+- [Initial Database Configuration](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-servatrice#initial-database-configuration)
+- [Updating Servatrice Configuration to use the Database](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-servatrice#updating-servatrice-configuration-to-use-the-database)
+- [User Authentication, Registration and Management](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-servatrice#user-authentication-registration-and-management)
+- [Additional Servatrice Configuration Options](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-servatrice#additional-servatrice-configuration-options)
+- [Ongoing Servatrice Server Maintenance](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-servatrice#ongoing-servatrice-server-maintenance)
+- [Server Requirements and Scaling](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-servatrice#server-requirements-and-scaling)
+- [FAQ / Troubleshooting](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-servatrice#faq--troubleshooting)
+- [Additional References](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-servatrice#additional-references)
+
 ### Initial Database Configuration
 The first couple of things you will need to setup in order to connect servatrice to a database is the actual database itself as well as a user account able to manage that database.  It is recommended that you do not use the default administrator/root account when connecting the server to a database for security reasons. Begin by issuing the following commands with in the mysql client using an account that has the rights to create new users and databases inside mysql.
 
