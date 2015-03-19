@@ -15,9 +15,9 @@ If you're on a client from 2014, update to a newer version. If you're on a newer
 
 ## "Failed start because MSVCP100.dll was not found"
 
-Your installation of windows is missing the `vc_redist` package (32bit) required by Cockatrice.
+Your installation of windows is missing the Visual C++ runtime libraries (32bit) required by Cockatrice.
 
-This can be solved by using the [x86 installer from Microsoft](http://www.microsoft.com/en-us/download/details.aspx?id=5555). Cockatrice is a x86 application, it needs the 32bit version of vc_redist to run, regardless of whether your operation system is 64bit (x64).
+This can be solved by using the [x86 installer from Microsoft](http://www.microsoft.com/en-us/download/details.aspx?id=5555). Cockatrice is a x86 application, it needs the 32bit version of `vc_redist` to run, regardless of whether your operation system is 64bit (x64).
 More details if needed: [#160](https://github.com/Cockatrice/Cockatrice/issues/160)
 
 ## "Application failed to initiate correctly (0xc000001d)"
