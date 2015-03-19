@@ -1,3 +1,9 @@
+- [with the use of the CUSTOM folder](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Card-Images#follow-these-steps-if-you-do-want-to-use-the-custom-folder-to-manually-add-custom-card-images)
+- [without the use of the CUSTOM folder](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Card-Images#follow-these-steps-if-you-dont-want-to-use-the-custom-folder-but-still-want-to-manually-add-custom-card-images)
+- [within the cards.xml (advanced!)](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Card-Images#follow-the-steps-if-youd-like-to-add-your-own-custom-card-to-the-database-maybe-a-card-that-was-spoiled-for-a-future-set-or-a-card-that-you-made-yourself)
+
+---
+
 ### Follow these steps if you do want to use the `CUSTOM` folder to manually add custom card images:
 * **The option is the *recommended* way of adding your own custom images to cards**
 
@@ -18,9 +24,9 @@
 
 
 
-1) Get the path for the database(s) on your computer at: `Settings -> General -> Path to card database`
+1) Get the path for the card database (cards.xml) on your computer at: `Settings -> General -> Card database`
 
-2) Open the file specified by the "Path to card database" field
+2) Open the file specified by the "Card database" field
 
 3) You'll see a lot of things in this file, starting with a list of sets. You should `CTRL + F` to find the card you'd like to edit.
 * Lets say you want to edit the card `Noggle Bandit`, you'd `CTRL + F` for the name and you'll see the following:
@@ -53,9 +59,9 @@
 
 
 
-1) Get the path for the database(s) on your computer at: `Settings -> General -> Path to card database`
+1) Get the path for the card database (cards.xml) on your computer at: `Settings -> General -> Card database`
 
-2) Open the file specified by the "Path to card database" field
+2) Open the file specified by the "Card database" field
 
 3) When you're in the file, scroll to the bottom where you'll see something similar to
 ```
@@ -105,7 +111,7 @@ Things to fill in:
 ### I modified my cards.xml, how can i ensure it won't create problems?
 * **The following procedure can execute a formal validation of a cards.xml card database file**
 
-1) Get the path for the database(s) on your computer at: `Settings -> General -> Path to card database`
+1) Get the path for the card database on your computer at: `Settings -> General -> Path to card database`
 
 2) Grab the "cards.xsd" schema file from the "doc" subdirectory of your Cockatrice installation directory. An updated copy is also available [here](https://raw.githubusercontent.com/Daenyth/Cockatrice/master/doc/cards.xsd).
 
