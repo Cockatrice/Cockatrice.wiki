@@ -1,4 +1,9 @@
-# How to solve common Cockatrice problems.
+# How to solve common Cockatrice problems?
+
+- [I don't have sounds](https://github.com/Cockatrice/Cockatrice/wiki/Troubleshooting#i-dont-have-sounds)
+- [I'm missing images for some cards](https://github.com/Cockatrice/Cockatrice/wiki/Troubleshooting#im-missing-images-for-some-cards)
+- ["Failed start because MSVCP100.dll was not found"](https://github.com/Cockatrice/Cockatrice/wiki/Troubleshooting#failed-start-because-msvcp100dll-was-not-found)
+- ["Application failed to initiate correctly (0xc000001d)"](https://github.com/Cockatrice/Cockatrice/wiki/Troubleshooting#application-failed-to-initiate-correctly-0xc000001d)
 
 ## I don't have sounds
 
