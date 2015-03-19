@@ -49,7 +49,7 @@ Tab | Cycle through phases [info](https://github.com/Cockatrice/Cockatrice/pull/
 Middle-Click (mouse) on life total counter | show quick life change menu [info](https://github.com/Cockatrice/Cockatrice/pull/829#issuecomment-80892025)<br>
 
 
-> todo<br>
+> todo ✓✔✗✘☑☐☒<br>
 -add columns for all platforms if they differ much?<br>
 -check all platforms/shortcuts<br>
 -search client for other shortcuts<br>
