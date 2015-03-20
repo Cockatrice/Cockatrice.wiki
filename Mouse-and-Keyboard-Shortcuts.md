@@ -279,4 +279,34 @@
 
 <h2>OS X</h2>
 
-[https://github.com/Cockatrice/Cockatrice/issues/130 Mostly broken, sorry.]
+[Mostly broken, sorry.](https://github.com/Cockatrice/Cockatrice/issues/130)
+
+<br>
+
+---
+
+>**under construction**<br>
+Ctrl + click on a user name in chat | Open private Chat (PM) with this user [info](https://github.com/Cockatrice/Cockatrice/pull/727)<br>
+F12 | Clear chat (only main?) [info](https://github.com/Cockatrice/Cockatrice/pull/836)<br>
+Tab | Cycle through phases [info](https://github.com/Cockatrice/Cockatrice/pull/63) [mac prob](https://github.com/Cockatrice/Cockatrice/issues/288)<br>
+Middle-Click (mouse) on life total counter | show quick life change menu [info](https://github.com/Cockatrice/Cockatrice/pull/829#issuecomment-80892025)<br>
+single ctrl+click on different single cards  | select several individually chosen cards<br>
+double click on card in deck file on the right | swap cards between main and sideboard<br>
+
+
+>**todo** ✓✔✗✘☑☐☒<br>
+-add columns for all platforms if they differ much?<br>
+-check all platforms/shortcuts<br>
+-search client for other shortcuts<br>
+-add common example uses, ctrl+w --> scry for example<br>
+[more shortcuts?](https://github.com/Cockatrice/Cockatrice/pull/47#issuecomment-38526398)<br>
+[more shortcuts2?](https://github.com/Cockatrice/Cockatrice/pull/47#issuecomment-41334829)<br>
+
+>table markdown:
+
+>First Header | Second Header
+------------ | -------------
+Content from cell 1 | Content from cell 2
+Content in the first column | Content in the second column
+
+---
