@@ -1,4 +1,6 @@
-* [Windows](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice#on-windows)
+- [Windows](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice#on-windows)<br>
+ - [with Qt4](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice#compiling-with-visual-c-2010-using-qt4)
+ - [with Qt5 (recommended)](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice#compiling-with-visual-c-2010-using-qt5)
 * [Mac](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice#on-os-x)
 * [Linux](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice#on-linux)
 
@@ -126,7 +128,7 @@ Cockatrice/build directory and choose Cockatrice.sln.
 
 If all goes well, the installer for the Cockatrice client will be located in the build directory with the naming convention of Cockatrice_win32_git-{buildnumber}.exe .
 
-####Compiling with Visual C++ 2010 using Qt5**
+####Compiling with Visual C++ 2010 using Qt5
 
 To build Cockatrice, we need the Cockatrice source code, its dependencies and build
 tools of course. Everything is freely available. 
