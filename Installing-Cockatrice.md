@@ -115,7 +115,8 @@ because CMake does not know the location of the protobuf library.
     * Set ZLIB_LIBRARY to C:/Program Files (x86)/GnuWin32/lib/zlib.lib
     * Click Configure again.
 
-    > There's an known bug in the gnuwin32's zlib package. (http://sourceforge.net/p/gnuwin32/bugs/169/) To resolve edit c:\program files (x86)\GnuWin32\include\zconf.h line #287 and change "#if 1" to #ifdef HAVE_UNISTD_H
+    > There's an known bug in the gnuwin32's zlib package. (http://sourceforge.net/p/gnuwin32/bugs/169/) To resolve edit c:\program files (x86)\GnuWin32\include\zconf.h with admin rights at line #287 and<br>
+change `#if 1` to `#ifdef HAVE_UNISTD_H`
 
 
 5. Click Generate, then close CMake GUI. The project files have been generated.
