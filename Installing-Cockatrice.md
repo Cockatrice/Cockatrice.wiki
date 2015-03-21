@@ -2,7 +2,13 @@
  - [with Qt4](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice#compiling-with-visual-c-2010-using-qt4)
  - [with Qt5 (recommended)](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice#compiling-with-visual-c-2010-using-qt5)
 * [Mac](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice#on-os-x)
+ - [with Homebrew](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice#compiling-with-homebrew)
+ - [with Macports](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice#compiling-with-macports)
 * [Linux](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice#on-linux)
+ - [Ubuntu](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice#ubuntu)
+ - [Arch Linux](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice#arch-linux)
+ - [Fedora / CentOS](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice#fedora--centos-linux)
+ - [Debian](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice#debian-linux)
 
 
 ***
