@@ -8,8 +8,7 @@
 
 ## On Windows
 
-
-**Compiling with Visual C++ 2010 using Qt4**
+####Compiling with Visual C++ 2010 using Qt4
 
 To build Cockatrice, we need the Cockatrice source code, its dependencies and build
 tools of course. Everything is freely available. 
@@ -127,7 +126,7 @@ Cockatrice/build directory and choose Cockatrice.sln.
 
 If all goes well, the installer for the Cockatrice client will be located in the build directory with the naming convention of Cockatrice_win32_git-{buildnumber}.exe .
 
-**Compiling with Visual C++ 2010 using Qt5**
+####Compiling with Visual C++ 2010 using Qt5**
 
 To build Cockatrice, we need the Cockatrice source code, its dependencies and build
 tools of course. Everything is freely available. 
