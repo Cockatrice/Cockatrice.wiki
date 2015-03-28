@@ -299,8 +299,9 @@ double click on card in deck file on the right | swap cards between main and sid
 -check all platforms/shortcuts<br>
 -search client for other shortcuts<br>
 -add common example uses, ctrl+w --> scry for example<br>
-[more shortcuts?](https://github.com/Cockatrice/Cockatrice/pull/47#issuecomment-38526398)<br>
-[more shortcuts2?](https://github.com/Cockatrice/Cockatrice/pull/47#issuecomment-41334829)<br>
+-[more shortcuts?](https://github.com/Cockatrice/Cockatrice/pull/47#issuecomment-38526398)<br>
+-[more shortcuts2?](https://github.com/Cockatrice/Cockatrice/pull/47#issuecomment-41334829)<br>
+-compare [shortcut doc at git](https://github.com/Cockatrice/Cockatrice/blob/master/doc/shortcuts.md)<br>
 
 >table markdown:
 
