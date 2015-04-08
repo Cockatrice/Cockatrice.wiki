@@ -158,7 +158,7 @@ tools of course. Everything is freely available.
 02. http://www.microsoft.com/en-us/download/details.aspx?displaylang=en&id=4422
 03. http://go.microsoft.com/?linkid=9709949
 04. http://www.microsoft.com/en-us/download/details.aspx?id=23691
-05. http://download.qt-project.org/official_releases/online_installers/qt-opensource-windows-x86-1.6.0-5-online.exe
+05. http://download.qt.io/official_releases/online_installers/qt-opensource-windows-x86-online.exe
 06. http://www.cmake.org/files/v3.0/cmake-3.0.2-win32-x86.exe
 07. http://git-scm.com/download/win
 08. http://protobuf.googlecode.com/files/protobuf-2.5.0.zip
