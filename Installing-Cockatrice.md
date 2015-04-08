@@ -388,7 +388,8 @@ Afterwards, you can create a build directory and cmake inside it
 mkdir build && cd build
 cmake [OPTIONS] ../
 ```
-[OPTIONS] being: 
+[OPTIONS] being:
+
     * `-DWITH_SERVER=1` Build the server
     * `-DWITH_CLIENT=0` Do not build the client
     * `-DWITH_ORACLE=0` Do not build Oracle
