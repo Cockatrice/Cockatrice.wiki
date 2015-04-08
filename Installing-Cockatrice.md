@@ -9,6 +9,7 @@
  - [Arch Linux](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice#arch-linux)
  - [Fedora / CentOS](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice#fedora--centos-linux)
  - [Debian](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice#debian-linux)
+ - [Gentoo](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice#gentoo-linux)
 
 
 ***
@@ -372,3 +373,35 @@ $ cmake ..
 $ make
 # make install
 ```
+
+### Gentoo Linux
+Emerge qt-meta and libprotobuf and you should be ready to compile
+```
+sudo emerge -av qt-meta libprotobuf
+```
+Then clone Cockatrice
+```
+git clone git://github.com/Cockatrice/Cockatrice && cd Cockatrice
+```
+Afterwards, you can create a build directory and cmake inside it
+```
+mkdir build && cd build
+cmake [OPTIONS] ../
+```
+[OPTIONS] being: 
+    * `-DWITH_SERVER=1` Build the server
+    * `-DWITH_CLIENT=0` Do not build the client
+    * `-DWITH_ORACLE=0` Do not build Oracle
+    * `-DWITH_QT4=1` Force compilation to use Qt4 instead of Qt5.
+    * `-DCMAKE_BUILD_TYPE=Debug` Compile in debug mode. Enables extra logging output, debug symbols, and much more verbose compiler warnings.
+    * `-DUPDATE_TRANSLATIONS=1` Configure `make` to update the translation .ts files for new strings in the source code. Note: Running `make clean` will remove the .ts files.
+
+When cmake finishes, it's all downhill from there:
+```
+make && make install
+```
+OPTIONAL: To speed up compiling use:
+```
+make -j[N]
+```
+[N] being the amount of CPU's + 1 or whatever number you set in your make.conf under the MAKEOPTS flag.
