@@ -280,6 +280,8 @@ cmake [OPTIONS] ../
  * `-DCMAKE_BUILD_TYPE=Debug` Compile in debug mode. Enables extra logging output, debug symbols, and much more verbose compiler warnings.
  * `-DUPDATE_TRANSLATIONS=1` Configure `make` to update the translation .ts files for new strings in the source code. Note: Running `make clean` will remove the .ts files.
 
+It is recommended to use `-DWITH_QT4=1` because the package qt-meta installs qt4.
+
 When cmake finishes, it's all downhill from there:
 ```
 make && make install
