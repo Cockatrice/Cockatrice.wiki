@@ -388,7 +388,7 @@ Afterwards, you can create a build directory and cmake inside it
 mkdir build && cd build
 cmake [OPTIONS] ../
 ```
-[OPTIONS] being:
+`[OPTIONS]` being:
 
     * `-DWITH_SERVER=1` Build the server
     * `-DWITH_CLIENT=0` Do not build the client
@@ -405,4 +405,4 @@ OPTIONAL: To speed up compiling use:
 ```
 make -j[N]
 ```
-[N] being the amount of CPU's + 1 or whatever number you set in your make.conf under the MAKEOPTS flag.
+`[N]` being the amount of CPU's + 1 or whatever number you set in your `make.conf` under the `MAKEOPTS` flag.
