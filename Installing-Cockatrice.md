@@ -41,7 +41,7 @@ tools of course. Everything is freely available.
 03. http://go.microsoft.com/?linkid=9709949
 04. http://www.microsoft.com/en-us/download/details.aspx?id=23691
 05. http://download.qt-project.org/official_releases/qt/4.8/4.8.6/qt-opensource-windows-x86-vs2010-4.8.6.exe
-06. http://www.cmake.org/files/v2.8/cmake-2.8.12.2-win32-x86.exe
+06. http://www.cmake.org/files/v3.0/cmake-3.0.2-win32-x86.exe
 07. http://git-scm.com/download/win
 08. http://protobuf.googlecode.com/files/protobuf-2.5.0.zip
 09. http://nsis.sourceforge.net/Download
