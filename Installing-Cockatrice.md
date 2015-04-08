@@ -242,8 +242,9 @@ Now everything is ready to compile Cockatrice.
     + Set ZLIIB_INCLUDE_DIR to C:/Program Files (x86)/GnuWin32/include
     + Set ZLIB_LIBRARY to C:/Program Files (x86)/GnuWin32/lib/zlib.lib
 
-    > There's an known bug in the gnuwin32's zlib package. (http://sourceforge.net/p/gnuwin32/bugs/169/) To resolve edit c:\program files (x86)\GnuWin32\include\zconf.h line #287 and change "#if 1" to #ifdef HAVE_UNISTD_H
-
+    > There's an known bug in the gnuwin32's zlib package. (http://sourceforge.net/p/gnuwin32/bugs/169/) To resolve edit c:\program files (x86)\GnuWin32\include\zconf.h with admin rights at line #287 and<br>
+change `#if 1` to `#ifdef HAVE_UNISTD_H`
+ 
 7. If you want to compile the servatrice (server) component, locate the WITH_SERVER option and check the checkbox located in the value field.
 
     > If you choose to compile the server you will also need to configure the dependency path for the Qt5Sql component by following steps 2 and locating the appropriate folder path. 
