@@ -292,6 +292,7 @@ Tab | Cycle through phases [info](https://github.com/Cockatrice/Cockatrice/pull/
 Middle-Click (mouse) on life total counter | show quick life change menu [info](https://github.com/Cockatrice/Cockatrice/pull/829#issuecomment-80892025)<br>
 single ctrl+click on different single cards  | select several individually chosen cards<br>
 double click on card in deck file on the right | swap cards between main and sideboard<br>
+ctrl+n | reveal top card of lib [info](https://github.com/Cockatrice/Cockatrice/pull/929)<br>
 
 
 >**todo** ✓✔✗✘☑☐☒<br>
@@ -302,6 +303,7 @@ double click on card in deck file on the right | swap cards between main and sid
 -[more shortcuts?](https://github.com/Cockatrice/Cockatrice/pull/47#issuecomment-38526398)<br>
 -[more shortcuts2?](https://github.com/Cockatrice/Cockatrice/pull/47#issuecomment-41334829)<br>
 -compare [shortcut doc at git](https://github.com/Cockatrice/Cockatrice/blob/master/doc/shortcuts.md)<br>
+
 
 >table markdown:
 
