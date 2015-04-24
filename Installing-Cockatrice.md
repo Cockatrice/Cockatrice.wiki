@@ -172,6 +172,8 @@ For manual compiling, install dependencies `sudo port install qt4-mac protobuf-c
 For servatrice, you also need to install `libgcrypt`.
 
 ## On Linux
+| [Ubuntu](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice#ubuntu) | [Arch](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice#arch-linux) | [Fedora/CentOS](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice#fedora--centos-linux) | [Debian](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice#debian-linux) | [Gentoo](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice#gentoo-linux) |
+
 ### Ubuntu
 You can compile cockatrice manually following the instructions in the [README](https://github.com/Daenyth/Cockatrice/blob/master/README.md) after installing the dependencies.
 
