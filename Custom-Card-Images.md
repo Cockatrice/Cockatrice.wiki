@@ -1,6 +1,6 @@
-- [with the use of the CUSTOM folder](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Card-Images#follow-these-steps-if-you-do-want-to-use-the-custom-folder-to-manually-add-custom-card-images)
-- [without the use of the CUSTOM folder](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Card-Images#follow-these-steps-if-you-dont-want-to-use-the-custom-folder-but-still-want-to-manually-add-custom-card-images)
-- [within the cards.xml (advanced!)](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Card-Images#follow-the-steps-if-youd-like-to-add-your-own-custom-card-to-the-database-maybe-a-card-that-was-spoiled-for-a-future-set-or-a-card-that-you-made-yourself)
+- [With the use of the CUSTOM folder](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Card-Images#follow-these-steps-if-you-do-want-to-use-the-custom-folder-to-manually-add-custom-card-images)
+- [Without the use of the CUSTOM folder](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Card-Images#follow-these-steps-if-you-dont-want-to-use-the-custom-folder-but-still-want-to-manually-add-custom-card-images)
+- [Within the cards.xml (Advanced!)](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Card-Images#follow-the-steps-if-youd-like-to-add-your-own-custom-card-to-the-database-maybe-a-card-that-was-spoiled-for-a-future-set-or-a-card-that-you-made-yourself)
 
 ---
 
