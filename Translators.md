@@ -3,18 +3,17 @@ _This is a page to show our appreciation and recognize all of the hard working i
 [Click here if you'd like to help translate!](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ)
 
 # Translators
-## Spanish
-+ Víctor Martínez
 
-## Portuguese
-+ Milton Gonçalves
-+ Thiago Queiroz
-    
 ## French
-+ Yannick Hammer
 + Arnaud Faes
++ Yannick Hammer
 
 ## German
+
+
+## Italian
++ Fabio Bass
++ Luigi Sciolla
 
 ## Japanese
 + Nagase Task
@@ -22,12 +21,20 @@ _This is a page to show our appreciation and recognize all of the hard working i
 ## Korean
 + Jaeic Lee
 
+## Portuguese
++ Milton Gonçalves
+
+## Portuguese (Brazil)
++ Thiago Queiroz
+
 ## Russian
 + Alexander Davidov
 
-## Italian
-+ Luigi Sciolla
-+ Fabio Bass
+## Spanish
++ Víctor Martínez
 
 ## Swedish
 + Jessica Dahl
+
+<br>
+*(all languages and names are ordered alphabetically)*
