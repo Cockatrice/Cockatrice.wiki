@@ -9,7 +9,7 @@ _This is a page to show our appreciation and recognize all of the hard working i
 + Yannick Hammer
 
 ## German
-
++ Max-Wilhelm Bruker
 
 ## Italian
 + Fabio Bass
