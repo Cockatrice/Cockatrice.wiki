@@ -16,8 +16,8 @@ This page will list all frequently asked questions by the players of Cockatrice 
 
 ##Some of my cards don't have art
 
-*Follow this step by step and make sure to double check after each step.
-It is very important to wait some time after each change and to select several different pictures to make Cockatice fetch new card art from the online image source!*
+*Follow this step by step and make sure to double check for images after each change.
+It is very important to wait some time after each step and to select several different cards to make Cockatice fetch new art from the online image source!*
 
 
 1. Make sure you're on the [latest build of Cockatrice](http://www.woogerworks.com/files/cockatrice_weeklybuilds/), if you are already, go to step 2
@@ -30,13 +30,15 @@ It is very important to wait some time after each change and to select several d
 
 5. Restart Cockatrice. If the issue still occurs, go to step 6
 
+8. [Open a ticket](https://github.com/Cockatrice/Cockatrice/issues/new)
+
 >*As of now: high quality images do NOT work any longer!*<br>
 >
 >Go to `Cockatrice -> Settings` and see if **"Download high-quality card pictures"** is checked. If not, check it and press **"Reset/Clear Downloaded Pictures"** again
+>
+>7. Restart Cockatrice. If the issue still occurs, go to step 8
 
-7. Restart Cockatrice. If the issue still occurs, go to step 8
 
-8. [Open a ticket](https://github.com/Cockatrice/Cockatrice/issues/new)
 
 ##How do I draft on Cockatrice?
 Currently, drafting is not supported in client. Here's a guide for [Drafts.in](http://drafts.in)
