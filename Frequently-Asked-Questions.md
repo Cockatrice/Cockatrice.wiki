@@ -15,6 +15,11 @@ This page will list all frequently asked questions by the players of Cockatrice 
 * [Where are replay files saved?](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#where-are-replay-files-saved)
 
 ##Some of my cards don't have art
+
+*Follow this step by step and make sure to double check after each step.
+It is very important to wait some time after each change and to select several different pictures to make the Cockatice fetch new art from our online image source!*
+
+
 1. Make sure you're on the [latest build of Cockatrice](http://www.woogerworks.com/files/cockatrice_weeklybuilds/), if you are already, go to step 2
 
 2. Go to `Deck Editor -> Edit Sets` and drag the following sets to the bottom: **`ATH, DKM, DPA, HHO, ITP, and RQS`**
@@ -25,9 +30,9 @@ This page will list all frequently asked questions by the players of Cockatrice 
 
 5. Restart Cockatrice. If the issue still occurs, go to step 6
 
->*As of now: high quality images do NOT work any longer*<br>
+>*As of now: high quality images do NOT work any longer!*<br>
 >
->Go to `Cockatrice -> Settings` and see if **"Download high-quality card pictures"** is checked. If not, check it and press **"Reset/Clear Downloaded Pictures"** again**
+>Go to `Cockatrice -> Settings` and see if **"Download high-quality card pictures"** is checked. If not, check it and press **"Reset/Clear Downloaded Pictures"** again
 
 7. Restart Cockatrice. If the issue still occurs, go to step 8
 
