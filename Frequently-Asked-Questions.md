@@ -25,7 +25,9 @@ This page will list all frequently asked questions by the players of Cockatrice 
 
 5. Restart Cockatrice. If the issue still occurs, go to step 6
 
-6. Go to `Cockatrice -> Settings` and see if **"Download high-quality card pictures"** is checked. If not, check it and press **"Reset/Clear Downloaded Pictures"**
+>*As of now: high quality images do NOT work any longer*<br>
+>
+>Go to `Cockatrice -> Settings` and see if **"Download high-quality card pictures"** is checked. If not, check it and press **"Reset/Clear Downloaded Pictures"** again**
 
 7. Restart Cockatrice. If the issue still occurs, go to step 8
 
