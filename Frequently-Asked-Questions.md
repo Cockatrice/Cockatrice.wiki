@@ -17,7 +17,7 @@ This page will list all frequently asked questions by the players of Cockatrice 
 ##Some of my cards don't have art
 
 *Follow this step by step and make sure to double check after each step.
-It is very important to wait some time after each change and to select several different pictures to make the Cockatice fetch new art from our online image source!*
+It is very important to wait some time after each change and to select several different pictures to make Cockatice fetch new card art from the online image source!*
 
 
 1. Make sure you're on the [latest build of Cockatrice](http://www.woogerworks.com/files/cockatrice_weeklybuilds/), if you are already, go to step 2
