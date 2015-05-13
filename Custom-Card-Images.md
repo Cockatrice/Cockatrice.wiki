@@ -1,35 +1,30 @@
-- [With the use of the CUSTOM folder](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Card-Images#follow-these-steps-if-you-do-want-to-use-the-custom-folder-to-manually-add-custom-card-images)
-- [Without the use of the CUSTOM folder](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Card-Images#follow-these-steps-if-you-dont-want-to-use-the-custom-folder-but-still-want-to-manually-add-custom-card-images)
-- [Within the cards.xml (Advanced!)](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Card-Images#follow-the-steps-if-youd-like-to-add-your-own-custom-card-to-the-database-maybe-a-card-that-was-spoiled-for-a-future-set-or-a-card-that-you-made-yourself)
+- [Using the CUSTOM folder **(Recommended)**](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Card-Images#follow-these-steps-if-you-do-want-to-use-the-custom-folder-to-manually-add-custom-card-images)
+- [Without using the CUSTOM folder](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Card-Images#follow-these-steps-if-you-dont-want-to-use-the-custom-folder-but-still-want-to-manually-add-custom-card-images)
+- [Within the cards.xml *(Advanced!)*](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Card-Images#follow-the-steps-if-youd-like-to-add-your-own-custom-card-to-the-database-maybe-a-card-that-was-spoiled-for-a-future-set-or-a-card-that-you-made-yourself)
 
 ---
 
-### Follow these steps if you do want to use the `CUSTOM` folder to manually add custom card images:
+### Follow these steps to use the `CUSTOM` folder to add custom card images:
 * **The option is the *recommended* way of adding your own custom images to cards**
 
-1) Get the path for the pictures on your computer at: `Settings -> General -> Pictures directory`
+1) Go to the Deck Editor. On the top tabs, go to `Card Database -> Open custom image folder`.
 
-2) Go to the path specified by "Pictures directory."
-
-3) You should see 2 folders, `downloadedPics` and `CUSTOM`. Place your custom images in the `CUSTOM` folder.
-* If you don't see a `CUSTOM` folder, simply create it in this location.
+2) You should be in the `CUSTOM` folder on your computer now. Place your custom card images here.
 * You should name the picture `Card name.jpg` **OR** `Card name.png` based on the image type.
 * For example, if you want to use the [promo image for Polukranos, World Eater](http://new.tinygrab.com/fbab5a54fc009eeefc1d0cbd2bcc880e033a8b2c26.png), then you'd name the new image you'd like to see instead of the [default version](http://new.tinygrab.com/fbab5a54fc67eff352bb716d56176b7beda9425328.png) '`Polukranos, World Eater.png`' and place this new image in the `CUSTOM` folder.
 
-4) Restart Cockatrice to enable the changes you made
+3) Restart Cockatrice to enable the changes you made.
 
 ***
-### Follow these steps if you don't want to use the `CUSTOM` folder, but still want to manually add custom card images:
+### Follow these steps to avoid using the `CUSTOM` folder to add custom card images:
 * **This option is *not recommended* because you may corrupt your database.**
 
+1) Get the path for the card database (cards.xml) on your computer at: `Settings -> General -> Card database`.
 
-
-1) Get the path for the card database (cards.xml) on your computer at: `Settings -> General -> Card database`
-
-2) Open the file specified by the "Card database" field
+2) Open the file specified by the "Card database" field.
 
 3) You'll see a lot of things in this file, starting with a list of sets. You should `CTRL + F` to find the card you'd like to edit.
-* Lets say you want to edit the card `Noggle Bandit`, you'd `CTRL + F` for the name and you'll see the following:
+* Example: Lets say you want to edit the card `Noggle Bandit`, you'd `CTRL + F` for the name and you'll see the following:
 
 ```
         ...
@@ -46,10 +41,10 @@
         </card>
         ...
 ```
-4) In order to add a custom image, you'll want to edit the **set** field of the XML file. You should replace the option "MuId=" with the option "picURL=" and place the URL to the image you'd like to use.
-* You should change `<set muId="157286">EVE</set>` to `<set picURL="http://example.com/link/to/image.jpg">EVE</set>`
+4) In order to add a custom image, you'll want to edit the **`<set>`** field of the XML file. You should replace the option **"MuId="** with the option **"picURL="** and place the URL to the image you'd like to use.
+* You should change `<set muId="157286">EVE</set>` to `<set picURL="http://example.com/link/to/image.jpg">EVE</set>`.
 
-5) Restart Cockatrice to enable the changes you made
+5) Restart Cockatrice to enable the changes you made.
 
 ***
 ### Follow the steps if you'd like to add your own custom card to the database (maybe a card that was spoiled for a future set or a card that you made yourself):
@@ -57,13 +52,11 @@
 * **This option is *not recommended for beginners* because you may corrupt your card database.**
 * Only attempt this if you know what you're doing!
 
+1) Get the path for the card database (cards.xml) on your computer at: `Settings -> General -> Card database`.
 
+2) Open the file specified by the "Card database" field.
 
-1) Get the path for the card database (cards.xml) on your computer at: `Settings -> General -> Card database`
-
-2) Open the file specified by the "Card database" field
-
-3) When you're in the file, scroll to the bottom where you'll see something similar to
+3) When you're in the file, scroll to the bottom where you'll see something like this:
 ```
         ...
         <card>
@@ -79,7 +72,7 @@
 </cockatrice_carddatabase>
 ```
 
-4) Just above the `</cards>` tag, add the following block of code to create your custom card:
+4) Just above the **`</cards>`** tag, add the following block of code to create your custom card:
 ```
         <card>
             <name></name>
@@ -106,7 +99,7 @@ Things to fill in:
 * Place your card's text between the `<text>` tags
 * If your card comes into play tapped, replace the 0 with a '1' in the `<cipt>` field
 
-5) Once you place your custom card into the `cards.xml` file, save the file, and restart Cockatrice
+5) Once you place your custom card into the `cards.xml` file, save the file, and restart Cockatrice.
 
 ### I modified my cards.xml, how can i ensure it won't create problems?
 * **The following procedure can execute a formal validation of a cards.xml card database file**
