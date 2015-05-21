@@ -303,7 +303,8 @@ ctrl+n | reveal top card of lib [info](https://github.com/Cockatrice/Cockatrice/
 -[more shortcuts?](https://github.com/Cockatrice/Cockatrice/pull/47#issuecomment-38526398)<br>
 -[more shortcuts2?](https://github.com/Cockatrice/Cockatrice/pull/47#issuecomment-41334829)<br>
 -compare [shortcut doc at git](https://github.com/Cockatrice/Cockatrice/blob/master/doc/shortcuts.md)<br>
--check again, several combinations working [tab switch](https://github.com/Cockatrice/Cockatrice/issues/371)
+-check again, several combinations working [tab switch](https://github.com/Cockatrice/Cockatrice/issues/371)<br>
+-old shortcut file in git source: (got removed in between)<br> https://github.com/Cockatrice/Cockatrice/blob/15dd3471bcd4ea3dfe1f6556b3bc6944a665c418/doc/shortcuts.md<br>
 
 
 >table markdown:
