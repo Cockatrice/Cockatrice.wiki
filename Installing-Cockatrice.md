@@ -45,7 +45,7 @@ tools of course. Everything is freely available.
 05. http://download.qt.io/official_releases/online_installers/qt-opensource-windows-x86-online.exe
 06. http://www.cmake.org/files/v3.0/cmake-3.0.2-win32-x86.exe
 07. http://git-scm.com/download/win
-08. http://protobuf.googlecode.com/files/protobuf-2.5.0.zip
+08. https://github.com/google/protobuf/archive/master.zip
 09. http://nsis.sourceforge.net/Download
 10. http://gnuwin32.sourceforge.net/downlinks/zlib.php
 
@@ -79,13 +79,13 @@ Begin by downloading the cockatrice source.
 Now prepare protobuf:
 
 1. Create a build directory inside the Cockatrice directory.
-2. Copy the protobuf-2.5.0.zip into the build directory.
-3. Right click the zip, choose Extract all. (This uses the Windows included zip unpacker to extract the archive.) To be clear: you will have a Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0 directory hierarchy after that!
+2. Copy the protobuf-master.zip into the build directory.
+3. Right click the zip, choose Extract all. (This uses the Windows included zip unpacker to extract the archive.) To be clear: you will have a Cockatrice/build/protobuf-master/protobuf-master directory hierarchy after that!
 
 Build protobuf dependencies for Cockatrice:
 
 1. Start Visual C++ 2010 Express and from the File menu Open Project/Solution, move to the
-Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects directory and choose protobuf.sln.
+Cockatrice/build/protobuf-master/protobuf-master/vsprojects directory and choose protobuf.sln.
 2. Navigate throught the Conversion Wizard, you don’t need to create a backup.
 3. After the conversion is finished, open the projects (uncheck “Ask me for every project in this
 solution” and click OK).
@@ -99,7 +99,7 @@ libprotobuf, Configuration: Release Win32
 Release Win32.
 8. After the build succeeded, close Visual C++.
 
-The Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release directory now contains libprotobuf.
+The Cockatrice/build/protobuf-master/protobuf-master/vsprojects/Release directory now contains libprotobuf.
 dll, libprotobuf.lib and protoc.exe which are needed for Cockatrice.
 
 Now everything is ready to compile Cockatrice.
@@ -116,10 +116,10 @@ Now everything is ready to compile Cockatrice.
  > Typically this is located in C:/Qt/Qt5.3.1/5.3/msvc2010_opengl/bin/qmake.exe
 5. Locate and define the protobuf cmake requirements, to do so check Advanced, enter “protobuf” in the Search field,
 
-    * Set PROTOBUF_INCLUDE_DIR to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/src/
-    * Set PROTOBUF_LIBRARY to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release/libprotobuf.lib
-    * Set PROTOBUF_PROTOC_EXECUTABLE to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release/protoc.exe
-    * Set PROTOBUF_PROTOC_LIBRARY to Cockatrice/build/protobuf-2.5.0/protobuf-2.5.0/vsprojects/Release/libprotoc.lib
+    * Set PROTOBUF_INCLUDE_DIR to Cockatrice/build/protobuf-master/protobuf-master/src/
+    * Set PROTOBUF_LIBRARY to Cockatrice/build/protobuf-master/protobuf-master/vsprojects/Release/libprotobuf.lib
+    * Set PROTOBUF_PROTOC_EXECUTABLE to Cockatrice/build/protobuf-master/protobuf-master/vsprojects/Release/protoc.exe
+    * Set PROTOBUF_PROTOC_LIBRARY to Cockatrice/build/protobuf-master/protobuf-master/vsprojects/Release/libprotoc.lib
 
 6. Enter “zlib” in the Search field.
 
