@@ -210,22 +210,34 @@ Next Install the dependencies
 
 CentOS 6:
 ```
-sudo yum -y install qt5* protobuf-devel protobuf-compiler cmake28 libgcrypt-devel
+sudo yum -y install wget qt5* cmake28 libgcrypt-devel
 ```
 
 CentOS 7:
 ```
-sudo yum -y install qt5* protobuf-devel protobuf-compiler cmake libgcrypt-devel
+sudo yum -y install wget qt5* cmake libgcrypt-devel
 ```
 
 Fedora 21:
 ```
-sudo yum -y install qt5* c-development protobuf-devel protobuf-compiler cmake libgcrypt-devel
+sudo yum -y install wget qt5* c-development cmake libgcrypt-devel
 ```
+Download protobuf and compile
 
 Download the Cockatrice source and compile
+```
+cd ~
+git clone https://github.com/google/protobuf
+cd protobuf
+./autogen.sh
+./configure
+make
+```
+Install the protobuf components
+`sudo make install`
 
 ```
+cd ~
 git clone https://github.com/Cockatrice/Cockatrice
 cd Cockatrice
 mkdir build
