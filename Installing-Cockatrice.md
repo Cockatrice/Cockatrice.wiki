@@ -224,7 +224,6 @@ sudo yum -y install wget qt5* c-development cmake libgcrypt-devel
 ```
 Download protobuf and compile
 
-Download the Cockatrice source and compile
 ```
 cd ~
 git clone https://github.com/google/protobuf
@@ -234,7 +233,17 @@ cd protobuf
 make
 ```
 Install the protobuf components
+
 `sudo make install`
+
+Configure your linked libraries to locate protobuf
+
+```
+sudo echo "/usr/local/lib" >> /etc/ld.so.conf
+sudo ldconfig
+```
+
+Download the Cockatrice source and compile
 
 ```
 cd ~
