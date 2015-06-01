@@ -181,7 +181,8 @@ Install dependencies for the Qt4 version with `sudo apt-get install build-essent
 
 On Ubuntu precise you will need a PPA for the Qt5 and cmake packages, `sudo add-apt-repository ppa:ubuntu-sdk-team/ppa && apt-get update`.
 
-The dependencies for Qt5 on ubuntu are `libprotobuf-dev protobuf-compiler qtbase5-dev qtdeclarative5-dev libqt5webkit5-dev libsqlite3-dev qt5-default qttools5-dev-tools qttools5-dev qtmultimedia5-dev libqt5svg5-dev cmake` You need cmake >= 2.8.9 in order to compile with Qt5.
+The dependencies for Qt5 on ubuntu can be downloaded from the [QT source page found here](http://www.qt.io/download-open-source/). You'll need to use the `-DCMAKE_PREFIX_PATH=` flag on cmake to specify where you installed Qt5 ([More info can be found here](http://doc.qt.io/qt-5/linux-building.html)).
+You need cmake >= 2.8.9 in order to compile with Qt5.
 
 ### Arch Linux
 Cockatrice is available compiled with Qt5 in the AUR as [cockatrice-git](https://aur.archlinux.org/packages/cockatrice-git/)
