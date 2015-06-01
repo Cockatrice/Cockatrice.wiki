@@ -42,7 +42,7 @@ tools of course. Everything is freely available.
 02. http://www.microsoft.com/en-us/download/details.aspx?displaylang=en&id=4422
 03. http://go.microsoft.com/?linkid=9709949
 04. http://www.microsoft.com/en-us/download/details.aspx?id=23691
-05. http://download.qt.io/official_releases/online_installers/qt-opensource-windows-x86-online.exe
+05. http://download.qt.io/official_releases/qt/5.4/5.4.1/qt-opensource-windows-x86-msvc2010_opengl-5.4.1.exe
 06. http://www.cmake.org/files/v3.0/cmake-3.0.2-win32-x86.exe
 07. http://git-scm.com/download/win
 08. https://github.com/google/protobuf/archive/master.zip
