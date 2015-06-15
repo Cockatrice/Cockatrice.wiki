@@ -11,4 +11,5 @@ When adding a custom download link, you'll probably need to use a few references
 <hr>
 
 The default URL is to Gatherer:
+
 `http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=!cardid!`
