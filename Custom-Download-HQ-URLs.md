@@ -7,3 +7,8 @@ When adding a custom download link, you'll probably need to use a few references
 + **!setcode_lower!** &rarr; Three Letter Set Code (lowercase)
 + **!setname!** &rarr; Set Name
 + **!setname_lower!** &rarr; Set Name (lowercase)
+
+<hr>
+
+The default URL is to Gatherer:
+`http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=!cardid!`
