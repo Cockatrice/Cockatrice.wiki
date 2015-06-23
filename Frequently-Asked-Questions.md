@@ -76,23 +76,19 @@ This is the ***recommended*** way to update your cards database and to avoid any
 
 3. Click **continue** and Oracle will download the sets to your computer
 
-4. In order to maximize compability, click on **Select All** and then **Continue**
- * If you don't want every set for some reason, tick the boxes next to the sets you want
- * [What the check box page looks like](http://imgur.com/PirPAMJ)
-
-5. Make sure the **Save to the default path** mark is ticked and hit **Save**
+4. Make sure the **Save to the default path** mark is ticked and hit **Save**
  * If you'd like Oracle to save to a different location, when you hit Save it will ask you where it should save
 
 ###**To Manually Update**
 During spoilers season, you may want to use another tool to generate the XML file
 
-1. To avoid corrupting the main XML, download your XML document and save it to a location on your computer
+1. Download your XML database and save it to the `customsets` folder.
+ * **Windows**: `Users/appdata/local/Cocaktrice/Cockatrice/customsets`
+ * **Mac**: `~/Library/Application Support/Cockatrice/Cockatrice/customsets`
 
-2. Go into Cockatrice and go to `Settings -> Card Database` and change the path to the location from step 1
+2. Restart Cockatrice and your new XML database should be in place. If not, go to step 3.
 
-3. Restart Cockatrice and your new XML database should be in place. If not, go to step 4
-
-4. [Open a ticket](https://github.com/Cockatrice/Cockatrice/issues/new)
+3. [Open a ticket](https://github.com/Cockatrice/Cockatrice/issues/new)
 
 ###**To Revert from Manual to Automatic**
 If you'd like to go from updating the XML file yourself to using the Oracle
