@@ -209,12 +209,12 @@ sudo rpm -Uvh http://dl.fedoraproject.org/pub/epel/7/${PROCARC}/e/epel-release-7
 
 Next Install the dependencies
 
-CentOS 6:
+CentOS 6 / Fedora EL6:
 ```
 sudo yum -y install wget qt5* cmake28 libgcrypt-devel
 ```
 
-CentOS 7:
+CentOS 7 / Fedora EL7:
 ```
 sudo yum -y install wget qt5* cmake libgcrypt-devel
 ```
