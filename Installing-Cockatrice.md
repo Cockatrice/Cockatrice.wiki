@@ -213,6 +213,7 @@ sudo yum -y groupinstall "development tools"
 ```
 
 Fedora 22:
+```
 sudo /usr/bin/dnf -y groupinstall "development tools"
 ```
 
