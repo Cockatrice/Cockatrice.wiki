@@ -207,16 +207,6 @@ sudo rpm -Uvh http://dl.fedoraproject.org/pub/epel/7/${PROCARC}/e/epel-release-7
 
 > Where $PROCARC is either x86 (for 32bit) or x86_64 (for 64bit)
 
-Fedora 21:
-```
-sudo yum -y groupinstall "development tools"
-```
-
-Fedora 22:
-```
-sudo /usr/bin/dnf -y groupinstall "development tools"
-```
-
 Next Install the dependencies
 
 CentOS 6 :
@@ -231,8 +221,16 @@ sudo yum -y install wget qt5* cmake libgcrypt-devel
 
 Fedora 21:
 ```
+sudo yum -y groupinstall "development tools"
 sudo yum -y install wget qt5* c-development cmake libgcrypt-devel
 ```
+
+Fedora 22:
+```
+sudo /usr/bin/dnf -y groupinstall "development tools"
+```
+
+
 Download protobuf and compile
 
 ```
