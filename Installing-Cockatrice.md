@@ -222,13 +222,13 @@ sudo yum -y install wget qt5* cmake libgcrypt-devel
 Fedora 21:
 ```
 sudo yum -y groupinstall "development tools"
-sudo yum -y install wget qt5* c-development cmake libgcrypt-devel
+sudo yum -y install wget qt5* c-development cmake libgcrypt-devel dh-autoreconf
 ```
 
 Fedora 22:
 ```
 sudo /usr/bin/dnf -y groupinstall "development tools"
-sudo /usr/bin/dnf -y install wget qt5* cmake libgcrypt-devel
+sudo /usr/bin/dnf -y install wget qt5* cmake libgcrypt-devel dh-autoreconf
 ```
 
 
