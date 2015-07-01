@@ -228,7 +228,7 @@ sudo yum -y install wget qt5* c-development cmake libgcrypt-devel dh-autoreconf
 Fedora 22:
 ```
 sudo /usr/bin/dnf -y groupinstall "development tools"
-sudo /usr/bin/dnf -y install wget qt5* cmake libgcrypt-devel dh-autoreconf
+sudo /usr/bin/dnf -y install wget qt5* cmake libgcrypt-devel dh-autoreconf gcc-c++
 ```
 
 
