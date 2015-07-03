@@ -35,6 +35,7 @@ tools of course. Everything is freely available.
 08. Protobuf 
 09. Nullsoft Scriptable Install System 
 10. GnuWin zLib
+11. MySQL Database Server (only needed for servatrice)
 
 **Download location of the Prerequisites**
 
@@ -48,6 +49,7 @@ tools of course. Everything is freely available.
 08. https://github.com/google/protobuf/archive/master.zip
 09. http://nsis.sourceforge.net/Download
 10. http://gnuwin32.sourceforge.net/downlinks/zlib.php
+11. http://dev.mysql.com/downloads/mysql/
 
 **Installation of the Prerequisites**
 
@@ -62,6 +64,7 @@ Problems will occur if you don’t install the first four steps (all the Microso
 7. Install cmake. (Choose to add CMake to the System path.)
 8. Install git. (Choose Run Git from Windows Command Prompt.)
 9. Install GnuWin zLib
+10. Install MySQL Database Server (only needed for servatrice)
  
 **Compile from source**
 
@@ -143,6 +146,7 @@ Cockatrice/build directory and choose Cockatrice.sln.
 11. Right click on PACKAGE, choose Build.
 
 If all goes well, the installer for the Cockatrice client will be located in the build directory with the naming convention of Cockatrice_win32_git-{buildnumber}.exe .
+
 
 ## On OS X
 You can compile cockatrice manually following the instructions in the [README](https://github.com/Daenyth/Cockatrice/blob/master/README.md) after installing the dependencies.
