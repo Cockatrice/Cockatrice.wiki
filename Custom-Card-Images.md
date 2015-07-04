@@ -65,6 +65,7 @@ Things to fill in:
 6) Keep adding cards to the database until you're satisfied.
 
 7) Once you finish your edits to your custom additional database, restart Cockatrice.
+* Please note that you may only have up to **25 additional databases** and they are loaded in numerical/alphabetical order. If there's a card in database `01.custom.xml` and you have the same card name in `02.custom.xml`, then it will load the card from the 01 database and ignore the 02 databases' version of the card.
 
 ***
 
