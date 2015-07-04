@@ -1,6 +1,6 @@
-- [Using the CUSTOM folder **(Recommended)**](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Card-Images#follow-these-steps-if-you-do-want-to-use-the-custom-folder-to-manually-add-custom-card-images)
-- [Without using the CUSTOM folder](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Card-Images#follow-these-steps-if-you-dont-want-to-use-the-custom-folder-but-still-want-to-manually-add-custom-card-images)
-- [Within the cards.xml *(Advanced!)*](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Card-Images#follow-the-steps-if-youd-like-to-add-your-own-custom-card-to-the-database-maybe-a-card-that-was-spoiled-for-a-future-set-or-a-card-that-you-made-yourself)
+- [Using the CUSTOM folder **(Recommended)**](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Card-Images#follow-these-steps-to-use-the-custom-folder-to-add-custom-card-images)
+- [Without using the CUSTOM folder](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Card-Images#follow-these-steps-to-avoid-using-the-custom-folder-to-add-custom-card-images)
+- [Using an additional Database **(Slightly Advanced)**](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Card-Images#follow-the-steps-if-youd-like-to-add-your-own-custom-card-to-the-database-maybe-a-card-that-was-spoiled-for-a-future-set-or-a-card-that-you-made-yourself)
 
 ---
 
@@ -47,7 +47,8 @@
 5) Restart Cockatrice to enable the changes you made.
 
 ***
-### Follow the steps if you'd like to add your own custom card(s) to the database (maybe a card that was spoiled for a future set or a card that you made yourself):
+### Follow the steps if you'd like to add your own custom card(s) to Cockatrice
+* This can be useful for spoilers and/or card sets you make yourself.
 
 1) Get the path for the card database (cards.xml) on your computer at: `Settings -> General -> Card database`.
 
