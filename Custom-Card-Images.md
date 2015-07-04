@@ -47,32 +47,24 @@
 5) Restart Cockatrice to enable the changes you made.
 
 ***
-### Follow the steps if you'd like to add your own custom card to the database (maybe a card that was spoiled for a future set or a card that you made yourself):
-
-* **This option is *not recommended for beginners* because you may corrupt your card database.**
-* Only attempt this if you know what you're doing!
+### Follow the steps if you'd like to add your own custom card(s) to the database (maybe a card that was spoiled for a future set or a card that you made yourself):
 
 1) Get the path for the card database (cards.xml) on your computer at: `Settings -> General -> Card database`.
 
-2) Open the file specified by the "Card database" field.
+2) Go to the folder `customsets`.
 
-3) When you're in the file, scroll to the bottom where you'll see something like this:
+3) When you're in the folder, create a new XML file and give it a name.
+
+4) In this new file, add the following information:
 ```
-        ...
-        <card>
-            <name>Predator's Howl</name>
-            <set muId="382333">CNS</set>
-            <color>G</color>
-            <manacost>3G</manacost>
-            <type>Instant</type>
-            <tablerow>3</tablerow>
-            <text>Test Text</text>
-        </card>
-    </cards>
+<cockatrice_carddatabase version="3">
+  <cards>
+
+  </cards>
 </cockatrice_carddatabase>
 ```
 
-4) Just above the **`</cards>`** tag, add the following block of code to create your custom card:
+5) To add your custom cards, in between the two `<cards>` tags, add a `<card>` tag with information similar to the following:
 ```
         <card>
             <name></name>
@@ -99,7 +91,7 @@ Things to fill in:
 * Place your card's text between the `<text>` tags
 * If your card comes into play tapped, replace the 0 with a '1' in the `<cipt>` field
 
-5) Once you place your custom card into the `cards.xml` file, save the file, and restart Cockatrice.
+6) Once you finish your edits to your custom additional database, restart Cockatrice.
 
 ### I modified my cards.xml, how can i ensure it won't create problems?
 * **The following procedure can execute a formal validation of a cards.xml card database file**
