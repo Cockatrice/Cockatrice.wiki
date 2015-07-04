@@ -151,12 +151,12 @@ If all goes well, the installer for the Cockatrice client will be located in the
 First you will need to copy the mysql libraries that are included with the installer into the windows directory.
 Copy the file libmysql.dll from the MySQL-Install\lib directory to C:\Windows
 
-    > Default install path for MySQL [ %PROGRAMDATA%\MySQL\MySQL Server 5.6\ ]
+    Default install path for MySQL [ %PROGRAMDATA%\MySQL\MySQL Server 5.6\ ]
 
 Next you will need to set the sql mode.  Edit the my.ini file and remove the "STRICT_TRANS_TABLES" text from the sql-mode line.
 
-    > my.ini file can be found in [ %PROGRAMDATA%\MySQL\MySQL Server 5.6\ ] 
-    > the line should look like this: sql-mode="NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION"
+    my.ini file can be found in [ %PROGRAMDATA%\MySQL\MySQL Server 5.6\ ] 
+    The line should look like this: sql-mode="NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION"
 
 After the change is made, restart your PC.
 
