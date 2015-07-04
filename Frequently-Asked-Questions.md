@@ -124,18 +124,7 @@ The ***recommended*** way to ask for a judge ruling is through the Judge channel
 Yes! Check out [the shortcuts wiki page](https://github.com/Cockatrice/Cockatrice/wiki/Mouse-and-Keyboard-Shortcuts) which has all of the shortcuts available
 
 ##How do I add custom art for a single card?
-1. Go to your CUSTOM folder
- * **Windows**: `Users/appdata/local/Cocaktrice/Cockatrice/pics/CUSTOM`
- * **Mac**: `~/Library/Application Support/Cockatrice/Cockatrice/pics/CUSTOM`
- * If this folder doesn't exist, create it
-
-2. Find the art for the card you'd like and save it as either a `.PNG` or `.JPG`
- * We recommend checking [magiccards.info](http://magiccards.info) for additional card art
-
-3. Place the image into the CUSTOM folder
- * [What it should look like](http://grab.by/CQl0)
-
-4. Restart Cockatrice
+Check out [this page](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Card-Images#follow-these-steps-to-use-the-custom-folder-to-add-custom-card-images) for more assistance!
 
 ##Where are replay files saved?
  * **Windows**: `Users/appdata/local/Cocaktrice/Cockatrice/replays`
