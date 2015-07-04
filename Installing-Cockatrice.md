@@ -147,7 +147,7 @@ Cockatrice/build directory and choose Cockatrice.sln.
 
 If all goes well, the installer for the Cockatrice client will be located in the build directory with the naming convention of Cockatrice_win32_git-{buildnumber}.exe .
 
-Connecting and Configuring MySQL (for use with servatrice)
+#### Connecting and Configuring MySQL (for use with servatrice)
 
 
 ## On OS X
