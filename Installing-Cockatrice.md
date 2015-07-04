@@ -149,6 +149,7 @@ If all goes well, the installer for the Cockatrice client will be located in the
 
 #### Connecting and Configuring MySQL (for use with servatrice)
 
+___
 
 ## On OS X
 You can compile cockatrice manually following the instructions in the [README](https://github.com/Daenyth/Cockatrice/blob/master/README.md) after installing the dependencies.
