@@ -1,6 +1,6 @@
 - [Using the CUSTOM folder **(Recommended)**](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Card-Images#follow-these-steps-to-use-the-custom-folder-to-add-custom-card-images)
 - [Without using the CUSTOM folder](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Card-Images#follow-these-steps-to-avoid-using-the-custom-folder-to-add-custom-card-images)
-- [Using an additional Database **(Slightly Advanced)**](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Card-Images#follow-the-steps-if-youd-like-to-add-your-own-custom-cards-to-cockatrice)
+- [Using an additional database **(Slightly Advanced)**](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Card-Images#follow-the-steps-if-youd-like-to-add-your-own-custom-cards-to-cockatrice)
 
 ---
 
@@ -16,8 +16,60 @@
 3) Restart Cockatrice to enable the changes you made.
 
 ***
+### Follow the steps if you'd like to add your own custom card(s) to Cockatrice
+* This can be useful for spoilers and/or card sets you make yourself.
+
+1) Get the path for the card database (cards.xml) on your computer at: `Settings -> General -> Card database`.
+
+2) Go to the folder `customsets`.
+
+3) When you're in the folder, create a new XML file and give it a name.
+
+4) In this new file, add the following information:
+```
+<cockatrice_carddatabase version="3">
+  <cards>
+
+  </cards>
+</cockatrice_carddatabase>
+```
+
+5) To add your custom cards, in between the two `<cards>` tags, add a `<card>` tag with information similar to the following:
+```
+<card>
+    <name></name>
+    <set picURL="">SETCODE</set>
+    <color></color>
+    <manacost></manacost>
+    <type></type> 
+    <tablerow></tablerow>
+    <text></text>
+    <cipt>0</cipt>
+</card>
+```
+
+Things to fill in:
+* Place your card name between the `<name>` tags
+* Place the URL to your image in the `picURL=""` field
+* Change SETCODE to the official set code / whatever you'd like the set code to be
+* Place the color (1 letter) of your card between the `<color>` tag; Leave blank for colorless
+* Place the manacost between the `<manacost>` tags (ex: 5GG, XWBB)
+* Place the corresponding number, as found below, for your card between the `<tablerow>` tags
+  * **0** for lands
+  * **1** for non-creature, non-land permanents (like Planeswalkers, Enchantments, and Artifacts)
+  * **2** for creatures (this includes all cards that have the "creature" type like Enchantment Creatures)
+  * **3** for non-permanent cards (like Instants and Sorceries)
+* Place your card's text between the `<text>` tags
+* If your card comes into play tapped, replace the 0 with a '1' in the `<cipt>` field
+
+6) Keep adding cards to the database until you're satisfied.
+
+7) Once you finish your edits to your custom additional database, restart Cockatrice.
+
+***
+
 ### Follow these steps to avoid using the `CUSTOM` folder to add custom card images:
-* **This option is *not recommended* because you may corrupt your database.**
+* **We highly recommend you do NOT ever manually edit your `cards.xml` file and instead add a custom database to the `customsets` folder instead.**
 
 1) Get the path for the card database (cards.xml) on your computer at: `Settings -> General -> Card database`.
 
@@ -47,52 +99,6 @@
 5) Restart Cockatrice to enable the changes you made.
 
 ***
-### Follow the steps if you'd like to add your own custom card(s) to Cockatrice
-* This can be useful for spoilers and/or card sets you make yourself.
-
-1) Get the path for the card database (cards.xml) on your computer at: `Settings -> General -> Card database`.
-
-2) Go to the folder `customsets`.
-
-3) When you're in the folder, create a new XML file and give it a name.
-
-4) In this new file, add the following information:
-```
-<cockatrice_carddatabase version="3">
-  <cards>
-
-  </cards>
-</cockatrice_carddatabase>
-```
-
-5) To add your custom cards, in between the two `<cards>` tags, add a `<card>` tag with information similar to the following:
-```
-        <card>
-            <name></name>
-            <set picURL="">TK</set>
-            <color></color>
-            <manacost></manacost>
-            <type></type> 
-            <tablerow></tablerow>
-            <text></text>
-            <cipt>0</cipt>
-        </card>
-```
-
-Things to fill in:
-* Place your card name between the `<name>` tags
-* Place the URL to your image in the `picURL=""` field
-* Place the color (1 letter) of your card between the `<color>` tag; Leave blank for colorless
-* Place the manacost between the `<manacost>` tags (ex: 5GG, XWBB)
-* Place the corresponding number, as found below, for your card between the `<tablerow>` tags
-  * **0** for lands
-  * **1** for non-creature, non-land permanents (like Planeswalkers, Enchantments, and Artifacts)
-  * **2** for creatures (this includes all cards that have the "creature" type like Enchantment Creatures)
-  * **3** for non-permanent cards (like Instants and Sorceries)
-* Place your card's text between the `<text>` tags
-* If your card comes into play tapped, replace the 0 with a '1' in the `<cipt>` field
-
-6) Once you finish your edits to your custom additional database, restart Cockatrice.
 
 ### I modified my cards.xml, how can i ensure it won't create problems?
 * **The following procedure can execute a formal validation of a cards.xml card database file**
