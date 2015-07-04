@@ -162,6 +162,10 @@ After the change is made, restart your PC.
 
 Finally, edit your servatrice.ini and setup the [database] section accordingly.
 
+*Note*:  If you do not want to pass the "--config" option through command line to start servatrice, the servatrice.ini configuration file will need to be placed in the C:\Users\{username}\AppData\Local\Cockatrice\Servatrice\ folder.
+
+    Where {username} is the name of the user starting the servatrice application from the start menu.
+
 ___
 
 ## On OS X
