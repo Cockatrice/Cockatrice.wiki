@@ -64,7 +64,7 @@ Problems will occur if you don’t install the first four steps (all the Microso
 7. Install cmake. (Choose to add CMake to the System path.)
 8. Install git. (Choose Run Git from Windows Command Prompt.)
 9. Install GnuWin zLib
-10. Install MySQL Database Server (only needed for servatrice)
+10. Install MySQL Database Server (only needed for servatrice, install x86 **NOT** x64)
  
 **Compile from source**
 
