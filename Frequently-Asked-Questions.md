@@ -6,7 +6,6 @@ This page will list all frequently asked questions by the players of Cockatrice 
 * [How do I update my database to have the latest cards?](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#how-do-i-update-my-database-to-have-the-latest-cards)
   * [To Automatically Update](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#to-automatically-update)
   * [To Manually Update](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#to-manually-update)
-  * [To Revert from Manual to Automatic](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#to-revert-from-manual-to-automatic)
 * [How do I update my tokens to have the latest ones?](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#how-do-i-update-my-tokens-to-have-the-latest-ones)
 * [I can't see a game another player made](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#i-cant-see-a-game-another-player-made)
 * [I'm not sure what just happened and need a judge](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#im-not-sure-what-just-happened-and-need-a-judge)
@@ -82,7 +81,7 @@ This is the ***recommended*** way to update your cards database and to avoid any
 ###**To Manually Update**
 During spoilers season, you may want to use another tool to generate the XML file
 
-1. Download your XML database and save it to the `customsets` folder.
+1. Download your XML database and save it to the `customsets` folder. If you'd like to create your own database manually, [click here](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Card-Images#follow-the-steps-if-youd-like-to-add-your-own-custom-cards-to-cockatrice) for more info.
  * **Windows**: `Users/appdata/local/Cocaktrice/Cockatrice/customsets`
  * **Mac**: `~/Library/Application Support/Cockatrice/Cockatrice/customsets`
 
@@ -90,16 +89,6 @@ During spoilers season, you may want to use another tool to generate the XML fil
 
 3. [Open a ticket](https://github.com/Cockatrice/Cockatrice/issues/new)
 
-###**To Revert from Manual to Automatic**
-If you'd like to go from updating the XML file yourself to using the Oracle
-
-1. Go to `Settings -> Card Database` and update it to the default Oracle path
- * **Windows**: `Users/appdata/local/Cocaktrice/Cockatrice`
- * **Mac**: `~/Library/Application Support/Cockatrice/Cockatrice`
-
-2. Restart Cockatrice. If this doesn't reset your XML to the Oracle default path, go to step 3
-
-3. [Open a ticket](https://github.com/Cockatrice/Cockatrice/issues/new)
 
 ##How do I update my tokens to have the latest ones?
 1. Download [the master token XML file](https://github.com/Psithief/Cockatrice-tokens)
