@@ -149,7 +149,7 @@ If all goes well, the installer for the Cockatrice client will be located in the
 
 #### Connecting and Configuring MySQL (for use with servatrice)
 First you will need to copy the mysql libraries that are included with the installer into the windows directory.
-Copy the file libmysql.dll from the MySQL-Install\lib directory to C:\Windows
+Copy the file libmysql.dll from the {MySQL-Install}\lib directory to C:\Windows
 
     Default install path for MySQL [ %PROGRAMDATA%\MySQL\MySQL Server 5.6\ ]
 
@@ -162,9 +162,7 @@ After the change is made, restart your PC.
 
 Finally, edit your servatrice.ini and setup the [database] section accordingly.
 
-*Note*:  If you do not want to pass the "--config" option through command line to start servatrice, the servatrice.ini configuration file will need to be placed in the C:\Users\{username}\AppData\Local\Cockatrice\Servatrice\ folder.
-
-    Where {username} is the name of the user starting the servatrice application from the start menu.
+*Note*:  If you do not want to pass the "--config" option through command line to start servatrice, the servatrice.ini configuration file will need to be placed in the %LOCALAPPDATA%\Cockatrice\Servatrice\ folder.
 
 ___
 
