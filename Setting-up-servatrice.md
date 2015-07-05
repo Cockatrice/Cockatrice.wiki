@@ -107,7 +107,6 @@ function crypt_password($password, $salt = ''){
         }
 ```
 
-
 ### Additional Servatrice Configuration Options
 TBD
 
