@@ -1,6 +1,7 @@
-- [Custom Card Images using the `CUSTOM` folder **(Recommended)**](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Card-Images#follow-these-steps-to-use-the-custom-folder-to-add-custom-card-images)
-- [Without using the CUSTOM folder](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Card-Images#follow-these-steps-to-avoid-using-the-custom-folder-to-add-custom-card-images)
-- [Custom Card Sets using the `customsets` folder **(Recommended; Slightly Advanced)**](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Card-Images#follow-the-steps-if-youd-like-to-add-your-own-custom-cards-to-cockatrice)
+- [Custom Card Images using the `CUSTOM` folder **(Recommended)**](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets#follow-these-steps-to-use-the-custom-folder-to-add-custom-card-images)
+- [Without using the CUSTOM folder](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets#follow-these-steps-to-avoid-using-the-custom-folder-to-add-custom-card-images)
+- [How to Fix the Card Database](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets#i-modified-my-cardsxml-how-can-i-ensure-it-wont-create-problems)
+- [Custom Card Sets using the `customsets` folder **(Recommended)**](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets#follow-the-steps-if-youd-like-to-add-your-own-custom-cards-to-cockatrice)
 
 ---
 
