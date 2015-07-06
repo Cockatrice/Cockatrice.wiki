@@ -25,17 +25,7 @@ It is very important to wait some time after each step and to select several dif
 
 4. Go to `Cockatrice -> Settings` and press  **"Reset/Clear Downloaded Pictures"**
 
-5. Restart Cockatrice. If the issue still occurs, go to step 6
-
-8. [Open a ticket](https://github.com/Cockatrice/Cockatrice/issues/new)
-
->*As of now: high quality images do NOT work any longer!*<br>
->
->Go to `Cockatrice -> Settings` and see if **"Download high-quality card pictures"** is checked. If not, check it and press **"Reset/Clear Downloaded Pictures"** again
->
->7. Restart Cockatrice. If the issue still occurs, go to step 8
-
-
+5. Restart Cockatrice. If the issue still occurs, [open a ticket](https://github.com/Cockatrice/Cockatrice/issues/new)
 
 ##How do I draft on Cockatrice?
 Currently, drafting is not supported in client. Here's a guide for [Drafts.in](http://drafts.in)
