@@ -19,11 +19,11 @@ It is very important to wait some time after each step and to select several dif
 
 1. Make sure you're on the [latest build of Cockatrice](http://www.woogerworks.com/files/cockatrice_weeklybuilds/), if you are already, go to step 2
 
-2. Go to `Deck Editor -> Edit Sets` and drag the following sets to the bottom: **`ATH, DKM, DPA, HHO, ITP, and RQS`**
+2. Go to `Deck Editor -> Edit Sets` and drag the following sets to the bottom: **`ATH, DKM, DPA, HHO, ITP, and RQS`** then hit save and restart Cockatrice. If the issue still occurs, go to step 3
 
-3. Restart Cockatrice. If the issue still occurs, go to `Cockatrice -> Settings` and press  **"Reset/Clear Downloaded Pictures"**
+3. Go to `Cockatrice -> Settings` and press  **"Reset/Clear Downloaded Pictures"**. If the issue still occurs, go to step 4
 
-4. If the issue still occurs, [open a ticket](https://github.com/Cockatrice/Cockatrice/issues/new)
+4. Go to `Cockatrice -> Settings` and change the **Picture cache size** to <u>**2047**</u> (it's maximum value). Now, restart Cockatrice. If the issue still occurs, please [open a ticket](https://github.com/Cockatrice/Cockatrice/issues/new) so we can better assist you
 
 ##How do I draft on Cockatrice?
 Currently, drafting is not supported in client. Here's a guide for [Drafts.in](http://drafts.in)
