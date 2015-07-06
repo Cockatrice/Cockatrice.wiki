@@ -21,11 +21,9 @@ It is very important to wait some time after each step and to select several dif
 
 2. Go to `Deck Editor -> Edit Sets` and drag the following sets to the bottom: **`ATH, DKM, DPA, HHO, ITP, and RQS`**
 
-3. Restart Cockatrice. If the issue still occurs, go to step 4
+3. Restart Cockatrice. If the issue still occurs, go to `Cockatrice -> Settings` and press  **"Reset/Clear Downloaded Pictures"**
 
-4. Go to `Cockatrice -> Settings` and press  **"Reset/Clear Downloaded Pictures"**
-
-5. Restart Cockatrice. If the issue still occurs, [open a ticket](https://github.com/Cockatrice/Cockatrice/issues/new)
+4. If the issue still occurs, [open a ticket](https://github.com/Cockatrice/Cockatrice/issues/new)
 
 ##How do I draft on Cockatrice?
 Currently, drafting is not supported in client. Here's a guide for [Drafts.in](http://drafts.in)
