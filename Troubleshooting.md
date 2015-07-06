@@ -18,13 +18,13 @@ Check out [the FAQ wiki page](https://github.com/Cockatrice/Cockatrice/wiki/Freq
 
 Your installation of windows is missing the Visual C++ runtime libraries (32bit) required by Cockatrice.
 
-This can be solved by using the [x86 installer from Microsoft](http://www.microsoft.com/en-us/download/details.aspx?id=5555). 
+This can be solved by using the [x86 installer from Microsoft (MSVC2010)](http://www.microsoft.com/en-us/download/details.aspx?id=5555). 
 
 ## "Failed start because MSVCP120.dll was not found"
 
 Your installation of windows is missing the Visual C++ runtime libraries (32bit) required by Cockatrice.
 
-This can be solved by using the [x86 installer from Microsoft](https://www.microsoft.com/en-us/download/details.aspx?id=40784). 
+This can be solved by using the [x86 installer from Microsoft (MSVC2013)](https://www.microsoft.com/en-us/download/details.aspx?id=40784). 
 
 
 ## "Application failed to initiate correctly (0xc000001d)"
