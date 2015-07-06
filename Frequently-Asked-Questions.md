@@ -63,31 +63,9 @@ Currently, drafting is not supported in client. Here's a guide for [Drafts.in](h
 6. Go into Cockatrice, and when you're prompted to select your deck, select this file
 
 ##How do I update my database to have the latest cards?
-### **To Automatically Update**
-This is the ***recommended*** way to update your cards database and to avoid any potential issues
+Check out [this page on the wiki](https://github.com/Cockatrice/Cockatrice/wiki/Updating-Your-Card-Database/) for information on updating your database.
 
-1. Once you have installed Cockatrice, open the **Oracle** program 
- * **Windows**: `Programs -> Cockatrice -> Oracle`
- * **Mac**: `Spotlight -> "Oracle"`
-
-2. In Oracle, make sure the URL is **http://mtgjson.com/json/AllSets.json.zip**. If not, change it to this.<br>
-   (or http://mtgjson.com/json/AllSets.json if you have problems with zip support or an older client version)
-
-3. Click **continue** and Oracle will download the sets to your computer
-
-4. Make sure the **Save to the default path** mark is ticked and hit **Save**
- * If you'd like Oracle to save to a different location, when you hit Save it will ask you where it should save
-
-###**To Manually Update**
-During spoilers season, you may want to use another tool to generate the XML file
-
-1. Download your XML database and save it to the `customsets` folder. If you'd like to create your own database manually, [click here](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Card-Images#follow-the-steps-if-youd-like-to-add-your-own-custom-cards-to-cockatrice) for more info.
- * **Windows**: `Users/appdata/local/Cocaktrice/Cockatrice/customsets`
- * **Mac**: `~/Library/Application Support/Cockatrice/Cockatrice/customsets`
-
-2. Restart Cockatrice and your new XML database should be in place. If not, go to step 3.
-
-3. [Open a ticket](https://github.com/Cockatrice/Cockatrice/issues/new)
+During spoilers season, you may want to use another tool to generate an additional card database with unreleased cards. Check out the [custom cards wiki page](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets#follow-the-steps-if-youd-like-to-add-your-own-custom-cards-to-cockatrice) for more information.
 
 
 ##How do I update my tokens to have the latest ones?
