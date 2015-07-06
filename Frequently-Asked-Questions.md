@@ -17,13 +17,15 @@ This page will list all frequently asked questions by the players of Cockatrice 
 It is very important to wait some time after each step and to select several different cards to make Cockatice fetch new art from the online image source!*
 
 
-1. Make sure you're on the [latest build of Cockatrice](http://www.woogerworks.com/files/cockatrice_weeklybuilds/), if you are already, go to step 2
+1. Make sure you're on the [latest build of Cockatrice](http://www.woogerworks.com/files/cockatrice_weeklybuilds/).
 
-2. Go to `Deck Editor -> Edit Sets` and drag the following sets to the bottom: **`ATH, DKM, DPA, HHO, ITP, and RQS`** then hit save and restart Cockatrice. If the issue still occurs, go to step 3
+2. Re-run `Oracle` and make sure in `Cockatrice -> Settings` that Cockatrice is loading the correct database XML file.
 
-3. Go to `Cockatrice -> Settings` and press  **"Reset/Clear Downloaded Pictures"**. If the issue still occurs, go to step 4
+3. Go to `Deck Editor -> Edit Sets` and drag the following sets to the bottom: **`ATH, DKM, DPA, HHO, ITP, and RQS`** then hit save and restart Cockatrice.
 
-4. Go to `Cockatrice -> Settings` and change the **Picture cache size** to <u>**2047**</u> (it's maximum value). Now, restart Cockatrice. If the issue still occurs, please [open a ticket](https://github.com/Cockatrice/Cockatrice/issues/new) so we can better assist you
+4. Go to `Cockatrice -> Settings` and press  **"Reset/Clear Downloaded Pictures"**.
+
+5. Go to `Cockatrice -> Settings` and change the **Picture cache size** to <u>**2047**</u> (it's maximum value). Now, restart Cockatrice. If the issue still occurs, please [open a ticket](https://github.com/Cockatrice/Cockatrice/issues/new) so we can better assist you
 
 ##How do I draft on Cockatrice?
 Currently, drafting is not supported in client. Here's a guide for [Drafts.in](http://drafts.in)
