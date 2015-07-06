@@ -1,3 +1,5 @@
+If you'd like to compile your own build of Cockatrice instead of using a pre-built version hosted on a 3rd party site, check out the guide below. 
+
 - [Windows](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice#on-windows)<br>
  - [with Qt5 (*Win XP* and newer)](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice#compiling-with-visual-c-2010-using-qt5)
 * [Mac](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice#on-os-x)
