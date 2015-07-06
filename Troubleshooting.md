@@ -12,7 +12,7 @@ Check your settings. Make sure that sounds are enabled. If enabled, check that t
 
 ## I'm missing images for some cards
 
-If you're on a client from 2014, update to a newer version. If you're on a newer version, check your settings and make sure that your picture cache size setting isn't too small. If you have a lot of HQ card images, it might be consuming all the available image cache memory.
+Check out [the FAQ wiki page](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#some-of-my-cards-dont-have-art) for more info.
 
 ## "Failed start because MSVCP100.dll was not found"
 
