@@ -44,6 +44,7 @@
     <manacost></manacost>
     <type></type> 
     <tablerow></tablerow>
+    <pt></pt>
     <text></text>
     <cipt>0</cipt>
 </card>
@@ -60,6 +61,8 @@ Things to fill in:
   * **1** for non-creature, non-land permanents (like Planeswalkers, Enchantments, and Artifacts)
   * **2** for creatures (this includes all cards that have the "creature" type like Enchantment Creatures)
   * **3** for non-permanent cards (like Instants and Sorceries)
+* Place the card's power/toughness in the `<pt>` tags, if applicable.
+   * **NOTE**: If you add any text to the `<pt>` tags, they must be in the format `"N/N"` where N is any integer.
 * Place your card's text between the `<text>` tags
 * If your card comes into play tapped, replace the 0 with a '1' in the `<cipt>` field
 
