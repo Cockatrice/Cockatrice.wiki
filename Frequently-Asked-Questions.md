@@ -51,7 +51,7 @@ Currently, drafting is not supported in client. Here's a guide for [Drafts.in](h
 6. Go into Cockatrice, and when you're prompted to select your deck, select this file
 
 ##How do I update my database to have the latest cards?
-Check out [this page on the wiki](https://github.com/Cockatrice/Cockatrice/wiki/Updating-Your-Card-Database/) for information on updating your database.
+Check out [the updating page on the wiki](https://github.com/Cockatrice/Cockatrice/wiki/Updating-Your-Card-Database/) for information on updating your database.
 
 During spoilers season, you may want to use another tool to generate an additional card database with unreleased cards. Check out the [custom cards wiki page](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets#follow-the-steps-if-youd-like-to-add-your-own-custom-cards-to-cockatrice) for more information.
 
