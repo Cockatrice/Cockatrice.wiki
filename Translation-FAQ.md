@@ -71,7 +71,7 @@ Try to choose idiomatic wordings and orientate yourself towards other computer p
 <br><br>
 
 ##### Q: I want to get notified about source file updates etc. to adjust my translation strings as soon as possible.
-**A:** Go to "Account" --> "Notifications" and enable `Receive notifications for updates in files of a project.`<br>
+**A:** Go to "Account" &rarr; "Notifications" and enable `Receive notifications for updates in files of a project.`<br>
 (Notifications for project announcements and messages from users might help with staying up to date, too) 
 <br><br>
 
