@@ -29,22 +29,12 @@ tools of course. Everything is freely available.
 
 01. [Visual Studio Express 2013  (Windows Desktop)](https://go.microsoft.com/?linkid=9832280)
 02. [Qt libraries](http://download.qt.io/official_releases/online_installers/qt-unified-windows-x86-online.exe)
-03. [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.2-win32-x86.exe)
+03. [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.2-win32-x86.exe) (Choose to add CMake to the System path for all users.)
 04. [Git for Windows](https://github-windows.s3.amazonaws.com/GitHubSetup.exe)
 05. [Nullsoft Scriptable Install System ](http://prdownloads.sourceforge.net/nsis/nsis-3.0b1-setup.exe?download)
 06. [GnuWin zLib](http://gnuwin32.sourceforge.net/downlinks/zlib.php)
-07. [MySQL Database Server (only needed for servatrice)](http://dev.mysql.com/downloads/mysql/)
+07. [MySQL Database Server](http://dev.mysql.com/downloads/mysql/) (only needed for servatrice, install x86)
 
-**Installation of the Prerequisites**
-
-1. Install Visual Studio Express 2013
-2. Install Qt libraries.
-3. Install NSIS.
-4. Install CMake. (Choose to add CMake to the System path for all users.)
-5. Install Git for Windows.
-6. Install GnuWin zLib
-7. Install MySQL Database Server (only needed for servatrice, install x86 )
- 
 **Compile from source**
 
 As protobuf does neither provide an installer nor the libraries needed for Cockatrice, you have to build those with Visual Studio from the protobuf sources. 
