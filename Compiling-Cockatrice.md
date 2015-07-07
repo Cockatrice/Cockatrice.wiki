@@ -38,7 +38,8 @@ tools. Everything is freely available.
     > There's an known bug in the gnuwin32's zlib package. (http://sourceforge.net/p/gnuwin32/bugs/169/) To resolve edit c:\program files (x86)\GnuWin32\include\zconf.h with admin rights at line #287 and<br>
 change `#if 1` to `#ifdef HAVE_UNISTD_H`
 
-07. [MySQL Database Server](http://dev.mysql.com/downloads/mysql/) (only needed for servatrice, install x86 **NOT** x64)
+07. [OpenSSL for Windows](http://slproweb.com/download/Win32OpenSSL_Light-1_0_2c.exe)
+08. [MySQL Database Server](http://dev.mysql.com/downloads/mysql/) (only needed for servatrice, install x86 **NOT** x64)
 
 **Compile from source**
 
