@@ -19,13 +19,13 @@ It is very important to wait some time after each step and to select several dif
 
 1. Make sure you're on the [latest build of Cockatrice](http://www.woogerworks.com/files/cockatrice_weeklybuilds/)
 
-2. Re-run `Oracle` and make sure in `Cockatrice &rarr; Settings` that Cockatrice is loading the correct database XML file
+2. Re-run `Oracle` and make sure in **Cockatrice &rarr; Settings** that Cockatrice is loading the correct database XML file
 
-3. Go to `Deck Editor &rarr; Edit Sets` and drag the following sets to the bottom: **`ATH, DKM, DPA, HHO, ITP, and RQS`** then hit save and restart Cockatrice
+3. Go to **Deck Editor &rarr; Edit Sets** and drag the following sets to the bottom: **`ATH, DKM, DPA, HHO, ITP, and RQS`** then hit save and restart Cockatrice
 
-4. Go to `Cockatrice &rarr; Settings` and press  **"Reset/Clear Downloaded Pictures"**
+4. Go to **Cockatrice &rarr; Settings** and press  **"Reset/Clear Downloaded Pictures"**
 
-5. Go to `Cockatrice &rarr; Settings` and change the **Picture cache size** to <u>**2047**</u> (it's maximum value). Now, restart Cockatrice. If the issue still occurs, please [open a ticket](https://github.com/Cockatrice/Cockatrice/issues/new) so we can better assist you
+5. Go to **Cockatrice &rarr; Settings** and change the **Picture cache size** to <u>**2047**</u> (it's maximum value). Now, restart Cockatrice. If the issue still occurs, please [open a ticket](https://github.com/Cockatrice/Cockatrice/issues/new) so we can better assist you
 
 ##How do I draft on Cockatrice?
 Currently, drafting is not supported in client. Here's a guide for [Drafts.in](http://drafts.in)
@@ -63,7 +63,7 @@ During spoilers season, you may want to use another tool to generate an addition
 2. Place the `tokens.xml` file on your computer
  * Keep note of the location where you store it
 
-3. If you didn't use the location found in **`Settings &rarr; Token Database`**, change it to where you store the `Token Database` field.
+3. If you didn't use the location found in **Settings &rarr; Token Database**, change it to where you store the `Token Database` field.
  * Either move the `tokens.xml` file to the location specified or change the Token Database path in Settings
 
 ##I can't see a game another player made
