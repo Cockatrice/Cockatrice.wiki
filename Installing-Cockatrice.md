@@ -75,7 +75,7 @@ Compile Cockatrice:
      msbuild C:\Cockatrice\build\PACKAGE.vcxproj /p:Configuration=Release /p:PlatformToolset=v120_xp
 ```
 
-If all goes well, the installer for the Cockatrice client will be located in the build directory with the naming convention of Cockatrice_win32_git-{buildnumber}_{buildate}.exe .
+If all goes well, the installer for the Cockatrice client will be located in the build directory with the naming convention of Cockatrice_win32_git-{buildnumber}_{builddate}.exe .
 
 #### Connecting and Configuring MySQL (for use with servatrice)
 First you will need to copy the mysql libraries that are included with the installer into the windows directory.
