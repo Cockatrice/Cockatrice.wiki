@@ -1,7 +1,7 @@
 If you'd like to compile your own build of Cockatrice instead of using a pre-built version hosted on a 3rd party site, check out the guide below. 
 
 - [Windows](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice#on-windows)<br>
- - [with Qt5 (*Win XP* and newer)](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice#compiling-with-visual-c-2010-using-qt5)
+ - [Visual C++ 2010 using Qt5 (*Win XP* and newer)](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice#compiling-with-visual-c-2010-using-qt5)
 * [Mac](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice#on-os-x)
  - [with Homebrew](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice#compiling-with-homebrew)
  - [with Macports](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice#compiling-with-macports)
@@ -17,6 +17,95 @@ If you'd like to compile your own build of Cockatrice instead of using a pre-bui
 
 
 ## On Windows
+
+####Compiling with Visual Studio Express 2013 using Qt5
+(Visual Studio 2013 is supported on *Windows 7 SP1* onwards, use Visual Studio 2010 otherwise)
+
+To build Cockatrice, we need the Cockatrice source code, its dependencies and build
+tools of course. Everything is freely available. 
+
+**Prerequisites**
+
+01. Visual Studio Express 2013  (Windows Desktop)
+02. Qt libraries 
+03. CMake 
+04. Git for Windows
+05. Nullsoft Scriptable Install System 
+06. GnuWin zLib
+07. MySQL Database Server (only needed for servatrice)
+
+**Download location of the Prerequisites**
+
+01. https://go.microsoft.com/?linkid=9832280
+02. http://download.qt.io/official_releases/online_installers/qt-unified-windows-x86-online.exe 
+03. http://www.cmake.org/files/v3.0/cmake-3.0.2-win32-x86.exe
+04. https://github-windows.s3.amazonaws.com/GitHubSetup.exe
+05. http://nsis.sourceforge.net/Download
+06. http://gnuwin32.sourceforge.net/downlinks/zlib.php
+07. http://dev.mysql.com/downloads/mysql/
+
+**Installation of the Prerequisites**
+
+1. Install Visual Studio Express 2013
+2. Install Qt libraries.
+3. Install NSIS.
+4. Install CMake. (Choose to add CMake to the System path for all users.)
+5. Install Git for Windows.
+6. Install GnuWin zLib
+7. Install MySQL Database Server (only needed for servatrice, install x86 )
+ 
+**Compile from source**
+
+As protobuf does neither provide an installer nor the libraries needed for Cockatrice, you have to build those with Visual Studio from the protobuf sources. 
+
+Compile protobuf:
+
+1. Open the GitHub Shell (Start -> All Programs -> GitHub, Inc -> Git Shell )
+2. Execute the following commands from inside the shell window:
+```
+     git clone https://github.com/google/protobuf c:\protobuf
+     mkdir c:\protobuf\cmake\build
+     cd c:\protobuf\cmake\build
+     cmake -G "Visual Studio 12 2013" -DBUILD_TESTING=OFF ..
+     msbuild c:\protobuf\cmake\build\protobuf.sln /p:Configuration=Release /p:PlatformToolset=v120_xp
+```
+
+Compile Cockatrice:
+
+1. Open the GitHub Shell (Start -> All Programs -> GitHub, Inc -> Git Shell )
+2. Execute the following commands from inside the shell window:
+```
+     git clone https://github.com/Cockatrice/Cockatrice c:\Cockatrice
+     mkdir c:\Cockatrice\build
+     cd c:\Cockatrice\build
+     cmake -G "Visual Studio 12 2013" -DWITH_SERVER=1 -DCMAKE_PREFIX_PATH=C:\Qt\5.5\msvc2013\lib\cmake ..
+     cmake -G "Visual Studio 12 2013" -DWITH_SERVER=1 -DCMAKE_PREFIX_PATH=C:\protobuf\src ..
+     cmake -G "Visual Studio 12 2013" -DWITH_SERVER=1 -DCMAKE_PREFIX_PATH=C:\protobuf\cmake\build\Release ..
+     msbuild C:\Cockatrice\build\PACKAGE.vcxproj /p:Configuration=Release /p:PlatformToolset=v120_xp
+```
+
+If all goes well, the installer for the Cockatrice client will be located in the build directory with the naming convention of Cockatrice_win32_git-{buildnumber}_{buildate}.exe .
+
+#### Connecting and Configuring MySQL (for use with servatrice)
+First you will need to copy the mysql libraries that are included with the installer into the windows directory.
+
+1. Open PowerShell as Administrator (Start -> All Programs -> Accessories -> Windows Powershell -> {press and hold the left shift key while right clicking your mouse button hovering over} Windows Powershell -> From the popup menu select "Run as administrator"
+2. Execute the following commands from insie the shell window:
+```
+     copy "$env:ProgramFiles (x86)\MySQL\MySQL Server 5.6\lib\libmysql.dll" "$env:windir\"
+```
+3. Close the PowerShell window.
+4. Open a Windows Explorer Window (Start -> All Programs -> Accessories -> Windows Explorer)
+5. Edit the %PROGRAMDATA%\MySQL\MySQL Server 5.6\my.ini file and remove the "STRICT_TRANS_TABLES" text from the sql-mode line.
+```
+     The line should look like this: sql-mode="NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION"
+```
+After the change is made, restart your PC.
+Finally, edit your servatrice.ini and setup the [database] section accordingly.
+
+*Note*:  If you do not want to pass the "--config" option through command line to start servatrice, the servatrice.ini configuration file will need to be placed in the %LOCALAPPDATA%\Cockatrice\Servatrice\ folder.
+
+___
 
 ####Compiling with Visual C++ 2010 using Qt5
 
