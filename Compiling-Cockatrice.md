@@ -33,7 +33,7 @@ tools of course. Everything is freely available.
 04. [Git for Windows](https://github-windows.s3.amazonaws.com/GitHubSetup.exe)
 05. [Nullsoft Scriptable Install System ](http://prdownloads.sourceforge.net/nsis/nsis-3.0b1-setup.exe?download)
 06. [GnuWin zLib](http://gnuwin32.sourceforge.net/downlinks/zlib.php)
-07. [MySQL Database Server](http://dev.mysql.com/downloads/mysql/) (only needed for servatrice, install x86)
+07. [MySQL Database Server](http://dev.mysql.com/downloads/mysql/) (only needed for servatrice, install x86 **NOT** x64)
 
 **Compile from source**
 
