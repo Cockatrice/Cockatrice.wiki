@@ -71,7 +71,7 @@ If all goes well, the installer for the Cockatrice client will be located in the
 First you will need to copy the mysql libraries that are included with the installer into the windows directory.
 
 1. Open PowerShell as Administrator (Start &rarr; All Programs &rarr; Accessories &rarr; Windows Powershell &rarr; {press and hold the left shift key while right clicking your mouse button hovering over} Windows Powershell &rarr; From the popup menu select "Run as administrator"
-2. Execute the following commands from insie the shell window:
+2. Execute the following commands from inside the shell window:
 ```
      copy "$env:ProgramFiles (x86)\MySQL\MySQL Server 5.6\lib\libmysql.dll" "$env:windir\"
 ```
