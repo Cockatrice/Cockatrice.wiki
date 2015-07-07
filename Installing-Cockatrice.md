@@ -41,7 +41,7 @@ As protobuf does neither provide an installer nor the libraries needed for Cocka
 
 Compile protobuf:
 
-1. Open the GitHub Shell (Start -> All Programs -> GitHub, Inc -> Git Shell )
+1. Open the GitHub Shell (Start &rarr; All Programs &rarr; GitHub, Inc &rarr; Git Shell )
 2. Execute the following commands from inside the shell window:
 ```
      git clone https://github.com/google/protobuf c:\protobuf
@@ -53,7 +53,7 @@ Compile protobuf:
 
 Compile Cockatrice:
 
-1. Open the GitHub Shell (Start -> All Programs -> GitHub, Inc -> Git Shell )
+1. Open the GitHub Shell (Start &rarr; All Programs &rarr; GitHub, Inc &rarr; Git Shell )
 2. Execute the following commands from inside the shell window:
 ```
      git clone https://github.com/Cockatrice/Cockatrice c:\Cockatrice
@@ -70,13 +70,13 @@ If all goes well, the installer for the Cockatrice client will be located in the
 #### Connecting and Configuring MySQL (for use with servatrice)
 First you will need to copy the mysql libraries that are included with the installer into the windows directory.
 
-1. Open PowerShell as Administrator (Start -> All Programs -> Accessories -> Windows Powershell -> {press and hold the left shift key while right clicking your mouse button hovering over} Windows Powershell -> From the popup menu select "Run as administrator"
+1. Open PowerShell as Administrator (Start &rarr; All Programs &rarr; Accessories &rarr; Windows Powershell &rarr; {press and hold the left shift key while right clicking your mouse button hovering over} Windows Powershell &rarr; From the popup menu select "Run as administrator"
 2. Execute the following commands from insie the shell window:
 ```
      copy "$env:ProgramFiles (x86)\MySQL\MySQL Server 5.6\lib\libmysql.dll" "$env:windir\"
 ```
 3. Close the PowerShell window.
-4. Open a Windows Explorer Window (Start -> All Programs -> Accessories -> Windows Explorer)
+4. Open a Windows Explorer Window (Start &rarr; All Programs &rarr; Accessories &rarr; Windows Explorer)
 5. Edit the %PROGRAMDATA%\MySQL\MySQL Server 5.6\my.ini file and remove the "STRICT_TRANS_TABLES" text from the sql-mode line.
 ```
      The line should look like this: sql-mode="NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION"
