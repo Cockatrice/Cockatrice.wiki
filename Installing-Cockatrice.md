@@ -27,23 +27,13 @@ tools of course. Everything is freely available.
 
 **Prerequisites**
 
-01. Visual Studio Express 2013  (Windows Desktop)
-02. Qt libraries 
-03. CMake 
-04. Git for Windows
-05. Nullsoft Scriptable Install System 
-06. GnuWin zLib
-07. MySQL Database Server (only needed for servatrice)
-
-**Download location of the Prerequisites**
-
-01. https://go.microsoft.com/?linkid=9832280
-02. http://download.qt.io/official_releases/online_installers/qt-unified-windows-x86-online.exe 
-03. http://www.cmake.org/files/v3.0/cmake-3.0.2-win32-x86.exe
-04. https://github-windows.s3.amazonaws.com/GitHubSetup.exe
-05. http://nsis.sourceforge.net/Download
-06. http://gnuwin32.sourceforge.net/downlinks/zlib.php
-07. http://dev.mysql.com/downloads/mysql/
+01. [Visual Studio Express 2013  (Windows Desktop)](https://go.microsoft.com/?linkid=9832280)
+02. [Qt libraries](http://download.qt.io/official_releases/online_installers/qt-unified-windows-x86-online.exe)
+03. [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.2-win32-x86.exe)
+04. [Git for Windows](https://github-windows.s3.amazonaws.com/GitHubSetup.exe)
+05. [Nullsoft Scriptable Install System ](http://prdownloads.sourceforge.net/nsis/nsis-3.0b1-setup.exe?download)
+06. [GnuWin zLib](http://gnuwin32.sourceforge.net/downlinks/zlib.php)
+07. [MySQL Database Server (only needed for servatrice)](http://dev.mysql.com/downloads/mysql/)
 
 **Installation of the Prerequisites**
 
