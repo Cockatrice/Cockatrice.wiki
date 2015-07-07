@@ -34,6 +34,10 @@ tools. Everything is freely available.
 04. [Git for Windows](https://github-windows.s3.amazonaws.com/GitHubSetup.exe)
 05. [Nullsoft Scriptable Install System ](http://prdownloads.sourceforge.net/nsis/nsis-3.0b1-setup.exe?download)
 06. [GnuWin zLib](http://gnuwin32.sourceforge.net/downlinks/zlib.php)
+
+    > There's an known bug in the gnuwin32's zlib package. (http://sourceforge.net/p/gnuwin32/bugs/169/) To resolve edit c:\program files (x86)\GnuWin32\include\zconf.h with admin rights at line #287 and<br>
+change `#if 1` to `#ifdef HAVE_UNISTD_H`
+
 07. [MySQL Database Server](http://dev.mysql.com/downloads/mysql/) (only needed for servatrice, install x86 **NOT** x64)
 
 **Compile from source**
