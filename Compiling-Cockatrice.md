@@ -44,11 +44,11 @@ Compile protobuf:
 1. Open the GitHub Shell (Start &rarr; All Programs &rarr; GitHub, Inc &rarr; Git Shell )
 2. Execute the following commands from inside the shell window:
 ```
-     git clone https://github.com/google/protobuf c:\protobuf
-     mkdir c:\protobuf\cmake\build
-     cd c:\protobuf\cmake\build
-     cmake -G "Visual Studio 12 2013" -DBUILD_TESTING=OFF ..
-     msbuild c:\protobuf\cmake\build\protobuf.sln /p:Configuration=Release /p:PlatformToolset=v120_xp
+git clone https://github.com/google/protobuf c:\protobuf
+mkdir c:\protobuf\cmake\build
+cd c:\protobuf\cmake\build
+cmd.exe /C "cmake -G ""Visual Studio 12 2013"" -DBUILD_TESTING=OFF .."
+msbuild c:\protobuf\cmake\build\protobuf.sln /p:Configuration=Release /p:PlatformToolset=v120_xp
 ```
 
 Compile Cockatrice:
@@ -56,11 +56,11 @@ Compile Cockatrice:
 1. Open the GitHub Shell (Start &rarr; All Programs &rarr; GitHub, Inc &rarr; Git Shell )
 2. Execute the following commands from inside the shell window:
 ```
-     git clone https://github.com/Cockatrice/Cockatrice c:\Cockatrice
-     mkdir c:\Cockatrice\build
-     cd c:\Cockatrice\build
-     cmake -G "Visual Studio 12 2013" -DWITH_SERVER=1 -DCMAKE_PREFIX_PATH="C:\Qt\5.5\msvc2013\lib\cmake;C:\protobuf\src;C:\protobuf\c‌​make\build\Release"
-     msbuild C:\Cockatrice\build\PACKAGE.vcxproj /p:Configuration=Release /p:PlatformToolset=v120_xp
+git clone https://github.com/Cockatrice/Cockatrice c:\Cockatrice
+mkdir c:\Cockatrice\build
+cd c:\Cockatrice\build
+cmd.exe /C "cmake -DWITH_SERVER=1 -DCMAKE_PREFIX_PATH=""C:\Qt\5.5\msvc2013\lib\cmake;C:\protobuf\src;C:\protobuf\cmake\build\Release"" .."
+msbuild C:\Cockatrice\build\PACKAGE.vcxproj /p:Configuration=Release /p:PlatformToolset=v120_xp
 ```
 
 If all goes well, the installer for the Cockatrice client will be located in the build directory with the naming convention of Cockatrice_win32_git-{buildnumber}_{builddate}.exe .
