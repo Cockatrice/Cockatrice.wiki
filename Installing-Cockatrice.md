@@ -97,31 +97,17 @@ tools of course. Everything is freely available.
 
 **Prerequisites**
 
-01. Microsoft Windows SDK for Windows 7
-02. Visual C++ 2010 SP 1 Compiler Update for Windows SDK 7.1 
-03. Microsoft Visual C++ 2010 Express 
-04. Microsoft Visual Studio 2010 Service Pack 1 
-05. Qt libraries 
-06. CMake 
-07. Git 
-08. Protobuf 
-09. Nullsoft Scriptable Install System 
-10. GnuWin zLib
-11. MySQL Database Server (only needed for servatrice)
-
-**Download location of the Prerequisites**
-
-01. http://www.microsoft.com/en-us/download/details.aspx?id=8279
-02. http://www.microsoft.com/en-us/download/details.aspx?displaylang=en&id=4422
-03. http://go.microsoft.com/?linkid=9709949
-04. http://www.microsoft.com/en-us/download/details.aspx?id=23691
-05. http://download.qt.io/official_releases/qt/5.4/5.4.1/qt-opensource-windows-x86-msvc2010_opengl-5.4.1.exe
-06. http://www.cmake.org/files/v3.0/cmake-3.0.2-win32-x86.exe
-07. http://git-scm.com/download/win
-08. https://github.com/google/protobuf/archive/master.zip
-09. http://nsis.sourceforge.net/Download
-10. http://gnuwin32.sourceforge.net/downlinks/zlib.php
-11. http://dev.mysql.com/downloads/mysql/
+01. [Microsoft Windows SDK for Windows 7](http://www.microsoft.com/en-us/download/details.aspx?id=8279)
+02. [Visual C++ 2010 SP 1 Compiler Update for Windows SDK 7.1](http://www.microsoft.com/en-us/download/details.aspx?displaylang=en&id=4422)
+03. [Microsoft Visual C++ 2010 Express](http://go.microsoft.com/?linkid=9709949)
+04. [Microsoft Visual Studio 2010 Service Pack 1](http://www.microsoft.com/en-us/download/details.aspx?id=23691)
+05. [Qt libraries](http://download.qt.io/official_releases/qt/5.4/5.4.1/qt-opensource-windows-x86-msvc2010_opengl-5.4.1.exe)
+06. [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.2-win32-x86.exe)
+07. [Git](http://git-scm.com/download/win)
+08. [Protobuf](https://github.com/google/protobuf/archive/master.zip)
+09. [Nullsoft Scriptable Install System](http://nsis.sourceforge.net/Download)
+10. [GnuWin zLib](http://gnuwin32.sourceforge.net/downlinks/zlib.php)
+11. [MySQL Database Server (only needed for servatrice)](http://dev.mysql.com/downloads/mysql/)
 
 **Installation of the Prerequisites**
 
