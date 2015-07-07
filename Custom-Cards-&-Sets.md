@@ -8,7 +8,7 @@
 ### Follow these steps to use the `CUSTOM` folder to add custom card images:
 * **The option is the *recommended* way of adding your own custom images to cards**
 
-1) Go to the Deck Editor. On the top tabs, go to `Card Database &rarr; Open custom image folder`.
+1) Go to the Deck Editor. On the top tabs, go to **Card Database &rarr; Open custom image folder**.
 
 2) You should be in the `CUSTOM` folder on your computer now. Place your custom card images here.
 * You should name the picture `Card name.jpg` **OR** `Card name.png` based on the image type.
@@ -20,7 +20,7 @@
 ### Follow the steps if you'd like to add your own custom card(s) to Cockatrice
 * This can be useful for spoilers and/or card sets you make yourself.
 
-1) Get the path for the card database (cards.xml) on your computer at: `Settings &rarr; General &rarr; Card database`.
+1) Get the path for the card database (cards.xml) on your computer at: **Settings &rarr; General &rarr; Card database**.
 
 2) Go to the folder `customsets`, which should be in the same directory.
 
@@ -76,7 +76,7 @@ Things to fill in:
 ### Follow these steps to avoid using the `CUSTOM` folder to add custom card images:
 * **We highly recommend you do NOT ever manually edit your `cards.xml` file and instead add a custom database to the `customsets` folder instead.**
 
-1) Get the path for the card database (cards.xml) on your computer at: `Settings &rarr; General &rarr; Card database`.
+1) Get the path for the card database (cards.xml) on your computer at: **Settings &rarr; General &rarr; Card database**.
 
 2) Open the file specified by the "Card database" field.
 
@@ -108,7 +108,7 @@ Things to fill in:
 ### I modified my cards.xml, how can i ensure it won't create problems?
 * **The following procedure can execute a formal validation of a cards.xml card database file**
 
-1) Get the path for the card database on your computer at: `Settings &rarr; General &rarr; Path to card database`
+1) Get the path for the card database on your computer at: **Settings &rarr; General &rarr; Path to card database**
 
 2) Grab the "cards.xsd" schema file from the "doc" subdirectory of your Cockatrice installation directory. An updated copy is also available [here](https://raw.githubusercontent.com/Daenyth/Cockatrice/master/doc/cards.xsd).
 
