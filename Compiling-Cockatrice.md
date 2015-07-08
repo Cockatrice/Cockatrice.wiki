@@ -1,7 +1,7 @@
 If you'd like to compile your own build of Cockatrice instead of using a pre-built version hosted on a 3rd party site, check out the guide below. 
 
 - [Windows](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#on-windows)<br>
- - [Visual Express 2013 using Qt5](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#compiling-with-visual-studio-express-2013-using-qt5)
+ - [Visual Studio Express 2013 using Qt5](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#compiling-with-visual-studio-express-2013-using-qt5)
  - [Visual C++ 2010 using Qt5 (*Win XP* and newer)](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#compiling-with-visual-c-2010-using-qt5)
  - [Connecting and Configuring Mysql (for use with servatrice)](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#connecting-and-configuring-mysql-for-use-with-servatrice)
 * [Mac](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#on-os-x)
