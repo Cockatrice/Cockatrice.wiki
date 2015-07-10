@@ -76,13 +76,13 @@ First you will need to copy the mysql libraries that are included with the insta
 1. Open PowerShell as Administrator (Start &rarr; All Programs &rarr; Accessories &rarr; Windows Powershell &rarr; {press and hold the left shift key while right clicking your mouse button hovering over} Windows Powershell &rarr; From the popup menu select "Run as administrator"
 2. Execute the following commands from inside the shell window:
 ```
-     copy "$env:ProgramFiles (x86)\MySQL\MySQL Server 5.6\lib\libmysql.dll" "$env:windir\"
+copy "$env:ProgramFiles (x86)\MySQL\MySQL Server 5.6\lib\libmysql.dll" "$env:windir\"
 ```
 3. Close the PowerShell window.
 4. Open a Windows Explorer Window (Start &rarr; All Programs &rarr; Accessories &rarr; Windows Explorer)
 5. Edit the %PROGRAMDATA%\MySQL\MySQL Server 5.6\my.ini file and remove the "STRICT_TRANS_TABLES" text from the sql-mode line.
 ```
-     The line should look like this: sql-mode="NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION"
+The line should look like this: sql-mode="NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION"
 ```
 After the change is made, restart your PC.
 Finally, edit your servatrice.ini and setup the [database] section accordingly.
