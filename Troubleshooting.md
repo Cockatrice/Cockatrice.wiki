@@ -32,3 +32,5 @@ This can be solved by using the [x86 installer from Microsoft (MSVC2013)](https:
 Your computer processor is missing some instructions needed to run modern software: you should stick with a Cockatrice version built with older libraries, still compatible with your computer's processor.
 
 Technical details: since version 5.3, the Qt libraries used by Cockatrice are compiled by default with [SSE2](http://en.wikipedia.org/wiki/SSE2) support enabled. More details if needed: [#219](https://github.com/Cockatrice/Cockatrice/issues/219)
+
+The last known good build of the windows client that supports this type of older processor can be located at: http://www.woogerworks.com/files/cockatrice_weeklybuilds/Cockatrice-WindowsClient_Qt4_0d5e169.exe
