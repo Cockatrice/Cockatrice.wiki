@@ -231,19 +231,7 @@ ___
 You can compile cockatrice manually following the instructions in the [README](https://github.com/Daenyth/Cockatrice/blob/master/README.md) after installing the dependencies.
 
 #### Compiling with Homebrew
-Install compile dependencies, run `brew install qt cmake protobuf`.
-
-If you are compiling servatrice, also install `libgcrypt`.
-
-If you are compiing with Qt5 (recommended), you need to tell `cmake` where it lives.
-Use
-```
-# If installing servatrice, you must install qt --with-mysql
-# brew install qt5 --with-mysql
-brew install qt5
-QT5_DIR=$(brew info --installed qt5 | grep "^$(brew --cellar qt5)" | cut -d' ' -f1)
-cmake .. -DWITH_QT4=0 -DCMAKE_PREFIX_PATH=$QT5_DIR/
-```
+Cockatrice is available through Homebrew: `brew install homebrew/games/cockatrice`
 
 #### Compiling with Macports
 Macports has an unofficially-submitted cockatrice portfile in the native tree, and you can simply `sudo port install cockatrice`. Any issues should be directed to the macports maintainer before being raised here.
