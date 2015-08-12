@@ -40,6 +40,7 @@
 <card>
     <name></name>
     <set picURL="">SETCODE</set>
+    <related></related>
     <color></color>
     <manacost></manacost>
     <type></type> 
@@ -54,6 +55,7 @@ Things to fill in:
 * Place your card name between the `<name>` tags
 * Place the URL to your image in the `picURL=""` field
 * Change SETCODE to the official set code / whatever you'd like the set code to be
+* Place the card name that is related to the current card in the `<related>` tags
 * Place the color (1 letter) of your card between the `<color>` tag; Leave blank for colorless
 * Place the manacost between the `<manacost>` tags (ex: 5GG, XWBB)
 * Place the corresponding number, as found below, for your card between the `<tablerow>` tags
