@@ -1,6 +1,6 @@
 If you're looking to change up the default shortcuts in client, here is some relevant information that can help you.
 
-If there are shortcut that we don't currently offer for customization, please open a ticket so we can address it.
+If there are shortcut that we don't currently offer for customization, please [open a ticket](https://github.com/Cockatrice/Cockatrice/issues) so we can address it.
 
 ____
 To create a shortcut, click on the box and press the key combination you want to use.
