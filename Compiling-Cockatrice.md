@@ -71,6 +71,8 @@ msbuild C:\Cockatrice\build\PACKAGE.vcxproj /p:Configuration=Release /p:Platform
 If all goes well, the installer for the Cockatrice client will be located in the build directory with the naming convention of Cockatrice_win32_git-{buildnumber}_{builddate}.exe .
 
 #### Connecting and Configuring MySQL (for use with servatrice)
+> Due to a known bug (https://github.com/Cockatrice/Cockatrice/issues/865) please verify that you disable "STRICT_TRANS_TABLES" in you mysql configuration.This step is outlined below for windows users but the settings is the same for linux based users as well.  The only difference is the location of the mysql ini configuration file.  Linux users should refer to there particular distro for file location specific information.
+
 First you will need to copy the mysql libraries that are included with the installer into the windows directory.
 
 1. Open PowerShell as Administrator (Start &rarr; All Programs &rarr; Accessories &rarr; Windows Powershell &rarr; {press and hold the left shift key while right clicking your mouse button hovering over} Windows Powershell &rarr; From the popup menu select "Run as administrator"
@@ -89,7 +91,7 @@ Finally, edit your servatrice.ini and setup the [database] section accordingly.
 
 *Note*:  If you do not want to pass the "--config" option through command line to start servatrice, the servatrice.ini configuration file will need to be placed in the %LOCALAPPDATA%\Cockatrice\Servatrice\ folder.
 
-    > Due to a known bug (https://github.com/Cockatrice/Cockatrice/issues/865) please verify that you disable "STRICT_TRANS_TABLES" in you mysql configuration.
+
 
 ___
 
