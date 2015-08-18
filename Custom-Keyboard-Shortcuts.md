@@ -3,12 +3,12 @@ If you're looking to change up the default shortcuts in client, here is some rel
 If there are shortcut that we don't currently offer for customization, please open a ticket so we can address it.
 
 ____
-To create a shortcut, click on the box and press the key combination you want to use once you click on the box.
+To create a shortcut, click on the box and press the key combination you want to use.
 
 [[https://i.imgur.com/70Dcc0w.png|width=450px]]
 
 ____
-If you'd like to use multiple shortcuts for a single action, simply click on a shortcut box with a command already and type the new command you'd like to use in addition.
+If you'd like to use multiple shortcuts for a single action, simply click on a shortcut box with a command assigned already and type the new command you'd like to use in addition.
 
 [[https://i.imgur.com/iE9IPOY.png|width=450px]]
 
@@ -26,7 +26,7 @@ If you'd like to remove a trigger action from a shortcut, press the [[https://i.
 * In this example, if your shortcut is <kbd>Ctrl+V;Ctrl+C</kbd> and you hit the clear button once, the shortcut will then become <kbd>Ctrl+V</kbd>. If you press it one more time, the shortcut will become blank.
 
 ____
-If you'd like to restore the shortcut to its default value, press the [[https://raw.githubusercontent.com/Cockatrice/Cockatrice/master/cockatrice/resources/icon_update.png|width=30px]] button and it will clear all user input shortcuts and attempt to restore system defaults, if they were set.
+If you'd like to restore the shortcut to its system default value, press the [[https://raw.githubusercontent.com/Cockatrice/Cockatrice/master/cockatrice/resources/icon_update.png|width=30px]] button.
 
 [[https://i.imgur.com/iYk0AbJ.png|width=450px]]
 
