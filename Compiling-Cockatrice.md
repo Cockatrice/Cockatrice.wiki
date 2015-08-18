@@ -89,7 +89,7 @@ Finally, edit your servatrice.ini and setup the [database] section accordingly.
 
 *Note*:  If you do not want to pass the "--config" option through command line to start servatrice, the servatrice.ini configuration file will need to be placed in the %LOCALAPPDATA%\Cockatrice\Servatrice\ folder.
 
-Due to a known bug (https://github.com/Cockatrice/Cockatrice/issues/865) please verify that you disable "STRICT_TRANS_TABLES" in you mysql configuration.
+    > Due to a known bug (https://github.com/Cockatrice/Cockatrice/issues/865) please verify that you disable "STRICT_TRANS_TABLES" in you mysql configuration.
 
 ___
 
