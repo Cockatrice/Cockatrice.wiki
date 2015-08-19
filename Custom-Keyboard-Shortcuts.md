@@ -26,7 +26,7 @@ If you'd like to remove a trigger action from a shortcut, press the [[https://i.
 * In this example, if your shortcut is <kbd>Ctrl+V;Ctrl+C</kbd> and you hit the clear button once, the shortcut will then become <kbd>Ctrl+V</kbd>. If you press it one more time, the shortcut will become blank.
 
 ____
-If you'd like to restore the shortcut to its system default value, press the [[https://raw.githubusercontent.com/Cockatrice/Cockatrice/master/cockatrice/resources/icon_update.png|width=30px]] button.
+If you'd like to restore the shortcut to its system default value, press the [[https://i.imgur.com/8irmcn3.png|width=30px]] button.
 
 [[https://i.imgur.com/iYk0AbJ.png|width=450px]]
 
