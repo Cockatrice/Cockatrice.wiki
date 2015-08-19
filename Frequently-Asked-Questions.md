@@ -30,21 +30,21 @@ It is very important to wait some time after each step and to select several dif
 ##How do I draft on Cockatrice?
 Currently, drafting is not supported in client. Here's a guide for [Drafts.in](http://drafts.in)
 
-1. Go to [Drafts.in](http://drafts.in) (The draft site most commonly used)
+1. Go to [Drafts.in](http://drafts.in) (the draft site most commonly used - there might be others with different UI controls!)
 
 2. Once in a draft, single click on a card to add it to your main board
 
 3. You can move cards around to the sideboard from the main board by clicking on them and vice-versa.<br>
    Moving cards to "junk" is done by shift-clicking cards .
 
-4. Once your draft is complete, type a deck name in the `deckname` slot
+4. Once your draft is complete, type a deck name in the `deckname` field
  * [Here's where to type the deckname you'd like](http://grab.by/CLl4)
 
-5. a) Choose `cod` from the file type drop down menu<br>
+5. a) Choose `cod` from the `file type` drop down menu<br>
    b) Click **download** and save the file<br><br>
    OR<br>
-   a) Click **copy** (deck list is created + selected), `CTRL+C`<br>
-   b) Go to deck editor within Cockatrice, click inside the empty deck list on the right, `CTRL+V` and save the results
+   a) Click **copy** (a deck list is created + selected), press <kbd>Ctrl+C</kbd> to copy it<br>
+   b) Go to deck editor within Cockatrice, click inside the empty deck list on the right, press <kbd>Ctrl+V</kbd> to paste it into Cockatrice and save the results as a deck file
 
 **Important:** Once you hit **download** or **copy** your deck hash is created and can't be changed by clicking again after making changes. So make sure that you're finished with everything and this is the deck you're going to present in game 1 to your opponent. (card count, sideboard cards, sideboard lands if needed, ...)
 
@@ -87,7 +87,7 @@ The ***recommended*** way to ask for a judge ruling is through the Judge channel
 * In addition, you may also ask in the Cockatrice main chat as we have a number of players who are certified Rules Advisors or Judges.
 
 ##Are there shortcuts for Cockatrice?
-Yes! Check out [the shortcuts wiki page](https://github.com/Cockatrice/Cockatrice/wiki/Mouse-and-Keyboard-Shortcuts) which has all of the shortcuts available
+Yes! Check out [the shortcuts wiki page](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Keyboard-Shortcuts) to learn how to customize them.
 
 ##How do I add custom art for a single card?
 Check out [this page](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Card-Images#follow-these-steps-to-use-the-custom-folder-to-add-custom-card-images) for more assistance!
