@@ -67,8 +67,7 @@ Oracle will fetch new or changed card & token data and automatically includes th
 
   - Download the token XML file manually from the [main](https://github.com/Cockatrice/Magic-Token) or an [alternative](https://github.com/Psithief/Cockatrice-tokens) source.<br>
 These files will be updated whenever new sets or products are released. Keep in mind that there might be small differences between these two files.<br>If you update with Oracle, tokens will be fetched from the main source!
-  - Move the `tokens.xml` file to the location specified in **Settings &rarr; Paths / Token Database**,<br>
-or change the path in the `Token Database` field to where you store the file.
+  - Move the `tokens.xml` file to the location specified in **Settings &rarr; Paths / Token Database**, or change the path in the `Token Database` field to where you store the file.
 
 ##I can't see a game another player made
 1. In the main chat room, click on "Filter games"
@@ -94,8 +93,9 @@ The ***recommended*** way to ask for a judge ruling is through the Judge channel
 Yes! Check out [the shortcuts wiki page](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Keyboard-Shortcuts) to learn how to customize them.
 
 ##How do I add custom art for a single card?
-Check out [this page](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Card-Images#follow-these-steps-to-use-the-custom-folder-to-add-custom-card-images) for more assistance!
+Check out [this page](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets) for more assistance!
 
 ##Where are replay files saved?
+*(This just applies to downloaded replays from the server for sure!)*
  * **Windows**: `Users/appdata/local/Cocaktrice/Cockatrice/replays`
  * **Mac**: `~/Library/Application Support/Cockatrice/Cockatrice/replays`
