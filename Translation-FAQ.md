@@ -76,10 +76,10 @@ Try to choose idiomatic wordings and orientate yourself towards other computer p
 <br><br>
 
 ##### Q: How can I test my translation?
-**normal A:** You'll have to wait for someone providing a cockatrice build that includes your updated translation. You can get a weekly build from [woogerworks.com](www.woogerworks.com), so it should just be a matter of waiting some time.<br>
+**normal A:** You'll have to wait for someone providing a cockatrice build that includes your updated translation. You can get a weekly build from [woogerworks.com](http://www.woogerworks.com/files/cockatrice_weeklybuilds/), so it should just be a matter of waiting some time.<br>
 We might review it first before including it in the app, though.
 
-**advanced A:** You can [compile your own binaries](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice) - make sure to integrate your changed .ts files downloaded from transifex in `/cockatrice/translations/` and `/oracle/translations/`!
+**advanced A:** You can [compile your own binaries](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice) - make sure to integrate your changed .ts files downloaded from transifex in `/cockatrice/translations/` and `/oracle/translations/`!
 <br><br>
 
 ##### Q: I'm stuck with translations and need visual support to go on!
