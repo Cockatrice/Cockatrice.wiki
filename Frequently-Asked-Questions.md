@@ -59,14 +59,13 @@ During spoilers season, you may want to use another tool to generate an addition
 ##How do I update my tokens to have the latest ones?
 
 - **update automatically**<br>
-Newer versions of Cockatrice support token data fetching within Oracle.
-Just start Oracle manually or run it out of Cockatrice by selecting `Cockatrice` &rarr; `Check for card updates...`.<br>
+  - Newer versions of Cockatrice support token data fetching within Oracle.
+Just start Oracle manually or run it out of Cockatrice by selecting `Cockatrice` &rarr; `Check for card updates...`<br>
 Oracle will fetch new or changed card & token data and automatically includes them into your cards.xml and tokens.xml databases.
 
 - **update manually**
-
-  - Download the token XML file manually from the [main](https://github.com/Cockatrice/Magic-Token) source.<br>
-These files will be updated whenever new sets or products are released. Keep in mind that there might be small differences between these two files.<br>If you update with Oracle, tokens will be fetched from the main source!
+  - Download the token XML file (`tokens.xml`) manually from [this GitHub page](https://github.com/Cockatrice/Magic-Token). ([direct link to the file](https://raw.githubusercontent.com/Cockatrice/Magic-Token/master/tokens.xml))<br>
+This file will be updated whenever new sets or products are released.
   - Move the `tokens.xml` file to the location specified in **Settings &rarr; Paths / Token Database**, or change the path in the `Token Database` field to where you store the file.
 
 ##I can't see a game another player made
