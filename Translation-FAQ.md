@@ -21,7 +21,7 @@ Your contribution will be highly appreciated!
 
 - [My language is not listed in the available ones, what can I do?](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-my-language-is-not-listed-in-the-available-ones-what-can-i-do)
 - [What are the `%1`, `%2`, `%3` etc. in translation strings about?](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-what-are-the-1-2-3-etc-in-translation-strings-about)
-- [What does the `&` characters in translations stand for?](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-what-are-the--characters-in-translations) new link needed
+- [What does the `&` characters in translations stand for?](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-what-does-the--characters-in-translations-stand-for)
 - [What are the ⏎ symbols in translations?](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-what-are-the--symbols-in-translations)
 - [Which "You" should I go for? My language differs between informal and formal "You"!<br>(or other special characteristics related to your language)](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-which-you-should-i-go-for-my-language-differs-between-informal-and-formal-you)
 - [I don't know how to use the interface and the in-browser-editor...](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-i-dont-know-how-to-use-the-interface-and-the-in-browser-editor)
@@ -51,7 +51,7 @@ More details can be found here: [Alt Key Accelerators](http://qt-project.org/doc
 
 ##### Q: What are the `⏎` symbols in translations?
 **A:** `⏎` indicates that there is a line break. `⏎⏎` indicates that there is a new paragraph.<br>
-The Transifex Editor in the browser automatically displays them after you hit `Enter` and submit your translation. You don't need to use HTML tags like `<br>`.
+The Transifex Editor in the browser automatically displays them after you hit <kbd>Enter</kbd> and submit your translation. You don't need to use HTML tags like `<br>`.
 <br><br>
 
 ##### Q: Which "You" should I go for? My language differs between informal and formal "You"!
