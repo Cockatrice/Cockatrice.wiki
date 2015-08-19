@@ -65,7 +65,7 @@ Oracle will fetch new or changed card & token data and automatically includes th
 
 - **update manually**
 
-  - Download the token XML file manually from the [main](https://github.com/Cockatrice/Magic-Token) or an [alternative](https://github.com/Psithief/Cockatrice-tokens) source.<br>
+  - Download the token XML file manually from the [main](https://github.com/Cockatrice/Magic-Token) source.<br>
 These files will be updated whenever new sets or products are released. Keep in mind that there might be small differences between these two files.<br>If you update with Oracle, tokens will be fetched from the main source!
   - Move the `tokens.xml` file to the location specified in **Settings &rarr; Paths / Token Database**, or change the path in the `Token Database` field to where you store the file.
 
