@@ -57,14 +57,18 @@ During spoilers season, you may want to use another tool to generate an addition
 
 
 ##How do I update my tokens to have the latest ones?
-1. Download [the master token XML file](https://github.com/Psithief/Cockatrice-tokens)
- * This file is updated whenever new sets or products are released
 
-2. Place the `tokens.xml` file on your computer
- * Keep note of the location where you store it
+- **update automatically**<br>
+Newer versions of Cockatrice support token data fetching within Oracle.
+Just start Oracle manually or run it out of Cockatrice by selecting `Cockatrice` &rarr; `Check for card updates...`.<br>
+Oracle will fetch new or changed card & token data and automatically includes them into your cards.xml and tokens.xml databases.
 
-3. If you didn't use the location found in **Settings &rarr; Token Database**, change it to where you store the `Token Database` field.
- * Either move the `tokens.xml` file to the location specified or change the Token Database path in Settings
+- **update manually**
+
+  - Download the token XML file manually from the [main](https://github.com/Cockatrice/Magic-Token) or an [alternative](https://github.com/Psithief/Cockatrice-tokens) source.<br>
+These files will be updated whenever new sets or products are released. Keep in mind that there might be small differences between these two files.<br>If you update with Oracle, tokens will be fetched from the main source!
+  - Move the `tokens.xml` file to the location specified in **Settings &rarr; Paths / Token Database**,<br>
+or change the path in the `Token Database` field to where you store the file.
 
 ##I can't see a game another player made
 1. In the main chat room, click on "Filter games"
