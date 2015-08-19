@@ -43,7 +43,7 @@ More details can be found here: [Placeholder](http://qt-project.org/doc/qt-4.8/l
 <br><br>
 
 ##### Q: What does the `&` characters in translations stand for?
-**A:** Menus and button labels can declare a hotkey that can be pressed to activate them. A classic example is the "File" menu in many programs that can be accessed by using the `Alt+F` hotkey. In this case, the translatable string is `"&File"`. The `&` needs to be placed in front of the character that should be the hotkey ("Fil&e" will activate Alt+E hotkey).<br>
+**A:** Menus and button labels can declare a hotkey that can be pressed to activate them. A classic example is the "File" menu in many programs that can be accessed by using the <kbd>Alt+F</kbd> hotkey. In this case, the translatable string is `"&File"`. The `&` needs to be placed in front of the character that should be the hotkey ("Fil&e" will activate Alt+E hotkey).<br>
 It's some kind of science, though. You need to design it for each window separately and care about uniqueness, while still keeping consistency.<br>
 If you are not completely sure it's ok to skip the `&` and go ahead without hotkey functionality first. If you review your work later in the client and use it a bit, you'll get a better feeling.<br><br>
 More details can be found here: [Alt Key Accelerators](http://qt-project.org/doc/qt-4.8/linguist-translators.html#alt-key-accelerators)
