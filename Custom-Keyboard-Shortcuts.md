@@ -14,7 +14,7 @@ If you'd like to use multiple shortcuts for a single action, simply click on a s
 
 [[https://i.imgur.com/dwnR3ix.png|width=450px]]
 
-* In this example, this will activate the shortcut whenever you press the `Control + V` **OR** `Control + C` keys combination. 
+* In this example, this will activate the shortcut whenever you press the <kbd>Ctrl+V</kbd> **OR** <kbd>Ctrl+C</kbd> keys combination. 
 
 ____
 If you'd like to remove a trigger action from a shortcut, press the [[https://i.imgur.com/VpJjP1Z.png|width=30px]] button and it will remove the right-most shortcut entered.
