@@ -83,8 +83,8 @@ Things to fill in:
 
 2) Open the file specified by the "Card database" field.
 
-3) You'll see a lot of things in this file, starting with a list of sets. You should `CTRL + F` to find the card you'd like to edit.
-* Example: Lets say you want to edit the card `Noggle Bandit`, you'd `CTRL + F` for the name and you'll see the following:
+3) You'll see a lot of things in this file, starting with a list of sets. You should use the <kbd>CTRL+F</kbd> shortcut to find the card you'd like to edit.
+* Example: Lets say you want to edit the card `Noggle Bandit`, you'd hit <kbd>CTRL+F</kbd> to start searching for the name and you'll see the following:
 
 ```
         ...
