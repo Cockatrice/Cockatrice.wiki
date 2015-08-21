@@ -94,6 +94,7 @@ Things to fill in:
             <color>U</color>
             <color>R</color>
             <manacost>1U/RU/R</manacost>
+            <cmc>3</cmc>
             <type>Creature — Noggle Rogue</type>
             <pt>2/2</pt>
             <tablerow>2</tablerow>
