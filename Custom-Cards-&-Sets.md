@@ -1,6 +1,6 @@
-- [Adding Custom Card Art]()
-- [Adding Custom Cards]()
-- [How to Fix your Card Database]()
+- [Adding Custom Card Art](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets#to-add-custom-art-for-cards-the-easiest-way-is-to-use-the-custom-folder)
+- [Adding Custom Cards](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets#follow-these-steps-if-youd-like-to-make-your-own-custom-cards)
+- [How to Fix your Card Database](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets#i-modified-my-cardsxml-and-it-isnt-working-properly)
 
 ---
 
