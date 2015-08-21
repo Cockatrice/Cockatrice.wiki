@@ -43,30 +43,31 @@
     <related></related>
     <color></color>
     <manacost></manacost>
+    <cmc></cmc>
     <type></type> 
-    <tablerow></tablerow>
     <pt></pt>
+    <tablerow></tablerow>
     <text></text>
     <cipt>0</cipt>
 </card>
 ```
 
 Things to fill in:
-* Place your card name between the `<name>` tags
-* Place the URL to your image in the `picURL=""` field
+* Place your card name between the <kbd>name</kbd> tags
+* Place the URL to your image in the <kbd>set</kbd> field. You may have multiple <kbd>set</kbd> tags per card.
 * Change SETCODE to the official set code / whatever you'd like the set code to be
-* Place the card name that is related to the current card in the `<related>` tags
-* Place the color (1 letter) of your card between the `<color>` tag; Leave blank for colorless
-* Place the manacost between the `<manacost>` tags (ex: 5GG, XWBB)
-* Place the corresponding number, as found below, for your card between the `<tablerow>` tags
+* Place the card name that is related to the current card in the <kbd>related</kbd> tags
+* Place the color (1 letter) of your card between the <kbd>color</kbd> tag; Leave blank for colorless. You may have multiple <kbd>color</kbd> tags per card.
+* Place the manacost between the <kbd>manacost</kbd> tags (ex: 5GG, XWBB)
+* Place the CMC cost (integer) between the <kbd>cmc</kbd> tags
+* Place the card's power/toughness in the <kbd>pt</kbd> tags, if applicable, in the format X/Y
+* Place the corresponding number, as found below, for your card between the <kbd>tablerow</kbd> tags
   * **0** for lands
   * **1** for non-creature, non-land permanents (like Planeswalkers, Enchantments, and Artifacts)
   * **2** for creatures (this includes all cards that have the "creature" type like Enchantment Creatures)
   * **3** for non-permanent cards (like Instants and Sorceries)
-* Place the card's power/toughness in the `<pt>` tags, if applicable
-   * **NOTE**: If you add any text to the `<pt>` tags, they must be in the format `"N/N"` where N is any integer.
-* Place your card's text between the `<text>` tags
-* If your card comes into play tapped, replace the 0 with a '1' in the `<cipt>` field
+* Place your card's text between the <kbd>text</kbd> tags
+* If your card comes into play tapped, replace the 0 with a '1' in the <kbd>cipt</kbd> field
 
 6) Keep adding cards to the database until you're satisfied.
 
