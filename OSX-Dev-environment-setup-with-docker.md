@@ -17,7 +17,9 @@ docker run -it --link servatrice-mysql:mysql --rm -v $(pwd)/servatrice/servatric
 > use servatrice;
 > source /tmp/import_database.sql
 docker build -t servatrice .
-
+cp servatrice/servatrice.ini.example servatrice/servatrice.ini
+vim servatrice/servatrice.ini # configure mysql
+docker run -it --link servatrice-mysql --rm -v $(pwd)/servatrice/servatrice.ini:/tmp/servatrice.ini servatrice --config /tmp/servatrice.ini --log-to-console
 
 
 ```
