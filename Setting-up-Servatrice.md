@@ -106,6 +106,7 @@ function crypt_password($password, $salt = ''){
                 return $salt . base64_encode($key);
         }
 ```
+____
 
 ### Using Docker
 
