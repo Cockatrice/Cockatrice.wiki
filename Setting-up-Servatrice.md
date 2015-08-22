@@ -131,7 +131,7 @@ Connect Cockatrice to $(docker-machine ip main-docker) port 4747.
 docker logs -f (container-name) #output from docker run
 ```
 
-### Additional Servatrice Configuration Options
+<!--### Additional Servatrice Configuration Options
 TBD
 
 ### Ongoing Servatrice Server Maintenance
@@ -141,7 +141,7 @@ TBD
 TBD
 
 ### FAQ / Troubleshooting
-TBD
+TBD-->
 
 ### Additional References
 Servatrice Web Admin UI: https://github.com/woogerboy21/servatriceadminwebui
