@@ -22,5 +22,5 @@ cp servatrice/servatrice.ini.example servatrice/servatrice.ini
 vim servatrice/servatrice.ini # configure mysql - hostname = servatrice-mysql, password = password
 docker run -it -d --link servatrice-mysql -v $(pwd)/servatrice/servatrice.ini:/tmp/servatrice.ini -p 4747:4747 servatrice --config /tmp/servatrice.ini --log-to-console
 Connect Cockatrice to $(docker-machine ip main-docker) port 4747.
-
+docker logs -f (container-name) #output from docker run
 ```
