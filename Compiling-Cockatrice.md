@@ -261,6 +261,8 @@ You need cmake >= 2.8.9 in order to compile with Qt5.
 
 Note: You'll need to make sure you have both `libqt5multimedia5` and `libqt5multimedia5-plugins` installed in order to enable sound.
 
+To run servatrice with a database you will also need to install `libqt5sql5-mysql`
+
 ### Arch Linux
 Cockatrice is available compiled with Qt5 in the AUR as [cockatrice-git](https://aur.archlinux.org/packages/cockatrice-git/)
 
