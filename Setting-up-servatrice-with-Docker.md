@@ -1,10 +1,8 @@
 Very rough draft
 
+docker-machine steps can probably be ignored complete if running on linux.
+
 ```
-Clone repo
-Install Clion
-Install Qt5
-Set Clion CMAKE_PREFIX_PATH in settings
 brew install protobuf cmake Caskroom/cask/dockertoolbox
 docker-machine create --driver virtualbox --virtualbox-memory 8192 main-docker
 eval $(docker-machine env main-docker)
