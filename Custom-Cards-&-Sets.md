@@ -51,7 +51,7 @@
 ```
 
 The following information will give you assistance in filling in the card fields you see above:
-* Place the card's name between the <kbd>name</kbd> tags.
+* Place the card's name in between the <kbd>name</kbd> tags.
 
 * Place the image URL in the <kbd>picURL</kbd> parameter in the <kbd>set</kbd> tag. You may have multiple <kbd>set</kbd> tags per card.
 
@@ -59,11 +59,11 @@ The following information will give you assistance in filling in the card fields
 
 * If your card is a flip card, place the opposite card's name in between the <kbd>related</kbd> field. If not, then you may safely remove this tag.
 
-* Place the card's color (1 per tag) in between the <kbd>color</kbd> tag. If your card is colorless, then you may safely remove this tag. You may have multiple
- <kbd>color</kbd> tags per card.
-* Place the mana cost in between the <kbd>manacost</kbd> tags.
+* Place the card's color (1 per tag) in between the <kbd>color</kbd> tag. If your card is colorless, then you may safely remove this tag. You may have multiple <kbd>color</kbd> tags per card.
 
-* Place the converted mana cost of the card in between the <kbd>cmc</kbd> tags.
+* Place the card's mana cost in between the <kbd>manacost</kbd> tags.
+
+* Place the card's converted mana cost in between the <kbd>cmc</kbd> tags.
 
 * Place the card's power/toughness in between the <kbd>pt</kbd> tags. If the card doesn't have a p/t, you may safely remove this tag.
 
@@ -79,7 +79,6 @@ The following information will give you assistance in filling in the card fields
 * Place the card's text in between the <kbd>text</kbd> tags.
 
 * If your card comes into play tapped, place a '1' in between the <kbd>cipt</kbd> tags. If not, then you may safely remove this tag.
-
 
 5) Once you've saved this database and are ready for it to be used by the client, restart Cockatrice.
 * Please note that you may only have up to **25 additional databases** and they are loaded in numerical/alphabetical order. (If there's a card in database `01.custom.xml` and you have the same card name in `02.custom.xml`, then it will load the card from the 01 database and ignore the 02 databases' version of the card.)
