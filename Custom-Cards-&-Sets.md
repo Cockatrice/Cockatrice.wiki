@@ -46,6 +46,7 @@
     <loyalty></loyalty>
     <tablerow></tablerow>
     <text></text>
+    <token></token>
     <cipt></cipt>
 </card>
 ```
@@ -77,6 +78,8 @@ The following information will give you assistance in filling in the card fields
   * **3** for non-permanent cards (like Instants and Sorceries)
 
 * Place the card's text in between the <kbd>text</kbd> tags.
+
+* If your card is a token (thus a card that can't be played in a deck and is created somehow by other card interactions), place a '1' in between the <kbd>token</kbd> tags. If not, then you may safely remove this tag.
 
 * If your card comes into play tapped, place a '1' in between the <kbd>cipt</kbd> tags. If not, then you may safely remove this tag.
 
