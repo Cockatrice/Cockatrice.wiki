@@ -20,10 +20,10 @@
 
 1) Go to the Deck Editor. On the top tabs, go to `Card Database → Open custom sets folder`.
 
-3) When you're in the folder, create a new XML file and give it a name starting with a number.
+2) When you're in the folder, create a new XML file and give it a name starting with a number.
 * Example: `01.customcards.xml`
 
-4) In this new file you've made, start with the following information:
+3) In this new file you've made, start with the following information:
 ```
 <cockatrice_carddatabase version="3">
   <cards>
@@ -32,7 +32,7 @@
 </cockatrice_carddatabase>
 ```
 
-5) To add your custom cards, replace the `...` with as many <kbd>card</kbd> tags as necessary, found below.
+4) To add your custom cards, replace the `...` with as many <kbd>card</kbd> tags as necessary, found below.
 ```
 <card>
     <name></name>
@@ -78,7 +78,7 @@ The following information will give you assistance in filling in the card fields
 * If your card comes into play tapped, place a '1' in between the <kbd>cipt</kbd> tags. If not, then you may safely remove this tag.
 
 
-6) Once you've saved this database and are ready for it to be used by the client, restart Cockatrice.
+5) Once you've saved this database and are ready for it to be used by the client, restart Cockatrice.
 * Please note that you may only have up to **25 additional databases** and they are loaded in numerical/alphabetical order. (If there's a card in database `01.custom.xml` and you have the same card name in `02.custom.xml`, then it will load the card from the 01 database and ignore the 02 databases' version of the card.)
 
 ***
