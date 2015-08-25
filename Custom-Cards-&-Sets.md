@@ -43,6 +43,7 @@
     <cmc></cmc>
     <type></type> 
     <pt></pt>
+    <loyalty></loyalty>
     <tablerow></tablerow>
     <text></text>
     <cipt></cipt>
@@ -64,7 +65,9 @@ The following information will give you assistance in filling in the card fields
 
 * Place the converted mana cost of the card in between the <kbd>cmc</kbd> tags.
 
-* Place the card's power/toughness in the <kbd>pt</kbd> tags. If the card doesn't have a p/t, you may safely remove this tag.
+* Place the card's power/toughness in between the <kbd>pt</kbd> tags. If the card doesn't have a p/t, you may safely remove this tag.
+
+* Place the card's starting loyalty total in between the <kbd>loyalty</kbd> tags. If the card doesn't have a starting loyalty, you may safely remove this tag.
 
 * Place the corresponding number, as found below, in between the <kbd>tablerow</kbd> tags to allow the card to appear in the correct row in game: 
 
