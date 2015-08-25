@@ -72,10 +72,10 @@ The following information will give you assistance in filling in the card fields
 
 * Place the corresponding number, as found below, in between the <kbd>tablerow</kbd> tags to allow the card to appear in the correct row in game: 
 
-  * **0** for lands
-  * **1** for non-creature, non-land permanents (like Planeswalkers, Enchantments, and Artifacts)
-  * **2** for creatures (this includes all cards that have the "creature" type like "Enchantment Creature")
-  * **3** for non-permanent cards (like Instants and Sorceries)
+  * **0** → lands
+  * **1** → non-creature, non-land permanents (like Planeswalkers, Enchantments, and Artifacts)
+  * **2** → creatures (this includes all cards that have the "creature" type like "Enchantment Creature")
+  * **3** → non-permanent cards (like Instants and Sorceries)
 
 * Place the card's text in between the <kbd>text</kbd> tags.
 
