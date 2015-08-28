@@ -4,26 +4,15 @@
 Preface
 =======
 
-This manual is basically a dump from the cockatrice.de dokuwiki.
-Cockatrice has some legal problems right now and the page is down. This
-document tries to save the documentation about the software, beautify
-and extend it in the future. Please contribute to the project, it is
-much too precious to be destroyed.
+
 
 Getting Started
 ===============
 
-Making A User Profile
----------------------
-
-Not available anymore, site is down. If someone runs his own server
-where you can register a user profile, read his documentation.
 
 Downloading and Installing the Cockatrice Program
 -------------------------------------------------
 
-Due to a legal dispute there are currently no official builds left, so
-currently you have to build your own binaries.
 
 ### Client compilation
 
@@ -178,17 +167,6 @@ installed MinGW or Qt in other than the default paths, you have to fix
 the paths in the cockatrice.nsi file (also if some libraries change);
 you can edit this file with a text editor.
 
-##### Create a card database
-
-Start the oracle.exe (the installer does this automatically) and let it
-generate a current cards.xml file:
-
-1.  File $\to$ Download Sets Information $\to$ OK (if there are no MtG
-    sets listed)
-
-2.  Check All, Start Download
-
-Congratulations, you may now use Cockatrice!
 
 #### Linux and BSD
 
@@ -269,89 +247,14 @@ There is more information on compiling and running Servatrice on CentOS
 Downloading Card Database Using the Oracle
 ------------------------------------------
 
-If you are installing Cockatrice for the first time, changing what sets
-are in your database or even adding the newest set to your database,
-this tutorial will show you how to do it properly.
+x
 
-The Oracle will automatically run after the initial setup of Cockatrice.
-If you would like to re-install your database or add new sets you can
-find it (for Windows) by clicking the start menu, going to all programs,
-selecting the Cockatrice folder, and in there you will find the Oracle
-tool.
-
--   When the Oracle importer opens, click on “File” in the top left
-    corner and select “Download sets information…”
-
-    ![image](pics/fetch554a.jpg)
-
--   This will bring up a box where you can input the URL of a card
-    database. The default address is
-    <http://www.cockatrice.de/files/sets.xml> this was an XML file found
-    on the Cockatrice website that has the current set listings for
-    Magic the Gathering. As the page is down, you have to import the
-    file which is distributed with the Cockatrice sources. This can also
-    be done from the file menu.
-
--   Select “OK” to load the set listings.
-
--   A list of all current sets will be brought up. A default selection
-    of sets will automatically be checked. From here you can check or
-    uncheck all sets, or you may only download specific sets that you
-    wish to play with.
-
-    ![image](pics/fetchfc3d.jpg)
-
-    NOTE: If you are playing against someone who is using a card that is
-    not in your database, you will not see a card image or oracle text
-    for that card. Some players like to download all sets to avoid this
-    issue, but other players who only play specific formats (Like T2,
-    Standard, or Extended) wish to keep their database small with only
-    cards they will be using.
-
--   After you select which sets you wish to download, select “Start
-    download” at the bottom of the Oracle to download the selected sets
-    information.
-
--   After download is complete, close the Oracle and run Cockatrice.
-
--   We are now ready to sort our set information in our deck editor.
 
 Editing Set Order and Preference of Card Art
 --------------------------------------------
 
-Many cards have been re-printed in different sets, and in return have
-different versions of artwork (like the card “Cancel” which can be found
-in many sets, but has different artwork for each, e.g. Zendikar versus
-M11:
+x
 
-![image](pics/fetchc18b.jpg) ![image](pics/fetche1f4.jpg)
-
-Some players like to have the most current artwork displayed on their
-cards, while other players have a favorite set they wish to display
-instead.
-
--   Run Cockatrice and select “Deck editor” from the top right
-    Cockatrice menu. This will bring up the Deck Editor along with a
-    list of all cards that are currently in your database which you
-    downloaded using the Oracle Tool.
-
--   To change what version of the cards will be shown, click on “Card
-    database” on the top left of the Deck editor window, and select
-    “Edit sets…”
-
-    ![image](pics/fetchf924.jpg)
-
--   This will bring up a new window that has a list of all sets you
-    currently have downloaded to your database. To change the order of
-    the sets, simply drag and drop them into place. This will determine
-    which artwork is shown for your cards. If a card is found in
-    multiple sets, whichever set is closest to the top of this list will
-    be the art displayed. Example: If M11 is above Zendikar, The M11
-    version of the card “Cancel” will be displayed in your Deck editor
-    and Cockatrice games.
-
-NOTE: Your opponent will NOT see what artwork you have selected for each
-of your cards. They will only see what they have selected for their own.
 
 The Deck Editor / Making a Deck
 -------------------------------
@@ -366,11 +269,9 @@ has come out, you must re-run the Oracle and download set information.
 1. Search Bar
 :   The search bar lets you type in the name of a card and the editor
     will only show cards that start with whatever you typed in. Example:
-    Typing in ‘B’ will show all cards that start with the letter ‘B’ and
-    typing in ‘Dark’ will show you all cards that start with ‘Dark’ and
-    so on. If you were looking for the card “Sun Titan”, you would not
-    type in ‘Titan’ you would have to type in ‘Sun’ first. Typing in
-    ‘Titan’ will only show you any cards that start with ‘Titan’.
+    Typing in ‘B’ will show all cards that contain the letter ‘B’ and
+    typing in ‘Dark’ will show you all cards that contain ‘Dark’ and
+    so on.
 
 2. Card Search/Filter
 :   The Card search button will bring up a new window that helps you
@@ -439,10 +340,10 @@ long as it is in a simple deck list format. The simple deck list format
 is a list where each line begins with a number, followed by a
 whitespace, followed by the cardname, e.g.
 
-    2 Doom Blade
-    13 Island
-    10 Swamp
-    4 Cancel
+    2 Card A
+    13 Card B
+    10 Card C
+    4 Card D
     ...
 
 Simply find the word document or deck list online that you wish to save
@@ -468,6 +369,7 @@ Cockatrice Settings
 -------------------
 
 TODO
+
 
 Learning the Ropes / Starting a Solitaire Game
 ----------------------------------------------
@@ -789,13 +691,10 @@ Make copies of your last token by pressing Ctrl-G.
 Playing Online
 ==============
 
-With Cockatrice you will most likely play Magic games over the Internet
+With Cockatrice you will most likely play card games over the Internet
 with real people all around the world. In order to help maintain a
-pleasant environment for users, please read the messages below:
+pleasant environment for users, please read the information the server provides.
 
--   User Code of Conduct[^1] – Must Read for all Users
-
--   How to Report Abuse[^2] – It is recommended to read this as well
 
 Connect to Server
 -----------------
@@ -909,7 +808,7 @@ the “User Lists” tab, right click any Username from the Buddies Online
 list (at the left of the window) to make a menu appear, and select “Show
 this user’s games”. A window will open with a list of games that the
 User is either playing or watching. In the same manner as described with
-the “MTG Room” tab, simply click on a game and click Join. To watch a
+the room tab, simply click on a game and click Join. To watch a
 game, the instructions are the same except that you click the “Join as
 Spectator” button instead of the Join button. NOTE: If you are a player
 in a game and you wish to become a spectator in that game, you must
@@ -918,7 +817,7 @@ Spectator and wish to play.
 
 ### Searching for Games
 
-The Games list in the “MTG Room” tab displays by default all games that
+The Games list in the room tab displays by default all games that
 have not reached the specified number of players. The “Filter Games”
 button makes looking through this list easier if you are looking to join
 a particular kind of game. When this button is selected, a window
@@ -948,7 +847,7 @@ Show Unavailable Games
 Game Types
 :   Displays games with the selected types. Bear in mind that the
     Cockatrice software does not enforce deck construction for formats.
-    So just because a game’s type is EDH/Commander, doesn’t necessarily
+    So just because a game’s type is set to some special type, doesn’t necessarily
     mean that is what’s being played in the game. Players can agree to
     switch formats in a game.
 
@@ -963,9 +862,9 @@ connected to the server.
 To add a User to your Buddy list, right-click their username and, in the
 menu that appears, select “Add to buddy list”. You can right-click and
 add a User in this manner anywhere you see their username (under the
-“User lists” tab, the “MTG Room” tab, in a game, or in a direct chat).
+“User lists” tab, the room tab, in a game, or in a direct chat).
 When you add a User, their username will appear in the list “Buddies
-Online” located under the “User lists” tab. If the username appears in a
+Online” located under the “Account” tab. If the username appears in a
 light shade of gray, then that User is not connected to the server. If
 it appears in black, then that User is connected to the server.
 
@@ -1089,13 +988,13 @@ Booster drafts
 Cockatrice does not support booster drafts, so players need to use an
 external service for this.
 
-Most people use <http://ccgdecks.com/> so it’s probably not a bad idea
-to register an account there before joining a game in Cockatrice.
+Most people use <http://drafts.in/>.
 
 What is Legacy / Vintage / EDH?
 -------------------------------
 
-See <http://en.wikipedia.org/wiki/Magic:_The_Gathering_formats>.
+x
+
 
 Linking cards and URLs in the Cockatrice chat.
 ----------------------------------------------
@@ -1110,17 +1009,17 @@ card, surrounded by the [card] and [/card] tags.
 
 For example:
 
-    [card]Black Lotus[/card]
+    [card]Card Name[/card]
 
 ### How to link a URL in the Cockatrice chat
 
-To link a URL in the Cockatrice chat, type out the url, surrounded by
-the [url] and [/url] tags.
+To link a URL in the Cockatrice chat, type out the URL, surrounded by
+the `[url]` and `[/url]` tags.
 
 For example:
 
-    [url]http://www.cockatrice.de[/url]
-    [url]cockatrice.de[/url]
+    [url]http://www.link.com[/url]
+    [url]url.com[/url]
 
 Servatrice on CentOS 6
 ======================
@@ -1254,7 +1153,3 @@ You can login using the username *servatrice* and the password
 If everything succeeded, you should tweak the servatrice.ini and set
 your root password to something strong if not already done (at least 8
 characters, upper case, lower case, numbers, special characters).
-
-[^1]: TODO, dead forum link
-
-[^2]: TODO, dead forum link
