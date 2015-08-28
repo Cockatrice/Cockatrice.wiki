@@ -1,4 +1,3 @@
-- [[Home]]
 - [[Compiling Cockatrice]]
 - [[Custom Cards & Sets]]
 - [[Custom Download URLs]]
