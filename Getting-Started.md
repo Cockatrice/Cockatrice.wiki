@@ -18,6 +18,7 @@ Downloading and Installing the Cockatrice Program
 
 See [[Compiling Cockatrice]]
 
+
 Downloading Card Database Using the Oracle
 ------------------------------------------
 
@@ -749,135 +750,7 @@ For example:
     [url]http://www.link.com[/url]
     [url]url.com[/url]
 
-Servatrice on CentOS 6
+Servatrice
 ======================
 
-[servatrice] This Howto from woogerworks.com will help you to run your
-own Cockatrice server (called Servatrice). An installation script can be
-downloaded at: <http://www.woogerworks.com/cockatrice/installatrice>
-
-BEFORE CONTINUING, PLEASE UNDERSTAND THESE ARE THE VERY MOST BASIC
-STEPS. THIS WILL NOT CONFIGURE SECURITY SETTINGS (YOU ARE RESPONSIBLE
-FOR YOUR OWN SECURITY)! THIS WILL NOT CONNECT THE SERVER TO A DATABASE!
-USE AT YOUR OWN RISK.
-
-1.  Open a command shell and install the prerequisites
-
-    1.  `yum -y groupinstall "development tools"`
-
-    2.  `rpm -Uvh http://dl.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.rpm`
-
-    3.  `yum -y install qt-mysql qt-devel qt-mobility-devel protobuf-devel protobuf-compiler cmake28 libgcrypt-devel`
-
-    4.  `cd`
-
-2.  Download the source code:
-
-    1.  `git clone https://github.com/Cockatrice/Cockatrice`
-
-    2.  `cd Cockatrice`
-
-    3.  `mkdir build`
-
-    4.  `cd build`
-
-    5.  `cmake28 -DWITH_SERVER=1 ..`
-
-    6.  `make`
-
-    7.  `sudo make install`
-
-3.  Create a servatrice.ini file. There is an example file you can
-    convert:
-    `sed -e "s/number_pools=1/number_pools=0/" ../servatrice/servatrice.ini.example > /servatrice.ini`
-    Here is one example file:
-
-        [server]
-        port=4747
-        statusupdate=15000
-        logfile=server.log
-        name="My own Cockatrice server"
-        id=1
-        number_pools=0
-
-        [servernetwork]
-        active=0
-        port=14747
-        ssl_cert=ssl_cert.pem
-        ssl_key=ssl_key.pem
-
-        [authentication]
-        method=none
-
-        [database]
-        type=none
-        prefix=cockatrice
-        hostname=localhost
-        database=servatrice
-        user=MYUSERNAMEHERE
-        password=MYSECUREPASSWORDHERE
-
-        [rooms]
-        method=config
-        roomlist\size=1
-        roomlist\1\name="FIRST ROOM NAME"
-        roomlist\1\description="FIRST ROOM DESCRIPTION"
-        roomlist\1\autojoin=true
-        roomlist\1\joinmessage="THIS IS A JOIN MESSAGE"
-        roomlist\1\game_types\size=11
-        roomlist\1\game_types\1\name="Vintage (T1)"
-        roomlist\1\game_types\2\name="Legacy (T1.5)"
-        roomlist\1\game_types\3\name="Extended (T1.X)"
-        roomlist\1\game_types\4\name="Modern"
-        roomlist\1\game_types\5\name="Standard (T2)"
-        roomlist\1\game_types\6\name="Block Constructed"
-        roomlist\1\game_types\7\name="EDH/Commander"
-        roomlist\1\game_types\8\name="Highlander"
-        roomlist\1\game_types\9\name="2HG"
-        roomlist\1\game_types\10\name="Draft/Sealed"
-        roomlist\1\game_types\11\name="Other"
-
-        [game]
-        max_game_inactivity_time=120
-        max_player_inactivity_time=15
-
-        [security]
-        max_users_per_address=8
-        message_counting_interval=10
-        max_message_size_per_interval=1000
-        max_message_count_per_interval=10
-        max_games_per_user=5
-
-4.  Install the database server (optional)
-
-    1.  `sudo yum -y install mysql-server mysql php-mysql`
-
-    2.  `sudo service mysqld start`
-
-    3.  `sudo chkconfig mysqld on`
-
-    4.  `mysqladmin -u root password ’password’`
-
-    5.  `mysql -u root -ppassword -e "create database servatrice;"`
-
-    6.  `mysql -u root -ppassword -e "create user ’servatrice’@’localhost’ identified by ’password’;"`
-
-    7.  `mysql -u root -ppassword -e "grant all privileges on servatrice.* to ’servatrice’@’localhost’;"`
-
-    8.  `mysql -u servatrice -ppassword servatrice < ../servatrice/servatrice.sql`
-
-    9.  `mysql -u servatrice -ppassword -e "insert into servatrice.cockatrice_users \ (admin,name,password_sha512,active) values (1,’servatrice’,’MYSHA512PASSWORD’,1);"`
-
-    10. `sed -i.bak -e "s/password=foobar/password=password/" -e "s/type=none/type=mysql/" \ -e "s/method=none/method=sql/"  /servatrice.ini`
-
-5.  Start Servatrice for testing: `/usr/local/bin/servatrice`. I
-    recommend to run it later within a `screen` session or write an
-    init-script.
-
-You should be able to log in as a regular user using any account name.
-You can login using the username *servatrice* and the password
-*password* as the first moderator.
-
-If everything succeeded, you should tweak the servatrice.ini and set
-your root password to something strong if not already done (at least 8
-characters, upper case, lower case, numbers, special characters).
+[[Setting up Servatrice]]
