@@ -232,7 +232,7 @@ Finally, edit your servatrice.ini and setup the [database] section accordingly.
 ___
 
 ## On OS X
-You can compile cockatrice manually following the instructions in the [README](https://github.com/Daenyth/Cockatrice/blob/master/README.md) after installing the dependencies.
+You can compile cockatrice manually following the instructions in the [README](https://github.com/Cockatrice/Cockatrice#readme) after installing the dependencies.
 
 #### Compiling with Homebrew
 Cockatrice is available pre-compiled: `brew install homebrew/games/cockatrice`
