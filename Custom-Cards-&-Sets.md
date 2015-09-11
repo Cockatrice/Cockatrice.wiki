@@ -1,5 +1,6 @@
 - [Adding Custom Card Art](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets#to-add-custom-art-for-cards-the-easiest-way-is-to-use-the-custom-folder)
-- [Adding Custom Cards](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets#follow-these-steps-if-youd-like-to-make-your-own-custom-cards)
+- [Adding Custom Cards](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets#to-add-your-own-custom-cards-follow-these-steps.)
+- [Adding Custom Sets](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets#to-add-custom-sets-follow-these-steps)
 - [How to Fix your Card Database](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets#i-modified-my-cardsxml-and-it-isnt-working-properly)
 
 ---
@@ -15,7 +16,9 @@
 3) Restart Cockatrice to enable the new pictures you placed into the `CUSTOM` folder.
 
 ***
-### Follow these steps if you'd like to make your own custom cards.
+
+### To add your own custom cards follow these steps.
+
 * This can be useful for spoilers and/or cards that you make yourself.
 
 1) Go to the Deck Editor. On the top tabs, go to `Card Database → Open custom sets folder`.
@@ -88,6 +91,21 @@ The following information will give you assistance in filling in the card fields
 
 ***
 
+### To add custom sets follow these steps.
+**(e.g. for spoiled sets before they release, other games or your own developments)**
+
+*A set is always a collection of one or more cards wrapped with the `<cards> </cards>` tag inside a `.xml` file. Information about the set are placed at the beginning of the file inside a `<sets> </sets>` tag*
+
+1) Go to the Deck Editor. On the top tabs, go to `Card Database → Open custom sets folder`.
+
+2) Your computer should now open the `CUSTOM` folder in a seperate window.
+* The `CUSTOM` folder will accept **.xml** files only.
+
+3) Restart Cockatrice to make the client recognize the new set(s) you placed into the `CUSTOM` folder.
+You will get shown a message box that asks you if you want to enable the newly found sets. Just confirm and hit `Yes`. Your new set(s) will be enabled and displayed in your Deck Editor. If you need to adjust or disable a set go to `Card Database → Edit sets...`.
+
+
+***
 
 ### I modified my `cards.xml` and it isn't working properly.
 * **The following procedure can execute a formal validation of a cards.xml card database file**
