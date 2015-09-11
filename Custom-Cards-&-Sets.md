@@ -9,7 +9,7 @@
 
 1) Go to the Deck Editor. On the top tabs, go to `Card Database → Open custom image folder`.
 
-2) Your computer should now open the `CUSTOM` folder in a seperate window.
+2) Your computer should now open the `CUSTOM` folder in a separate window.
 * The `CUSTOM` folder will accept **.png, .jpeg, or .jpg** image files only.
 * Example: If you'd like to use the [promo image for Polukranos, World Eater](http://new.tinygrab.com/fbab5a54fc009eeefc1d0cbd2bcc880e033a8b2c26.png), then you'd name this image `Polukranos, World Eater.png` and save it to the `CUSTOM` folder.
 
@@ -98,12 +98,11 @@ The following information will give you assistance in filling in the card fields
 
 1) Go to the Deck Editor. On the top tabs, go to `Card Database → Open custom sets folder`.
 
-2) Your computer should now open the `CUSTOM` folder in a seperate window.
-* The `CUSTOM` folder will accept **.xml** files only.
+2) Your computer should now open the `customsets` folder in a separate window.
+* The `customsets` folder will accept **.xml** files only.
 
-3) Restart Cockatrice to make the client recognize the new set(s) you placed into the `CUSTOM` folder.
+3) Restart Cockatrice to make the client recognize the new set(s) you placed into the `customsets` folder.
 You will get shown a message box that asks you if you want to enable the newly found sets. Just confirm and hit `Yes`. Your new set(s) will be enabled and displayed in your Deck Editor. If you need to adjust or disable a set go to `Card Database → Edit sets...`.
-
 
 ***
 
