@@ -6,6 +6,7 @@
 - [[Frequently Asked Questions]]
 - [[Getting Started]]
 - [[Setting up Servatrice]]
+- [[Themes]]
 - [[Translation FAQ]]
 - [[Translator Hall of Fame]]
 - [[Troubleshooting]]
