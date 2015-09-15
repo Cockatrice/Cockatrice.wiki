@@ -42,7 +42,7 @@ You can add the image using any format that Cockatrice is able to "load" on you 
 
 ### The long list of all images
 
-Related images are grouped in subfolders.
+Related images are grouped in subfolders. If you can't find an image in this list we probably missed it please have a look here: https://github.com/Cockatrice/Cockatrice/tree/master/cockatrice/resources
 
 **Main folder:**
 
