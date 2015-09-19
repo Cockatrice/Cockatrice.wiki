@@ -1,5 +1,3 @@
-## Visual themes
-
 ### Introduction
 
 This page explains how to customize the visual aspect of Cockatrice.
