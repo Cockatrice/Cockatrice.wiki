@@ -1,5 +1,3 @@
-## Sound themes
-
 ### Introduction
 
 This page explains how to customize the audio aspect of Cockatrice.
