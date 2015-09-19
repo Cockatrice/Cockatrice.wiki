@@ -90,12 +90,106 @@ Images are rendered at 20x20px (25x25 for life counter)
 
 One image per flag. Images are named after the lowercase 2-characters country code (see: https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2).
 
+Example:
+
+| Image name | Description |
+|---|---|
+| it | Flag for "Italy" |
+
 **"genders" subfolder - gender icons**
+These icons are used to represent the gender the user prefers getting talked as.
+
+| Image name | Description |
+|---|---|
+| female | The user chose feminine pronouns |
+| male | The user chose masculine pronouns |
+| unknown | The user didn't make a choice (neutral) |
 
 **"icons" subfolder - generic icons used in the interface**
+These are generic icons used in the interface to map basic actions or functionalities. They are typically drawn on buttons, so their size is around the size of an icon: 64x64 px should be fine.
+
+_Deck and set editor: arrows_
+
+| Image name | Description |
+|---|---|
+| arrow_bottom_green | Double down arrow, green |
+| arrow_down_green | Single down arrow, green |
+| arrow_left_green | Left arrow, green |
+| arrow_right_blue | Right arrow, blue |
+| arrow_right_green | Right arrow, green |
+| arrow_top_green | Double up arrow, green |
+| arrow_up_green | Up arrow, green |
+
+_In game: player status_
+
+| Image name | Description |
+|---|---|
+| player | Player icon in game |
+| conceded | Player status: the player has conceded the game |
+| not_ready_start | Player status: the player is not "ready to start" the game |
+| ready_start | Player status: the player is "ready to start" the game |
+| spectator | Player status: the user is a spectator |
+
+_Generic icons_
+
+| Image name | Description |
+|---|---|
+| clearsearch | Clear the search terms |
+| decrement | Decrement a counter (less) |
+| delete | "Delete" something |
+| increment | Increment a counter (plus) |
+| lock | Locked, like password-protected games |
+| pencil | "Edit" something |
+| remove_row | Remove a row from a list |
+| search | Icon on search field |
+| settings | Settings icon |
+| tab_changed | An event happened in the room (displayed on the room tab) |
+| update | Update card prices |
+| view | "View" something (eg. a replay) |
 
 **"phases" subfolder - phases icons used in game**
 
+| Image name | Description |
+|---|---|
+| cleanup | Cleanup (end) phase |
+| combat_attackers | Combat phase: declare attackers |
+| combat_blockers | Combat phase: declare blockers |
+| combat_damage | Combat phase: damage |
+| combat_end | Combat phase: end |
+| combat_start | Combat phase: start |
+| draw | Draw phase |
+| main1 | First main phase |
+| main2 | Second main phase |
+| nextturn | Next turn (pass) |
+| untap | Untap phase |
+| upkeep | Upkeep phase |
+
 **"replay" subfolder - special icons used in replay**
 
+| Image name | Description |
+|---|---|
+| fastforward | Fast forward replay |
+| pause | Pause replay |
+| start | Start replay (play) |
+
 **"userlevels" subfolder - pawns icons used in the userlist**
+
+| Image name | Description |
+|---|---|
+| admin | Buddy icon for admins |
+| admin_buddy | Admins icon |
+| moderator | Moderators icon |
+| moderator_buddy | Buddy icon for moderators |
+| normal | Unregistered user icon |
+| registered | Registered user icon |
+| registered_buddy | Buddy icon for registered users |
+
+**"zones" subfolder - in game zones backgrounds**
+Zone background are tiled, so each image is repeated both horizontally and vertically until the whole zone area is filled. Check if the image is big enough to cover its entire area, or in the case of a smaller image ensure that its texture coincide on the borders when tiled.
+
+| Image name | Description |
+|---|---|
+| handzone | Background for the "hand" zone |
+| playerzone | Background for the "player" zone |
+| stackzone | Background for the "stack" zone |
+| tablezone | Background for the "table" zone |
