@@ -1,7 +1,7 @@
 ### Introduction
 
 This page explains how to customize the visual aspect of Cockatrice.
-Since september 2015 Cockatrice is able to load a visual "theme" that defines a custom look (colors, fonts, sizes..) and custom images.
+Starting September 2015 Cockatrice can load a visual "theme" that defines a custom look (colors, fonts, sizes..) and custom images.
 
 ### What is a theme?
 
