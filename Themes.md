@@ -22,18 +22,21 @@ Copy the "Default" theme folder and paste it into the user themes directory, the
 
 ### How to create a theme?
 
-First locate the "themes" folder inside of your user's profile directory; if the directory doesn't exist yet, you can create one. 
+First locate the "themes" folder inside of your user's profile directory; if the directory doesn't exist yet, you can create one in the location above. 
+
 Then create a new folder inside the "themes" directory and name it you chosen theme name. This will be the base directory containing all the files that make up your theme.
 
 ### Customizing images
 
 In order to customize the images used by Cockatrice, you can add your custom images inside your theme folder with the right image name. If an image is not found in your theme, the default image bundled with Cockatrice will be used, so you only need to add the images that you want to customize.
 
-You can add the image using any format that Cockatrice is able to "load" on your pc. Typically PNGs, JPGs or SVGs should be the more preferable formats.
+You can add the image using any format that Cockatrice is able to "load" on your pc. Typically, PNGs, JPGs, or SVGs should be the more preferable formats.
 
-### The long list of all images
+### The long list of all image
 
 Related images are grouped in subfolders. If you can't find an image in this list we probably missed it please have a look here: https://github.com/Cockatrice/Cockatrice/tree/master/cockatrice/resources
+
+**In addition, you can [view the tree structure of the themes folder here.](https://gist.github.com/ZeldaZach/68c4f5e7db06efb45729)**
 
 **Main folder:**
 
@@ -45,7 +48,8 @@ Related images are grouped in subfolders. If you can't find an image in this lis
 | cockatrice | the application icon |
 
 **"config" subfolder - icons used in the settings page**
-Images should be around 64x64 px in size.
+
+Images should be around 64x64px in size.
 
 | Image name | Description |
 |---|---|
@@ -58,7 +62,8 @@ Images should be around 64x64 px in size.
 | sound | icon for the "sound" section |
 
 **"counters" subfolder - different colors counters**
-Images are rendered at 20x20px (25x25 for life counter)
+
+Images are rendered at 20x20px (25x25px for life counter)
 
 | Image name | Description |
 |---|---|
@@ -79,15 +84,17 @@ Images are rendered at 20x20px (25x25 for life counter)
 
 **"countries" subfolder - all the countries flags**
 
-One image per flag. Images are named after the lowercase 2-characters country code (see: https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2).
+One image per flag. Images are named after the lowercase 2-characters country code. ([See wikipedia](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2))
 
 Example:
 
 | Image name | Description |
 |---|---|
 | it | Flag for "Italy" |
+| us | Flag for "USA" |
 
 **"genders" subfolder - gender icons**
+
 These icons are used to represent the gender the user prefers getting talked as.
 
 | Image name | Description |
@@ -97,6 +104,7 @@ These icons are used to represent the gender the user prefers getting talked as.
 | unknown | The user didn't make a choice (neutral) |
 
 **"icons" subfolder - generic icons used in the interface**
+
 These are generic icons used in the interface to map basic actions or functionalities. They are typically drawn on buttons, so their size is around the size of an icon: 64x64 px should be fine.
 
 _Deck and set editor: arrows_
@@ -176,6 +184,7 @@ _Generic icons_
 | registered_buddy | Buddy icon for registered users |
 
 **"zones" subfolder - in game zones backgrounds**
+
 Zone background are tiled, so each image is repeated both horizontally and vertically until the whole zone area is filled. Check if the image is big enough to cover its entire area, or in the case of a smaller image ensure that its texture coincide on the borders when tiled.
 
 | Image name | Description |
