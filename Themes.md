@@ -6,31 +6,24 @@ Starting September 2015, Cockatrice can load a visual "theme" that defines a cus
 ### What is a theme?
 
 A Cockatrice theme is a folder containing a style sheet (css) and custom resources (images).
-Some basic themes are already bundled with Cockatrice inside the "themes" directory, typically placed in:
-* Windows: _c:\program files (x86)\cockatrice\themes_
-* Linux: _/usr/share/cockatrice/themes_ or _/usr/local/share/cockatrice/themes_
-* Mac OSX: _Cockatrice.app/Contents/Resources/themes_
+Some basic themes are already bundled with Cockatrice inside the "themes" directory, typically installed to:
+* Windows: `C:\Program Files (x86)\Cockatrice\themes`
+* Linux: `/usr/share/cockatrice/themes` or `/usr/local/share/cockatrice/themes`
+* Mac OSX: `Cockatrice.app/Contents/Resources/themes`
 
-Additionally, Cockatrice loads up any theme available in the "themes" folder inside the user profile's directory, , typically your profile can be found in the following places:
-* Windows: _c:\Users\username\AppData\Local\Cockatrice\Cockatrice\themes_
-* Linux: _/home/username/.local/share/data/Cockatrice/Cockatrice/themes_
-* Mac OSX: _/Users/username/Library/Application\ Support/Cockatrice/Cockatrice/themes_
+Bundled themes **should not** be modified; new installs may overwrite changes to that location. To make changes, create a new theme inside your user's app data directory. Cockatrice will load and list themes found both in the bundled location and in your user data.
+
+Customized themes should be placed in the following locations. Create this directory if it doesn't exist.
+* Windows: `C:\Users\USERNAME\AppData\Local\Cockatrice\Cockatrice\themes`
+* Linux: `~/.local/share/data/Cockatrice/Cockatrice/themes`
+* Mac OSX: `~/Library/Application Support/Cockatrice/Cockatrice/themes`
+
+Copy the "Default" theme folder and paste it into the user themes directory, then replace the files inside with whatever images you wish to use.
 
 ### How to create a theme?
 
 First locate the "themes" folder inside of your user's profile directory; if the directory doesn't exist yet, you can create one. 
 Then create a new folder inside the "themes" directory and name it you chosen theme name. This will be the base directory containing all the files that make up your theme.
-
-### The style sheet file
-
-Inside your theme's folder you can create a text file named "style.css" containing css code (https://wikipedia.org/wiki/Cascading_Style_Sheets) that changes the Cockatrice visual styling.
-As an example, adding the following code will set Cockatrice to only use 14pt bold text:
-```
-* {
-    font: bold 14px;
-}
-```
-You can see more examples in the Qt documentation: http://doc.qt.io/qt-4.8/stylesheet-examples.html
 
 ### Customizing images
 
@@ -191,3 +184,14 @@ Zone background are tiled, so each image is repeated both horizontally and verti
 | playerzone | Background for the "player" zone |
 | stackzone | Background for the "stack" zone |
 | tablezone | Background for the "table" zone |
+
+### The style sheet file (Advanced)
+
+Inside your theme's folder you can create a text file named "style.css" containing css code (https://wikipedia.org/wiki/Cascading_Style_Sheets) that changes the Cockatrice visual styling.
+As an example, adding the following code will set Cockatrice to only use 14pt bold text:
+```
+* {
+    font: bold 14px;
+}
+```
+You can see more examples in the Qt documentation: http://doc.qt.io/qt-4.8/stylesheet-examples.html
