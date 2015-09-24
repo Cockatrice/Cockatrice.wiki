@@ -1,10 +1,11 @@
 # How to solve common Cockatrice problems?
 
-- [I don't have sounds](https://github.com/Cockatrice/Cockatrice/wiki/Troubleshooting#i-dont-have-sounds)
-- [I'm missing images for some cards](https://github.com/Cockatrice/Cockatrice/wiki/Troubleshooting#im-missing-images-for-some-cards)
-- ["Failed start because MSVCP100.dll was not found"](https://github.com/Cockatrice/Cockatrice/wiki/Troubleshooting#failed-start-because-msvcp100dll-was-not-found)
-- ["Failed start because MSVCP120.dll was not found"](https://github.com/Cockatrice/Cockatrice/wiki/Troubleshooting#failed-start-because-msvcp120dll-was-not-found)
-- ["Application failed to initiate correctly (0xc000001d)"](https://github.com/Cockatrice/Cockatrice/wiki/Troubleshooting#application-failed-to-initiate-correctly-0xc000001d)
+- [I don't have sounds](#i-dont-have-sounds)
+- [I'm missing images for some cards](#im-missing-images-for-some-cards)
+- ["Failed start because MSVCP100.dll was not found"](#failed-start-because-msvcp100dll-was-not-found)
+- ["Failed start because MSVCP120.dll was not found"](#failed-start-because-msvcp120dll-was-not-found)
+- ["Application failed to initiate correctly (0xc000001d)"](#application-failed-to-initiate-correctly-0xc000001d)
+- [Avast Antivirus is flagging Cockatrice as a potential threat](#avast-antivirus-is-flagging-cockatrice-as-a-potential-threat)
 
 ## I don't have sounds
 
@@ -32,6 +33,9 @@ Your installation of windows is missing the Visual C++ runtime libraries (32bit)
 
 This can be solved by using the [x86 installer from Microsoft (MSVC2013)](https://www.microsoft.com/en-us/download/details.aspx?id=40784). 
 
+## Avast Antivirus is flagging Cockatrice as a potential threat
+
+The Oracle tool incorporates the zlib libraries to handle zip files. At some point someone submitted a profile to avast that also included the zlib libraries, and now anything that uses those same libraries will show as infected, because the zlib dlls will be flagged.
 
 ## "Application failed to initiate correctly (0xc000001d)"
 
