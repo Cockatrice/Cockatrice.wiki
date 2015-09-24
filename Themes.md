@@ -1,7 +1,7 @@
 ### Introduction
 
 This page explains how to customize the visual aspect of Cockatrice.
-Starting September 2015, Cockatrice can load a visual "theme" that defines a custom look (colors, fonts, sizes..) and custom images.
+Starting in September 2015, Cockatrice has the ability to load a visual "theme" that defines a custom look (colors, fonts, sizes..) and allows the use of custom images.
 
 ### What is a theme?
 
@@ -34,7 +34,7 @@ You can add the image using any format that Cockatrice is able to "load" on your
 
 ### The long list of all image
 
-Related images are grouped in subfolders. If you can't find an image in this list we probably missed it please have a look here: https://github.com/Cockatrice/Cockatrice/tree/master/cockatrice/resources
+Related images are grouped in subfolders. If you can't find an image in this list we probably missed it please [have a look here.](https://github.com/Cockatrice/Cockatrice/tree/master/cockatrice/resources)
 
 **In addition, you can [view the tree structure of the themes folder here.](https://gist.github.com/ZeldaZach/68c4f5e7db06efb45729)**
 
@@ -196,11 +196,11 @@ Zone background are tiled, so each image is repeated both horizontally and verti
 
 ### The style sheet file (Advanced)
 
-Inside your theme's folder you can create a text file named "style.css" containing css code (https://wikipedia.org/wiki/Cascading_Style_Sheets) that changes the Cockatrice visual styling.
+Inside your theme's folder you can create a text file named "style.css" containing [css code](https://wikipedia.org/wiki/Cascading_Style_Sheets) that changes the Cockatrice visual styling.
 As an example, adding the following code will set Cockatrice to only use 14pt bold text:
 ```
 * {
     font: bold 14px;
 }
 ```
-You can see more examples in the Qt documentation: http://doc.qt.io/qt-4.8/stylesheet-examples.html
+You can see more examples in the [Qt documentation.](http://doc.qt.io/qt-4.8/stylesheet-examples.html)
