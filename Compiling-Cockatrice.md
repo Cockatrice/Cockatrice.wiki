@@ -1,4 +1,6 @@
-If you'd like to compile your own build of Cockatrice instead of using a pre-built version hosted on a 3rd party site, check out the guide below. 
+Ready-to-install weekly build versions of cockatrice are hosted on [woogerworks.com](http://woogerworks.com/?option=com_content&view=article&id=355).
+
+This page has instructions on compiling your own version from source if you don't want to use a pre-built version.
 
 - [Windows](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#on-windows)<br>
  - [Visual Studio Express 2013 using Qt5](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#compiling-with-visual-studio-express-2013-using-qt5)
