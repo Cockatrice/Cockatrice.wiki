@@ -6,7 +6,7 @@
 - ["Failed start because MSVCP120.dll was not found"](#failed-start-because-msvcp120dll-was-not-found)
 - [Avast Antivirus is flagging Cockatrice as a potential threat](#avast-antivirus-is-flagging-cockatrice-as-a-potential-threat)
 - ["Application failed to initiate correctly (0xc000001d)"](#application-failed-to-initiate-correctly-0xc000001d)
-- [I keep getting a `Error -1` message upon login](https://github.com/Cockatrice/Cockatrice/wiki/Troubleshooting#i-keep-getting-a-error--1-message-upon-login)
+- [I keep getting a "Error: -1" message upon login](https://github.com/Cockatrice/Cockatrice/wiki/Troubleshooting#i-keep-getting-a-error--1-message-upon-login)
 
 ## I don't have sounds
 
