@@ -49,7 +49,7 @@ The last known good build of the windows client that supports this type of older
 
 ## `Unknown Error: -1` message upon login
 
-The server you are trying to connect with is requiring you to have a newer Cockatrice client, but your client is too old to understand that, and instead displays the `Unknown Error: -1` message.
+The server you are trying to connect with is requiring you to have a newer Cockatrice client, but your client is too old to understand that, and instead displays the `Error: -1` message.
 
 You need to **upgrade your client**.
 
