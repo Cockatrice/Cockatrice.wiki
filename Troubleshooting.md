@@ -51,3 +51,5 @@ The last known good build of the windows client that supports this type of older
 
 The server you are trying to connect with is requiring you to have a Cockatrice client that is more up to date, but your client is old enough that it doesn't understand that the server is trying to tell you exactly that. Therefore your old client just shows you the `Error: -1` message, because he doesn't understand what the server is saying.<br>
 You just need to **upgrade your client**.
+
+If you have attempted to install the updated client and still receive this message the install was not completed successfully. Close all clients, backup your deck files, and reboot the PC your on, remove the current client. Verify all the files in the install directory are gone. Then re-run the new client installer.
