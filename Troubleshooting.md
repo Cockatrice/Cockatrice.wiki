@@ -6,6 +6,7 @@
 - ["Failed start because MSVCP120.dll was not found"](#failed-start-because-msvcp120dll-was-not-found)
 - [Avast Antivirus is flagging Cockatrice as a potential threat](#avast-antivirus-is-flagging-cockatrice-as-a-potential-threat)
 - ["Application failed to initiate correctly (0xc000001d)"](#application-failed-to-initiate-correctly-0xc000001d)
+- [[I keep getting a `Error -1` message upon login]]
 
 ## I don't have sounds
 
@@ -44,3 +45,9 @@ Your computer processor is missing some instructions needed to run modern softwa
 Technical details: since version 5.3, the Qt libraries used by Cockatrice are compiled by default with [SSE2](http://en.wikipedia.org/wiki/SSE2) support enabled. More details if needed: [#219](https://github.com/Cockatrice/Cockatrice/issues/219)
 
 The last known good build of the windows client that supports this type of older processor can be located at: http://www.woogerworks.com/files/cockatrice_weeklybuilds/Cockatrice-WindowsClient_Qt4_0d5e169.exe
+
+
+## I keep getting a `Error: -1` message upon login
+
+The server you are trying to connect with is requiring you to have a Cockatrice client that is more up to date, but your client is old enough that it doesn't understand that the server is trying to tell you exactly that. Therefore your old client just shows you the `Error: -1` message, because he doesn't understand what the server is saying.
+You just need to **upgrade your client**.
