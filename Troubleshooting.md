@@ -2,11 +2,11 @@
 
 - [I don't have sounds](#i-dont-have-sounds)
 - [I'm missing images for some cards](#im-missing-images-for-some-cards)
-- ["Failed start because MSVCP100.dll was not found"](#failed-start-because-msvcp100dll-was-not-found)
-- ["Failed start because MSVCP120.dll was not found"](#failed-start-because-msvcp120dll-was-not-found)
+- ["Failed start because MSVCP**100**.dll was not found"](#failed-start-because-msvcp100dll-was-not-found)
+- ["Failed start because MSVCP**120**.dll was not found"](#failed-start-because-msvcp120dll-was-not-found)
 - [Avast Antivirus is flagging Cockatrice as a potential threat](#avast-antivirus-is-flagging-cockatrice-as-a-potential-threat)
 - ["Application failed to initiate correctly (0xc000001d)"](#application-failed-to-initiate-correctly-0xc000001d)
-- [I keep getting a "Error: -1" message upon login](https://github.com/Cockatrice/Cockatrice/wiki/Troubleshooting#i-keep-getting-a-error--1-message-upon-login)
+- [I keep getting a "Unknown Error: -1" message upon login](https://github.com/Cockatrice/Cockatrice/wiki/Troubleshooting#unknown-error--1-message-upon-login)
 
 ## I don't have sounds
 
@@ -49,7 +49,7 @@ The last known good build of the windows client that supports this type of older
 
 ## `Unknown Error: -1` message upon login
 
-The server you are trying to connect with is requiring you to have a newer Cockatrice client, but your client is too old to understand that, and instead displays the `Error: -1` message.
+The server you are trying to connect with is requiring you to have a newer Cockatrice client, but your client is too old to understand that, and instead displays the `Unknown Error: -1` message.
 
 You need to **upgrade your client**.
 
