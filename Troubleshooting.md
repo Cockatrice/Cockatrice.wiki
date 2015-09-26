@@ -8,7 +8,7 @@
 - ["Application failed to initiate correctly (0xc000001d)"](#application-failed-to-initiate-correctly-0xc000001d)
 - [I keep getting a "Unknown Error: -1" message upon login]
 (https://github.com/Cockatrice/Cockatrice/wiki/Troubleshooting#unknown-error--1-message-upon-login)
-- [I keep getting a "Missing Features" message upon login]
+- [I keep getting a "Missing Features" message upon login](https://github.com/Cockatrice/Cockatrice/wiki/Troubleshooting#missing-features-message-upon-login)
 
 ## I don't have sounds
 
