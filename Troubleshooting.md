@@ -6,7 +6,9 @@
 - ["Failed start because MSVCP**120**.dll was not found"](#failed-start-because-msvcp120dll-was-not-found)
 - [Avast Antivirus is flagging Cockatrice as a potential threat](#avast-antivirus-is-flagging-cockatrice-as-a-potential-threat)
 - ["Application failed to initiate correctly (0xc000001d)"](#application-failed-to-initiate-correctly-0xc000001d)
-- [I keep getting a "Unknown Error: -1" message upon login](https://github.com/Cockatrice/Cockatrice/wiki/Troubleshooting#unknown-error--1-message-upon-login)
+- [I keep getting a "Unknown Error: -1" message upon login]
+(https://github.com/Cockatrice/Cockatrice/wiki/Troubleshooting#unknown-error--1-message-upon-login)
+- [I keep getting a "Missing Features" message upon login]
 
 ## I don't have sounds
 
@@ -54,3 +56,7 @@ The server you are trying to connect with is requiring you to have a newer Cocka
 You need to **upgrade your client**.
 
 If you have attempted to install the updated client and still receive this message the install was not completed successfully. Close all clients, backup your deck files, and reboot the PC your on. Remove the current client and verify all the files in the install directory are gone. Finally re-run the new client installer.
+
+## `Missing Features` message upon login
+
+The server you are trying to connect with is requiring a set of features your client does not have.  In order to connect you will need to upgrade your client. To upgrade, download the most recent client.  Close the current client you have and backup your deck files.  Run the installer for the new client and install the client as you did when originally installing the application.
