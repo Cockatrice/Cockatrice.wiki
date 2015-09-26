@@ -46,8 +46,6 @@ Your computer processor is missing some instructions needed to run modern softwa
 
 Technical details: since version 5.3, the Qt libraries used by Cockatrice are compiled by default with [SSE2](http://en.wikipedia.org/wiki/SSE2) support enabled. More details if needed: [#219](https://github.com/Cockatrice/Cockatrice/issues/219)
 
-The last known good build of the windows client that supports this type of older processor can be located at: http://www.woogerworks.com/files/cockatrice_weeklybuilds/Cockatrice-WindowsClient_Qt4_0d5e169.exe
-
 
 ## `Unknown Error: -1` message upon login
 
