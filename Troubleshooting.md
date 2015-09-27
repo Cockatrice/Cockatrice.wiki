@@ -53,7 +53,7 @@ The server you are trying to connect with is requiring you to have a newer Cocka
 
 You need to **upgrade your client**.
 
-If you have attempted to install the updated client and still receive this message the install was not completed successfully. Close all clients, backup your deck files, and reboot the PC your on. Remove the current client and verify all the files in the install directory are gone. Finally re-run the new client installer.
+If you have attempted to install the updated client and still receive this message the install was not completed successfully. Close all clients, backup your deck files, and reboot the PC you're on. Remove the current client and verify all the files in the install directory are gone. Finally re-run the new client installer.
 
 ## `Missing Features` message upon login
 
