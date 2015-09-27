@@ -12,7 +12,9 @@
 
 ## I don't have sounds
 
-Check your settings. Make sure that sounds are enabled. If enabled, check that the sound file location setting is correct. If it's not correct, check for the sound files under Program Files/Cockatrice (on windows).
+Check your settings. Make sure that sounds are enabled. If enabled, check that the sound file location setting is correct. If it's not correct, check for the sound files under Program Files/Cockatrice (on Windows).
+
+On Ubuntu, make sure you have both `libqt5multimedia5` and `libqt5multimedia5-plugins` installed.
 
 ## I'm missing images for some cards
 
