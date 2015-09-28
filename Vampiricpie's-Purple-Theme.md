@@ -2,7 +2,8 @@
 
 
 Custom theme overhauls Phases, Counters, Hand Icon, Card back, and Zones.
-![](https://i.imgur.com/At9PcHP.png)
+
+[Reddit thread with screenshots](https://www.reddit.com/r/Cockatrice/comments/3mn6d2/made_my_own_theme_for_the_new_version_phases/)
 
 ## Download link
 
