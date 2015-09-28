@@ -11,3 +11,5 @@ Custom theme overhauls Phases, Counters, Hand Icon, Card back, and Zones.
 ### Instructions
 
 Download, then unzip. Put folder (called Custom) into your themes folder, and then select Custom from the themes drop down in Settings > Appearance.  You may have to restart cockatrice for all the images to appear.
+
+If you want just the counters or just the phases, just place those parts into your own theme.
