@@ -13,7 +13,7 @@ Some basic themes are already bundled with Cockatrice inside the "themes" direct
 
 Bundled themes **should not** be modified; new installs may overwrite changes to that location. To make changes, create a new theme inside your user's app data directory. Cockatrice will load and list themes found both in the bundled location and in your user data.
 
-Customized themes should be placed in the following locations. Create this directory if it doesn't exist.
+**Non-default themes should be placed in the following locations. Create this directory if it doesn't exist.**
 * Windows: `C:\Users\USERNAME\AppData\Local\Cockatrice\Cockatrice\themes`
 * Linux: `~/.local/share/data/Cockatrice/Cockatrice/themes`
 * Mac OSX: `~/Library/Application Support/Cockatrice/Cockatrice/themes`
