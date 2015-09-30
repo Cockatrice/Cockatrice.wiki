@@ -214,4 +214,4 @@ In this section, you can see some of the awesome themes our players have created
 
 * [Fizztastic's DarkMatter Theme](https://drive.google.com/file/d/0B1jkgVUKX7JjLS1oRGhLMVhWSmc/) | [Screenshots](http://imgur.com/a/al51s)
 
-Feel free to mix and max assets from themes.
+Feel free to mix and match assets from themes.
