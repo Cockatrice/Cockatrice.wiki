@@ -1,3 +1,17 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Introduction](#introduction)
+- [What is a theme?](#what-is-a-theme)
+- [How to create a theme?](#how-to-create-a-theme)
+- [Customizing images](#customizing-images)
+- [The long list of all image](#the-long-list-of-all-image)
+- [The style sheet file (Advanced)](#the-style-sheet-file-advanced)
+- [Custom User Created Themes](#custom-user-created-themes)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ### Introduction
 
 This page explains how to customize the visual aspect of Cockatrice.
