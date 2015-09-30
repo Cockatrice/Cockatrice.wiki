@@ -212,4 +212,6 @@ In this section, you can see some of the awesome themes our players have created
 
 * [VampiricPie's Purple Theme](https://drive.google.com/folderview?id=0B4eBMTyHqGYYZThsX2VVdTN3dDg&usp=sharing) | [Screenshots](https://www.reddit.com/r/Cockatrice/comments/3mn6d2/made_my_own_theme_for_the_new_version_phases/)
 
-* [Fizztastic's DarkMatter Theme](https://drive.google.com/file/d/0B1jkgVUKX7JjLS1oRGhLMVhWSmc/) | [Screenshots](http://imgur.com/a/al51s) If you just want the dark ui, /img folder and css file are what you want.
+* [Fizztastic's DarkMatter Theme](https://drive.google.com/file/d/0B1jkgVUKX7JjLS1oRGhLMVhWSmc/) | [Screenshots](http://imgur.com/a/al51s)
+
+Feel free to mix and max assets from themes.
