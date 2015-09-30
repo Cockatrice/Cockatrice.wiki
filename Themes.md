@@ -210,4 +210,4 @@ You can see more examples in the [Qt documentation.](http://doc.qt.io/qt-4.8/sty
 
 In this section, you can see some of the awesome themes our players have created. Please note that nothing in this section is affiliated with any of the developers who have or currently work on the project and this is a user-editable section of the wiki.
 
-* [VampiricPie's Purple Theme](https://mega.nz/#!k11S3ITA!1Q41FWCQiXTUa2Y-8wIt-OkM88L-9o_3nmIxWpSNsGs) | [Screenshots](https://www.reddit.com/r/Cockatrice/comments/3mn6d2/made_my_own_theme_for_the_new_version_phases/)
+* [VampiricPie's Purple Theme](https://drive.google.com/folderview?id=0B4eBMTyHqGYYZThsX2VVdTN3dDg&usp=sharing) | [Screenshots](https://www.reddit.com/r/Cockatrice/comments/3mn6d2/made_my_own_theme_for_the_new_version_phases/)
