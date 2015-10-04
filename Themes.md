@@ -198,7 +198,7 @@ _Generic icons_
 
 **"zones" subfolder - in game zones backgrounds**
 
-Zone background are tiled, so each image is repeated both horizontally and vertically until the whole zone area is filled. Check if the image is big enough to cover its entire area, or in the case of a smaller image ensure that its texture coincide on the borders when tiled.
+Zone background are tiled, so each image is repeated both horizontally and vertically until the whole zone area is filled. Check if the image is big enough to cover its entire area, or in the case of a smaller image ensure that it has a repeating pattern.
 
 | Image name | Description |
 |---|---|
