@@ -7,8 +7,6 @@
 **Debugging Cockatrice**
 - [[Debugging]]
 - [[Frequently Asked Questions]]
-- [[Translation FAQ]]
-- [[Translator Hall of Fame]]
 - [[Troubleshooting]]
 - [[Updating Your Card Database]]
 
@@ -18,3 +16,8 @@
 - [[Custom Keyboard Shortcuts]]
 - [[Sound Themes]]
 - [[Themes]]
+
+**Helping Cockatrice**
+- [[Translation FAQ]]
+- [[Translator Hall of Fame]]
+- [[Donations]]
