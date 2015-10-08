@@ -1,6 +1,7 @@
 ## Cockatrice Project Donations
 
-The Cockatrice project doesn't accept direct donations. Cockatrice is an open source project that's been built over many years by dozens of people; a large number of features are added by contributors not on the current official team, and we feel it's not fair to split up incoming donations based on who is currently an official team member.
+The **Cockatrice project doesn't accept direct donations.** Cockatrice is an open source project that's been built over many years by dozens of people; a large number of features are added by contributors not on the current official team, and we feel it's not fair to split up incoming donations based on who is currently an official team member.<br><br>
+*Keep in mind that the Cockatrice project is not hosting any official servers!*
 
 ### Donating Time
 - Writing documentation and user guides
@@ -11,7 +12,9 @@ The Cockatrice project doesn't accept direct donations. Cockatrice is an open so
 - [Contribute translations](Translation-FAQ) into your language
 
 ### Donating Money
-If you'd still like to make a cash donation, individual server operators or developers can be donated to directly.
+If you'd still like to make a cash donation, individual server operators or developers can be donated to directly.<br>
+
+**Options that we are aware of:**
 - [WoogerWorks server operation costs](http://woogerworks.com/index.php/component/jdonation/?view=donation&Itemid=0)
 - Google Wallet has a "[send payment](https://www.google.com/wallet/)" feature that can be used to send to anyone with a gmail address
 
