@@ -17,7 +17,7 @@ Cockatrice is an open source project that has been built over many years by doze
 If you'd still like to make a cash donation, individual server operators or developers can be donated to directly.
 
 **Options that we are aware of:**
-- [WoogerWorks infrastructure costs](http://woogerworks.com/index.php/component/jdonation/?view=donation&Itemid=0)
+- [WoogerWorks infrastructure costs](http://woogerworks.com)
     - WoogerWorks provides the most popular community server as well as building and hosting the app downloads for the Cockatrice project. They also host a testing server used in development.
 - Google Wallet has a "[send payment](https://www.google.com/wallet/)" feature that can be used to send to anyone with a gmail address.
 - [Daenyth's Patreon](https://www.patreon.com/Daenyth)
