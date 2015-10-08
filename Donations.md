@@ -15,3 +15,5 @@ If you'd still to do cash donations, individual server operators or developers c
 - [WoogerWorks server operation costs](http://woogerworks.com/index.php/component/jdonation/?view=donation&Itemid=0)
 - Google Wallet has a "[send payment](https://www.google.com/wallet/)" feature that can be used to send to anyone with a gmail address
 
+### Questions?
+If you'd like to chat with us, come on [gitter](http://gitter.im/Cockatrice/Cockatrice) and we can help you out
