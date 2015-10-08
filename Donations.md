@@ -1,6 +1,6 @@
 ## Cockatrice Project Donations
 
-The Cockatrice development team doesn't accept donations. Cockatrice is an open source project that's been built over many years by dozens of people; a large number of features are added by contributors not on the current official team, and we feel it's not fair to split up incoming donations based on who is currently an official team member.
+The Cockatrice project doesn't accept direct donations. Cockatrice is an open source project that's been built over many years by dozens of people; a large number of features are added by contributors not on the current official team, and we feel it's not fair to split up incoming donations based on who is currently an official team member.
 
 ### Donating Time
 - Writing documentation and user guides
