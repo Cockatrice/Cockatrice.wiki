@@ -10,7 +10,8 @@ This page has instructions on compiling your own version from source if you don'
  - [with Homebrew](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#compiling-with-homebrew)
  - [with Macports](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#compiling-with-macports)
 * [Linux](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#on-linux)
- - [Ubuntu](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#ubuntu)
+ - [Ubuntu 12.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#ubuntu-12xx)
+ - [Ubuntu 14.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#ubuntu-14xx)
  - [Arch Linux](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#arch-linux)
  - [Fedora / CentOS](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#fedora--centos-linux)
  - [Debian](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#debian-linux)
@@ -261,21 +262,97 @@ For manual compiling, install dependencies `sudo port install qt4-mac protobuf-c
 For servatrice, you also need to install `libgcrypt`.
 
 ## On Linux
-[Ubuntu](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#ubuntu) | [Arch](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#arch-linux) | [Fedora/CentOS](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#fedora--centos-linux) | [Debian](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#debian-linux) | [Gentoo](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#gentoo-linux) 
+[Ubuntu 12.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#ubuntu-12xx) | [Ubuntu 14.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#ubuntu-14xx) | [Arch](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#arch-linux) | [Fedora/CentOS](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#fedora--centos-linux) | [Debian](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#debian-linux) | [Gentoo](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#gentoo-linux) 
 
-### Ubuntu
-You can compile cockatrice manually following the instructions in the [README](https://github.com/Daenyth/Cockatrice/blob/master/README.md) after installing the dependencies.
+### Ubuntu 12.xx
 
-Install dependencies for the Qt4 version with `sudo apt-get install build-essential g++ qtmobility-dev libprotobuf-dev protobuf-compiler libqt4-dev`
+Ubuntu Precise is quite old, so we'll stick on using Qt4 for this build.
+First, install some prerequisite packages:
+```
+sudo apt-get update
+sudo apt-get install -y build-essential g++ cmake \
+    qtmobility-dev libprotobuf-dev protobuf-compiler libqt4-dev
+```
+Then, grab the cockatrice source code and create a directory to host the build:
+```
+# Get a copy of Cockatrice's source code
+git clone git://github.com/Cockatrice/Cockatrice
+# Create a directory to host the build process
+cd Cockatrice
+mkdir build
+cd build
+```
 
-On Ubuntu precise you will need a PPA for the Qt5 and cmake packages, `sudo add-apt-repository ppa:ubuntu-sdk-team/ppa && apt-get update`.
+Now, configure the build and install
+```
+# Configure the build
+cmake .. -DWITH_SERVER=1
+# Compile Cockatrice
+make -j2
+# Install Cockatrice
+sudo make install
+```
 
-The dependencies for Qt5 on ubuntu can be downloaded from the [QT source page found here](http://www.qt.io/download-open-source/). You'll need to use the `-DCMAKE_PREFIX_PATH=` flag on cmake to specify where you installed Qt5 ([More info can be found here](http://doc.qt.io/qt-5/linux-building.html)).
-You need cmake >= 2.8.9 in order to compile with Qt5.
+If instead you want to try building on qt5, here's how to install some up-to-date cmake and qt packages:
+```
+# This repository contains cmake 3
+sudo add-apt-repository -y ppa:george-edison55/precise-backports
+# This repository contains Qt 5
+sudo add-apt-repository -y ppa:beineri/opt-qt542
+# Update packages
+sudo apt-get update
+# Install packages
+sudo apt-get install -y build-essential g++ libsqlite3-dev\
+    qt54base qt54webkit qt54tools qt54svg qt54multimedia \
+    cmake cmake-data libprotobuf-dev protobuf-compiler
+```
 
-Note: You'll need to make sure you have both `libqt5multimedia5` and `libqt5multimedia5-plugins` installed in order to enable sound.
+To tell cmake you want to use the Qt5 libraries:
+
+``` cmake .. -DCMAKE_PREFIX_PATH=/opt/qt54/lib/cmake/```
 
 To run servatrice with a database you will also need to install `libqt5sql5-mysql`
+
+### Ubuntu 14.xx
+These instructions have been tested on Ubuntu 14.04 LTS (Trusty Tahr).
+You first need to install some prerequisite packages:
+```
+# Update packages list
+sudo apt-get update
+# Install the needed prerequisites
+sudo apt-get install -y git build-essential g++ cmake \
+    libprotobuf-dev protobuf-compiler \
+    qt5-default qttools5-dev qttools5-dev-tools \
+    qtmultimedia5-dev libqt5multimedia5-plugins libqt5svg5-dev libqt5sql5-mysql
+```
+
+Then, grab the cockatrice source code and create a directory to host the build:
+```
+# Get a copy of Cockatrice's source code
+git clone git://github.com/Cockatrice/Cockatrice
+# Create a directory to host the build process
+cd Cockatrice
+mkdir build
+cd build
+```
+
+Now, configure the build and create a deb package
+```
+# Configure the build
+cmake .. -DWITH_SERVER=1
+# Compile Cockatrice and build a debian package
+make package -j2
+```
+
+At last, install the package. Currently the appmenu-qt5 package is broken on ubuntu (https://bugs.launchpad.net/appmenu-qt5/+bug/1380702), so you want to remove it in order to get working hotkeys.
+```
+# Install the package
+sudo dpkg -i Cockatrice*.deb
+# Hotkeys are currently broken for Qt5 apps on ubuntu
+# (see bug: https://bugs.launchpad.net/appmenu-qt5/+bug/1380702)
+# The only current known workaround is to remove the problematic package 
+sudo apt-get remove appmenu-qt5
+```
 
 ### Arch Linux
 Cockatrice is available compiled with Qt5 in the AUR as [cockatrice-git](https://aur.archlinux.org/packages/cockatrice-git/)
