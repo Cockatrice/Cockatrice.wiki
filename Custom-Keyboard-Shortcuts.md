@@ -1,4 +1,5 @@
-If you're looking to change up the default shortcuts in client, here is some relevant information that can help you.
+If you're looking to change up the default shortcuts in client, you find the options to do so under Settings → Shortcuts.<br><br>
+Here is some relevant information that can help you.
 
 If there are shortcut that we don't currently offer for customization, please [open a ticket](https://github.com/Cockatrice/Cockatrice/issues) so we can address it.
 
