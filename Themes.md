@@ -227,4 +227,6 @@ In this section, you can see some of the awesome themes our players have created
 
 * [Fizztastic's DarkMatter Theme](https://drive.google.com/file/d/0B1jkgVUKX7JjLS1oRGhLMVhWSmc/) | [Screenshots](http://imgur.com/a/al51s)
 
+* [Ahzmund's Tabletop Theme](https://drive.google.com/file/d/0Bz_nsOG3JWn5TWhtamg1a3lvbms/view?usp=sharing) | [Screenshots](http://imgur.com/a/fMTbf) | Special thanks to Fizztastic for his DarkMatter Theme. All contents in the img sub-folder belong to him, and I used his css style sheet as a template for my own.
+
 Feel free to mix and match assets from themes.
