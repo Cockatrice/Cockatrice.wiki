@@ -1,7 +1,6 @@
 # Frequently Asked Questions (F.A.Q.)
 This page will list all frequently asked questions by the players of Cockatrice with appropriate answers
 
-* [Some of my cards don't have art](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#some-of-my-cards-dont-have-art)
 * [How do I draft on Cockatrice?](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#how-do-i-draft-on-cockatrice)
 * [How do I update my database to have the latest cards?](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#how-do-i-update-my-database-to-have-the-latest-cards)
 * [How do I update my tokens to have the latest ones?](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#how-do-i-update-my-tokens-to-have-the-latest-ones)
@@ -10,22 +9,6 @@ This page will list all frequently asked questions by the players of Cockatrice 
 * [Are there shortcuts for Cockatrice?](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#are-there-shortcuts-for-cockatrice)
 * [How do I add custom art for a single card?](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#how-do-i-add-custom-art-for-a-single-card)
 * [Where are replay files saved?](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#where-are-replay-files-saved)
-
-##Some of my cards don't have art
-
-*Follow this step by step and make sure to double check for images after each change.
-It is very important to wait some time after each step and to select several different cards to make Cockatice fetch new art from the online image source!*
-
-
-1. Make sure you're on the [latest build of Cockatrice](http://www.woogerworks.com/files/cockatrice_weeklybuilds/)
-
-2. Re-run `Oracle` and make sure in **Cockatrice &rarr; Settings** that Cockatrice is loading the correct database XML file
-
-3. Go to **Deck Editor &rarr; Edit Sets** and drag the following sets to the bottom: **`ATH, DKM, DPA, HHO, ITP, and RQS`** then hit save and restart Cockatrice
-
-4. Go to **Cockatrice &rarr; Settings** and press  **"Reset/Clear Downloaded Pictures"**
-
-5. Go to **Cockatrice &rarr; Settings** and change the **Picture cache size** to <u>**2047**</u> (it's maximum value). Now, restart Cockatrice. If the issue still occurs, please [open a ticket](https://github.com/Cockatrice/Cockatrice/issues/new) so we can better assist you
 
 ##How do I draft on Cockatrice?
 Currently, drafting is not supported in client. Here's a guide for [Drafts.in](http://drafts.in)
