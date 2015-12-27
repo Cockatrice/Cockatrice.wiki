@@ -264,6 +264,17 @@ For manual compiling, install dependencies `sudo port install qt4-mac protobuf-c
 
 For servatrice, you also need to install `libgcrypt`.
 
+#### About using Qt's official packages
+If you plan to use Qt's official packages from http://www.qt.io/download-open-source/ to build servatrice, you'll get an error when building the package. This is due to the fact that the Qt's Mysql plugin is built with an hardcoded path that needs to be fixed depending on where MySql / MariaDB has been installed on your box.
+Example: if you installed MariaDB using Homebrew, you can fix the plugin running this command:
+```
+install_name_tool -change \
+/opt/local/lib/mysql55/mysql/libmysqlclient.18.dylib \
+/usr/local/lib/libmysqlclient.18.dylib \
+/Users/foo/Qt/5.5/clang_64/plugins/sqldrivers/libqsqlmysql.dylib 
+```
+This command will fix the ```qsqlmysql``` plugin pointing it from the old, hardcoded path in ```/opt/``` to the correct path in ```/usr/local/```.
+
 ## On Linux
 [Ubuntu 12.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#ubuntu-12xx) | [Ubuntu 14.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#ubuntu-14xx) | [Arch](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#arch-linux) | [Fedora/CentOS](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#fedora--centos-linux) | [Debian](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#debian-linux) | [Gentoo](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#gentoo-linux) 
 
