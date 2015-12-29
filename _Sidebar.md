@@ -2,6 +2,7 @@
 - [[Getting Started]]
 - [[Compiling Cockatrice]]
 - [[Setting up Servatrice]]
+- [[Tutorials]]
 
 **Debugging Cockatrice**
 - [[Debugging]]
