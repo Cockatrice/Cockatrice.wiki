@@ -15,3 +15,8 @@ Tutorials in the making:
   - We should probably have a first-run dialog pop up automatically. --Daenyth
 - Deck editor tutorial (probably after register before joining) should start with copying (and providing a test list) moving on to actually using the editor
   - Especially filters, they're really powerful and people don't know how to use them. --Daenyth
+
+____
+
+##How to check for card updates in client
+While the programs differ slightly between OS's (Mac, Windows, Linux), the general way to do things is similar.
