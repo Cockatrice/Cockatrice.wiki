@@ -372,6 +372,8 @@ sudo apt-get remove appmenu-qt5
 Cockatrice is available compiled with Qt5 in the AUR as [cockatrice-git](https://aur.archlinux.org/packages/cockatrice-git/)
 
 ### Fedora / CentOS Linux
+An unofficial Fedora build maintained by @subpop is [available on copr](http://copr.fedoraproject.org/coprs/linkdupont/fedora-link-extras/package/cockatrice/). You can also compile with the instructions below:
+
 Start by installing the EPEL repository requirements
 
 CentOS 6:
