@@ -35,9 +35,13 @@ Microsoft doesn't currently offer a downloadable installer for this.
 
 ### On other Windows
 
-Your installation of windows is missing the Visual C++ runtime libraries (32bit) required by Cockatrice.
+Your installation of windows is missing the Visual C++ runtime libraries required by Cockatrice.
 
-This can be solved by using the [x86 installer from Microsoft (MSVC2013)](https://www.microsoft.com/en-us/download/details.aspx?id=40784). 
+This can be solved by using the [Installer from Microsoft (MSVC2013)](https://www.microsoft.com/en-us/download/details.aspx?id=40784).
+You need to download and run the installer version matching the Cockatrice version you're running.
+If you're running a 32-bit (x86) version of Cockatrice, download and run the "vcredist_x86.exe" file.
+If you're running a 64-bit (x86_64) version of Cockatrice, download and run the "vcredist_x64.exe" file.
+If you're unsure on what version of Cockatrice you're trying to run, check the file name of the Cockatrice setup and look if it contains the "x86_64" term.
 
 ## Avast Antivirus is flagging Cockatrice as a potential threat
 
