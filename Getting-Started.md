@@ -717,7 +717,7 @@ Booster drafts
 Cockatrice does not support booster drafts, so players need to use an
 external service for this.
 
-Most people use <http://drafts.in/>.
+Most people use <http://draft.wtf>.
 
 What is Legacy / Vintage / EDH?
 -------------------------------
