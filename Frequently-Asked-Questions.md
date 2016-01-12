@@ -11,9 +11,9 @@ This page will list all frequently asked questions by the players of Cockatrice 
 * [Where are replay files saved?](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#where-are-replay-files-saved)
 
 ##How do I draft on Cockatrice?
-Currently, drafting is not supported in client. Here's a guide for [Drafts.in](http://drafts.in)
+Currently, drafting is not supported in client. Here's a guide for [Draft.wtf](http://draft.wtf)
 
-1. Go to [Drafts.in](http://drafts.in) (the draft site most commonly used - there might be others with different UI controls!)
+1. Go to [Draft.wtf](http://draft.wtf) (the draft site most commonly used - there might be others with different UI controls!)
 
 2. Once in a draft, single click on a card to add it to your main board
 
