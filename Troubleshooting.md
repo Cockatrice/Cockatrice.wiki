@@ -30,7 +30,8 @@ This can be solved by using the [x86 installer from Microsoft (MSVC2010)](http:/
 
 ### On Windows 10
 
-Run Windows Update and make sure everything is up to date. Microsoft doesn't currently offer a downloadable installer for this.
+Run Windows Update and make sure everything is up to date. Windows Update should solves this on its own.
+Microsoft doesn't currently offer a downloadable installer for this.
 
 ### On other Windows
 
