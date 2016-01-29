@@ -70,6 +70,8 @@ Each event handled by cockatrice is associated to a file name that will be searc
 | player_concede | A player conceded the game |
 | spectator_join | A spectator joined the game |
 | spectator_leave | A spectator left the game |
+| buddy_join | A buddy joined the server |
+| buddy_leave | A buddy left the server |
 
 **Chat & UI**
 
