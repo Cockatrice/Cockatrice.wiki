@@ -1,4 +1,4 @@
-Ready-to-install weekly build versions of cockatrice are hosted on [woogerworks.com](http://woogerworks.com/?option=com_content&view=article&id=355).
+Ready-to-install dev builds of cockatrice are hosted on [bintray.com](https://bintray.com/cockatrice/Cockatrice/Cockatrice-git/#files).
 
 This page has instructions on compiling your own version from source if you don't want to use a pre-built version.
 
