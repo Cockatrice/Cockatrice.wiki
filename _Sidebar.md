@@ -1,6 +1,7 @@
 **Welcome to Cockatrice**
 - [[Getting Started]]
 - [[Compiling Cockatrice]]
+- [[Updating Cockatrice]]
 - [[Setting up Servatrice]]
 - [[Tutorials]]
 
