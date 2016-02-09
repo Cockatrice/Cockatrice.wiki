@@ -112,9 +112,12 @@ ____
 
 docker-machine steps can be ignored completely if running on linux.
 ```
+# OSX specific steps
 brew install protobuf cmake Caskroom/cask/dockertoolbox
 docker-machine create --driver virtualbox --virtualbox-memory 8192 main-docker
 eval $(docker-machine env main-docker)
+
+# for ubuntu, `alias docker='sudo docker'`
 mkdir mysql-db
 docker create -v "$PWD/mysql-db" --name servatrice-db mysql  /bin/true
 docker run --name servatrice-mysql -e MYSQL_ROOT_PASSWORD=password -p 3306:3306 --volumes-from servatrice-db -d mysql
