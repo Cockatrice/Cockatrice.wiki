@@ -28,13 +28,6 @@ This can be solved by using the [x86 installer from Microsoft (MSVC2010)](http:/
 
 ## "Failed start because MSVCP120.dll was not found"
 
-### On Windows 10
-
-Run Windows Update and make sure everything is up to date. Windows Update should solves this on its own.
-Microsoft doesn't currently offer a downloadable installer for this.
-
-### On other Windows
-
 Your installation of windows is missing the Visual C++ runtime libraries required by Cockatrice.
 
 This can be solved by using the [Installer from Microsoft (MSVC2013)](https://www.microsoft.com/en-us/download/details.aspx?id=40784).
