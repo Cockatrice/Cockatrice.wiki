@@ -754,3 +754,15 @@ Servatrice
 ======================
 
 [[Setting up Servatrice]]
+
+
+<br><br>
+----
+
+To Do (taken out of TODO.md)
+<pre>##Improve usermanual:
+* Improve Layout, Text, Screenshots; nearly everything is still quick n dirty copy and paste.
+* Add missing TODOs
+* Rename the picture filenames to something more meaningful.
+* Create an index, lists of tables/figures/...
+</pre>
