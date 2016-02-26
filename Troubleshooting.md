@@ -52,10 +52,12 @@ The other item that could cause this issue is anti malware applications preventi
 
 ## "Not a valid Win32 application"
 
-It seems that you're trying to run 64 bit binaries (x86_64) of the application on a 32 bit version of windows.<br>
+It looks like you're trying to run 64 bit binaries (x86_64) of the application on a 32 bit version of windows.<br>
 Check this link (https://support.microsoft.com/en-us/kb/827218) to make sure which version of windows you're running and that the Cockatrice setup file is matching accordingly:<br>
 64 bit windows &rarr; Cockatrice(...)x86**_64**<br>
 32 bit windows &rarr; Cockatrice(...)**x86**
+
+[Download Cockatrice (32 bit) from Bintray](https://bintray.com/cockatrice/Cockatrice/Cockatrice/_latestVersion#files)
 
 ## `Unknown Error: -1` message upon login
 
