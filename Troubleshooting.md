@@ -6,7 +6,7 @@
 - ["Failed start because MSVCP**120**.dll was not found"](#failed-start-because-msvcp120dll-was-not-found)
 - [Avast Antivirus is flagging Cockatrice as a potential threat](#avast-antivirus-is-flagging-cockatrice-as-a-potential-threat)
 - ["Application failed to initiate correctly (0xc000001d)"](#application-failed-to-initiate-correctly-0xc000001d)
-- ["Not a valid Win32 application"](#not-a-valid-Win32-application)
+- ["Not a valid Win32 application"](#not-a-valid-win32-application)
 - ["Unknown Error: -1" message upon login]
 (https://github.com/Cockatrice/Cockatrice/wiki/Troubleshooting#unknown-error--1-message-upon-login)
 - ["Missing Features" error upon login](https://github.com/Cockatrice/Cockatrice/wiki/Troubleshooting#missing-features-message-upon-login)
