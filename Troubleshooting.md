@@ -6,6 +6,7 @@
 - ["Failed start because MSVCP**120**.dll was not found"](#failed-start-because-msvcp120dll-was-not-found)
 - [Avast Antivirus is flagging Cockatrice as a potential threat](#avast-antivirus-is-flagging-cockatrice-as-a-potential-threat)
 - ["Application failed to initiate correctly (0xc000001d)"](#application-failed-to-initiate-correctly-0xc000001d)
+- ["Not a valid Win32 application"](#not-a-valid-Win32-application)
 - ["Unknown Error: -1" message upon login]
 (https://github.com/Cockatrice/Cockatrice/wiki/Troubleshooting#unknown-error--1-message-upon-login)
 - ["Missing Features" error upon login](https://github.com/Cockatrice/Cockatrice/wiki/Troubleshooting#missing-features-message-upon-login)
@@ -49,6 +50,12 @@ Technical details: since version 5.3, the Qt libraries used by Cockatrice are co
 
 The other item that could cause this issue is anti malware applications preventing the cockatrice program from running. If you have a program such as Malware Bytes verify that the cockatrice application is not being blocked from running by your malware application.
 
+## "Not a valid Win32 application"
+
+It seems that you're trying to run 64 bit binaries (x86_64) of the application on a 32 bit version of windows.<br>
+Check this link (https://support.microsoft.com/en-us/kb/827218) to make sure which version of windows you're running and that the Cockatrice setup file is matching accordingly:<br>
+64 bit windows &rarr; Cockatrice(...)x86**_64**<br>
+32 bit windows &rarr; Cockatrice(...)**x86**
 
 ## `Unknown Error: -1` message upon login
 
