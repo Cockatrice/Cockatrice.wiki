@@ -47,6 +47,9 @@ This page has instructions on compiling your own version from source if you don'
     > There's an known bug in the gnuwin32's zlib package.<br>(http://sourceforge.net/p/gnuwin32/bugs/169/)<br>To resolve edit c:\program files (x86)\GnuWin32\include\zconf.h with admin rights.<br>At line #287 and change `#if 1` to `#ifdef HAVE_UNISTD_H`
 
 07. [OpenSSL for Windows](http://slproweb.com/products/Win32OpenSSL.html)
+
+    > Win32 Open-SSL (**NOT** Light version)
+
 08. [MySQL Database Server](http://dev.mysql.com/downloads/mysql/) (only needed for servatrice, install x86 **NOT** x64)
 
     > As of this writing version 5.6 of the server has been tested.
