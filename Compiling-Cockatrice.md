@@ -477,7 +477,9 @@ $ make
 ```
 
 For **Debian 8 (Jessie)**, you need to **exchange the first line** and use this instead:<br>
-`# apt-get install -y build-essential g++ cmake qtmobility-dev libprotobuf-dev protobuf-compiler`
+```
+# apt-get install -y build-essential g++ cmake qtmobility-dev libprotobuf-dev protobuf-compiler
+```
 
 ### Gentoo Linux
 Emerge qt-meta and libprotobuf and you should be ready to compile
