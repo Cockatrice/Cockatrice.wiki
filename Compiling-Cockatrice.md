@@ -15,7 +15,7 @@ This page has instructions on compiling your own version from source if you don'
  - [with Macports](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#compiling-with-macports)
 <br><br>
 * [Windows](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#on-windows)<br>
- - [Required Software](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice/required-software)
+ - [Required Software](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#required-software)
  - [Compiling Protobuf](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice/compiling-protobuf)
  - [Connecting and Configuring MySQL (for use with Servatrice)](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#connecting-and-configuring-mysql-for-use-with-servatrice)
 
