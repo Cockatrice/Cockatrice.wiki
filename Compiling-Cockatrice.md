@@ -105,7 +105,7 @@ ___
 First you will need to copy the mysql libraries that are included with the installer into the windows directory.
 Copy the file libmysql.dll from the {MySQL-Install-Diretory}\lib directory to C:\Windows directory.
 
-    Default install path for MySQL [ %ProgramFiles(x86)%\MySQL\MySQL Server 5.6\ ]
+    Default install path for MySQL [ %ProgramFiles(x86)%\MySQL\MySQL Server 5.7\ ]
 
 Next set the sql mode.  Edit the my.ini file and remove the "STRICT_TRANS_TABLES" text from the sql-mode line.
 
