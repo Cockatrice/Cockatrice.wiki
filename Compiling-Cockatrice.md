@@ -73,11 +73,11 @@ If all goes well each should compile successfully.  You can now close Visual Stu
 ___
 #### Connecting and Configuring MySQL (for use with servatrice)
 First you will need to copy the mysql libraries that are included with the installer into the windows directory.
-Copy the file libmysql.dll from the {MySQL-Install-Diretory}\lib directory to C:\Windows
+Copy the file libmysql.dll from the {MySQL-Install-Diretory}\lib directory to C:\Windows directory.
 
     Default install path for MySQL [ %ProgramFiles(x86)%\MySQL\MySQL Server 5.6\ ]
 
-Next you will need to set the sql mode.  Edit the my.ini file and remove the "STRICT_TRANS_TABLES" text from the sql-mode line.
+Next set the sql mode.  Edit the my.ini file and remove the "STRICT_TRANS_TABLES" text from the sql-mode line.
 
     my.ini file can be found in [ %PROGRAMDATA%\MySQL\MySQL Server 5.6\ ] 
     The line should look like this: sql-mode="NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION"
