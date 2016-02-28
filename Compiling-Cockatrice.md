@@ -15,10 +15,9 @@ This page has instructions on compiling your own version from source if you don'
  - [with Macports](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#compiling-with-macports)
 <br><br>
 * [Windows](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#on-windows)<br>
- - [Visual Studio Express 2015 using Qt5.6](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice/_edit#compiling-with-visual-studio-express-2015-using-qt56)
  - [Visual Studio Express 2013 using Qt5](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#compiling-with-visual-studio-express-2013-using-qt5)
  - [Visual C++ 2010 using Qt5 (*Win XP* and newer)](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#compiling-with-visual-c-2010-using-qt5)
- - [Connecting and Configuring Mysql (for use with servatrice)](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#connecting-and-configuring-mysql-for-use-with-servatrice)
+ - [Connecting and Configuring MySQL (for use with Servatrice)](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#connecting-and-configuring-mysql-for-use-with-servatrice)
 
 <br>
 
@@ -26,75 +25,6 @@ This page has instructions on compiling your own version from source if you don'
 
 
 ## On Windows
-
-####Compiling with Visual Studio Express 2015 using Qt5.6
-Visual Studio 2015 is supported on *Windows 7 SP1* and onwards.
-
-**Prerequisites**
-
-01. [Visual Studio Community](https://go.microsoft.com/?linkid=9832280)
-02. [Qt libraries](http://download.qt.io/official_releases/online_installers/qt-unified-windows-x86-online.exe)
-
-    > You only need to install Qt->Qt5.6->msvc2015 32-bit (or 64bit)
-
-03. [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.2-win32-x86.exe) 
-
-    > Choose to add CMake to the System path for all users.
-
-04. [GitHub for Windows](https://github-windows.s3.amazonaws.com/GitHubSetup.exe)
-05. [Nullsoft Scriptable Install System ](http://prdownloads.sourceforge.net/nsis/nsis-3.0b1-setup.exe?download)
-06. [GnuWin zLib](http://gnuwin32.sourceforge.net/downlinks/zlib.php)
-
-    > There's an known bug in the gnuwin32's zlib package.<br>(http://sourceforge.net/p/gnuwin32/bugs/169/)<br>To resolve edit c:\program files (x86)\GnuWin32\include\zconf.h with admin rights.<br>At line #287 and change `#if 1` to `#ifdef HAVE_UNISTD_H`
-
-07. [OpenSSL for Windows](http://slproweb.com/products/Win32OpenSSL.html)
-08. [MySQL Database Server](http://dev.mysql.com/downloads/mysql/) (only needed for servatrice, install x86 **NOT** x64)
-
-
-Compile protobuf:
-As protobuf does neither provide an installer nor the libraries needed for Cockatrice, you have to build those with Visual Studio from the protobuf sources.
-
-1. Open the GitHub Shell (Start &rarr; All Programs &rarr; GitHub, Inc &rarr; Git Shell )
-2. Execute the following commands from inside the shell window:
-```
-git clone -b v2.6.1 https://github.com/google/protobuf c:\protobuf
-```
-3. Open Visual Studio 2015 and open the protobuf.sln project located under C:\protobuf\vsprojects
-
-    > Upon first opening the solution file you will be prompted to perform a one way conversion. Click ok to begin the conversion and once completed you can close the migration report open in a web browser.
-
-4. View the code to the libprotobuf->Header Files->hash.h file and add the following line to the top of the file.
-
-    > `#define _SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS 1`
-
-5. Choose "Release" in the Solutions Configurations drop down along the top toolbar.
-6. Right click and choose build for the following projects in the solutions explorer along the right.
-
-    > libprotobuf, libprotobuf-lite, libprotoc, protoc
-
-If all goes well each should compile successfully.  You can now close Visual Studio 2015.
-
-Compile Cockatrice:
-
-1. Open the GitHub Shell (Start &rarr; All Programs &rarr; GitHub, Inc &rarr; Git Shell )
-2. Execute the following commands from inside the shell window:
-```
-git clone https://github.com/Cockatrice/Cockatrice c:\Cockatrice
-mkdir c:\Cockatrice\build
-cd c:\Cockatrice\build
-cmake -DWITH_SERVER=1 -DCMAKE_PREFIX_PATH="C:\Qt\5.6\msvc2015\lib\cmake;C:\protobuf\src;C:\protobuf\vsprojects\Release" ..
-```
-
-(If you downloaded the 64 bit version of Qt5.6 replace msvc2015 with msvc2015_64 in the above cmake line)
-
-3. Open Visual Studio 2015 and open the Cockatrice.sln project located under C:\Cockatrice\build
-4. Choose "Release" in the Solutions Configurations drop down along the top toolbar.
-5. Right click and choose build for the following projects in the solutions explorer along the right.
-
-    > INSTALL
-
-If all goes well each should compile successfully.  You can now close Visual Studio 2015.
-
 
 ####Compiling with Visual Studio Express 2013 using Qt5
 Visual Studio 2013 is supported on *Windows 7 SP1* and onwards. How ever once you have compiled the cockatrice client, the cockatrice installer and application can be run from a WindowsXP/Vista machine.
@@ -545,6 +475,9 @@ $ cmake ..
 $ make
 # make install
 ```
+
+For **Debian 8 (Jessie)**, you need to **exchange the first line** and use this instead:<br>
+`# apt-get install -y build-essential g++ cmake qtmobility-dev libprotobuf-dev protobuf-compiler`
 
 ### Gentoo Linux
 Emerge qt-meta and libprotobuf and you should be ready to compile
