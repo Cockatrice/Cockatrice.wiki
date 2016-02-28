@@ -66,7 +66,7 @@ As protobuf does neither provide an installer nor the libraries needed for Cocka
  git clone -b v2.6.1 https://github.com/google/protobuf c:\protobuf
  ```
 
-03. Open Visual Studio 2015 and open the protobuf.sln project located under C:\protobuf\vsprojects
+03. Open Visual Studio and open the protobuf.sln project located under C:\protobuf\vsprojects
 
     > Upon first opening the solution file you will be prompted to perform a one way conversion. Click ok to begin the conversion and once completed you can close the migration report open in a web browser.
 
