@@ -27,7 +27,8 @@ This page has instructions on compiling your own version from source if you don'
 ## On Windows
 
 #### Required Software
-01. [Visual Studio Community](https://go.microsoft.com/?linkid=9832280)
+01. [Visual Studio](https://go.microsoft.com/?linkid=9832280)
+    > 2015 Community edition is recommended
 02. [Qt libraries](http://download.qt.io/official_releases/online_installers/qt-unified-windows-x86-online.exe)
 
     > You only need to install Qt->Qt5.6->msvc2015 32-bit (or 64bit)
