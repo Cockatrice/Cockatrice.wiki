@@ -85,7 +85,7 @@ cd c:\Cockatrice\build
 cmake -DWITH_SERVER=1 -DCMAKE_PREFIX_PATH="C:\Qt\5.6\msvc2015\lib\cmake;C:\protobuf\src;C:\protobuf\vsprojects\Release" ..
 ```
 
-(If you downloaded the 64 bit version of Qt5.6 replace msvc2015 with msvc2015_64 in the above cmake line)
+    > If you downloaded the 64 bit version of Qt5.6 replace msvc2015 with msvc2015_64 in the above cmake line)
 
 3. Open Visual Studio 2015 and open the Cockatrice.sln project located under C:\Cockatrice\build
 4. Choose "Release" in the Solutions Configurations drop down along the top toolbar.
