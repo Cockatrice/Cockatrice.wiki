@@ -58,9 +58,11 @@ As protobuf does neither provide an installer nor the libraries needed for Cocka
 
 01. Open the GitHub Shell (Start &rarr; All Programs &rarr; GitHub, Inc &rarr; Git Shell )
 02. Execute the following commands from inside the shell window:
-```
-git clone -b v2.6.1 https://github.com/google/protobuf c:\protobuf
-```
+
+ ```
+ git clone -b v2.6.1 https://github.com/google/protobuf c:\protobuf
+ ```
+
 03. Open Visual Studio 2015 and open the protobuf.sln project located under C:\protobuf\vsprojects
 
     > Upon first opening the solution file you will be prompted to perform a one way conversion. Click ok to begin the conversion and once completed you can close the migration report open in a web browser.
@@ -80,12 +82,12 @@ ___
 #### Compiling Cockatrice
 01. Open the GitHub Shell (Start &rarr; All Programs &rarr; GitHub, Inc &rarr; Git Shell )
 02. Execute the following commands from inside the shell window:
-```
-git clone https://github.com/Cockatrice/Cockatrice c:\Cockatrice
-mkdir c:\Cockatrice\build
-cd c:\Cockatrice\build
-cmake -DWITH_SERVER=1 -DCMAKE_PREFIX_PATH="C:\Qt\5.6\msvc2015\lib\cmake;C:\protobuf\src;C:\protobuf\vsprojects\Release" ..
-```
+ ```
+ git clone https://github.com/Cockatrice/Cockatrice c:\Cockatrice
+ mkdir c:\Cockatrice\build
+ cd c:\Cockatrice\build
+ cmake -DWITH_SERVER=1 -DCMAKE_PREFIX_PATH="C:\Qt\5.6\msvc2015\lib\cmake;C:\protobuf\src;C:\protobuf\vsprojects\Release" ..
+ ```
 
 03. Open Visual Studio and open the Cockatrice.sln project located under C:\Cockatrice\build
 04. Choose "Release" in the Solutions Configurations drop down along the top toolbar.
