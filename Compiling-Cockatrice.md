@@ -34,7 +34,7 @@ This page has instructions on compiling your own version from source if you don'
 
 02. [Qt libraries](http://download.qt.io/official_releases/online_installers/qt-unified-windows-x86-online.exe)
 
-    > You only need to install Qt->Qt5.6->msvc2015 32-bit (or 64bit)
+    > You only need to install Qt->Qt5.6->msvc2015 32-bit
 
 03. [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.2-win32-x86.exe) 
 
@@ -48,6 +48,8 @@ This page has instructions on compiling your own version from source if you don'
 
 07. [OpenSSL for Windows](http://slproweb.com/products/Win32OpenSSL.html)
 08. [MySQL Database Server](http://dev.mysql.com/downloads/mysql/) (only needed for servatrice, install x86 **NOT** x64)
+
+    > As of this writing version 5.6 of the server has been tested.
 
 ___
 
@@ -85,9 +87,7 @@ cd c:\Cockatrice\build
 cmake -DWITH_SERVER=1 -DCMAKE_PREFIX_PATH="C:\Qt\5.6\msvc2015\lib\cmake;C:\protobuf\src;C:\protobuf\vsprojects\Release" ..
 ```
 
-    > If you downloaded the 64 bit version of Qt5.6 replace msvc2015 with msvc2015_64 in the above cmake line)
-
-3. Open Visual Studio 2015 and open the Cockatrice.sln project located under C:\Cockatrice\build
+3. Open Visual Studio and open the Cockatrice.sln project located under C:\Cockatrice\build
 4. Choose "Release" in the Solutions Configurations drop down along the top toolbar.
 5. Right click and choose build for the following projects in the solutions explorer along the right.
 
