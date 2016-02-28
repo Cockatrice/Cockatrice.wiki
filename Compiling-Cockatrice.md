@@ -52,7 +52,7 @@ This page has instructions on compiling your own version from source if you don'
 
 08. [MySQL Database Server](http://dev.mysql.com/downloads/mysql/) (only needed for servatrice, install x86 **NOT** x64)
 
-    > As of this writing version 5.6 of the server has been tested.
+    > As of this writing version 5.7 of the server has been tested.
 
 ___
 
@@ -109,7 +109,7 @@ Copy the file libmysql.dll from the {MySQL-Install-Diretory}\lib directory to C:
 
 Next set the sql mode.  Edit the my.ini file and remove the "STRICT_TRANS_TABLES" text from the sql-mode line.
 
-    my.ini file can be found in [ %PROGRAMDATA%\MySQL\MySQL Server 5.6\ ] 
+    my.ini file can be found in [ %PROGRAMDATA%\MySQL\MySQL Server 5.7\ ] 
     The line should look like this: sql-mode="NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION"
 
 After the change is made, restart your PC.
