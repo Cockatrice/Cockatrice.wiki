@@ -4,6 +4,7 @@
 - [I'm missing images for some cards](#im-missing-images-for-some-cards)
 - ["Failed start because MSVCP**100**.dll was not found"](#failed-start-because-msvcp100dll-was-not-found)
 - ["Failed start because MSVCP**120**.dll was not found"](#failed-start-because-msvcp120dll-was-not-found)
+- ["Failed start because MSVCP**140**.dll was not found"](#failed-start-because-msvcp140dll-was-not-found)
 - [Avast Antivirus is flagging Cockatrice as a potential threat](#avast-antivirus-is-flagging-cockatrice-as-a-potential-threat)
 - ["Application failed to initiate correctly (0xc000001d)"](#application-failed-to-initiate-correctly-0xc000001d)
 - ["Not a valid Win32 application"](#not-a-valid-win32-application)
@@ -32,6 +33,17 @@ This can be solved by using the [x86 installer from Microsoft (MSVC2010)](http:/
 Your installation of windows is missing the Visual C++ runtime libraries required by Cockatrice.
 
 This can be solved by using the [Installer from Microsoft (MSVC2013)](https://www.microsoft.com/en-us/download/details.aspx?id=40784).
+You need to download and run the installer version matching the Cockatrice version you're running.
+
+If you're running a 32-bit (x86) version of Cockatrice, download and run the "vcredist_x86.exe" file.
+If you're running a 64-bit (x86_64) version of Cockatrice, download and run the "vcredist_x64.exe" file.
+If you're unsure on what version of Cockatrice you're trying to run, check the file name of the Cockatrice setup and look if it contains the "x86_64" term.
+
+## "Failed start because MSVCP140.dll was not found"
+
+Your installation of windows is missing the Visual C++ runtime libraries required by Cockatrice.
+
+This can be solved by using the [Installer from Microsoft (MSVC2015)](https://www.microsoft.com/en-us/download/details.aspx?id=48145).
 You need to download and run the installer version matching the Cockatrice version you're running.
 
 If you're running a 32-bit (x86) version of Cockatrice, download and run the "vcredist_x86.exe" file.
