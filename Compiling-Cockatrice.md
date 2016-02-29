@@ -9,6 +9,7 @@ This page has instructions on compiling your own version from source if you don'
  - [Fedora / CentOS](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#fedora--centos-linux)
  - [Debian](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#debian-linux)
  - [Gentoo](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#gentoo-linux)
+ - [Sabayon](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#sabayon-linux)
 <br><br>
 * [OS X (Mac)](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#on-os-x)
  - [with Homebrew](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#compiling-with-homebrew)
@@ -166,7 +167,7 @@ install_name_tool -change \
 This command will fix the ```qsqlmysql``` plugin pointing it from the old, hardcoded path in ```/opt/``` to the correct path in ```/usr/local/```.
 
 ## On Linux
-[Ubuntu 12.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#ubuntu-12xx) | [Ubuntu 14.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#ubuntu-14xx) | [Arch](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#arch-linux) | [Fedora/CentOS](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#fedora--centos-linux) | [Debian](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#debian-linux) | [Gentoo](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#gentoo-linux) 
+[Ubuntu 12.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#ubuntu-12xx) | [Ubuntu 14.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#ubuntu-14xx) | [Arch](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#arch-linux) | [Fedora/CentOS](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#fedora--centos-linux) | [Debian](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#debian-linux) | [Gentoo](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#gentoo-linux) | [Sabayon](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#sabayon-linux) 
 
 ### Ubuntu 12.xx
 
@@ -395,6 +396,39 @@ cmake [OPTIONS] ../
  * `-DUPDATE_TRANSLATIONS=1` Configure `make` to update the translation .ts files for new strings in the source code. Note: Running `make clean` will remove the .ts files.
 
 It is recommended to use `-DWITH_QT4=1` because the package qt-meta installs qt4.
+
+When cmake finishes, it's all downhill from there:
+```
+make && make install
+```
+OPTIONAL: To speed up compiling use:
+```
+make -j[N]
+```
+`[N]` being the amount of CPU's + 1 or whatever number you set in your `make.conf` under the `MAKEOPTS` flag.
+
+### Sabayon Linux
+Install qtcore, qtmultimedia and protobuf and you should be ready to compile
+```
+# equo i -av dev-qt/qtcore:5 dev-qt/qtmultimedia:5 dev-libs/protobuf
+```
+Then clone Cockatrice
+```
+git clone git://github.com/Cockatrice/Cockatrice && cd Cockatrice
+```
+Afterwards, you can create a build directory and cmake inside it
+```
+mkdir build && cd build
+cmake [OPTIONS] ../
+```
+`[OPTIONS]` being:
+
+ * `-DWITH_SERVER=1` Build the server
+ * `-DWITH_CLIENT=0` Do not build the client
+ * `-DWITH_ORACLE=0` Do not build Oracle
+ * `-DWITH_QT4=1` Force compilation to use Qt4 instead of Qt5. Install `dev-qt/qtcore:4` and `dev-qt/qtmultimedia:4` when using this flag.
+ * `-DCMAKE_BUILD_TYPE=Debug` Compile in debug mode. Enables extra logging output, debug symbols, and much more verbose compiler warnings.
+ * `-DUPDATE_TRANSLATIONS=1` Configure `make` to update the translation .ts files for new strings in the source code. Note: Running `make clean` will remove the .ts files.
 
 When cmake finishes, it's all downhill from there:
 ```
