@@ -54,6 +54,10 @@ This page has instructions on compiling your own version from source if you don'
 
     > As of this writing version 5.7 of the server has been tested.
 
+09. [Powershell Version 4.0](http://social.technet.microsoft.com/wiki/contents/articles/21016.how-to-install-windows-powershell-4-0.aspx)
+
+    > Windows 7 & 8 (8.1 + Powershell version 4.0 is built in)
+
 ___
 
 #### Compiling Protobuf
