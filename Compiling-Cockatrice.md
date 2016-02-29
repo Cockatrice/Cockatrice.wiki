@@ -27,7 +27,8 @@ This page has instructions on compiling your own version from source if you don'
 
 ## On Windows
 02/28/2015
-The windows compiling instructions have been tested successfully using a Windows 7 SP1 and Windows 10 computer.  Visual Studio versions 2013 (Desktop Edition) and 2015 community editions were both tested.  **NOTE** When using Visual Studio 2013 you will need to substitute 2013 in place of commands that contain 2015 in the cmake lines listed below.
+
+The windows compiling instructions have been tested successfully using a Windows 7 SP1 and Windows 10 computer.  Visual Studio versions 2013 (Desktop Edition) and 2015 community editions were both tested.  **NOTE** When using Visual Studio 2013 you will need to substitute 2013 in place of apps/commands that contain 2015 in the instructions listed below.
 
 #### Required Software
 01. [Visual Studio](https://go.microsoft.com/?linkid=9832280)
