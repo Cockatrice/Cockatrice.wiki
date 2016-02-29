@@ -37,7 +37,7 @@ You need to download and run the installer version matching the Cockatrice versi
 
 If you're running a 32-bit (x86) version of Cockatrice, download and run the "vcredist_x86.exe" file.
 If you're running a 64-bit (x86_64) version of Cockatrice, download and run the "vcredist_x64.exe" file.
-If you're unsure on what version of Cockatrice you're trying to run, check the file name of the Cockatrice setup and look if it contains the "x86_64" term.
+If you're unsure on what version of Cockatrice you're trying to run, check the file name of the Cockatrice setup and look if it contains the "x86_64" term. Most likely you're using the 64-bit version of the app.
 
 ## "Failed start because MSVCP140.dll was not found"
 
@@ -48,7 +48,7 @@ You need to download and run the installer version matching the Cockatrice versi
 
 If you're running a 32-bit (x86) version of Cockatrice, download and run the "vcredist_x86.exe" file.
 If you're running a 64-bit (x86_64) version of Cockatrice, download and run the "vcredist_x64.exe" file.
-If you're unsure on what version of Cockatrice you're trying to run, check the file name of the Cockatrice setup and look if it contains the "x86_64" term.
+If you're unsure on what version of Cockatrice you're trying to run, check the file name of the Cockatrice setup and look if it contains the "x86_64" term. Most likely you're using the 64-bit version of the app.
 
 ## Avast Antivirus is flagging Cockatrice as a potential threat
 
