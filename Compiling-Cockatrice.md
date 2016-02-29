@@ -28,7 +28,7 @@ This page has instructions on compiling your own version from source if you don'
 ## On Windows
 02/28/2015
 
-The windows compiling instructions have been tested successfully using a Windows 7 SP1 OR Windows 10 computer.  Visual Studio versions 2013 (Desktop Edition) and 2015 community editions were both tested.  **NOTE** When using Visual Studio 2013 you will need to substitute 2013 in place of apps/commands that contain 2015 in the instructions listed below.
+The windows compiling instructions have been tested successfully using a Windows 7 SP1 OR Windows 10 computer.  Visual Studio versions 2010 Express, 2013 (Desktop Edition) and 2015 community editions were all tested.  **NOTE** When using a Visual Studio version other than 2015 you will need to substitute the correct version number in place of apps/commands that contain 2015 in the instructions listed below. Also, Qt only supports Visual Studio 2015 starting at version 5.6 and only supports Visual Studio 2010 up till version 5.5.  If using Visual Studio 2010 you will need to install Qt version 5.5 and substitute the correct version number in place of apps/commands that contain 5.6 in the instructions below.
 
 #### Required Software
 01. [Visual Studio](https://go.microsoft.com/?linkid=9832280)
