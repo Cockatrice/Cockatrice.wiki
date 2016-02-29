@@ -56,7 +56,7 @@ This page has instructions on compiling your own version from source if you don'
 
 09. [Powershell Version 4.0](http://social.technet.microsoft.com/wiki/contents/articles/21016.how-to-install-windows-powershell-4-0.aspx)
 
-    > Windows 7 & 8 (8.1 + Powershell version 4.0 is built in)
+    > Windows 7,8,2008R2 & 2012 (8.1,10 & 2012R2 Powershell version 4.0 is built in)
 
 ___
 
