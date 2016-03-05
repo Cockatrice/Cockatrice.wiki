@@ -22,29 +22,18 @@ On Ubuntu, make sure you have both `libqt5multimedia5` and `libqt5multimedia5-pl
 
 Check out [the FAQ wiki page](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#some-of-my-cards-dont-have-art) for more info.
 
-## "Failed start because MSVCP100.dll was not found"
-
-Your installation of windows is missing the Visual C++ runtime libraries (32bit) required by Cockatrice.
-
-This can be solved by using the [x86 installer from Microsoft (MSVC2010)](http://www.microsoft.com/en-us/download/details.aspx?id=5555). 
-
-## "Failed start because MSVCP120.dll was not found"
+## "Failed start because MSVCP{XXX}.dll was not found"
 
 Your installation of windows is missing the Visual C++ runtime libraries required by Cockatrice.
 
-This can be solved by using the [Installer from Microsoft (MSVC2013)](https://www.microsoft.com/en-us/download/details.aspx?id=40784).
+This can be solved by using the appropriate visual c++ runtime library installer from Microsoft. 
 You need to download and run the installer version matching the Cockatrice version you're running.
 
-If you're running a 32-bit (x86) version of Cockatrice, download and run the "vcredist_x86.exe" file.
-If you're running a 64-bit (x86_64) version of Cockatrice, download and run the "vcredist_x64.exe" file.
-If you're unsure on what version of Cockatrice you're trying to run, check the file name of the Cockatrice setup and look if it contains the "x86_64" term. Most likely you're using the 64-bit version of the app.
+["Failed start because MSVCP**100**.dll was not found"](https://www.microsoft.com/en-us/download/details.aspx?id=5555)
 
-## "Failed start because MSVCP140.dll was not found"
+["Failed start because MSVCP**120**.dll was not found"](https://www.microsoft.com/en-us/download/details.aspx?id=40784)
 
-Your installation of windows is missing the Visual C++ runtime libraries required by Cockatrice.
-
-This can be solved by using the [Installer from Microsoft (MSVC2015)](https://www.microsoft.com/en-us/download/details.aspx?id=48145).
-You need to download and run the installer version matching the Cockatrice version you're running.
+["Failed start because MSVCP**140**.dll was not found"](https://www.microsoft.com/en-us/download/details.aspx?id=48145)
 
 If you're running a 32-bit (x86) version of Cockatrice, download and run the "vcredist_x86.exe" file.
 If you're running a 64-bit (x86_64) version of Cockatrice, download and run the "vcredist_x64.exe" file.
