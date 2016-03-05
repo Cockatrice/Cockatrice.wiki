@@ -105,6 +105,8 @@ msbuild C:\Cockatrice\build\PACKAGE.vcxproj /p:Configuration=Release..
 If all goes well each should compile successfully.  Once completed there will be an executable installer file located under the C:\Cockatrice\build directory. You can now close the MSBuild Command Prompt for VS2015.
 
 ___
+#### Configuring Visual Studio to allow Debugging inside the IDE
+___
 #### Connecting and Configuring MySQL (for use with servatrice)
 First you will need to copy the mysql libraries that are included with the installer into the windows directory.
 Copy the file libmysql.dll from the {MySQL-Install-Diretory}\lib directory to C:\Windows directory.
