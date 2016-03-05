@@ -110,12 +110,13 @@ ___
 
 01. [Follow the Compiling Protobuf instructions](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#compiling-protobuf)
 02. [Follow the Compiling Cockatrice instructions](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#compiling-cockatrice)
-03. Open the MSBuild Command Prompt for VS2015.
-04. Execute the following commands from inside the shell window:
+03. Open Visual Studio and open the Cockatrice.sln project located under C:\Cockatrice\build
+04. Choose "Release" in the Solutions Configurations drop down along the top toolbar.
+05. Right click and choose build for the following projects in the solutions explorer along the right.
 
-```
-msbuild C:\Cockatrice\build\INSTALL.vcxproj /p:Configuration=Release..
-```
+    > INSTALL
+
+
 ___
 #### Connecting and Configuring MySQL (for use with servatrice)
 First you will need to copy the mysql libraries that are included with the installer into the windows directory.
