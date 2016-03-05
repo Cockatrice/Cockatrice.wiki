@@ -108,6 +108,8 @@ ___
 
 If all goes well each should compile successfully.  Once completed there will be an executable installer file located under the C:\Cockatrice\build directory. You can now close Visual Studio and the Github Shell.
 
+`Alternately, after step 2 you can open the "MSBuild command prompt for VS2015" and execute the following command to build the application from the command line: msbuild C:\Cockatrice\build\PACKAGE.vcxproj /p:Configuration=Release`
+
 ___
 #### Connecting and Configuring MySQL (for use with servatrice)
 First you will need to copy the mysql libraries that are included with the installer into the windows directory.
