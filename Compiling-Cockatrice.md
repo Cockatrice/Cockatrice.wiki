@@ -90,24 +90,17 @@ If all goes well each should compile successfully.  You can now close the MSBuil
 
 ___
 #### Compiling Cockatrice
-01. Open the GitHub Shell (Start &rarr; All Programs &rarr; GitHub, Inc &rarr; Git Shell )
+01. Open the MSBuild Command Prompt for VS2015.
 02. Execute the following commands from inside the shell window:
  ```
- git clone https://github.com/Cockatrice/Cockatrice c:\Cockatrice
- mkdir c:\Cockatrice\build
- cd c:\Cockatrice\build
- cmake -DWITH_SERVER=1 -DCMAKE_PREFIX_PATH="C:\Qt\5.6\msvc2015\lib\cmake;C:\protobuf\src;C:\protobuf\vsprojects\Release" ..
+ "c:\Program Files (x86)\Git\bin\git.exe" clone https://github.com/Cockatrice/Cockatrice c:\Cockatrice
+mkdir c:\Cockatrice\build
+cd c:\Cockatrice\build
+cmake -DWITH_SERVER=1 -DCMAKE_PREFIX_PATH="C:\Qt\5.6\msvc2015\lib\cmake;C:\protobuf\src;C:\protobuf\vsprojects\Release" ..
+msbuild C:\Cockatrice\build\PACKAGE.vcxproj /p:Configuration=Release..
  ```
 
-03. Open Visual Studio and open the Cockatrice.sln project located under C:\Cockatrice\build
-04. Choose "Release" in the Solutions Configurations drop down along the top toolbar.
-05. Right click and choose build for the following projects in the solutions explorer along the right.
-
-    > PACKAGE
-
-If all goes well each should compile successfully.  Once completed there will be an executable installer file located under the C:\Cockatrice\build directory. You can now close Visual Studio and the Github Shell.
-
-`Alternately, after step 2 you can open the "MSBuild command prompt for VS2015" and execute the following command to build the application from the command line: msbuild C:\Cockatrice\build\PACKAGE.vcxproj /p:Configuration=Release`
+If all goes well each should compile successfully.  Once completed there will be an executable installer file located under the C:\Cockatrice\build directory. You can now close the MSBuild Command Prompt for VS2015.
 
 ___
 #### Connecting and Configuring MySQL (for use with servatrice)
