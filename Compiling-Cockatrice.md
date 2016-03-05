@@ -29,7 +29,7 @@ This page has instructions on compiling your own version from source if you don'
 ## On Windows
 03/5/2016
 
-The windows compiling instructions have been tested successfully using a Windows 7 SP1 OR Windows 10 computer.  Visual Studio 2015 community editions was tested.  When using a Visual Studio version other than 2015 you will need to substitute the correct version number in place of apps/commands that contain 2015 in the instructions listed below. Also, Qt only supports Visual Studio 2015 starting at version 5.6.  I believe the command line build instructions below should also work for Visual Studio 2013 (Desktop Edition).  Building of the client has been tested using Visual Studio 2010, 2013 and 2015 and has been verified to work when using the IDE (GUI) across all editions.
+The windows compiling instructions have been tested successfully using a Windows 7 SP1 OR Windows 10 computer when using  Visual Studio 2015 community edition.  When using a Visual Studio version other than 2015 you will need to substitute the correct version number in place of apps/commands that contain 2015 in the instructions listed below. Also, Qt only supports Visual Studio 2015 starting at version 5.6.  I believe the command line build instructions below should also work for Visual Studio 2013 (Desktop Edition).  Building of the client has been tested using Visual Studio 2010, 2013 and 2015 and has been verified to work when using the IDE (GUI) across all editions.
 
 #### Required Software
 01. [Visual Studio](https://go.microsoft.com/?linkid=9832280)
