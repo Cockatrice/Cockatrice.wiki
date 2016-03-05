@@ -92,6 +92,7 @@ ___
 #### Compiling Cockatrice
 01. Open the MSBuild Command Prompt for VS2015.
 02. Execute the following commands from inside the shell window:
+
  ```
  "c:\Program Files (x86)\Git\bin\git.exe" clone https://github.com/Cockatrice/Cockatrice c:\Cockatrice
 mkdir c:\Cockatrice\build
