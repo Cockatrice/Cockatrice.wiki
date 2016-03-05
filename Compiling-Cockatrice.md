@@ -106,17 +106,24 @@ If all goes well each should compile successfully.  Once completed there will be
 
 ___
 #### Configuring Visual Studio to allow Debugging inside the IDE
-(**Currently still under construction**)
 
 01. [Follow the Compiling Protobuf instructions](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#compiling-protobuf)
 02. [Follow the Compiling Cockatrice instructions](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#compiling-cockatrice)
 03. Open Visual Studio and open the Cockatrice.sln project located under C:\Cockatrice\build
 04. Choose "Release" in the Solutions Configurations drop down along the top toolbar.
-05. Right click and choose build for the following projects in the solutions explorer along the right.
+05. Right click and choose build for the following projects in the solutions explorer along the right:
 
     > INSTALL
 
+06. Copy the contents of the folder "C:\Cockatrice\build\Release" to each of the following folders:
 
+    > "C:\Cockatrice\build\cockatrice\Release", "C:\Cockatrice\build\oracle\Release", "C:\Cockatrice\build\servatrice\Release"
+
+You should now be able to execute either the cockatrice application, oracle application, or servatrice application from with in the Visual Studio IDE (GUI) by right clicking on the appropriate solutions explorer project, highlight the debug right click menu option and select the start new instance sub menu item.  
+
+**Note**: If you ever remove the "Release" sub directories under the build folder paths mentioned above in step 06 you will need to recopy the files to the appropriate locations in order for things to operate properly again.
+
+**Note**: You should now also be able to see debug output inside the Visual Studio output window during the execution of the application.
 ___
 #### Connecting and Configuring MySQL (for use with servatrice)
 First you will need to copy the mysql libraries that are included with the installer into the windows directory.
