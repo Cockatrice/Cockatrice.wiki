@@ -19,7 +19,7 @@ This page has instructions on compiling your own version from source if you don'
  - [Required Software](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#required-software)
  - [Compiling Protobuf](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#compiling-protobuf)
  - [Compiling Cockatrice](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#compiling-cockatrice)
- - [Configuring Visual Studio to allow Debugging inside the IDE](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#configuring-visual-studio-to-allow-debugging-inside-the-ide)
+ - [Configuring Visual Studio to allow debugging inside the IDE (GUI)](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#configuring-visual-studio-to-allow-debugging-inside-the-ide)
  - [Connecting and Configuring MySQL (for use with Servatrice)](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#connecting-and-configuring-mysql-for-use-with-servatrice)
 
 <br>
