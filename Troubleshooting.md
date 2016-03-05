@@ -2,9 +2,9 @@
 
 - [I don't have sounds](#i-dont-have-sounds)
 - [I'm missing images for some cards](#im-missing-images-for-some-cards)
-- ["Failed start because MSVCP**100**.dll was not found"](#failed-start-because-msvcp100dll-was-not-found)
-- ["Failed start because MSVCP**120**.dll was not found"](#failed-start-because-msvcp120dll-was-not-found)
-- ["Failed start because MSVCP**140**.dll was not found"](https://github.com/Cockatrice/Cockatrice/wiki/Troubleshooting#failed-start-because-msvcp140dll-was-not-found)
+- ["Failed start because MSVCP**100**.dll was not found"](https://github.com/Cockatrice/Cockatrice/wiki/Troubleshooting#failed-start-because-msvcpxxxdll-was-not-found)
+- ["Failed start because MSVCP**120**.dll was not found"](https://github.com/Cockatrice/Cockatrice/wiki/Troubleshooting#failed-start-because-msvcpxxxdll-was-not-found)
+- ["Failed start because MSVCP**140**.dll was not found"](https://github.com/Cockatrice/Cockatrice/wiki/Troubleshooting#failed-start-because-msvcpxxxdll-was-not-found)
 - [Avast Antivirus is flagging Cockatrice as a potential threat](#avast-antivirus-is-flagging-cockatrice-as-a-potential-threat)
 - ["Application failed to initiate correctly (0xc000001d)"](#application-failed-to-initiate-correctly-0xc000001d)
 - ["Not a valid Win32 application"](#not-a-valid-win32-application)
