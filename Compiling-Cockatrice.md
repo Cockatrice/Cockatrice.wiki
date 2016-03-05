@@ -19,7 +19,7 @@ This page has instructions on compiling your own version from source if you don'
  - [Required Software](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#required-software)
  - [Compiling Protobuf](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#compiling-protobuf)
  - [Compiling Cockatrice](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#compiling-cockatrice)
- - [Configuring Visual Studio to allow Debugging inside the IDE](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#on-windows)
+ - [Configuring Visual Studio to allow Debugging inside the IDE](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#configuring-visual-studio-to-allow-debugging-inside-the-ide)
  - [Connecting and Configuring MySQL (for use with Servatrice)](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#connecting-and-configuring-mysql-for-use-with-servatrice)
 
 <br>
@@ -106,6 +106,9 @@ If all goes well each should compile successfully.  Once completed there will be
 
 ___
 #### Configuring Visual Studio to allow Debugging inside the IDE
+
+01. [Follow the Compiling Protobuf instructions](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#compiling-protobuf)
+02. [Follow the Compiling Cockatrice instructions](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#compiling-cockatrice)
 ___
 #### Connecting and Configuring MySQL (for use with servatrice)
 First you will need to copy the mysql libraries that are included with the installer into the windows directory.
