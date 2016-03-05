@@ -44,7 +44,10 @@ The windows compiling instructions have been tested successfully using a Windows
 
     > Choose to add CMake to the System path for all users.
 
-04. [GitHub for Windows](https://github-windows.s3.amazonaws.com/GitHubSetup.exe)
+04. [GitHub for Windows](https://github.com/git-for-windows/git/releases/download/v2.7.2.windows.1/Git-2.7.2-32-bit.exe)
+
+    > During installation select the defaults with the exception of "Use Git from the Windows Command Prompt" and "Use Windows default console window"
+
 05. [Nullsoft Scriptable Install System ](http://prdownloads.sourceforge.net/nsis/nsis-3.0b1-setup.exe?download)
 06. [GnuWin zLib](http://gnuwin32.sourceforge.net/downlinks/zlib.php)
 
