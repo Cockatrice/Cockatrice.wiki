@@ -25,7 +25,7 @@ Check out [the FAQ wiki page](https://github.com/Cockatrice/Cockatrice/wiki/Freq
 ## "Failed start because MSVCP{XXX}.dll was not found"
 
 Your installation of windows is missing the Visual C++ runtime libraries required by Cockatrice.
-This can be solved by using the appropriate visual c++ runtime library installer from Microsoft. 
+This can be solved by using the appropriate visual c++ runtime library installer from Microsoft.
 You need to download and run the installer version matching the Cockatrice version you're running.
 
 ["Failed start because MSVCP**100**.dll was not found"](https://www.microsoft.com/en-us/download/details.aspx?id=5555)
