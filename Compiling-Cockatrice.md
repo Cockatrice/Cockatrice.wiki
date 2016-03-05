@@ -107,7 +107,7 @@ msbuild C:\Cockatrice\build\PACKAGE.vcxproj /p:Configuration=Release..
 If all goes well each should compile successfully.  Once completed there will be an executable installer file located under the C:\Cockatrice\build directory. You can now close the MSBuild Command Prompt for VS2015.
 
 ___
-#### Configuring Visual Studio to allow Debugging inside the IDE
+#### Configuring Visual Studio to allow debugging inside the IDE (GUI)
 
 01. [Follow the Compiling Protobuf instructions](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#compiling-protobuf)
 02. [Follow the Compiling Cockatrice instructions](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#compiling-cockatrice)
