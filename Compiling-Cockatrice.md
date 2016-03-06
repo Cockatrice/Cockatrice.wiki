@@ -111,11 +111,11 @@ ___
 
 01. [Follow the Compiling Protobuf instructions](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#compiling-protobuf) 
 
-    > Replace all instances of =Release with =Debug.
+    > Replace all instances of Release with Debug in the various commands.
 
 02. [Follow the Compiling Cockatrice instructions](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#compiling-cockatrice)
 
-    > Replace all instances of =Release with =Debug.
+    > Replace all instances of Release with Debug in the various commands.
 
 03. Open Visual Studio and open the Cockatrice.sln project located under C:\Cockatrice\build
 04. Choose "Debug" in the Solutions Configurations drop down along the top toolbar.
