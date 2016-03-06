@@ -129,7 +129,7 @@ ___
 
 You should now be able to execute either the cockatrice application, oracle application, or servatrice application from with in the Visual Studio IDE (GUI) by right clicking on the appropriate solutions explorer project, highlight the debug right click menu option and select the start new instance sub menu item.  
 
-**Note**: If you ever remove the "Release" sub directories under the build folder paths mentioned above in step 06 you will need to recopy the files to the appropriate locations in order for things to operate properly again.
+**Note**: If you ever remove the "Debug" sub directories under the build folder paths mentioned above in step 06 you will need to recopy the files to the appropriate locations in order for things to operate properly again.
 
 **Note**: You should now also be able to see debug output inside the Visual Studio output window during the execution of the application.
 ___
