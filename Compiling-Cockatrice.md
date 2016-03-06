@@ -109,8 +109,14 @@ If all goes well each should compile successfully.  Once completed there will be
 ___
 #### Configuring Visual Studio to allow debugging inside the IDE (GUI)
 
-01. [Follow the Compiling Protobuf instructions](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#compiling-protobuf) but replace all instances of =Release with =Debug.
-02. [Follow the Compiling Cockatrice instructions](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#compiling-cockatrice) but replace all instances of =Release with =Debug.
+01. [Follow the Compiling Protobuf instructions](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#compiling-protobuf) 
+
+    > Replace all instances of =Release with =Debug.
+
+02. [Follow the Compiling Cockatrice instructions](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#compiling-cockatrice)
+
+    > Replace all instances of =Release with =Debug.
+
 03. Open Visual Studio and open the Cockatrice.sln project located under C:\Cockatrice\build
 04. Choose "Debug" in the Solutions Configurations drop down along the top toolbar.
 05. Right click and choose build for the following projects in the solutions explorer along the right:
