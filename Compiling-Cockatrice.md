@@ -109,17 +109,17 @@ If all goes well each should compile successfully.  Once completed there will be
 ___
 #### Configuring Visual Studio to allow debugging inside the IDE (GUI)
 
-01. [Follow the Compiling Protobuf instructions](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#compiling-protobuf)
-02. [Follow the Compiling Cockatrice instructions](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#compiling-cockatrice)
+01. [Follow the Compiling Protobuf instructions](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#compiling-protobuf) but replace all instances of =Release with =Debug.
+02. [Follow the Compiling Cockatrice instructions](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#compiling-cockatrice) but replace all instances of =Release with =Debug.
 03. Open Visual Studio and open the Cockatrice.sln project located under C:\Cockatrice\build
-04. Choose "Release" in the Solutions Configurations drop down along the top toolbar.
+04. Choose "Debug" in the Solutions Configurations drop down along the top toolbar.
 05. Right click and choose build for the following projects in the solutions explorer along the right:
 
     > INSTALL
 
-06. Copy the contents of the folder "C:\Cockatrice\build\Release" to each of the following folders:
+06. Copy all the d.dll files of the folder "C:\Cockatrice\build\Release" to each of the following folders:
 
-    > "C:\Cockatrice\build\cockatrice\Release", "C:\Cockatrice\build\oracle\Release", "C:\Cockatrice\build\servatrice\Release"
+    > "C:\Cockatrice\build\cockatrice\Debug", "C:\Cockatrice\build\oracle\Debug", "C:\Cockatrice\build\servatrice\Debug"
 
 You should now be able to execute either the cockatrice application, oracle application, or servatrice application from with in the Visual Studio IDE (GUI) by right clicking on the appropriate solutions explorer project, highlight the debug right click menu option and select the start new instance sub menu item.  
 
