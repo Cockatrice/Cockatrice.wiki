@@ -117,7 +117,7 @@ ___
 
     > Replace all instances of Release with Debug in the various commands.
 
-03. Open Visual Studio and open the Cockatrice.sln project located under C:\Cockatrice\build
+03. Start Visual Studio and open the Cockatrice.sln project located under C:\Cockatrice\build
 04. Choose "Debug" in the Solutions Configurations drop down along the top toolbar.
 05. Right click and choose build for the following projects in the solutions explorer along the right:
 
