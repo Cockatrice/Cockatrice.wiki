@@ -14,11 +14,11 @@ The first couple of things you will need to setup in order to connect servatrice
 
 ```
 create database servatrice;
-create user 'servatrice'@'localhost' identified by 'password';
+create user 'servatrice'@'localhost' identified by 'foobar';
 grant all privileges on servatrice.* to 'servatrice'@'localhost';
 flush privileges;
 ```
-The above commands first create a new database named servatrice and then creates a local user account inside mysql named servatrice with the password of password and grants that account full permissions on the newly created database.  Next we will need to create the database structure.  From the command line run the following command to build the database table structure.
+The above commands first create a new database named servatrice and then creates a local user account inside mysql named servatrice with the password of foobar and grants that account full permissions on the newly created database.  Next we will need to create the database structure.  From the command line run the following command to build the database table structure.
 
 ```
 mysql -u servatrice -ppassword servatrice < servatrice.sql
@@ -69,7 +69,7 @@ prefix=cockatrice
 hostname=localhost
 database=servatrice
 user=servatrice
-password=password
+password=foobar
 ```
 * _**Note**_: If your servatrice server and database server are not on the same machine, update the hostname= line to specify the name of the database server you would like servatrice to connect to.  Make sure if this is the case that connectivity is properly configured allowing such things like ports on firewalls to be open.
 
