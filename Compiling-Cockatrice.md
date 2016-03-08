@@ -144,7 +144,7 @@ Next copy the Qt database drivers from the Qt versions installation folder to th
  * _**Note** If you did not compile servatrice from source you may need to install Qt in order to obtain the needed Qt database drivers._
 The files you are looking for should be named:
 
-    qsqlite.dll, qsqlmysql.dll, qsqlpsql.dll
+         qsqlite.dll, qsqlmysql.dll, qsqlpsql.dll
 
 Finally set the sql mode.  Edit the my.ini file and remove the "STRICT_TRANS_TABLES" text from the sql-mode line.
 
