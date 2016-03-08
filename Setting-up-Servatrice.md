@@ -21,7 +21,7 @@ flush privileges;
 The above commands first create a new database named servatrice and then creates a local user account inside mysql named servatrice with the password of foobar and grants that account full permissions on the newly created database.  Next we will need to create the database structure.  From the command line run the following command to build the database table structure.
 
 ```
-mysql -u servatrice -ppassword servatrice < servatrice.sql
+mysql -u servatrice -pfoobar servatrice < servatrice.sql
 ```
 * _**Note**_: the servatrice.sql file can be located under the servatrice folder from the cockatrice github repo.
 
