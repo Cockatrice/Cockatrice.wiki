@@ -60,9 +60,9 @@ Use [this](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice/e4
 
     > Win32 Open-SSL (**NOT** Light version)
 
-08. [MySQL Database Server](http://dev.mysql.com/downloads/mysql/) (only needed for servatrice, install x86 **NOT** x64)
+08. [MariaDB Database Server](https://downloads.mariadb.org/interstitial/mariadb-10.1.12/win32-packages/mariadb-10.1.12-win32.msi/from/http%3A//nyc2.mirrors.digitalocean.com/mariadb/) (only needed for servatrice, install x86 **NOT** x64)
 
-    > As of this writing version 5.7 of the server has been tested.
+    > As of this writing version 10.1.12 of the server has been tested.
 
 09. [Powershell Version 4.0](http://social.technet.microsoft.com/wiki/contents/articles/21016.how-to-install-windows-powershell-4-0.aspx)
 
@@ -133,16 +133,21 @@ You should now be able to execute either the cockatrice application, oracle appl
 
 **Note**: You should now also be able to see debug output inside the Visual Studio output window during the execution of the application.
 ___
-#### Connecting and Configuring MySQL (for use with servatrice)
+#### Connecting and Configuring MariaDB (for use with servatrice)
 First you will need to copy the mysql libraries that are included with the installer into the windows directory.
-Copy the file libmysql.dll from the {MySQL-Install-Diretory}\lib directory to C:\Windows directory.
+Copy the file libmysql.dll from the {MariaDB-Install-Diretory}\lib directory to C:\Windows directory.
 
-    Default install path for MySQL [ %ProgramFiles(x86)%\MySQL\MySQL Server 5.7\ ]
+    Default install path for MySQL [ %ProgramFiles(x86)%\MariaDB 10.1\ ]
 
-Next set the sql mode.  Edit the my.ini file and remove the "STRICT_TRANS_TABLES" text from the sql-mode line.
+Next copy the Qt database drivers from the Qt versions installation folder to the cockatrice plugins\sqldrivers directory.
+The files you are looking for should be named as follows:
 
-    my.ini file can be found in [ %PROGRAMDATA%\MySQL\MySQL Server 5.7\ ] 
-    The line should look like this: sql-mode="NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION"
+    > qsqlite.dll, qsqlmysql.dll, qsqlpsql.dll
+
+Finally set the sql mode.  Edit the my.ini file and remove the "STRICT_TRANS_TABLES" text from the sql-mode line.
+
+    my.ini file can be found in [ %ProgramFiles(x86)%\MariaDB 10.1\data\ ] 
+    The line should look like this: sql_mode="NO_ENGINE_SUBSTITUTION"
 
 After the change is made, restart your PC.
 
