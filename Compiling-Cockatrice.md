@@ -141,7 +141,7 @@ Copy the file libmysql.dll from the {MariaDB-Install-Diretory}\lib directory to 
 
 Next copy the Qt database drivers from the Qt versions installation folder to the cockatrice plugins\sqldrivers directory.
 
- * _**NOTE** If you did not compile servatrice from source you may need to install Qt in order to obtain the needed Qt database drivers._
+ * _**Note** If you did not compile servatrice from source you may need to install Qt in order to obtain the needed Qt database drivers._
 The files you are looking for should be named:
 
     qsqlite.dll, qsqlmysql.dll, qsqlpsql.dll
