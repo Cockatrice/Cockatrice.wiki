@@ -134,6 +134,11 @@ You should now be able to execute either the cockatrice application, oracle appl
 **Note**: You should now also be able to see debug output inside the Visual Studio output window during the execution of the application.
 ___
 #### Connecting and Configuring MariaDB (for use with servatrice)
+
+**THESE INSTRUCTIONS ARE NO LONGER NEEDED AFTER VERSION [cbea432].  IF YOU ARE ATTEMPTING TO RUN A SERVATRICE SERVER IN WINDOWS AND WISH TO CONNECT IT TO A DATABASE IT IS HIGHLY RECOMMENDED TO UPGRADE TO VERSION [cbea432] OR NEWER.**
+
+_This section will be removed once the official stable release contains the commits from version [cbea432]._
+
 First you will need to copy the mysql libraries that are included with the installer into the windows directory.
 Copy the file libmysql.dll from the {MariaDB-Install-Diretory}\lib directory to C:\Windows directory.
 
