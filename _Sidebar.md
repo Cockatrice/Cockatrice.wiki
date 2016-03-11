@@ -17,7 +17,7 @@
 - [[Sound Themes]]
 - [[Themes]]
 
-**Servatrice**
+**Servatrice Server**
 - [[Setting up Servatrice]]
 - [Server Maintenance](https://github.com/Cockatrice/Cockatrice/wiki/Servatrice-Server-Maintenance)
 - [FAQ / Troubleshooting](https://github.com/Cockatrice/Cockatrice/wiki/Servatrice-FAQ---Troubleshooting)
