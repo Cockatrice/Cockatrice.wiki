@@ -19,7 +19,6 @@ This page has instructions on compiling your own version from source if you don'
  - [Required Software](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#required-software)
  - [Compiling Protobuf](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#compiling-protobuf)
  - [Compiling Cockatrice](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#compiling-cockatrice)
- - [Configuring Visual Studio to allow debugging inside the IDE (GUI)](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#configuring-visual-studio-to-allow-debugging-inside-the-ide-gui)
  - [Connecting and Configuring MariaDB (for use with Servatrice)](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#connecting-and-configuring-mariadb-for-use-with-servatrice)
 
 <br>
@@ -106,32 +105,6 @@ msbuild C:\Cockatrice\build\PACKAGE.vcxproj /p:Configuration=Release..
 
 If all goes well each should compile successfully.  Once completed there will be an executable installer file located under the C:\Cockatrice\build directory. You can now close the MSBuild Command Prompt for VS2015.
 
-___
-#### Configuring Visual Studio to allow debugging inside the IDE (GUI)
-
-01. [Follow the Compiling Protobuf instructions](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#compiling-protobuf) 
-
-    > Replace all instances of the word Release with Debug in the various commands.
-
-02. [Follow the Compiling Cockatrice instructions](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#compiling-cockatrice)
-
-    > Replace all instances of the word Release with Debug in the various commands.
-
-03. Start Visual Studio and open the Cockatrice.sln project located under C:\Cockatrice\build
-04. Choose "Debug" in the Solutions Configurations drop down along the top toolbar.
-05. Right click and choose build for the following projects in the solutions explorer along the right:
-
-    > INSTALL
-
-06. Copy all the d.dll files of the folder "C:\Cockatrice\build\Release" to each of the following folders:
-
-    > "C:\Cockatrice\build\cockatrice\Debug", "C:\Cockatrice\build\oracle\Debug", "C:\Cockatrice\build\servatrice\Debug"
-
-You should now be able to execute either the cockatrice application, oracle application, or servatrice application from with in the Visual Studio IDE (GUI) by right clicking on the appropriate solutions explorer project, highlight the debug right click menu option and select the start new instance sub menu item.  
-
-**Note**: If you ever remove the "Debug" sub directories under the build folder paths mentioned above in step 06 you will need to recopy the files to the appropriate locations in order for things to operate properly again.
-
-**Note**: You should now also be able to see debug output inside the Visual Studio output window during the execution of the application.
 ___
 #### Connecting and Configuring MariaDB (for use with servatrice)
 
