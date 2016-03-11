@@ -2,7 +2,6 @@
 - [[Getting Started]]
 - [[Compiling Cockatrice]]
 - [[Updating Cockatrice]]
-- [[Setting up Servatrice]]
 - [[Tutorials]]
 
 **Debugging Cockatrice**
@@ -17,6 +16,12 @@
 - [[Custom Keyboard Shortcuts]]
 - [[Sound Themes]]
 - [[Themes]]
+
+**Servatrice**
+- [[Setting up Servatrice]]
+- [Server Maintenance](https://github.com/Cockatrice/Cockatrice/wiki/Servatrice-Server-Maintenance)
+- [FAQ / Troubleshooting](https://github.com/Cockatrice/Cockatrice/wiki/Servatrice-FAQ---Troubleshooting)
+
 
 **Helping Cockatrice**
 - [[Translation FAQ]]
