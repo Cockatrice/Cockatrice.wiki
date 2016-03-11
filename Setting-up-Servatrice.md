@@ -3,11 +3,19 @@ By default, servatrice requires no database connection to allow game play.  How 
 - [Initial Database Configuration](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-servatrice#initial-database-configuration)
 - [Updating Servatrice Configuration to use the Database](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-servatrice#updating-servatrice-configuration-to-use-the-database)
 - [User Authentication, Registration and Management](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-servatrice#user-authentication-registration-and-management)
-- [Additional Servatrice Configuration Options](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-servatrice#additional-servatrice-configuration-options)
-- [Ongoing Servatrice Server Maintenance](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-servatrice#ongoing-servatrice-server-maintenance)
-- [Server Requirements and Scaling](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-servatrice#server-requirements-and-scaling)
-- [FAQ / Troubleshooting](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-servatrice#faq--troubleshooting)
+- [Using Docker](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-Servatrice#using-docker)
 - [Additional References](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-servatrice#additional-references)
+
+```
+future sections (not existing yet)
+- [Server Requirements and Scaling](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-servatrice#server-requirements-and-scaling)
+- [Additional Servatrice Configuration Options](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-servatrice#additional-servatrice-configuration-options)
+```
+
+If you're about to run (or are already running) your own Servatrice server for Cockatrice make sure to check these topics as well:
+- [[Servatrice Server Maintenance]]
+- [[Servatrice FAQ / Troubleshooting]]
+
 
 ### Initial Database Configuration
 The first couple of things you will need to setup in order to connect servatrice to a database is the actual database itself as well as a user account able to manage that database.  It is recommended that you do not use the default administrator/root account when connecting the server to a database for security reasons. Begin by issuing the following commands with in the mysql client using an account that has the rights to create new users and databases inside mysql.
