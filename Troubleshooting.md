@@ -2,15 +2,15 @@
 
 - [I don't have sounds](#i-dont-have-sounds)
 - [I'm missing images for some cards](#im-missing-images-for-some-cards)
-- ["Failed start because MSVCP**100**.dll was not found"](https://github.com/Cockatrice/Cockatrice/wiki/Troubleshooting#failed-start-because-msvcpxxxdll-was-not-found)
-- ["Failed start because MSVCP**120**.dll was not found"](https://github.com/Cockatrice/Cockatrice/wiki/Troubleshooting#failed-start-because-msvcpxxxdll-was-not-found)
-- ["Failed start because MSVCP**140**.dll was not found"](https://github.com/Cockatrice/Cockatrice/wiki/Troubleshooting#failed-start-because-msvcpxxxdll-was-not-found)
+- ["Failed start because MSVCP**100**.dll was not found"](#failed-start-because-msvcpxxxdll-was-not-found)
+- ["Failed start because MSVCP**120**.dll was not found"](#failed-start-because-msvcpxxxdll-was-not-found)
+- ["Failed start because MSVCP**140**.dll was not found"](#failed-start-because-msvcpxxxdll-was-not-found)
 - [Avast Antivirus is flagging Cockatrice as a potential threat](#avast-antivirus-is-flagging-cockatrice-as-a-potential-threat)
 - ["Application failed to initiate correctly (0xc000001d)"](#application-failed-to-initiate-correctly-0xc000001d)
 - ["Not a valid Win32 application"](#not-a-valid-win32-application)
-- ["Unknown Error: -1" message upon login]
-(https://github.com/Cockatrice/Cockatrice/wiki/Troubleshooting#unknown-error--1-message-upon-login)
-- ["Missing Features" error upon login](https://github.com/Cockatrice/Cockatrice/wiki/Troubleshooting#missing-features-message-upon-login)
+- ["Unknown Error: -1" message upon login](#unknown-error--1-message-upon-login)
+- ["Missing Features" error upon login](#missing-features-message-upon-login)
+- [Cockatrice crashes when I try to save or load a deck](#cockatrice-crashes-when-i-try-to-save-or-load-a-deck)
 
 ## I don't have sounds
 
@@ -70,3 +70,24 @@ If you have attempted to install the updated client and still receive this messa
 ## `Missing Features` message upon login
 
 The owner of the server you are trying to connect with is requiring a set of features your client does not have.  In order to connect you will need to upgrade your client. To upgrade, download the most recent client.  Close the current client you have and backup your deck files.  Run the installer for the new client and install the client as you did when originally installing the application.
+
+## Cockatrice crashes when I try to save or load a deck
+
+This is caused in one of two ways.
+
+***First:*** another program is adding an extension to explorer and those are messing up with Qt.
+Known offenders are:
+
+- The "Dell Backup and Recovery" software installed on most DELL pcs [(source)](https://bugreports.qt.io/browse/QTBUG-41416)
+- Some versions of Dropbox [(source)](http://stackoverflow.com/questions/25270513/qfiledialoggetopenfilename-crashes-when-debugging-apparently-caused-by-projec#25272234)
+- Some versions of "Git" [(source)](http://stackoverflow.com/questions/25270513/qfiledialoggetopenfilename-crashes-when-debugging-apparently-caused-by-projec#30528981)
+
+If this is the case, try uninstalling or installing a newer version of the software.
+
+***Second:*** can you try to:
+
+- Close cockatrice
+- Browse to Cockatrice's installation folder (Usually C:\Program Files\Cockatrice or C:\Program Files (x86)\Cockatrice)
+- Rename cockatrice.exe to cockatrice2.exe
+- Double click on it in order to run it
+- Test if deck loading is working. If this fixes your problem, it's due to some internal windows black magic [(source)](https://bugreports.qt.io/browse/QTBUG-33119)
