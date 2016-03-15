@@ -87,7 +87,7 @@ If this is the case, try uninstalling or installing a newer version of the softw
 ***Second:*** can you try to:
 
 - Close cockatrice
-- Browse to Cockatrice's installation folder (Usually C:\Program Files\Cockatrice or C:\Program Files (x86)\Cockatrice)
-- Rename cockatrice.exe to cockatrice2.exe
+- Browse to Cockatrice's installation folder (Usually `C:\Program Files\Cockatrice` or `C:\Program Files (x86)\Cockatrice`)
+- Rename `cockatrice.exe` to `cockatrice2.exe`
 - Double click on it in order to run it
 - Test if deck loading is working. If this fixes your problem, it's due to some internal windows black magic [(source)](https://bugreports.qt.io/browse/QTBUG-33119)
