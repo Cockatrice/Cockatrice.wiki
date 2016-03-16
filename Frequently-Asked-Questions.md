@@ -2,7 +2,7 @@
 This page will list all frequently asked questions by the players of Cockatrice with appropriate answers
 
 * [How do I draft on Cockatrice?](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#how-do-i-draft-on-cockatrice)
-* [How do I update my database to have the latest cards?](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#how-do-i-update-my-database-to-have-the-latest-cards)
+* [How do I update my database to have the latest cards?](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#how-do-i-update-my-card-database-to-have-the-latest-cards)
 * [How do I update my tokens to have the latest ones?](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#how-do-i-update-my-tokens-to-have-the-latest-ones)
 * [I can't see a game another player made](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#i-cant-see-a-game-another-player-made)
 * [I'm not sure what just happened and need a judge](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#im-not-sure-what-just-happened-and-need-a-judge)
@@ -33,9 +33,18 @@ Currently, drafting is not supported in client. Here's a guide for [Draft.wtf](h
 
 6. Go into Cockatrice, and when you're prompted to select your deck, select this file
 
-##How do I update my database to have the latest cards?
-Check out [the updating page on the wiki](https://github.com/Cockatrice/Cockatrice/wiki/Updating-Your-Card-Database/) for information on updating your database.
+##How do I update my card database to have the latest cards?
+You update your card database by running the `Oracle` application:
+* **Windows**:<br>
+Inside Cockatrice, go to **"Cockatrice &rarr; Check for Card Updates..."** and Oracle will open.
 
+* **Mac OS X**:<br>
+Inside Cockatrice, go to **"Actions &rarr; Check for Card Updates..."** and Oracle will open.
+
+* **Linux**:<br>
+Inside Cockatrice, go to **"Cockatrice &rarr; Check for Card Updates..."** and Oracle will open.
+
+<br>
 During spoilers season, you may want to use another tool to generate an additional card database with unreleased cards. Check out the [custom cards wiki page](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets#follow-the-steps-if-youd-like-to-add-your-own-custom-cards-to-cockatrice) for more information.
 
 
