@@ -24,7 +24,7 @@ Check out [the FAQ wiki page](https://github.com/Cockatrice/Cockatrice/wiki/Freq
 
 ## "Failed start because MSVCP{XXX}.dll was not found"
 
-Your installation of windows is missing the Visual C++ runtime libraries required by Cockatrice.
+Your installation of windows is missing the Visual C++ runtime libraries required by Cockatrice, or Cockatrice is loading a wrong version of the libraries that has been previously installed by other software.
 This can be solved by using the appropriate visual c++ runtime library installer from Microsoft.
 You need to download and run the installer version matching the Cockatrice version you're running.
 
@@ -37,6 +37,10 @@ You need to download and run the installer version matching the Cockatrice versi
 If you're running a 32-bit (x86) version of Cockatrice, download and run the "vcredist_x86.exe" file.
 If you're running a 64-bit (x86_64) version of Cockatrice, download and run the "vcredist_x64.exe" file.
 If you're unsure on what version of Cockatrice you're trying to run, check the file name of the Cockatrice setup and look if it contains the "x86_64" term. Most likely you're using the 64-bit version of the app.
+
+If your PC is running a 64-bit copy of Windows and reinstalling the "vcredist_x64.exe" file didn't solve the issue, a possible workaround is to try running the 32-bit version of cockatrice, hoping that it will pick up the correct version of the library.
+
+The long solution is to inspect all the library dependencies of cockatrice with something like [Dependency Walker](http://www.dependencywalker.com/) in order to find out which library is causing the wrong version of MSVCRXXX.dll to be loaded and try to uninstall the related software until you get Cockatrice to load the correct version. Not exactly an easy and advised procedure, since it could break other software running on your pc.
 
 ## Avast Antivirus is flagging Cockatrice as a potential threat
 
