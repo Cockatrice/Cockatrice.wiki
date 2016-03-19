@@ -5,10 +5,9 @@
 - [[Tutorials]]
 
 **Debugging Cockatrice**
-- [[Debugging]]
 - [[Frequently Asked Questions]]
 - [[Troubleshooting]]
-- [[Updating Your Card Database]]
+- [[Debugging]]
 
 **Customizing Cockatrice**
 - [[Custom Cards & Sets]]
