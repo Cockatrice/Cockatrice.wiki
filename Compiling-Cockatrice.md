@@ -415,7 +415,9 @@ make -j[N]
 `[N]` being the amount of CPU's + 1 or whatever number you set in your `make.conf` under the `MAKEOPTS` flag.
 
 ### Sabayon Linux
-Install qtcore, qtmultimedia and protobuf and you should be ready to compile
+Install qtcore, qtmultimedia and protobuf and you should be ready to compile.
+
+Note that sabayon does not have GCC or cmake installed by default, so you'll need to install those as well.
 ```
 # equo i -av dev-qt/qtcore:5 dev-qt/qtmultimedia:5 dev-libs/protobuf
 ```
