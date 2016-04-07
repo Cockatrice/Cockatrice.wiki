@@ -185,11 +185,11 @@ First, install some prerequisite packages:
 ```bash
 # This repository contains a recent version of cmake
 sudo add-apt-repository -y ppa:smspillaz/cmake-master
-# Update packages list
-sudo apt-get update
 # Remove old cmake version
 sudo apt-get -y purge cmake
+# Update packages list
 sudo apt-get update
+# Install prerequisite packages
 sudo apt-get install -y build-essential g++ cmake \
     qtmobility-dev libprotobuf-dev protobuf-compiler libqt4-dev
 ```
@@ -219,10 +219,10 @@ If instead you want to try building on qt5, here's how to install some up-to-dat
 sudo add-apt-repository -y ppa:smspillaz/cmake-master
 # This repository contains Qt 5
 sudo add-apt-repository -y ppa:beineri/opt-qt542
-# Update packages list
-sudo apt-get update
 # Remove old cmake version
 sudo apt-get -y purge cmake
+# Update packages list
+sudo apt-get update
 # Install packages
 sudo apt-get install -y build-essential g++ libsqlite3-dev\
     qt54base qt54webkit qt54tools qt54svg qt54multimedia \
@@ -241,10 +241,10 @@ You first need to install some prerequisite packages:
 ```bash
 # This repository contains a recent version of cmake
 sudo add-apt-repository -y ppa:smspillaz/cmake-master
-# Update packages list
-sudo apt-get update
 # Remove old cmake version
 sudo apt-get -y purge cmake
+# Update packages list
+sudo apt-get update
 # Install the needed prerequisites
 sudo apt-get install -y git build-essential g++ cmake \
     libprotobuf-dev protobuf-compiler \
