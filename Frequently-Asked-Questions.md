@@ -21,7 +21,7 @@ If you're on **Mac OS X**, click on <kbd>Actions</kbd> and then on <kbd>Register
 When the register to server dialogue appears input the desired server information.<br>
 *You'll most likely find them on the server's website.*
 
-For example, this are the information of the commonly used [Woogerworks server](http://woogerworks.com):
+For example, this is the information of the commonly used [Woogerworks server](http://woogerworks.com):
 
     Host: cockatrice.woogerworks.com
     Port: 4747
