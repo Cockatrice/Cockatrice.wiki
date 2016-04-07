@@ -182,13 +182,19 @@ This command will fix the ```qsqlmysql``` plugin pointing it from the old, hardc
 
 Ubuntu Precise is quite old, so we'll stick on using Qt4 for this build.
 First, install some prerequisite packages:
-```
+```bash
+# This repository contains a recent version of cmake
+sudo add-apt-repository -y ppa:smspillaz/cmake-master
+# Update packages list
+sudo apt-get update
+# Remove old cmake version
+sudo apt-get -y purge cmake
 sudo apt-get update
 sudo apt-get install -y build-essential g++ cmake \
     qtmobility-dev libprotobuf-dev protobuf-compiler libqt4-dev
 ```
 Then, grab the cockatrice source code and create a directory to host the build:
-```
+```bash
 # Get a copy of Cockatrice's source code
 git clone git://github.com/Cockatrice/Cockatrice
 # Create a directory to host the build process
@@ -198,7 +204,7 @@ cd build
 ```
 
 Now, configure the build and install
-```
+```bash
 # Configure the build
 cmake .. -DWITH_SERVER=1
 # Compile Cockatrice
@@ -208,17 +214,19 @@ sudo make install
 ```
 
 If instead you want to try building on qt5, here's how to install some up-to-date cmake and qt packages:
-```
-# This repository contains cmake 3
-sudo add-apt-repository -y ppa:george-edison55/precise-backports
+```bash
+# This repository contains a recent version of cmake
+sudo add-apt-repository -y ppa:smspillaz/cmake-master
 # This repository contains Qt 5
 sudo add-apt-repository -y ppa:beineri/opt-qt542
-# Update packages
+# Update packages list
 sudo apt-get update
+# Remove old cmake version
+sudo apt-get -y purge cmake
 # Install packages
 sudo apt-get install -y build-essential g++ libsqlite3-dev\
     qt54base qt54webkit qt54tools qt54svg qt54multimedia \
-    cmake cmake-data libprotobuf-dev protobuf-compiler
+    cmake libprotobuf-dev protobuf-compiler
 ```
 
 To tell cmake you want to use the Qt5 libraries:
@@ -230,9 +238,13 @@ To run servatrice with a database you will also need to install `libqt5sql5-mysq
 ### Ubuntu 14.xx
 These instructions have been tested on Ubuntu 14.04 LTS (Trusty Tahr).
 You first need to install some prerequisite packages:
-```
+```bash
+# This repository contains a recent version of cmake
+sudo add-apt-repository -y ppa:smspillaz/cmake-master
 # Update packages list
 sudo apt-get update
+# Remove old cmake version
+sudo apt-get -y purge cmake
 # Install the needed prerequisites
 sudo apt-get install -y git build-essential g++ cmake \
     libprotobuf-dev protobuf-compiler \
@@ -241,7 +253,7 @@ sudo apt-get install -y git build-essential g++ cmake \
 ```
 
 Then, grab the cockatrice source code and create a directory to host the build:
-```
+```bash
 # Get a copy of Cockatrice's source code
 git clone git://github.com/Cockatrice/Cockatrice
 # Create a directory to host the build process
@@ -251,15 +263,18 @@ cd build
 ```
 
 Now, configure the build and create a deb package
-```
+```bash
 # Configure the build
 cmake .. -DWITH_SERVER=1
+# Alternatively, if you want to create a debug build to troubleshoot issues:
+# cmake .. -DWITH_SERVER=1 -DCMAKE_BUILD_TYPE=Debug
+
 # Compile Cockatrice and build a debian package
 make package -j2
 ```
 
 At last, install the package. Currently the appmenu-qt5 package is broken on ubuntu (https://bugs.launchpad.net/appmenu-qt5/+bug/1380702), so you want to remove it in order to get working hotkeys.
-```
+```bash
 # Install the package
 sudo dpkg -i Cockatrice*.deb
 # Hotkeys are currently broken for Qt5 apps on ubuntu
