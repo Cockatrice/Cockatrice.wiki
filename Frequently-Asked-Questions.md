@@ -1,14 +1,31 @@
 # Frequently Asked Questions (F.A.Q.)
 This page will list all frequently asked questions by the players of Cockatrice with appropriate answers
 
-* [How do I draft on Cockatrice?](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#how-do-i-draft-on-cockatrice)
-* [How do I update my database to have the latest cards?](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#how-do-i-update-my-card-database-to-have-the-latest-cards)
-* [How do I update my tokens to have the latest ones?](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#how-do-i-update-my-tokens-to-have-the-latest-ones)
-* [I can't see a game another player made](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#i-cant-see-a-game-another-player-made)
-* [I'm not sure what just happened and need a judge](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#im-not-sure-what-just-happened-and-need-a-judge)
-* [Are there shortcuts for Cockatrice?](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#are-there-shortcuts-for-cockatrice)
-* [How do I add custom art for a single card?](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#how-do-i-add-custom-art-for-a-single-card)
-* [Where are replay files saved?](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#where-are-replay-files-saved)
+* [How to register an account?](#how-to-register-an-account) 
+* [How do I draft on Cockatrice?](#how-do-i-draft-on-cockatrice)
+* [How do I update my database to have the latest cards?](#how-do-i-update-my-card-database-to-have-the-latest-cards)
+* [How do I update my tokens to have the latest ones?](#how-do-i-update-my-tokens-to-have-the-latest-ones)
+* [I can't see a game another player made](#i-cant-see-a-game-another-player-made)
+* [I'm not sure what just happened and need a judge](#im-not-sure-what-just-happened-and-need-a-judge)
+* [Are there shortcuts for Cockatrice?](#are-there-shortcuts-for-cockatrice)
+* [How do I add custom art for a single card?](#how-do-i-add-custom-art-for-a-single-card)
+* [Where are replay files saved?](#where-are-replay-files-saved)
+
+
+##How to register an account?
+First, make sure you're using a recently downloaded version of the client.<br>
+If you're on **Windows**, click on the <kbd>Cockatrice</kbd> menu and then <kbd>Register to server...</kbd><br>
+If you're on **Mac OS X**, click on <kbd>Actions</kbd> and then on <kbd>Register to server...</kbd>
+
+
+When the register to server dialogue appears input the desired server information.<br>
+*You'll most likely find them on the server's website.*
+
+For example, this are the information of the commonly used [Woogerworks server](http://woogerworks.com):
+
+    Host: cockatrice.woogerworks.com
+    Port: 4747
+
 
 ##How do I draft on Cockatrice?
 Currently, drafting is not supported in client. Here's a guide for [Draft.wtf](http://draft.wtf)
