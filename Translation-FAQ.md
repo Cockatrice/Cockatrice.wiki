@@ -24,6 +24,7 @@ Your contribution will be highly appreciated!
 - [What does the `&` characters in translations stand for?](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-what-does-the--characters-in-translations-stand-for)
 - [What are the ⏎ symbols in translations?](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-what-are-the--symbols-in-translations)
 - [Which "You" should I go for? My language differs between informal and formal "You"!<br>(or other special characteristics related to your language)](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-which-you-should-i-go-for-my-language-differs-between-informal-and-formal-you)
+- [How to deal with diverse gender identities in messages](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-how-to-deal-with-diverse-gender-identities-in messages)
 - [I don't know how to use the interface and the in-browser-editor...](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-i-dont-know-how-to-use-the-interface-and-the-in-browser-editor)
 - [I want to get notified about source file updates etc. to adjust my translation strings as soon as possible.](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-i-want-to-get-notified-about-source-file-updates-etc-to-adjust-my-translation-strings-as-soon-as-possible)
 - [How can I test my translation?](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-how-can-i-test-my-translation)
@@ -58,6 +59,12 @@ The Transifex Editor in the browser automatically displays them after you hit <k
 #####_(or other special characteristics related to your language)_
 **A:** We can't tell you how to do it right in your language... :)<br>
 Try to choose idiomatic wordings and orientate yourself towards other computer programs and keep the card games background in mind. Generally speaking, most languages might tend to use a more formal tone for user interfaces.
+<br><br>
+
+##### Q: How to deal with diverse gender identities in messages?
+**A:** The better solution is to stay neutral.<br>
+Since April 2016 we decided to drop the support for different messages based upon the gender of the players. The major motivations are trying to avoid harassment between players and minimize the translator's efforts.
+All the messages should now use neutral pronouns when they are available ("they" for English, "hen" for Swedish, etc) but that if there's no acceptable method for it in your language, just use whatever makes sense.
 <br><br>
 
 > _under construction!_
