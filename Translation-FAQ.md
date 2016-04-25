@@ -24,7 +24,7 @@ Your contribution will be highly appreciated!
 - [What does the `&` characters in translations stand for?](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-what-does-the--characters-in-translations-stand-for)
 - [What are the ⏎ symbols in translations?](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-what-are-the--symbols-in-translations)
 - [Which "You" should I go for? My language differs between informal and formal "You"!<br>(or other special characteristics related to your language)](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-which-you-should-i-go-for-my-language-differs-between-informal-and-formal-you)
-- [How to deal with diverse gender identities in messages](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-how-to-deal-with-diverse-gender-identities-in messages)
+- [How to deal with diverse gender identities in messages](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-how-to-deal-with-diverse-gender-identities-in-messages)
 - [I don't know how to use the interface and the in-browser-editor...](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-i-dont-know-how-to-use-the-interface-and-the-in-browser-editor)
 - [I want to get notified about source file updates etc. to adjust my translation strings as soon as possible.](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-i-want-to-get-notified-about-source-file-updates-etc-to-adjust-my-translation-strings-as-soon-as-possible)
 - [How can I test my translation?](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-how-can-i-test-my-translation)
