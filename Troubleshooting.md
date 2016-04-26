@@ -2,9 +2,10 @@
 
 - [I don't have sounds](#i-dont-have-sounds)
 - [I'm missing images for some cards](#im-missing-images-for-some-cards)
-- ["Failed start because MSVCP**100**.dll was not found"](#failed-start-because-msvcpxxxdll-was-not-found)
-- ["Failed start because MSVCP**120**.dll was not found"](#failed-start-because-msvcpxxxdll-was-not-found)
-- ["Failed start because MSVCP**140**.dll was not found"](#failed-start-because-msvcpxxxdll-was-not-found)
+- ["I get a `0xc000007b` error message"](#failed-start-because-msvcpxxxdll-was-not-found-0xc000007b)
+- ["Failed start because MSVCP**100**.dll was not found"](#failed-start-because-msvcpxxxdll-was-not-found-0xc000007b)
+- ["Failed start because MSVCP**120**.dll was not found"](#failed-start-because-msvcpxxxdll-was-not-found-0xc000007b)
+- ["Failed start because MSVCP**140**.dll was not found"](#failed-start-because-msvcpxxxdll-was-not-found-0xc000007b)
 - [Avast Antivirus is flagging Cockatrice as a potential threat](#avast-antivirus-is-flagging-cockatrice-as-a-potential-threat)
 - ["Application failed to initiate correctly (0xc000001d)"](#application-failed-to-initiate-correctly-0xc000001d)
 - ["Not a valid Win32 application"](#not-a-valid-win32-application)
@@ -23,7 +24,7 @@ On Ubuntu, make sure you have both `libqt5multimedia5` and `libqt5multimedia5-pl
 
 Check out [the FAQ wiki page](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#some-of-my-cards-dont-have-art) for more info.
 
-## "Failed start because MSVCP{XXX}.dll was not found"
+## "Failed start because MSVCP{XXX}.dll was not found (0xc000007b)"
 
 Your installation of windows is missing the Visual C++ runtime libraries required by Cockatrice, or Cockatrice is loading a wrong version of the libraries that has been previously installed by other software.
 This can be solved by using the appropriate visual c++ runtime library installer from Microsoft.
