@@ -23,7 +23,7 @@ On Ubuntu, make sure you have both `libqt5multimedia5` and `libqt5multimedia5-pl
 
 Check out [the FAQ wiki page](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#some-of-my-cards-dont-have-art) for more info.
 
-## "Failed start because MSVCP{XXX}.dll was not found (0xc000007b)"
+## "Failed start because MSVCP{XXX}.dll was not found"
 
 Your installation of windows is missing the Visual C++ runtime libraries required by Cockatrice, or Cockatrice is loading a wrong version of the libraries that has been previously installed by other software.
 This can be solved by using the appropriate visual c++ runtime library installer from Microsoft.
