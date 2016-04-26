@@ -2,13 +2,12 @@
 
 - [I don't have sounds](#i-dont-have-sounds)
 - [I'm missing images for some cards](#im-missing-images-for-some-cards)
-- ["I get a `0xc000007b` error message"](#failed-start-because-msvcpxxxdll-was-not-found-0xc000007b)
-- ["Failed start because MSVCP**100**.dll was not found"](#failed-start-because-msvcpxxxdll-was-not-found-0xc000007b)
-- ["Failed start because MSVCP**120**.dll was not found"](#failed-start-because-msvcpxxxdll-was-not-found-0xc000007b)
-- ["Failed start because MSVCP**140**.dll was not found"](#failed-start-because-msvcpxxxdll-was-not-found-0xc000007b)
+- ["Failed start because MSVCP**100**.dll was not found"](#failed-start-because-msvcpxxxdll-was-not-found)
+- ["Failed start because MSVCP**120**.dll was not found"](#failed-start-because-msvcpxxxdll-was-not-found)
+- ["Failed start because MSVCP**140**.dll was not found"](#failed-start-because-msvcpxxxdll-was-not-found)
 - [Avast Antivirus is flagging Cockatrice as a potential threat](#avast-antivirus-is-flagging-cockatrice-as-a-potential-threat)
 - ["Application failed to initiate correctly (0xc000001d)"](#application-failed-to-initiate-correctly-0xc000001d)
-- ["Not a valid Win32 application"](#not-a-valid-win32-application)
+- ["Not a valid Win32 application (0xc000007b)"](#not-a-valid-win32-application-0xc000007b)
 - ["This app can't run on your PC"](#not-a-valid-win32-application)
 - ["Unknown Error: -1" message upon login](#unknown-error--1-message-upon-login)
 - ["Missing Features" error upon login](#missing-features-message-upon-login)
@@ -56,7 +55,7 @@ Technical details: since version 5.3, the Qt libraries used by Cockatrice are co
 
 The other item that could cause this issue is anti malware applications preventing the cockatrice program from running. If you have a program such as Malware Bytes verify that the cockatrice application is not being blocked from running by your malware application.
 
-## "Not a valid Win32 application"
+## "Not a valid Win32 application (0xc000007b)"
 On Windows 10 the message might be **"This app can't run on your PC"**
 
 It looks like you're trying to run 64 bit binaries (x86_64) of the application on a 32 bit version of windows.<br>
