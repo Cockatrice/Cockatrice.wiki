@@ -29,15 +29,19 @@ Your installation of windows is missing the Visual C++ runtime libraries require
 This can be solved by using the appropriate visual c++ runtime library installer from Microsoft.
 You need to download and run the installer version matching the Cockatrice version you're running.
 
-["Failed start because MSVCP**100**.dll was not found"](https://www.microsoft.com/en-us/download/details.aspx?id=5555)
-
-["Failed start because MSVCP**120**.dll was not found"](https://www.microsoft.com/en-us/download/details.aspx?id=40784)
-
-["Failed start because MSVCP**140**.dll was not found"](https://www.microsoft.com/en-us/download/details.aspx?id=48145)
+**Read all of the instructions here first!**
 
 If you're running a 32-bit (x86) version of Cockatrice, download and run the "vcredist_x86.exe" file.
 If you're running a 64-bit (x86_64) version of Cockatrice, download and run the "vcredist_x64.exe" file.
 If you're unsure on what version of Cockatrice you're trying to run, check the file name of the Cockatrice setup and look if it contains the "x86_64" term. Most likely you're using the 64-bit version of the app.
+
+
+`Failed start because MSVCP100.dll was not found` → [Download "MSVCP**100**.dll" from Microsoft](https://www.microsoft.com/en-us/download/details.aspx?id=5555)<br>
+
+`Failed start because MSVCP120.dll was not found` → [Download "MSVCP**120**.dll" from Microsoft](https://www.microsoft.com/en-us/download/details.aspx?id=40784)<br>
+
+`Failed start because MSVCP140.dll was not found` → [Download "MSVCP**140**.dll" from Microsoft](https://www.microsoft.com/en-us/download/details.aspx?id=48145)<br>
+
 
 If your PC is running a 64-bit copy of Windows and reinstalling the "vcredist_x64.exe" file didn't solve the issue, a possible workaround is to try running the 32-bit version of cockatrice, hoping that it will pick up the correct version of the library.
 
