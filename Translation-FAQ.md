@@ -83,15 +83,16 @@ All the messages should now use neutral pronouns when they are available ("they"
 <br><br>
 
 ##### Q: How can I test my translation?
-**normal A:** You'll have to wait for someone providing a cockatrice build that includes your updated translation. You can get a weekly build from [woogerworks.com](http://www.woogerworks.com/files/cockatrice_weeklybuilds/), so it should just be a matter of waiting some time.<br>
-We might review it first before including it in the app, though.
+**normal A:** You'll have to wait for someone providing a cockatrice build that includes your updated translations. You can get the most recent development releases from our [official homepage](https://cockatrice.github.com), so it should just be a matter of waiting some time.<br>
+We might review it first or wait for more changes to happen before we include it in the app, though.
+You could always talk to us and ask for a faster implementation!
 
 **advanced A:** You can [compile your own binaries](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice) - make sure to integrate your changed .ts files downloaded from transifex in `/cockatrice/translations/` and `/oracle/translations/`!
 <br><br>
 
 ##### Q: I'm stuck with translations and need visual support to go on!
 **A:** Drop us a line and we try to include the most recent translation you've done in a weekly build as soon as possible!<br>
-[Filing a GitHub issue](https://github.com/Cockatrice/Cockatrice/issues/new), [joining the Gitter chat](https://gitter.im/Cockatrice/Cockatrice) or writing a message to a Maintainer/Team Manager on [Transifex](https://www.transifex.com/projects/p/cockatrice/) might be best for this.
+[Filing a GitHub issue](https://github.com/Cockatrice/Cockatrice/issues/new) ([How?](https://github.com/Cockatrice/Cockatrice/wiki/How-to-Create-a-GitHub-Ticket), [joining the Gitter chat](https://gitter.im/Cockatrice/Cockatrice) or writing a message to a Maintainer/Team Manager on [Transifex](https://www.transifex.com/projects/p/cockatrice/) might be best for this.
 
 <br><br>
 More information, guides and tutorials can be found here: [Transifex Documentation](http://docs.transifex.com/).
