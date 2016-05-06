@@ -92,7 +92,7 @@ You could always talk to us and ask for a faster implementation!
 
 ##### Q: I'm stuck with translations and need visual support to go on!
 **A:** Drop us a line and we try to include the most recent translation you've done in a weekly build as soon as possible!<br>
-[Filing a GitHub issue](https://github.com/Cockatrice/Cockatrice/issues/new) ([How?](https://github.com/Cockatrice/Cockatrice/wiki/How-to-Create-a-GitHub-Ticket), [joining the Gitter chat](https://gitter.im/Cockatrice/Cockatrice) or writing a message to a Maintainer/Team Manager on [Transifex](https://www.transifex.com/projects/p/cockatrice/) might be best for this.
+[Filing a GitHub issue](https://github.com/Cockatrice/Cockatrice/issues/new) ([How?](https://github.com/Cockatrice/Cockatrice/wiki/How-to-Create-a-GitHub-Ticket)), [joining the Gitter chat](https://gitter.im/Cockatrice/Cockatrice) or writing a message to a Maintainer/Team Manager on [Transifex](https://www.transifex.com/projects/p/cockatrice/) might be best for this.
 
 <br><br>
 More information, guides and tutorials can be found here: [Transifex Documentation](http://docs.transifex.com/).
