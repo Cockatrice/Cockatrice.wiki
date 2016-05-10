@@ -12,7 +12,7 @@
 - ["Unknown Error: -1" message upon login](#unknown-error--1-message-upon-login)
 - ["Missing Features" error upon login](#missing-features-message-upon-login)
 - [Cockatrice crashes when I try to save or load a deck](#cockatrice-crashes-when-i-try-to-save-or-load-a-deck)
-- [Cockatrice can't load my gtk theme](#cockatrice-can't-load-my-gtk-theme)
+- [Cockatrice can't load my gtk theme](#cockatrice-cant-load-my-gtk-theme)
 
 ## I don't have sounds
 
