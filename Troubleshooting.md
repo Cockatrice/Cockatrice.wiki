@@ -110,4 +110,4 @@ The issue is apparently solved if libgnome package is installed in your system, 
 [Qt]
 style=GTK+
 ```
-Cockatrice loads with both gtk2 and gtk3 themes.
+Cockatrice is able to load both gtk2 and gtk3 themes.
