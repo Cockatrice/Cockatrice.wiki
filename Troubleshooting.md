@@ -12,7 +12,7 @@
 - ["Unknown Error: -1" message upon login](#unknown-error--1-message-upon-login)
 - ["Missing Features" error upon login](#missing-features-message-upon-login)
 - [Cockatrice crashes when I try to save or load a deck](#cockatrice-crashes-when-i-try-to-save-or-load-a-deck)
-- [Cockatrice can't load my gtk theme]
+- [Cockatrice can't load my gtk theme](#cockatrice-can't-load-my-gtk-theme)
 
 ## I don't have sounds
 
@@ -105,8 +105,8 @@ If this is the case, try uninstalling or installing a newer version of the softw
 
 ## Cockatrice can't load my gtk theme
 The issue is apparently solved if libgnome package is installed in your system, but there's a way to fix this without having to install it. Edit your ~/.config/Trolltech.conf file and add the following lines
-```
 
+```
 [Qt]
 style=GTK+
 ```
