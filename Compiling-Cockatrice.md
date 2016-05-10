@@ -391,7 +391,26 @@ $ make
 
 For **Debian 8 (Jessie)**, you need to **exchange the first line** and use this instead:<br>
 ```
-# apt-get install -y build-essential g++ cmake qtmobility-dev libprotobuf-dev protobuf-compiler
+# apt-get install -y build-essential g++ cmake qtmobility-dev libprotobuf-dev protobuf-compiler qt4-dev-tools
+```
+NOTE: Cockatrice will require you to have a 3.10 or higher version of cmake. Current Debian stable repository has version 3.0.2 of cmake in it. The rest of the packages work on their supported version of current Debian stable release, so you might want to install them first and install cmake separately after that (I recommend this). 
+
+You will need to enable testing repository in order to install a cmake version that works with Cockatrice. Edit your '/etc/apt/sources.list' file and add the following lines.
+
+```
+deb http://ftp.us.debian.org/debian/ stretch main contrib 
+deb-src http://ftp.us.debian.org/debian/ stretch main contrib 
+```
+
+Once you're done with that, update apt-get to download the package lists from testing repository.
+
+```
+# apt-get update
+```
+
+Now you can install a suitable version of the cmake package.
+```
+# apt-get install cmake
 ```
 
 ### Gentoo Linux
