@@ -50,7 +50,7 @@ Use [this](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice/e4
     > During installation select the defaults with the exception of "Use Git from the Windows Command Prompt" and "Use Windows default console window".
 
 05. [Nullsoft Scriptable Install System ](https://prdownloads.sourceforge.net/nsis/nsis-3.0b1-setup.exe?download)
-06. [GnuWin zLib](https://gnuwin32.sourceforge.net/downlinks/zlib.php)
+06. [GnuWin zLib](http://gnuwin32.sourceforge.net/downlinks/zlib.php)
 
     > There's an known bug in the gnuwin32's zlib package.<br>(https://sourceforge.net/p/gnuwin32/bugs/169/)<br>To resolve edit c:\program files (x86)\GnuWin32\include\zconf.h with admin rights.<br>At line #287 and change `#if 1` to `#ifdef HAVE_UNISTD_H`
 
