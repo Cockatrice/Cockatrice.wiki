@@ -14,6 +14,8 @@ When adding a custom download link, you'll probably need to use a few references
     + Example: Theros
 + **!setname_lower!** &rarr; Set Name (lowercase)
     + Example: theros
++ **!setnumber!** &rarr; Number of the card in the set
+    + Example: 5
 
 <hr>
 
