@@ -56,7 +56,7 @@ The Oracle tool incorporates the zlib libraries to handle zip files. At some poi
 
 This can be caused by a couple of issue's.  The first may be your computer processor is missing some instructions needed to run software made with Qt5: you should stick with a Cockatrice version built with Qt4, still compatible with your computer's processor.
 
-Technical details: since version 5.3, the Qt libraries used by Cockatrice are compiled by default with [SSE2](http://en.wikipedia.org/wiki/SSE2) support enabled. More details if needed: [#219](https://github.com/Cockatrice/Cockatrice/issues/219)
+Technical details: since version 5.3, the Qt libraries used by Cockatrice are compiled by default with [SSE2](https://en.wikipedia.org/wiki/SSE2) support enabled. More details if needed: [#219](https://github.com/Cockatrice/Cockatrice/issues/219)
 
 The other item that could cause this issue is anti malware applications preventing the cockatrice program from running. If you have a program such as Malware Bytes verify that the cockatrice application is not being blocked from running by your malware application.
 
@@ -90,8 +90,8 @@ This is caused in one of two ways.
 Known offenders are:
 
 - The "Dell Backup and Recovery" software installed on most DELL pcs [(source)](https://bugreports.qt.io/browse/QTBUG-41416)
-- Some versions of Dropbox [(source)](http://stackoverflow.com/questions/25270513/qfiledialoggetopenfilename-crashes-when-debugging-apparently-caused-by-projec#25272234)
-- Some versions of "Git" [(source)](http://stackoverflow.com/questions/25270513/qfiledialoggetopenfilename-crashes-when-debugging-apparently-caused-by-projec#30528981)
+- Some versions of Dropbox [(source)](https://stackoverflow.com/questions/25270513/qfiledialoggetopenfilename-crashes-when-debugging-apparently-caused-by-projec#25272234)
+- Some versions of "Git" [(source)](https://stackoverflow.com/questions/25270513/qfiledialoggetopenfilename-crashes-when-debugging-apparently-caused-by-projec#30528981)
 
 If this is the case, try uninstalling or installing a newer version of the software.
 
