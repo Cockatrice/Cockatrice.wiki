@@ -19,7 +19,6 @@ This page has instructions on compiling your own version from source if you don'
  - [Required Software](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#required-software)
  - [Compiling Protobuf](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#compiling-protobuf)
  - [Compiling Cockatrice](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#compiling-cockatrice)
- - [Connecting and Configuring MariaDB (for use with Servatrice)](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#connecting-and-configuring-mariadb-for-use-with-servatrice)
 
 <br>
 
@@ -38,11 +37,11 @@ Use [this](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice/e4
 
     > 2015 Community edition is recommended
 
-02. [Qt libraries](http://download.qt.io/official_releases/online_installers/qt-unified-windows-x86-online.exe)
+02. [Qt libraries](https://download.qt.io/official_releases/online_installers/qt-unified-windows-x86-online.exe)
 
     > You only need to install Qt->Qt5.6->msvc2015 32-bit
 
-03. [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.2-win32-x86.exe) 
+03. [CMake](https://www.cmake.org/files/v3.0/cmake-3.0.2-win32-x86.exe) 
 
     > Choose to add CMake to the System path for all users.
 
@@ -50,10 +49,10 @@ Use [this](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice/e4
 
     > During installation select the defaults with the exception of "Use Git from the Windows Command Prompt" and "Use Windows default console window".
 
-05. [Nullsoft Scriptable Install System ](http://prdownloads.sourceforge.net/nsis/nsis-3.0b1-setup.exe?download)
-06. [GnuWin zLib](http://gnuwin32.sourceforge.net/downlinks/zlib.php)
+05. [Nullsoft Scriptable Install System ](https://prdownloads.sourceforge.net/nsis/nsis-3.0b1-setup.exe?download)
+06. [GnuWin zLib](https://gnuwin32.sourceforge.net/downlinks/zlib.php)
 
-    > There's an known bug in the gnuwin32's zlib package.<br>(http://sourceforge.net/p/gnuwin32/bugs/169/)<br>To resolve edit c:\program files (x86)\GnuWin32\include\zconf.h with admin rights.<br>At line #287 and change `#if 1` to `#ifdef HAVE_UNISTD_H`
+    > There's an known bug in the gnuwin32's zlib package.<br>(https://sourceforge.net/p/gnuwin32/bugs/169/)<br>To resolve edit c:\program files (x86)\GnuWin32\include\zconf.h with admin rights.<br>At line #287 and change `#if 1` to `#ifdef HAVE_UNISTD_H`
 
 07. [OpenSSL for Windows](http://slproweb.com/products/Win32OpenSSL.html)
 
@@ -106,36 +105,6 @@ msbuild C:\Cockatrice\build\PACKAGE.vcxproj /p:Configuration=Release..
 If all goes well each should compile successfully.  Once completed there will be an executable installer file located under the C:\Cockatrice\build directory. You can now close the MSBuild Command Prompt for VS2015.
 
 ___
-#### Connecting and Configuring MariaDB (for use with servatrice)
-
-**THESE INSTRUCTIONS ARE NO LONGER NEEDED AFTER VERSION [cbea432].  IF YOU ARE ATTEMPTING TO RUN A SERVATRICE SERVER IN WINDOWS AND WISH TO CONNECT IT TO A DATABASE IT IS HIGHLY RECOMMENDED TO UPGRADE TO VERSION [cbea432] OR NEWER.**
-
-_This section will be removed once the official stable release contains the commits from version [cbea432]._
-
-First you will need to copy the mysql libraries that are included with the installer into the windows directory.
-Copy the file libmysql.dll from the {MariaDB-Install-Diretory}\lib directory to C:\Windows directory.
-
-    Default install path for MariaDB [ %ProgramFiles(x86)%\MariaDB 10.1\ ]
-
-Next copy the Qt database drivers from the Qt versions installation folder to the cockatrice plugins\sqldrivers directory.
-
- * _**Note** If you did not compile servatrice from source you may need to install Qt in order to obtain the needed Qt database drivers._
-The files you are looking for should be named:
-
-         qsqlite.dll, qsqlmysql.dll, qsqlpsql.dll
-
-Finally set the sql mode.  Edit the my.ini file and remove the "STRICT_TRANS_TABLES" text from the sql-mode line.
-
-    my.ini file can be found in [ %ProgramFiles(x86)%\MariaDB 10.1\data\ ] 
-    The line should look like this: sql_mode="NO_ENGINE_SUBSTITUTION"
-
-After the change is made, restart your PC.
-
-Finally, edit your servatrice.ini and setup the [database] section accordingly.
-
- * _**Note**:  If you do not want to pass the "--config" option through command line to start servatrice, the servatrice.ini configuration file will need to be placed in the %LOCALAPPDATA%\Cockatrice\Servatrice\ folder._
-
-___
 
 ## On OS X
 You can compile cockatrice manually following the instructions in the [README](https://github.com/Cockatrice/Cockatrice#readme) after installing the dependencies.
@@ -165,7 +134,7 @@ For manual compiling, install dependencies `sudo port install qt4-mac protobuf-c
 For servatrice, you also need to install `libgcrypt`.
 
 #### About using Qt's official packages
-If you plan to use Qt's official packages from http://www.qt.io/download-open-source/ to build servatrice, you'll get an error when building the package. This is due to the fact that the Qt's Mysql plugin is built with an hardcoded path that needs to be fixed depending on where MySql / MariaDB has been installed on your box.
+If you plan to use Qt's official packages from https://www.qt.io/download-open-source/ to build servatrice, you'll get an error when building the package. This is due to the fact that the Qt's Mysql plugin is built with an hardcoded path that needs to be fixed depending on where MySql / MariaDB has been installed on your box.
 Example: if you installed MariaDB using Homebrew, you can fix the plugin running this command:
 ```
 install_name_tool -change \
@@ -287,7 +256,7 @@ sudo apt-get remove appmenu-qt5
 Cockatrice is available compiled with Qt5 in the AUR as [cockatrice-git](https://aur.archlinux.org/packages/cockatrice-git/)
 
 ### Fedora / CentOS Linux
-An unofficial Fedora build maintained by @subpop is [available on copr](http://copr.fedoraproject.org/coprs/linkdupont/fedora-link-extras/package/cockatrice/). You can also compile with the instructions below:
+An unofficial Fedora build maintained by @subpop is [available on copr](https://copr.fedoraproject.org/coprs/linkdupont/fedora-link-extras/package/cockatrice/). You can also compile with the instructions below:
 
 Start by installing the EPEL repository requirements
 
