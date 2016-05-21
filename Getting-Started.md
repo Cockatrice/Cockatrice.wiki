@@ -1,6 +1,9 @@
 <br>
 <pre>
-This is not useful at the moment. Work in progress... check back later!
+This is not useful at the moment. Many parts are broken. Work in progress... check back later!
+</pre>
+<pre>
+(mostly just a simple copy&paste from old and outdated manual.pdf file!)
 </pre>
 <br>
 <br>
@@ -22,10 +25,10 @@ Downloading and Installing the Cockatrice Program
 See [[Compiling Cockatrice]]
 
 
-Downloading Card Database Using the Oracle
+Downloading Card Database Using "Oracle"
 ------------------------------------------
 
-x
+"Cockatrice" --> "Check for card updates..."
 
 
 Editing Set Order and Preference of Card Art
@@ -571,7 +574,6 @@ Game Type
 :   These check boxes have no effect on the game. They inform other
     Users browsing the Games list of what format your game is. Users can
     choose to view only games of a certain Type/Format.
-    (<http://en.wikipedia.org/wiki/Magic:_The_Gathering_formats>)
 
 ### Joining a Game
 
@@ -664,16 +666,13 @@ from the menu that appears select “Remove from buddy list”.
 Dealing with and Preventing Unpleasantries
 ------------------------------------------
 
-Make a screenshot, there are several free programs available.
-Right-Click a username to add to Ignore List.
+Talk to the mod team on your server and report them! Screenshots always help.
+You can also right-click a username to add them to your `Ignore List`.
 
 Frequently Asked Questions (FAQ)
 ================================
 
-How to update the card database
--------------------------------
-
-[[Updating Your Card Database]]
+[[Frequently-Asked-Questions]]
 
 
 Change Card Art / Custom Card Art
@@ -714,21 +713,8 @@ This process is the same for changing cards to custom images.
 NOTE: Other Cockatrice players will not see your higher resolution card
 art, they will only see the image they have in their own database.
 
-Booster drafts
---------------
 
-Cockatrice does not support booster drafts, so players need to use an
-external service for this.
-
-Most people use <http://draft.wtf>.
-
-What is Legacy / Vintage / EDH?
--------------------------------
-
-x
-
-
-Linking cards and URLs in the Cockatrice chat.
+Linking cards in the Cockatrice chat.
 ----------------------------------------------
 
 The Cockatrice chat supports linking of cards and URLs by use of certain
@@ -742,22 +728,6 @@ card, surrounded by the [card] and [/card] tags.
 For example:
 
     [card]Card Name[/card]
-
-### How to link a URL in the Cockatrice chat
-
-To link a URL in the Cockatrice chat, type out the URL, surrounded by
-the `[url]` and `[/url]` tags.
-
-For example:
-
-    [url]http://www.link.com[/url]
-    [url]url.com[/url]
-
-Servatrice
-======================
-
-[[Setting up Servatrice]]
-
 
 <br><br>
 ----
