@@ -10,6 +10,7 @@ This page will list all frequently asked questions by the players of Cockatrice 
 * [Are there shortcuts for Cockatrice?](#are-there-shortcuts-for-cockatrice)
 * [How do I add custom art for a single card?](#how-do-i-add-custom-art-for-a-single-card)
 * [Where are replay files saved?](#where-are-replay-files-saved)
+* [I like to play other game variants - am I covered?](#i-like-to-play-other-game-variants---am-i-covered)
 
 
 ##How to register an account?
@@ -28,9 +29,10 @@ For example, this is the information for the commonly used [Woogerworks server](
 
 
 ##How do I draft on Cockatrice?
-Currently, drafting is not supported in client. Here's a guide for [Draft.wtf](http://draft.wtf)
+Currently, drafting is not supported in client. Here's a guide for [draft.wtf](http://draft.wtf) or its mirrors/forks ([drafts.ninja](http://drafts.ninja/) / [dr4ft.com](http://dr4ft.com/) / [trsbox.net](http://trsbox.net:1337/)):
 
-1. Go to [Draft.wtf](http://draft.wtf) (the draft site most commonly used - there might be others with different UI controls!)
+1. Go to one of the linked sites above<br>
+(These draft sites are most commonly used - there might be others with different UI controls!)
 
 2. Once in a draft, single click on a card to add it to your main board
 
@@ -107,3 +109,12 @@ Check out [this page](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards
 *(This just applies to downloaded replays from the server for sure!)*
  * **Windows**: `Users/appdata/local/Cocaktrice/Cockatrice/replays`
  * **Mac**: `~/Library/Application Support/Cockatrice/Cockatrice/replays`
+
+##I like to play other game variants - am I covered?
+We can't tell for sure, but the app itself is designed to support many different games and game variants!
+
+For MtG we know about these:
+- [Momir Generator](http://magic-league.com/zach/momir/), created by a team member
+- [MoJhoSto Generator](https://tmiguelt.github.io/MormirGenerator/), created by a user ([release announcement](https://www.reddit.com/r/Cockatrice/comments/4c9nq9/i_made_a_card_generator_for_playing_mormir/))
+
+
