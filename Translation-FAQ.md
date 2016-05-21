@@ -40,14 +40,14 @@ Your contribution will be highly appreciated!
 ##### Q: What are the `%1`, `%2`, `%3` etc. in translation strings about?
 **A:** Some strings contain dynamic text, for example `"You have %1 cards."`. The `%1` is a tag that will be replaced with the actual text when needed. In this case, it's the number of cards that will be inserted automatically: `"You have 6 cards."`<br>
 So take care of the grammar and syntax of your language when inserting placeholders!<br><br>
-More details can be found here: [Placeholder](http://qt-project.org/doc/qt-4.8/linguist-translators.html#handling-numbered-arguments-and-plurals)
+More details can be found here: [Placeholder](https://qt-project.org/doc/qt-4.8/linguist-translators.html#handling-numbered-arguments-and-plurals)
 <br><br>
 
 ##### Q: What does the `&` characters in translations stand for?
 **A:** Menus and button labels can declare a hotkey that can be pressed to activate them. A classic example is the "File" menu in many programs that can be accessed by using the <kbd>Alt+F</kbd> hotkey. In this case, the translatable string is `"&File"`. The `&` needs to be placed in front of the character that should be the hotkey ("Fil&e" will activate Alt+E hotkey).<br>
 It's some kind of science, though. You need to design it for each window separately and care about uniqueness, while still keeping consistency.<br>
 If you are not completely sure it's ok to skip the `&` and go ahead without hotkey functionality first. If you review your work later in the client and use it a bit, you'll get a better feeling.<br><br>
-More details can be found here: [Alt Key Accelerators](http://qt-project.org/doc/qt-4.8/linguist-translators.html#alt-key-accelerators)
+More details can be found here: [Alt Key Accelerators](https://qt-project.org/doc/qt-4.8/linguist-translators.html#alt-key-accelerators)
 <br><br>
 
 ##### Q: What are the `⏎` symbols in translations?
@@ -100,7 +100,7 @@ More information, guides and tutorials can be found here: [Transifex Documentati
 ___
 
 Feel always free to contact and join us at:<br>
-[GitHub](https://github.com/Cockatrice/Cockatrice) | [Gitter Chat](https://gitter.im/Cockatrice/Cockatrice) | [Reddit](http://www.reddit.com/r/Cockatrice/) | [woogerworks.com Cockatrice Server](http://www.woogerworks.com/) ...
+[GitHub](https://github.com/Cockatrice/Cockatrice) | [Gitter Chat](https://gitter.im/Cockatrice/Cockatrice) | [Reddit](https://www.reddit.com/r/Cockatrice/) | [woogerworks.com Cockatrice Server](http://www.woogerworks.com/) ...
 
 You can also write us a message on [Transifex](https://www.transifex.com/projects/p/cockatrice/) for sure.
 
