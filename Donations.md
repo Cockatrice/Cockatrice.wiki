@@ -10,7 +10,7 @@ Cockatrice is an open source project that has been built over many years by doze
 - [Proposing new feature ideas or user interface improvements](https://github.com/Cockatrice/Cockatrice/issues)
 - [Reporting bugs so that we can fix them](https://github.com/Cockatrice/Cockatrice/issues)
 - Contributing to the code base
-- Let your friends know about the project!
+- [Let your friends know about the project and spread the word about our official page!](https://cockatrice.github.io/)
 - [Help translate the project in your language](Translation-FAQ) 
 
 ### Donating Money
@@ -24,4 +24,4 @@ If you'd still like to make a cash donation, individual server operators or deve
     - Daenyth (Gavin Bisesi) is primarily responsible for managing the project, creating roadmap definitions, and adding to the code base when he has time.
 
 ### Questions?
-If you'd like to chat with us, come on [gitter](http://gitter.im/Cockatrice/Cockatrice) and we can help you out
+If you'd like to chat with us, come on [gitter](https://gitter.im/Cockatrice/Cockatrice) and we can help you out
