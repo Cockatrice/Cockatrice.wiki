@@ -216,7 +216,7 @@ As an example, adding the following code will set Cockatrice to only use 14pt bo
     font: bold 14px;
 }
 ```
-You can see more examples in the [Qt documentation.](http://doc.qt.io/qt-4.8/stylesheet-examples.html)
+You can see more examples in the [Qt documentation.](https://doc.qt.io/qt-4.8/stylesheet-examples.html)
 
 
 ### Custom User Created Themes
@@ -225,8 +225,8 @@ In this section, you can see some of the awesome themes our players have created
 
 * [VampiricPie's Purple Theme](https://drive.google.com/folderview?id=0B4eBMTyHqGYYZThsX2VVdTN3dDg&usp=sharing) | [Screenshots](https://www.reddit.com/r/Cockatrice/comments/3mn6d2/made_my_own_theme_for_the_new_version_phases/)
 
-* [Fizztastic's DarkMatter Theme](https://drive.google.com/file/d/0B1jkgVUKX7JjLS1oRGhLMVhWSmc/) | [Screenshots](http://imgur.com/a/al51s)
+* [Fizztastic's DarkMatter Theme](https://drive.google.com/file/d/0B1jkgVUKX7JjLS1oRGhLMVhWSmc/) | [Screenshots](https://imgur.com/a/al51s)
 
-* [Ahzmund's Tabletop Theme](https://drive.google.com/file/d/0Bz_nsOG3JWn5TWhtamg1a3lvbms/view?usp=sharing) | [Screenshots](http://imgur.com/a/fMTbf) | Special thanks to Fizztastic for his DarkMatter Theme. All contents in the img sub-folder belong to him, and I used his css style sheet as a template for my own.
+* [Ahzmund's Tabletop Theme](https://drive.google.com/file/d/0Bz_nsOG3JWn5TWhtamg1a3lvbms/view?usp=sharing) | [Screenshots](https://imgur.com/a/fMTbf) | Special thanks to Fizztastic for his DarkMatter Theme. All contents in the img sub-folder belong to him, and I used his css style sheet as a template for my own.
 
 Feel free to mix and match assets from themes.
