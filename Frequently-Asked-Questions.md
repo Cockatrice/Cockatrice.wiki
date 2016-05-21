@@ -10,7 +10,7 @@ This page will list all frequently asked questions by the players of Cockatrice 
 * [Are there shortcuts for Cockatrice?](#are-there-shortcuts-for-cockatrice)
 * [How do I add custom art for a single card?](#how-do-i-add-custom-art-for-a-single-card)
 * [Where are replay files saved?](#where-are-replay-files-saved)
-* [I like to play other game variants - am I covered?](#i-like-to-play-other-game-variants---am-i-covered)
+* [I want to play other game variants - am I covered?](#i-want-to-play-other-game-variants---am-i-covered)
 
 
 ##How to register an account?
@@ -110,7 +110,7 @@ Check out [this page](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards
  * **Windows**: `Users/appdata/local/Cocaktrice/Cockatrice/replays`
  * **Mac**: `~/Library/Application Support/Cockatrice/Cockatrice/replays`
 
-##I like to play other game variants - am I covered?
+##I want to play other game variants - am I covered?
 We can't tell for sure, but the app itself is designed to support many different games and game variants!
 
 For MtG we know about these:
