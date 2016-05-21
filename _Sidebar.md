@@ -1,5 +1,5 @@
 **Welcome to Cockatrice**
-- [[Getting Started]]
+- [[Getting Started]] (placeholder)
 - [[Compiling Cockatrice]]
 - [[Updating Cockatrice]]
 - [[Tutorials]]
