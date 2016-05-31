@@ -29,6 +29,9 @@ For example, this is the information for the commonly used [Woogerworks server](
 
 
 ##How do I draft on Cockatrice?
+
+**Same applies to other limited formats like `Sealed`!**
+
 Currently, drafting is not supported in client. Here's a guide for [draft.wtf](http://draft.wtf) or its mirrors/forks ([drafts.ninja](http://drafts.ninja/) / [dr4ft.com](http://dr4ft.com/) / [trsbox.net](http://trsbox.net:1337/)):
 
 1. Go to one of the linked sites above<br>
