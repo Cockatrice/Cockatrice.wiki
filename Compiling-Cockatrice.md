@@ -405,7 +405,7 @@ Install qtcore, qtmultimedia and protobuf and you should be ready to compile.
 
 Note that sabayon does not have GCC or cmake installed by default, so you'll need to install those as well.
 ```
-# equo i -av dev-qt/qtcore:5 dev-qt/qtmultimedia:5 dev-libs/protobuf
+# equo i -av dev-qt/qtcore:5 dev-qt/qtmultimedia:5 dev-libs/protobuf dev-util/cmake sys-devel/gcc
 ```
 Then clone Cockatrice
 ```
