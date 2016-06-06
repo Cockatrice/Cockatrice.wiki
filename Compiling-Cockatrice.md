@@ -149,40 +149,7 @@ This command will fix the ```qsqlmysql``` plugin pointing it from the old, hardc
 
 ### Ubuntu 12.xx
 
-Ubuntu Precise is quite old, so we'll stick on using Qt4 for this build.
-First, install some prerequisite packages:
-```bash
-# This repository contains a recent version of cmake
-sudo add-apt-repository -y ppa:smspillaz/cmake-master
-# Remove old cmake version
-sudo apt-get -y purge cmake
-# Update packages list
-sudo apt-get update
-# Install prerequisite packages
-sudo apt-get install -y build-essential g++ cmake \
-    qtmobility-dev libprotobuf-dev protobuf-compiler libqt4-dev
-```
-Then, grab the cockatrice source code and create a directory to host the build:
-```bash
-# Get a copy of Cockatrice's source code
-git clone git://github.com/Cockatrice/Cockatrice
-# Create a directory to host the build process
-cd Cockatrice
-mkdir build
-cd build
-```
-
-Now, configure the build and install
-```bash
-# Configure the build
-cmake .. -DWITH_SERVER=1
-# Compile Cockatrice
-make -j2
-# Install Cockatrice
-sudo make install
-```
-
-If instead you want to try building on qt5, here's how to install some up-to-date cmake and qt packages:
+Ubuntu Precise is quite old, so we'll need to install some up-to-date cmake and qt packages:
 ```bash
 # This repository contains a recent version of cmake
 sudo add-apt-repository -y ppa:smspillaz/cmake-master
@@ -198,9 +165,25 @@ sudo apt-get install -y build-essential g++ libsqlite3-dev\
     cmake libprotobuf-dev protobuf-compiler
 ```
 
-To tell cmake you want to use the Qt5 libraries:
+Then, grab the cockatrice source code and create a directory to host the build:
+```bash
+# Get a copy of Cockatrice's source code
+git clone git://github.com/Cockatrice/Cockatrice
+# Create a directory to host the build process
+cd Cockatrice
+mkdir build
+cd build
+```
 
-``` cmake .. -DCMAKE_PREFIX_PATH=/opt/qt54/lib/cmake/```
+Now, configure the build and install
+```bash
+# Configure the build
+cmake .. -DCMAKE_PREFIX_PATH=/opt/qt54/lib/cmake/ -DWITH_SERVER=1
+# Compile Cockatrice
+make -j2
+# Install Cockatrice
+sudo make install
+```
 
 To run servatrice with a database you will also need to install `libqt5sql5-mysql`
 
@@ -242,7 +225,7 @@ cmake .. -DWITH_SERVER=1
 make package -j2
 ```
 
-At last, install the package. Currently the appmenu-qt5 package is broken on ubuntu (https://bugs.launchpad.net/appmenu-qt5/+bug/1380702), so you want to remove it in order to get working hotkeys.
+At last, install the package. Currently the appmenu-qt5 package is broken on ubuntu 14.xx (https://bugs.launchpad.net/appmenu-qt5/+bug/1380702), so you want to remove it in order to get working hotkeys.
 ```bash
 # Install the package
 sudo dpkg -i Cockatrice*.deb
@@ -251,6 +234,12 @@ sudo dpkg -i Cockatrice*.deb
 # The only current known workaround is to remove the problematic package 
 sudo apt-get remove appmenu-qt5
 ```
+
+### Ubuntu 16.xx
+This version of ubuntu is recent enough to provide up-to-date dependencies,
+so you won't need to add any external repository. Just ensure you installed
+Qt5, Cmake and Protobuf packages and follow the generic installation procedure.
+More precise instructions will follow.
 
 ### Arch Linux
 Cockatrice is available compiled with Qt5 in the AUR as [cockatrice-git](https://aur.archlinux.org/packages/cockatrice-git/)
@@ -385,7 +374,7 @@ Now you can install a suitable version of the cmake package.
 ### Gentoo Linux
 Emerge qt-meta and libprotobuf and you should be ready to compile
 ```
-sudo emerge -av qt-meta libprotobuf
+sudo emerge -av qt5-meta libprotobuf
 ```
 Then clone Cockatrice
 ```
@@ -401,11 +390,8 @@ cmake [OPTIONS] ../
  * `-DWITH_SERVER=1` Build the server
  * `-DWITH_CLIENT=0` Do not build the client
  * `-DWITH_ORACLE=0` Do not build Oracle
- * `-DWITH_QT4=1` Force compilation to use Qt4 instead of Qt5.
  * `-DCMAKE_BUILD_TYPE=Debug` Compile in debug mode. Enables extra logging output, debug symbols, and much more verbose compiler warnings.
  * `-DUPDATE_TRANSLATIONS=1` Configure `make` to update the translation .ts files for new strings in the source code. Note: Running `make clean` will remove the .ts files.
-
-It is recommended to use `-DWITH_QT4=1` because the package qt-meta installs qt4.
 
 When cmake finishes, it's all downhill from there:
 ```
@@ -438,7 +424,6 @@ cmake [OPTIONS] ../
  * `-DWITH_SERVER=1` Build the server
  * `-DWITH_CLIENT=0` Do not build the client
  * `-DWITH_ORACLE=0` Do not build Oracle
- * `-DWITH_QT4=1` Force compilation to use Qt4 instead of Qt5. Install `dev-qt/qtcore:4` and `dev-qt/qtmultimedia:4` when using this flag.
  * `-DCMAKE_BUILD_TYPE=Debug` Compile in debug mode. Enables extra logging output, debug symbols, and much more verbose compiler warnings.
  * `-DUPDATE_TRANSLATIONS=1` Configure `make` to update the translation .ts files for new strings in the source code. Note: Running `make clean` will remove the .ts files.
 
