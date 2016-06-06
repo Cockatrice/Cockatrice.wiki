@@ -401,21 +401,24 @@ make -j[N]
 `[N]` being the amount of CPU threads + 1 or whatever number you set in your `make.conf` under the `MAKEOPTS` flag.
 
 ### Sabayon Linux
-Install qtcore, qtmultimedia and protobuf and you should be ready to compile.
+Install `qtcore`, `qtmultimedia` and `protobuf` and you should be ready to compile.
 
-Note that sabayon does not have GCC or cmake installed by default, so you'll need to install those as well.
+Note that Sabayon does not have `gcc` or `cmake` installed by default, so you'll need to install those as well.
 ```
 # equo i -av dev-qt/qtcore:5 dev-qt/qtmultimedia:5 dev-libs/protobuf dev-util/cmake sys-devel/gcc
 ```
+
 Then clone Cockatrice
 ```
 git clone git://github.com/Cockatrice/Cockatrice && cd Cockatrice
 ```
+
 Afterwards, you can create a build directory and cmake inside it
 ```
 mkdir build && cd build
 cmake [OPTIONS] ../
 ```
+
 `[OPTIONS]` being:
 
  * `-DWITH_SERVER=1` Build the server
@@ -428,6 +431,7 @@ When cmake finishes, it's all downhill from there:
 ```
 make && make install
 ```
+
 OPTIONAL: To speed up compiling use:
 ```
 make -j[N]
