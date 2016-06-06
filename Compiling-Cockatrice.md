@@ -398,7 +398,7 @@ OPTIONAL: To speed up compiling use:
 ```
 make -j[N]
 ```
-`[N]` being the amount of CPU's + 1 or whatever number you set in your `make.conf` under the `MAKEOPTS` flag.
+`[N]` being the amount of CPU threads + 1 or whatever number you set in your `make.conf` under the `MAKEOPTS` flag.
 
 ### Sabayon Linux
 Install qtcore, qtmultimedia and protobuf and you should be ready to compile.
@@ -432,4 +432,4 @@ OPTIONAL: To speed up compiling use:
 ```
 make -j[N]
 ```
-`[N]` being the amount of CPU's + 1 or whatever number you set in your `make.conf` under the `MAKEOPTS` flag.
+`[N]` being the amount of CPU threads + 1 or whatever number you set in your `make.conf` under the `MAKEOPTS` flag.
