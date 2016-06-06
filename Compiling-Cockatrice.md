@@ -5,6 +5,7 @@ This page has instructions on compiling your own version from source if you don'
 * [Linux](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#on-linux)
  - [Ubuntu 12.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#ubuntu-12xx)
  - [Ubuntu 14.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#ubuntu-14xx)
+ - [Ubuntu 16.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#ubuntu-16xx)
  - [Arch Linux](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#arch-linux)
  - [Fedora / CentOS](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#fedora--centos-linux)
  - [Debian](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#debian-linux)
@@ -127,9 +128,9 @@ cmake .. -DWITH_SERVER=0 -DWITH_CLIENT=1 -DCMAKE_PREFIX_PATH=$QT5_DIR/
 #### Compiling with Macports
 Macports has an unofficially-submitted cockatrice portfile in the native tree, and you can simply `sudo port install cockatrice`. Any issues should be directed to the macports maintainer before being raised here.
 
-Note: For troubleshooting failed port installs due to Qt4 on OSX 10.6, check [#132](https://github.com/Cockatrice/Cockatrice/issues/132)
+Note: For troubleshooting failed port installs on OSX 10.6, check [#132](https://github.com/Cockatrice/Cockatrice/issues/132)
 
-For manual compiling, install dependencies `sudo port install qt4-mac protobuf-cpp cmake`.
+For manual compiling, install dependencies `sudo port install qt5-mac protobuf-cpp cmake`.
 
 For servatrice, you also need to install `libgcrypt`.
 
@@ -336,7 +337,7 @@ Icons for the client *should* be created in your Gnome Menu as well.
 ### Debian Linux
 (lines starting with '#' must be executed as root, while the ones starting with '$' can be executed as normal users)
 ```
-# apt-get install qt-sdk build-essential qt4-dev-tools qtmobility-dev libprotobuf-dev protobuf-compiler libqtmultimediakit1 cmake git 
+# apt-get install build-essential g++ cmake qt5-default qtbase5-dev-tools libprotobuf-dev protobuf-compiler git 
 $ cd
 $ git clone git://github.com/Cockatrice/Cockatrice
 $ cd Cockatrice
@@ -347,10 +348,6 @@ $ make
 # make install
 ```
 
-For **Debian 8 (Jessie)**, you need to **exchange the first line** and use this instead:<br>
-```
-# apt-get install -y build-essential g++ cmake qtmobility-dev libprotobuf-dev protobuf-compiler qt4-dev-tools
-```
 NOTE: Cockatrice will require you to have a 3.10 or higher version of cmake. Current Debian stable repository has version 3.0.2 of cmake in it. The rest of the packages work on their supported version of current Debian stable release, so you might want to install them first and install cmake separately after that (I recommend this). 
 
 You will need to enable testing repository in order to install a cmake version that works with Cockatrice. Edit your '/etc/apt/sources.list' file and add the following lines.
@@ -372,7 +369,7 @@ Now you can install a suitable version of the cmake package.
 ```
 
 ### Gentoo Linux
-Emerge qt-meta and libprotobuf and you should be ready to compile
+Emerge qt5-meta and libprotobuf and you should be ready to compile
 ```
 sudo emerge -av qt5-meta libprotobuf
 ```
