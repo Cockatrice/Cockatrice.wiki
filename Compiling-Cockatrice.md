@@ -3,7 +3,6 @@ Ready-to-install dev builds of cockatrice are hosted on [bintray.com](https://bi
 This page has instructions on compiling your own version from source if you don't want to use a pre-built version.
 
 * [Linux](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#on-linux)
- - [Ubuntu 12.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#ubuntu-12xx)
  - [Ubuntu 14.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#ubuntu-14xx)
  - [Ubuntu 16.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#ubuntu-16xx)
  - [Arch Linux](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#arch-linux)
@@ -137,47 +136,7 @@ install_name_tool -change \
 This command will fix the ```qsqlmysql``` plugin pointing it from the old, hardcoded path in ```/opt/``` to the correct path in ```/usr/local/```.
 
 ## On Linux
-[Ubuntu 12.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#ubuntu-12xx) | [Ubuntu 14.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#ubuntu-14xx) | [Arch](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#arch-linux) | [Fedora/CentOS](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#fedora--centos-linux) | [Debian](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#debian-linux) | [Gentoo](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#gentoo-linux) | [Sabayon](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#sabayon-linux) 
-
-### Ubuntu 12.xx
-
-Ubuntu Precise is quite old, so we'll need to install some up-to-date cmake and qt packages:
-```bash
-# This repository contains a recent version of cmake
-sudo add-apt-repository -y ppa:smspillaz/cmake-master
-# This repository contains Qt 5
-sudo add-apt-repository -y ppa:beineri/opt-qt542
-# Remove old cmake version
-sudo apt-get -y purge cmake
-# Update packages list
-sudo apt-get update
-# Install packages
-sudo apt-get install -y build-essential g++ libsqlite3-dev\
-    qt54base qt54webkit qt54tools qt54svg qt54multimedia \
-    cmake libprotobuf-dev protobuf-compiler
-```
-
-Then, grab the cockatrice source code and create a directory to host the build:
-```bash
-# Get a copy of Cockatrice's source code
-git clone git://github.com/Cockatrice/Cockatrice
-# Create a directory to host the build process
-cd Cockatrice
-mkdir build
-cd build
-```
-
-Now, configure the build and install
-```bash
-# Configure the build
-cmake .. -DCMAKE_PREFIX_PATH=/opt/qt54/lib/cmake/ -DWITH_SERVER=1
-# Compile Cockatrice
-make -j2
-# Install Cockatrice
-sudo make install
-```
-
-To run servatrice with a database you will also need to install `libqt5sql5-mysql`
+[Ubuntu 14.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#ubuntu-14xx) | [Arch](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#arch-linux) | [Fedora/CentOS](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#fedora--centos-linux) | [Debian](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#debian-linux) | [Gentoo](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#gentoo-linux) | [Sabayon](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#sabayon-linux) 
 
 ### Ubuntu 14.xx
 These instructions have been tested on Ubuntu 14.04 LTS (Trusty Tahr).
