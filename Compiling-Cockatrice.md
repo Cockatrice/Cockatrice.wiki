@@ -13,8 +13,6 @@ This page has instructions on compiling your own version from source if you don'
  - [Sabayon](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#sabayon-linux)
 <br><br>
 * [OS X (Mac)](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#on-os-x)
- - [with Homebrew](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#compiling-with-homebrew)
- - [with Macports](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#compiling-with-macports)
 <br><br>
 * [Windows](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#on-windows)<br>
  - [Required Software](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#required-software)
