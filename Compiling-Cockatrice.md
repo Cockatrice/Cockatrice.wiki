@@ -106,7 +106,7 @@ If all goes well each should compile successfully.  Once completed there will be
 ___
 
 ## On OS X
-You can compile cockatrice manually following the instructions in the [README](https://github.com/Cockatrice/Cockatrice#readme) after installing the dependencies.
+To compile Cockatrice on OSX you need to first install the dependencies with [Homebrew](http://brew.sh/)
 
 For just Cockatrice: `brew install qt5 cmake protobuf`.
 
