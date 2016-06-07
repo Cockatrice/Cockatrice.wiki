@@ -110,29 +110,22 @@ ___
 ## On OS X
 You can compile cockatrice manually following the instructions in the [README](https://github.com/Cockatrice/Cockatrice#readme) after installing the dependencies.
 
-#### Compiling with Homebrew
-Cockatrice is available pre-compiled: `brew install homebrew/games/cockatrice`
-
-If you'd like to do it yourself:
-
 For just Cockatrice: `brew install qt5 cmake protobuf`.
 
-For both Cockatrice & Servatrice: `brew install cmake protobuf libgcrypt qt5 --with-mysql`.
+For both Cockatrice & Servatrice: `brew install cmake protobuf libgcrypt qt5 --with-mysql`. Note that this requires compiling mysql, which can take a long time. It may be easier to use the servatrice docker container instead.
 
-To build, you'll need to tell CMake where QT5 is located:
+To build, you'll need to tell CMake where QT5 is located. This will be something like `/usr/local/Cellar/qt5/5.6.0` The exact version number may differ, check the version you have installed.
 ```
-QT5_DIR=$(brew info --installed qt5 | grep "^$(brew --cellar qt5)" | cut -d' ' -f1)
-cmake .. -DWITH_SERVER=0 -DWITH_CLIENT=1 -DCMAKE_PREFIX_PATH=$QT5_DIR/
+mkdir build
+cd build
+QT5_DIR="/usr/local/Cellar/qt5/5.6.0"
+cmake .. -DWITH_SERVER=0 -DCMAKE_PREFIX_PATH=$QT5_DIR/  # Use -DWITH_SERVER=1 to include servatrice.
+make -j
+make package
+open Cockatrice*.dmg
 ```
 
-#### Compiling with Macports
-Macports has an unofficially-submitted cockatrice portfile in the native tree, and you can simply `sudo port install cockatrice`. Any issues should be directed to the macports maintainer before being raised here.
-
-Note: For troubleshooting failed port installs on OSX 10.6, check [#132](https://github.com/Cockatrice/Cockatrice/issues/132)
-
-For manual compiling, install dependencies `sudo port install qt5-mac protobuf-cpp cmake`.
-
-For servatrice, you also need to install `libgcrypt`.
+You can then install the application from the dmg as normal.
 
 #### About using Qt's official packages
 If you plan to use Qt's official packages from https://www.qt.io/download-open-source/ to build servatrice, you'll get an error when building the package. This is due to the fact that the Qt's Mysql plugin is built with an hardcoded path that needs to be fixed depending on where MySql / MariaDB has been installed on your box.
