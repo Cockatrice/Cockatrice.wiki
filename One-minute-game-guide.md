@@ -18,7 +18,7 @@ Right click cards does most functions.
 
 ### Drafting/Sealed
 
-enter a draft/sealed room and the host will give you a link once you reach correct number of players (most cases 8) that link will be to [DR4ft.com](DR4ft.com) draft site and they allow you to draft by picking cards and building a deck, they even provide lands. It is good practice to include some lands in your sidebaord as adding them later becomes impossible. Once you build the deck you will download it You and your opponent will move to a separate room to play best of 3 games. you lose then good luck in next draft. You win then report back to the main draft lobby and inform players remaining that you are "ready for Round 2".
+enter a draft/sealed room and the host will give you a link once you reach correct number of players (most cases 8) that link will be to dr4ft.com for example ([How to play draft/sealed](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#how-do-i-draft-on-cockatrice)) and they allow you to draft by picking cards and building a deck, they even provide lands. It is good practice to include some lands in your sidebaord as adding them later becomes impossible. Once you build the deck you will download it You and your opponent will move to a separate room to play best of 3 games. you lose then good luck in next draft. You win then report back to the main draft lobby and inform players remaining that you are "ready for Round 2".
 
 ### Arrow Drawing
 
