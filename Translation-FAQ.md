@@ -13,8 +13,10 @@ Once you're logged in, join the translation team of your language and start tran
 
 Your contribution will be highly appreciated!
 
+[How to get started as translator!](http://docs.transifex.com/getting-started/translators/)<br>
 [Directly jump into translating...](https://www.transifex.com/projects/p/cockatrice/translate/)
 <br><br>
+
 
 
 ### FAQ:
