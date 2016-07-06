@@ -12,7 +12,7 @@ Go to [https://github.com/Cockatrice/Cockatrice/issues](https://github.com/Cocka
 You can search issues by using the search box above issues and searching for related terms. Below, you can see a search that shows all issues related to full screen:
 <p align="center"><a href="http://i.imgur.com/wam3mPw.png"><img src="http://i.imgur.com/wam3mPw.png" width="600"></a></p>
 
-If you couldn't find your issue (and please take a good look, duplicate tickets slows us down),then it's time to click on the <kbd>New Issue</kbd> button.
+If you couldn't find your issue, then it's time to click on the `New Issue` button.
 
 **Step 3:**
 Write a complete ticket explaining what happened, the steps you took that led to the issue, and anything else you find relevant. Also, remember to fill in your computer's operating system (ex: Windows 10, Mac OS X 10.11, Ubuntu 14.04) and version of Cockatrice so we can better diagnose the issue and try to replicate it, should it be deemed necessary.
