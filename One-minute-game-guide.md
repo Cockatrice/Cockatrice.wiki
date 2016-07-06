@@ -2,19 +2,19 @@
 
 To speed up the game, you'll find convenient using some key combinations:
 
-* `Ctrl L` = Set life total
-* `Ctrl M` = Mulligan
-* `Crtl D` = Draw card
-* `Crtl T` = Make token
-* `Ctrl W` = Scry
-* `Ctrl I` = Dice roll
-* `Ctrl R` = Remove arrows
-* `Ctrl F3` = Look at sideboard during game (useful for edh)
-* `Ctrl F2` = Concede the game
+* <kbd>Ctrl+L</kbd> = Set life total
+* <kbd>Ctrl+M</kbd> = Mulligan
+* <kbd>Crtl+D</kbd> = Draw card
+* <kbd>Crtl+T</kbd> = Make token
+* <kbd>Ctrl+W</kbd> = Scry
+* <kbd>Ctrl+I</kbd> = Dice roll
+* <kbd>Ctrl+R</kbd> = Remove arrows
+* <kbd>Ctrl+F3</kbd> = Look at sideboard during game (useful for edh)
+* <kbd>Ctrl+F2</kbd> = Concede the game
 
-Most players prefer you go to end and Do Not pass the turn as it messes up EOT plays and can jeopardize game flow causing arguments.
+Most players prefer that you finish your turn by clicking on the "End" phase button rather than using the pass action.
 
-Right click cards does most functions.
+Most objects on the board can be right-clicked to show you possible actions.. All game actions are available from the "Game" application menu.
 
 ### Drafting/Sealed
 
@@ -22,9 +22,9 @@ enter a draft/sealed room and the host will give you a link once you reach corre
 
 ### Arrow Drawing
 
-When drawing an arrow (normally with mouse to show what you are targeting and such) You can draw multiple colored arrows.
+You can draw arrows from one card to another card or player to indicate targeting or any other interaction. You draw arrows by holding right click on a card and then dragging to your target.
 
-* For a red arrow, do nothing (default)
-* For a green arrow, hold `Shift` while drawing
-* For a blue arrow, Hold `Alt` while drawing
-* For a yellow arrow, hold `Ctrl` while drawing
+* For a red arrow, right-click and drag.
+* For a green arrow, hold <kbd>Shift</kbd> while you right-click and drag.
+* For a blue arrow, hold <kbd>Alt</kbd> while you right-click and drag.
+* For a yellow arrow, hold <kbd>Ctrl</kbd> while you right-click and drag.
