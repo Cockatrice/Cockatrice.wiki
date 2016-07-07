@@ -334,7 +334,7 @@ cmake [OPTIONS] ../
 ```
 `[OPTIONS]` being:
 
- * `-DWITH_SERVER=1` Build the server
+ * `-DWITH_SERVER=1` Build the server. Requires `dev-qt/qtwebsockets`.
  * `-DWITH_CLIENT=0` Do not build the client
  * `-DWITH_ORACLE=0` Do not build Oracle
  * `-DCMAKE_BUILD_TYPE=Debug` Compile in debug mode. Enables extra logging output, debug symbols, and much more verbose compiler warnings.
@@ -387,3 +387,6 @@ OPTIONAL: To speed up compiling use:
 make -j[N]
 ```
 `[N]` being the amount of CPU threads + 1 or whatever number you set in your `make.conf` under the `MAKEOPTS` flag.
+
+OPTIONAL: When compiling servatrice:
+Sabayon does not (for whatever reason) provide `dev-qt/qtwebsockets`, which is required for building Servatrice. You will need to install it from Portage. Note that mixing Entropy and Portage is not recommended except for advanced users. See https://wiki.sabayon.org/?title=HOWTO:_Safely_mix_Entropy_and_Portage for more info.
