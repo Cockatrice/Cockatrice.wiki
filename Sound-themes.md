@@ -80,3 +80,7 @@ Each event handled by cockatrice is associated to a file name that will be searc
 | chat_mention | You got mentioned in the chat |
 | all_mention | A moderator sent a global mention to everyone |
 | private_message | You received a private message |
+
+**User-Created Sound Themes**
+
+[Magic Workstation Classic Sounds](https://drive.google.com/open?id=0B8qPDSdEOraAeTZ1YURyX3I1TDg)
