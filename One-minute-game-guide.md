@@ -3,7 +3,8 @@
 To speed up the game, you'll find convenient using some key combinations:
 
 * <kbd>Ctrl+L</kbd> = Set life total
-* <kbd>Ctrl+M</kbd> = Mulligan
+* <kbd>Ctrl+M</kbd> = Draw your initial 7 card hand / Mulligan
+* <kbd>Crtl+U</kbd> = Untap all cards
 * <kbd>Crtl+D</kbd> = Draw card
 * <kbd>Crtl+T</kbd> = Make token
 * <kbd>Ctrl+W</kbd> = Scry
