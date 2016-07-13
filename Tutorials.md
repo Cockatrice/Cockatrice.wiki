@@ -1,5 +1,7 @@
 Do you need a step-by-step guide to solve common issues on Cockatrice? Click one of the links below for assistance!
 
+"Quick Start" video guide by "MTG Tutor":
+https://www.youtube.com/watch?v=iOAduzbnFPI
 ____
 
 _Below is some discussion about future tutorial topics_
