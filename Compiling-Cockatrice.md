@@ -250,7 +250,7 @@ CentOS 7 with Qt5:
 ```
 cd ~
 sudo yum -y groupinstall "development tools"
-sudo rpm -Uvh http://dl.fedoraproject.org/pub/epel/7/$HOSTTYPE/e/epel-release-7-5.noarch.rpm
+sudo yum install epel-release
 ```
 
 Next Install the dependencies
@@ -262,7 +262,7 @@ sudo yum -y install wget qt5* cmake28 libgcrypt-devel
 
 CentOS 7 :
 ```
-sudo yum -y install wget qt5* cmake libgcrypt-devel
+sudo yum -y install wget qt5* cmake3 libgcrypt-devel
 ```
 
 Fedora 21:
@@ -310,7 +310,7 @@ cd build
 cmake28 ..
 make
 ```
-> On Fedora and CentOS 7, replace "cmake28 .." line above with "cmake .."
+> On Fedora and CentOS 7, replace "cmake28 .." line above with "cmake3 .."
 
 
 > If you would like to install the server along with the client replace the "cmake28 .." line above with "cmake28 -DWITH_SERVER=1 .."
