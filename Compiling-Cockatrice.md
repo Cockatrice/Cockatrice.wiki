@@ -426,7 +426,7 @@ make -j[N]
 ```
 `[N]` being the amount of CPU threads + 1 or whatever number you set in your `make.conf` under the `MAKEOPTS` flag.
 
-**NOTE:** With the addition of websockets to Servatrice, a dependency on `qtwebsockets` was added. This package is not provided by Sabayon in the Entropy repos.
+**NOTE:** With the addition of websockets to Servatrice, a dependency on `qtwebsockets` was added. This package is not provided by Sabayon in the Entropy repos. See [this issue](https://bugs.sabayon.org/show_bug.cgi?id=5245) for progress on getting it added.
 
 Before continuing, read [this wiki page](https://wiki.sabayon.org/?title=HOWTO:_Safely_mix_Entropy_and_Portage).
 Mixing Entropy and Portage is not recommended except for advanced users, and doing so can cause serious issues if you aren't careful.
