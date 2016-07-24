@@ -32,14 +32,15 @@ For example, this is the information for the commonly used [Woogerworks server](
 
 **Same applies to other limited formats like `Sealed`!**
 
-Currently, drafting is not supported in client. Here's a guide for [draft.wtf](http://draft.wtf) or its mirrors/forks ([drafts.ninja](http://drafts.ninja/) / [dr4ft.com](http://dr4ft.com/) / [trsbox.net](http://trsbox.net:1337/)):
+Currently, drafting is not supported in client. Here's a guide for [dr4ft.com](http://dr4ft.com/) or its source project [drafts.ninja](http://drafts.ninja/):
 
 *The huge advantage with these sites over others (like mtgen.net for example) is that you can see your opponents `deck hash` and double check it in Cockatrice as well to make sure he's using the same deck that he actually drafted and don't cheat on you!*
 
 1. Go to one of the linked sites above<br>
 (These draft sites are most commonly used - there might be others with different UI controls!)
 
-2. Once in a draft, single click on a card to add it to your main board
+2. Once in a draft, double click on a card to add it to your main board<br>
+(single clicking it will mark it for `autopick` when the timer ends)
 
 3. You can move cards around to the sideboard from the main board by clicking on them and vice-versa.<br>
    Moving cards to "junk" is done by shift-clicking cards .
@@ -51,8 +52,8 @@ Currently, drafting is not supported in client. Here's a guide for [draft.wtf](h
    b) Click **download** and save the file<br><br>
    OR<br>
    a) Click **copy** (a deck list is created + selected), press <kbd>Ctrl+C</kbd> to copy it<br>
-   b) Go to deck editor within Cockatrice, click inside the empty deck list on the right, press <kbd>Ctrl+V</kbd> to paste it into Cockatrice and save the results as a deck file
-
+   b) Go to deck editor within Cockatrice, click inside the empty deck list on the right, press <kbd>Ctrl+V</kbd> to paste it into Cockatrice and save the results as a deck file<br>
+<br>
 **Important:** Once you hit **download** or **copy** your `deck hash` is created and can't be changed by clicking again after making changes. So make sure that you're finished with everything and this is the deck you're going to present in game 1 to your opponent. (card count, sideboard cards, sideboard lands if needed, ...)
 
 6. Go into Cockatrice, and when you're prompted to select your deck, select this file
