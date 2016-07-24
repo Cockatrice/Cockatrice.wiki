@@ -30,9 +30,10 @@ For example, this is the information for the commonly used [Woogerworks server](
 
 ##How do I draft on Cockatrice?
 
-**Same applies to other limited formats like `Sealed`!**
+**Same applies to other limited formats like `Sealed`, `Chaos Draft` or `Cubes`!**
 
-Currently, drafting is not supported in client. Here's a guide for [dr4ft.com](http://dr4ft.com/) or its source project [drafts.ninja](http://drafts.ninja/):
+Currently, drafting is not supported in client.<br>
+Here's a guide for [dr4ft.com](http://dr4ft.com/) or its source project [drafts.ninja](http://drafts.ninja/):
 
 *The huge advantage with these sites over others (like mtgen.net for example) is that you can see your opponents `deck hash` and double check it in Cockatrice as well to make sure he's using the same deck that he actually drafted and don't cheat on you!*
 
