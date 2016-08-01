@@ -230,6 +230,9 @@ At last, install the package.
 sudo dpkg -i Cockatrice*.deb
 ```
 
+As with Ubuntu 14, hotkeys don't work by default, so you'll probably want to disable the menu integration in order to enable them.
+`sudo apt-get remove appmenu-qt5`
+
 ### Arch Linux
 Cockatrice is available compiled with Qt5 in the AUR as [cockatrice-git](https://aur.archlinux.org/packages/cockatrice-git/)
 
