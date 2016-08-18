@@ -13,6 +13,7 @@
 - ["Missing Features" error upon login](#missing-features-message-upon-login)
 - [Cockatrice crashes when I try to save or load a deck](#cockatrice-crashes-when-i-try-to-save-or-load-a-deck)
 - [Cockatrice can't load my gtk theme](#cockatrice-cant-load-my-gtk-theme)
+- [Menus are not visible on Ubuntu 14.04 when not using Unity](#menus-are-not-visible-on-ubuntu-1404-when-not-using-unity)
 
 ## I don't have sounds
 
@@ -111,3 +112,9 @@ The issue is apparently solved if libgnome package is installed in your system, 
 style=GTK+
 ```
 Cockatrice is able to load both gtk2 and gtk3 themes.
+
+## Menus are not visible on Ubuntu 14.04 when not using Unity
+The package `appmenu-qt5` attempts to make the menus of Qt programs fit with Unity. This causes problems with non-Unity environments. Removing the package fixes the problem:
+```
+sudo apt-get remove appmenu-qt5
+```
