@@ -34,12 +34,13 @@ Use [this](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice/e4
 01. [Visual Studio](https://go.microsoft.com/?linkid=9832280)
 
     > 2015 Community edition is recommended
+    > When installing, you need to select "Custom" and make sure that Visual C++ is checked. It is NOT checked by default. 
 
 02. [Qt libraries](https://download.qt.io/official_releases/online_installers/qt-unified-windows-x86-online.exe)
 
     > You only need to install Qt->Qt5.6->msvc2015 32-bit
 
-03. [CMake](https://www.cmake.org/files/v3.0/cmake-3.0.2-win32-x86.exe) 
+03. [CMake](https://cmake.org/files/v3.6/cmake-3.6.1-win32-x86.zip) 
 
     > Choose to add CMake to the System path for all users.
 
@@ -70,7 +71,7 @@ ___
 As protobuf does neither provide an installer nor the libraries needed for Cockatrice, you have to build those with Visual Studio from the protobuf sources.
 
 01. Open the MSBuild Command Prompt for VS2015.
-02. Execute the following commands from inside the shell window:
+02. Execute the following commands from inside the shell window (Note: it may take some time for the upgrade process to complete. Check to make sure c:\protobuf\vsprojects\libprotobuf.vcxproj exists before executing the msbuild commands):
 
  ```
 "c:\Program Files (x86)\Git\bin\git.exe" clone -b v2.6.1 https://github.com/google/protobuf c:\protobuf
