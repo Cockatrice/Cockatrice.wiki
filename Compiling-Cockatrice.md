@@ -33,8 +33,8 @@ Use [this](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice/e4
 #### Required Software
 01. [Visual Studio](https://go.microsoft.com/?linkid=9832280)
 
-    > 2015 Community edition is recommended
-    > When installing, you need to select "Custom" and make sure that Visual C++ is checked. It is NOT checked by default. 
+    > 2015 Community edition is recommended. 
+    > When installing, you need to do a Custom Install and make sure that Visual C++ is checked. It is NOT checked by default. 
 
 02. [Qt libraries](https://download.qt.io/official_releases/online_installers/qt-unified-windows-x86-online.exe)
 
