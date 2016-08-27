@@ -32,10 +32,15 @@ For example, this is the information for the commonly used [Woogerworks server](
 
 **Same applies to other limited formats like `Sealed`, `Chaos Draft` or `Cubes`!**
 
-Currently, drafting is not supported in client.<br>
-Here's a guide for [dr4ft.com](http://dr4ft.com/) or its source project [drafts.ninja](http://drafts.ninja/):
+Currently, drafting is not supported in client.<p>
 
-*The huge advantage with these sites over others (like mtgen.net for example) is that you can see your opponents `deck hash` and double check it in Cockatrice as well to make sure he's using the same deck that he actually drafted and don't cheat on you!*
+[Thicket](http://github.com/mildmongrel/thicket) is a separate application that supports client/server drafting.  See its [wiki pages](https://github.com/mildmongrel/thicket/wiki) pages for instructions and tutorials.<p>
+
+[dr4ft.com](http://dr4ft.com/) and its source project [drafts.ninja](http://drafts.ninja/) are web-based draft applications.<p>
+
+*The huge advantage with these sites over others (like mtgen.net for example) is that you can see your opponents `deck hash` and double check it in Cockatrice as well to make sure he's using the same deck that he actually drafted and isn't cheating!*
+
+Here's a guide for dr4ft.com or drafts.ninja:
 
 1. Go to one of the linked sites above<br>
 (These draft sites are most commonly used - there might be others with different UI controls!)
