@@ -71,9 +71,12 @@ ___
 As protobuf does neither provide an installer nor the libraries needed for Cockatrice, you have to build those with Visual Studio from the protobuf sources.
 
 01. Open the MSBuild Command Prompt for VS2015.
-02. Execute the following commands from inside the shell window (Note: it may take some time for the upgrade process to complete. Check to make sure c:\protobuf\vsprojects\libprotobuf.vcxproj exists before executing the msbuild commands):
+02. Execute the following commands from inside the shell window:
 
- ```
+    > Note: it may take some time for the upgrade process to complete. Check to make sure 
+    > `c:\protobuf\vsprojects\libprotobuf.vcxproj` exists before executing the `msbuild` commands
+
+```bat
 "c:\Program Files (x86)\Git\bin\git.exe" clone -b v2.6.1 https://github.com/google/protobuf c:\protobuf
 "C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE\devenv.exe" /upgrade c:\protobuf\vsprojects\protobuf.sln
 copy /Y C:\protobuf\src\google\protobuf\stubs\hash.h C:\protobuf\src\google\protobuf\stubs\hash.tmp
@@ -84,7 +87,7 @@ msbuild c:\protobuf\vsprojects\libprotobuf.vcxproj /p:Configuration=Release
 msbuild c:\protobuf\vsprojects\libprotobuf-lite.vcxproj /p:Configuration=Release
 msbuild c:\protobuf\vsprojects\libprotoc.vcxproj /p:Configuration=Release
 msbuild c:\protobuf\vsprojects\protoc.vcxproj /p:Configuration=Release
- ```
+```
 
 If all goes well each should compile successfully.  You can now close the MSBuild Command Prompt for VS2015.
 
@@ -93,13 +96,13 @@ ___
 01. Open the MSBuild Command Prompt for VS2015.
 02. Execute the following commands from inside the shell window:
 
- ```
- "c:\Program Files (x86)\Git\bin\git.exe" clone https://github.com/Cockatrice/Cockatrice c:\Cockatrice
+```bat
+"c:\Program Files (x86)\Git\bin\git.exe" clone https://github.com/Cockatrice/Cockatrice c:\Cockatrice
 mkdir c:\Cockatrice\build
 cd c:\Cockatrice\build
 cmake -DWITH_SERVER=1 -DCMAKE_PREFIX_PATH="C:\Qt\5.6\msvc2015\lib\cmake;C:\protobuf\src;C:\protobuf\vsprojects\Release" ..
 msbuild C:\Cockatrice\build\PACKAGE.vcxproj /p:Configuration=Release..
- ```
+```
 
 If all goes well each should compile successfully.  Once completed there will be an executable installer file located under the C:\Cockatrice\build directory. You can now close the MSBuild Command Prompt for VS2015.
 
@@ -113,7 +116,8 @@ For just Cockatrice: `brew install qt5 cmake protobuf`.
 For both Cockatrice & Servatrice: `brew install cmake protobuf libgcrypt qt5 --with-mysql`. Note that this requires compiling mysql, which can take a long time. It may be easier to use the servatrice docker container instead.
 
 To build, you'll need to tell CMake where QT5 is located. This will be something like `/usr/local/Cellar/qt5/5.6.0` The exact version number may differ, check the version you have installed.
-```
+
+```bash
 mkdir build
 cd build
 QT5_DIR="/usr/local/Cellar/qt5/5.6.0"
@@ -128,13 +132,15 @@ You can then install the application from the dmg as normal.
 #### About using Qt's official packages
 If you plan to use Qt's official packages from https://www.qt.io/download-open-source/ to build servatrice, you'll get an error when building the package. This is due to the fact that the Qt's Mysql plugin is built with an hardcoded path that needs to be fixed depending on where MySql / MariaDB has been installed on your box.
 Example: if you installed MariaDB using Homebrew, you can fix the plugin running this command:
-```
+```bash
 install_name_tool -change \
 /opt/local/lib/mysql55/mysql/libmysqlclient.18.dylib \
 /usr/local/lib/libmysqlclient.18.dylib \
 /Users/foo/Qt/5.5/clang_64/plugins/sqldrivers/libqsqlmysql.dylib 
 ```
-This command will fix the ```qsqlmysql``` plugin pointing it from the old, hardcoded path in ```/opt/``` to the correct path in ```/usr/local/```.
+This command will fix the `qsqlmysql` plugin pointing it from the old, hardcoded path in `/opt/` to the correct path in `/usr/local/`.
+
+____
 
 ## On Linux
 [Ubuntu 14.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#ubuntu-14xx) | [Arch](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#arch-linux) | [Fedora/CentOS](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#fedora--centos-linux) | [Debian](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#debian-linux) | [Gentoo](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#gentoo-linux) | [Sabayon](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice#sabayon-linux) 
@@ -245,7 +251,7 @@ An unofficial Fedora build maintained by @subpop is [available on copr](https://
 Start by installing the EPEL repository requirements
 
 CentOS 6:
-```
+```bash
 cd ~
 sudo yum -y groupinstall "development tools"
 sudo rpm -Uvh http://dl.fedoraproject.org/pub/epel/6/${PROCARC}/epel-release-6-8.noarch.rpm
@@ -253,7 +259,7 @@ sudo rpm -Uvh http://dl.fedoraproject.org/pub/epel/6/${PROCARC}/epel-release-6-8
 > Where $PROCARC is either x86 (for 32bit) or x86_64 (for 64bit)
 
 CentOS 7 with Qt5:
-```
+```bash
 cd ~
 sudo yum -y groupinstall "development tools"
 sudo yum install epel-release
@@ -262,23 +268,23 @@ sudo yum install epel-release
 Next Install the dependencies
 
 CentOS 6 :
-```
+```bash
 sudo yum -y install wget qt5* cmake28 libgcrypt-devel
 ```
 
 CentOS 7 :
-```
+```bash
 sudo yum -y install wget qt5* cmake3 libgcrypt-devel
 ```
 
 Fedora 21:
-```
+```bash
 sudo yum -y groupinstall "development tools"
 sudo yum -y install wget qt5* c-development cmake libgcrypt-devel dh-autoreconf
 ```
 
 Fedora 22:
-```
+```bash
 sudo /usr/bin/dnf -y groupinstall "development tools"
 sudo /usr/bin/dnf -y install wget qt5* cmake libgcrypt-devel dh-autoreconf gcc-c++
 ```
@@ -286,7 +292,7 @@ sudo /usr/bin/dnf -y install wget qt5* cmake libgcrypt-devel dh-autoreconf gcc-c
 
 Download protobuf and compile
 
-```
+```bash
 cd ~
 git clone https://github.com/google/protobuf
 cd protobuf
@@ -300,14 +306,14 @@ Install the protobuf components
 
 Configure your linked libraries to locate protobuf
 
-```
+```bash
 sudo echo "/usr/local/lib" >> /etc/ld.so.conf
 sudo ldconfig
 ```
 
 Download the Cockatrice source and compile
 
-```
+```bash
 cd ~
 git clone https://github.com/Cockatrice/Cockatrice
 cd Cockatrice
@@ -346,33 +352,33 @@ NOTE: Cockatrice will require you to have a 3.10 or higher version of cmake. Cur
 
 You will need to enable testing repository in order to install a cmake version that works with Cockatrice. Edit your '/etc/apt/sources.list' file and add the following lines.
 
-```
+```bash
 deb http://ftp.us.debian.org/debian/ stretch main contrib 
 deb-src http://ftp.us.debian.org/debian/ stretch main contrib 
 ```
 
 Once you're done with that, update apt-get to download the package lists from testing repository.
 
-```
-# apt-get update
+```bash
+sudo apt-get update
 ```
 
 Now you can install a suitable version of the cmake package.
-```
-# apt-get install cmake
+```bash
+sudo apt-get install cmake
 ```
 
 ### Gentoo Linux
 Emerge qt5-meta and libprotobuf and you should be ready to compile
-```
+```bash
 sudo emerge -av qt5-meta libprotobuf
 ```
 Then clone Cockatrice
-```
+```bash
 git clone git://github.com/Cockatrice/Cockatrice && cd Cockatrice
 ```
 Afterwards, you can create a build directory and cmake inside it
-```
+```bash
 mkdir build && cd build
 cmake [OPTIONS] ../
 ```
@@ -384,12 +390,12 @@ cmake [OPTIONS] ../
  * `-DCMAKE_BUILD_TYPE=Debug` Compile in debug mode. Enables extra logging output, debug symbols, and much more verbose compiler warnings.
  * `-DUPDATE_TRANSLATIONS=1` Configure `make` to update the translation .ts files for new strings in the source code. Note: Running `make clean` will remove the .ts files.
 
-When cmake finishes, it's all downhill from there:
-```
+When `cmake` finishes, it's all downhill from there:
+```bash
 make && make install
 ```
 OPTIONAL: To speed up compiling use:
-```
+```bash
 make -j[N]
 ```
 `[N]` being the amount of CPU threads + 1 or whatever number you set in your `make.conf` under the `MAKEOPTS` flag.
@@ -398,17 +404,18 @@ make -j[N]
 Install `qtcore`, `qtmultimedia` and `protobuf` and you should be ready to compile.
 
 Note that Sabayon does not have `gcc` or `cmake` installed by default, so you'll need to install those as well.
-```
-# equo i -av dev-qt/qtcore:5 dev-qt/qtmultimedia:5 dev-libs/protobuf dev-util/cmake sys-devel/gcc
+```bash
+# as root:
+equo i -av dev-qt/qtcore:5 dev-qt/qtmultimedia:5 dev-libs/protobuf dev-util/cmake sys-devel/gcc
 ```
 
 Then clone Cockatrice
-```
+```bash
 git clone git://github.com/Cockatrice/Cockatrice && cd Cockatrice
 ```
 
 Afterwards, you can create a build directory and cmake inside it
-```
+```bash
 mkdir build && cd build
 cmake [OPTIONS] ../
 ```
@@ -421,13 +428,13 @@ cmake [OPTIONS] ../
  * `-DCMAKE_BUILD_TYPE=Debug` Compile in debug mode. Enables extra logging output, debug symbols, and much more verbose compiler warnings.
  * `-DUPDATE_TRANSLATIONS=1` Configure `make` to update the translation .ts files for new strings in the source code. Note: Running `make clean` will remove the .ts files.
 
-When cmake finishes, it's all downhill from there:
-```
+When `cmake` finishes, it's all downhill from there:
+```bash
 make && make install
 ```
 
 OPTIONAL: To speed up compiling use:
-```
+```bash
 make -j[N]
 ```
 `[N]` being the amount of CPU threads + 1 or whatever number you set in your `make.conf` under the `MAKEOPTS` flag.
