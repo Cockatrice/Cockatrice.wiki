@@ -6,13 +6,13 @@ The windows compiling instructions have been tested successfully using a Windows
 #### Required Software
 01. [Visual Studio](https://go.microsoft.com/?linkid=9832280)
 
-    > 2015 Community edition is recommended
+    > 2015 Community edition is recommended. When installing, you need to select "Custom" under the type of installation. On the next screen, expand the "Programming Languages" section at the top of the features list, and then check "Visual C++". It is NOT checked by default, and is required to build Cockatrice. 
 
 02. [Qt libraries](http://download.qt.io/official_releases/online_installers/qt-unified-windows-x86-online.exe)
 
     > You only need to install Qt->Qt5.6->msvc2015 32-bit
 
-03. [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.2-win32-x86.exe) 
+03. [CMake](https://cmake.org/files/v3.6/cmake-3.6.1-win32-x86.zip)
 
     > Choose to add CMake to the System path for all users.
 
@@ -26,13 +26,13 @@ The windows compiling instructions have been tested successfully using a Windows
 
     > Win32 Open-SSL (**NOT** Light version)
 
-08. [MySQL Database Server](http://dev.mysql.com/downloads/mysql/) (only needed for servatrice, install x86 **NOT** x64)
+08. [MySQL Database Server](http://dev.mysql.com/downloads/mysql/) (install x86 **NOT** x64)
 
-    > As of this writing version 5.7 of the server has been tested.
+    > As of this writing version 5.7 of the server has been tested. Select the "Developer" install during the installation. You do not need to have the MySQL server running to compile Cockatrice, you may uncheck that option during the installation. 
 
 09. [Powershell Version 4.0](http://social.technet.microsoft.com/wiki/contents/articles/21016.how-to-install-windows-powershell-4-0.aspx)
 
-    > Windows 7,8,2008R2 & 2012 (8.1,10 & 2012R2 Powershell version 4.0 is built in)
+    > If you have Windows 7, 8, 2008R2 or 2012 you need to sownload this. If you have Windows 8.1, 10, or 2012R2 then Powershell version 4.0 is built in
 
 ___
 
