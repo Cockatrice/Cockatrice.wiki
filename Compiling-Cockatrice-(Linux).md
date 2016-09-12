@@ -211,6 +211,11 @@ Now you can install a suitable version of the cmake package.
 sudo apt-get install cmake
 ```
 
+NOTE2: On Debian Stretch (current testing release) you need 3 more packages:
+```bash
+sudo apt-get install qttools5-dev-tools libqt5svg5-dev qtmultimedia5-dev
+```
+
 ## Gentoo Linux
 Emerge qt5-meta and libprotobuf and you should be ready to compile
 
