@@ -182,10 +182,20 @@ The client will install to the /usr/local/bin/ folder.
 Icons for the client *should* be created in your Gnome Menu as well.
 
 ## Debian Linux
+Install dependencies:
 ```bash
 sudo apt-get install build-essential g++ cmake \
     qt5-default qtbase5-dev-tools libprotobuf-dev \
     protobuf-compiler git
+```
+
+On Debian Stretch (current testing release) you'll need 3 other packages:
+```bash
+sudo apt-get install qttools5-dev-tools libqt5svg5-dev qtmultimedia5-dev
+```
+
+Download and build the sources:
+```bash
 git clone git://github.com/Cockatrice/Cockatrice
 cd Cockatrice
 mkdir build
@@ -195,25 +205,20 @@ make -j2
 sudo make install
 ```
 
-On Debian Stretch (current testing release) you'll need 3 other packages:
-```bash
-sudo apt-get install qttools5-dev-tools libqt5svg5-dev qtmultimedia5-dev
+NOTE: Cockatrice will require you to have a 3.10 or higher version of `cmake`. The current Debian stable repository only has version 3.0.2 of `cmake`. The rest of the packages should work on their supported version of Debian stable, so you might want to install them first and install `cmake` separately after that (recommended). 
+
+You will need to enable the testing repository in order to install a `cmake` version that works with Cockatrice. Edit your `/etc/apt/sources.list` file and add the following lines.
 ```
-
-NOTE: Cockatrice will require you to have a 3.10 or higher version of `cmake`. Current Debian stable repository has version 3.0.2 of `cmake` in it. The rest of the packages work on their supported version of current Debian stable release, so you might want to install them first and install `cmake` separately after that (I recommend this). 
-
-You will need to enable testing repository in order to install a cmake version that works with Cockatrice. Edit your '/etc/apt/sources.list' file and add the following lines.
-```bash
 deb http://ftp.us.debian.org/debian/ stretch main contrib 
 deb-src http://ftp.us.debian.org/debian/ stretch main contrib 
 ```
 
-Once you're done with that, update apt-get to download the package lists from testing repository.
+Once you're done with that, update `apt-get` to download the package lists from testing repository.
 ```bash
 sudo apt-get update
 ```
 
-Now you can install a suitable version of the cmake package.
+Now you can install a suitable version of the `cmake` package.
 ```bash
 sudo apt-get install cmake
 ```
