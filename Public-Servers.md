@@ -6,7 +6,7 @@ If you run a public server, feel free to list it here.
 | Server | Location | Language | Users | Hostname | Port | Auth | Allows Unreg | Owner |
 | --- | --- | --- | ---:| --- | ---:| --- | --- | --- |
 | [Chickatrice](http://www.chickatrice.net/) |  |  |  | chickatrice.net | 4747 |  |  | Lachee |
-| [Poixen](http://www.poixen.com/) | EU Central | English | >2750 | vps.poixen.com | 4747 |  | No | Poixen |
+| [Poixen](http://www.poixen.com/) | EU Central | English | [Info](http://poixen.com/dashboard) | vps.poixen.com | 4747 |  | No | Poixen |
 | Tetrarch | US East | English | ~10 | mtg.tetrarch.co | 4747 | Yes | No | [skwerlman](https://twitter.com/skwerlman) |
 | [Woogerworks](http://www.woogerworks.com/) |  |  |  | cockatrice.woogerworks.com | 4747 443 | Yes | No | Woogerboy |
 
