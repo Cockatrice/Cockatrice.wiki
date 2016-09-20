@@ -1,0 +1,52 @@
+<!-- A guide on MarkDown tables is located at the bottom of this page's source -->
+<!-- Please try to keep rows sorted by name -->
+
+If you run a public server, feel free to list it here.
+
+| Server | Location | Language | Users | Hostname | Port | Auth | Allows Unreg | Owner |
+| --- | --- | --- | ---:| --- | ---:| --- | --- | --- |
+| [Chickatrice](http://www.chickatrice.net/) |  |  |  | chickatrice.net | 4747 |  |  | Lachee |
+| [Poixen](http://www.poixen.com/) |  |  |  | vps.poixen.com | 4747 |  | No | Poixen |
+| Tetrarch | US East | English | ~10 | mtg.tetrarch.co | 4747 | Yes | No | [skwerlman](https://twitter.com/skwerlman) |
+| [Woogerworks](http://www.woogerworks.com/) |  |  |  | cockatrice.woogerworks.com | 4747 443 | Yes | No | Woogerboy |
+
+<!--
+MarkDown Table Guide
+(Sourced from https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+
+Tables aren't part of the core Markdown spec, but they are part of GFM and *Markdown Here* supports them. They are an easy way of adding tables to your email -- a task that would otherwise require copy-pasting from another application.
+
+```no-highlight
+Colons can be used to align columns.
+
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+
+There must be at least 3 dashes separating each header cell.
+The outer pipes (|) are optional, and you don't need to make the 
+raw Markdown line up prettily. You can also use inline Markdown.
+
+Markdown | Less | Pretty
+--- | --- | ---
+*Still* | `renders` | **nicely**
+1 | 2 | 3
+```
+
+Colons can be used to align columns.
+
+| Tables        | Are           | Cool |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+
+There must be at least 3 dashes separating each header cell. The outer pipes (|) are optional, and you don't need to make the raw Markdown line up prettily. You can also use inline Markdown.
+
+Markdown | Less | Pretty
+--- | --- | ---
+*Still* | `renders` | **nicely**
+1 | 2 | 3
+-->
