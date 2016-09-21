@@ -1,14 +1,15 @@
 <!-- A guide on MarkDown tables is located at the bottom of this page's source -->
 <!-- Please try to keep rows sorted by name -->
+<!-- To add an indicator for number of users, type ![][1] for none, through ![][5] for very many -->
 
 If you run a public server, feel free to list it here.
 
 | Server | Location | Language | Users | Hostname | Port | Auth | Websocket Port | Allows Unreg | Statistics | Owner |
-| --- |:---:| --- | ---:| --- | ---:| --- | ---:| ---:| --- | --- |
-| [Chickatrice](http://www.chickatrice.net/) | <img src=https://cdn.rawgit.com/Cockatrice/Cockatrice/master/cockatrice/resources/countries/us.svg title="US East (New York)" height="20"> | English | ◼◻◻ | chickatrice.net | 4747 | Yes |   | Yes |  | [Lachee](https://twitter.com/Lachee_) |
-| [Poixen](http://www.poixen.com/) | <img src=https://upload.wikimedia.org/wikipedia/commons/b/b7/Flag_of_Europe.svg title="EU Central" height="20" /> | English | ◼◻◻ | vps.poixen.com | 4747 |  |   |  No | [Info](http://poixen.com/dashboard) | [poixen](https://github.com/poixen) |
-| Tetrarch | <img src="https://cdn.rawgit.com/Cockatrice/Cockatrice/master/cockatrice/resources/countries/us.svg" title="US East" height="20"> | English | ◼◻◻ | mtg.tetrarch.co | 4747 | Yes | N/A|  No |  | [skwerlman](https://twitter.com/skwerlman) |
-| [Woogerworks](http://www.woogerworks.com/) | <img src=https://cdn.rawgit.com/Cockatrice/Cockatrice/master/cockatrice/resources/countries/us.svg title="US East" height="20"> | English  | ◼◼◼ | cockatrice.woogerworks.com | 4747 443 | Yes | 4748 | No | [Info](http://cockatrice.woogerworks.com/statistics.php) | [woogerboy](https://twitter.com/woogerworks) |
+| --- |:---:| --- |:---:| --- | ---:| --- | ---:| ---:| --- | --- |
+| [Chickatrice](http://www.chickatrice.net/) | <img src=https://cdn.rawgit.com/Cockatrice/Cockatrice/master/cockatrice/resources/countries/us.svg title="US East (New York)" height="20"> | English | ![][2] | chickatrice.net | 4747 | Yes |  | Yes |  | [Lachee](https://twitter.com/Lachee_) |
+| [Poixen](http://www.poixen.com/) | <img src=https://upload.wikimedia.org/wikipedia/commons/b/b7/Flag_of_Europe.svg title="EU Central" height="20" /> | English | ![][2] | vps.poixen.com | 4747 |  |  | No | [Info](http://poixen.com/dashboard) | [poixen](https://github.com/poixen) |
+| Tetrarch | <img src="https://cdn.rawgit.com/Cockatrice/Cockatrice/master/cockatrice/resources/countries/us.svg" title="US East" height="20"> | English | ![][2] | mtg.tetrarch.co | 4747 | Yes | N/A | No |  | [skwerlman](https://twitter.com/skwerlman) |
+| [Woogerworks](http://www.woogerworks.com/) | <img src=https://cdn.rawgit.com/Cockatrice/Cockatrice/master/cockatrice/resources/countries/us.svg title="US East" height="20"> | English  | ![][4] | cockatrice.woogerworks.com | 4747 443 | Yes | 4748 | No | [Info](http://cockatrice.woogerworks.com/statistics.php) | [woogerboy](https://twitter.com/woogerworks) |
 
 <!--
 MarkDown Table Guide
@@ -50,3 +51,10 @@ Markdown | Less | Pretty
 *Still* | `renders` | **nicely**
 1 | 2 | 3
 -->
+
+<!-- out-of-line indicator links; pls don't touch -->
+[1]: https://cdn.rawgit.com/skwerlman/6622b8e4789f6822704e835f34ebb4f2/raw/e2a483440482e0c8b1ac2c5ec63a90f648f7d95c/0-empty.svg
+[2]: https://cdn.rawgit.com/skwerlman/6622b8e4789f6822704e835f34ebb4f2/raw/e2a483440482e0c8b1ac2c5ec63a90f648f7d95c/1-quarter.svg
+[3]: https://cdn.rawgit.com/skwerlman/6622b8e4789f6822704e835f34ebb4f2/raw/e2a483440482e0c8b1ac2c5ec63a90f648f7d95c/2-half.svg
+[4]: https://cdn.rawgit.com/skwerlman/6622b8e4789f6822704e835f34ebb4f2/raw/e2a483440482e0c8b1ac2c5ec63a90f648f7d95c/3-threequarter.svg
+[5]: https://cdn.rawgit.com/skwerlman/6622b8e4789f6822704e835f34ebb4f2/raw/e2a483440482e0c8b1ac2c5ec63a90f648f7d95c/4-full.svg
