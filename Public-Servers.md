@@ -5,7 +5,7 @@ If you run a public server, feel free to list it here.
 
 | Server | Location | Language | Users | Hostname | Port | Auth | Allows Unreg | Owner |
 | --- | --- | --- | ---:| --- | ---:| --- | --- | --- |
-| [Chickatrice](http://www.chickatrice.net/) | New York | English | 100 max | chickatrice.net | 4747 | No | Yes | [Lachee](https://twitter.com/Lachee_) |
+| [Chickatrice](http://www.chickatrice.net/) | New York | English | ~20 | chickatrice.net | 4747 | Yes | Yes | [Lachee](https://twitter.com/Lachee_) |
 | [Poixen](http://www.poixen.com/) | EU Central | English | [Info](http://poixen.com/dashboard) | vps.poixen.com | 4747 |  | No | [poixen](https://github.com/poixen) |
 | Tetrarch | US East | English | ~10 | mtg.tetrarch.co | 4747 | Yes | No | [skwerlman](https://twitter.com/skwerlman) |
 | [Woogerworks](http://www.woogerworks.com/) | US East  | English  | [600+](http://cockatrice.woogerworks.com/statistics.php) | cockatrice.woogerworks.com | 4747 443 | Yes | No | [woogerboy](https://twitter.com/woogerworks) |
