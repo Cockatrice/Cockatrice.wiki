@@ -4,11 +4,11 @@
 If you run a public server, feel free to list it here.
 
 | Server | Location | Language | Users | Hostname | Port | Auth | Websocket Port | Allows Unreg | Owner |
-| --- | --- | --- | ---:| --- | ---:| --- | ---:| ---:| --- |
-| [Chickatrice](http://www.chickatrice.net/) | New York | English | ~20 | chickatrice.net | 4747 | Yes |   | Yes | [Lachee](https://twitter.com/Lachee_) |
+| --- |:---:| --- | ---:| --- | ---:| --- | ---:| ---:| --- |
+| [Chickatrice](http://www.chickatrice.net/) | <img src=https://cdn.rawgit.com/Cockatrice/Cockatrice/master/cockatrice/resources/countries/us.svg title="US East (New York)" height="20"> | English | ~20 | chickatrice.net | 4747 | Yes |   | Yes | [Lachee](https://twitter.com/Lachee_) |
 | [Poixen](http://www.poixen.com/) | EU Central | English | [Info](http://poixen.com/dashboard) | vps.poixen.com | 4747 |  |   |  No | [poixen](https://github.com/poixen) |
-| Tetrarch | US East | English | ~10 | mtg.tetrarch.co | 4747 | Yes | none |  No | [skwerlman](https://twitter.com/skwerlman) |
-| [Woogerworks](http://www.woogerworks.com/) | US East  | English  | [600+](http://cockatrice.woogerworks.com/statistics.php) | cockatrice.woogerworks.com | 4747 443 | Yes | 4748 | No | [woogerboy](https://twitter.com/woogerworks) |
+| Tetrarch | <a title="US East"><img src="https://cdn.rawgit.com/Cockatrice/Cockatrice/master/cockatrice/resources/countries/us.svg" height="20"></a> | English | ~10 | mtg.tetrarch.co | 4747 | Yes | none |  No | [skwerlman](https://twitter.com/skwerlman) |
+| [Woogerworks](http://www.woogerworks.com/) | <img src=https://cdn.rawgit.com/Cockatrice/Cockatrice/master/cockatrice/resources/countries/us.svg title="US East" height="20"> | English  | [600+](http://cockatrice.woogerworks.com/statistics.php) | cockatrice.woogerworks.com | 4747 443 | Yes | 4748 | No | [woogerboy](https://twitter.com/woogerworks) |
 
 <!--
 MarkDown Table Guide
