@@ -56,9 +56,6 @@ Here's a guide for dr4ft.com or drafts.ninja:
 
 5. a) Choose `cod` from the `file type` drop down menu<br>
    b) Click **download** and save the file<br><br>
-   OR<br>
-   a) Click **copy** (a deck list is created + selected), press <kbd>Ctrl+C</kbd> to copy it<br>
-   b) Go to deck editor within Cockatrice, click inside the empty deck list on the right, press <kbd>Ctrl+V</kbd> to paste it into Cockatrice and save the results as a deck file<br>
 <br>
 **Important:** Once you hit **download** or **copy** your `deck hash` is created and can't be changed by clicking again after making changes. So make sure that you're finished with everything and this is the deck you're going to present in game 1 to your opponent. (card count, sideboard cards, sideboard lands if needed, ...)
 
