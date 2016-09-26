@@ -29,3 +29,5 @@ You can draw arrows from one card to another card or player to indicate targetin
 * For a green arrow, hold <kbd>Shift</kbd> while you right-click and drag.
 * For a blue arrow, hold <kbd>Alt</kbd> while you right-click and drag.
 * For a yellow arrow, hold <kbd>Ctrl</kbd> while you right-click and drag.
+
+You can erase all your drawn arrows with <kbd>Ctrl+R</kbd>
