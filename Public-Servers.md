@@ -2,7 +2,7 @@
 <!-- Please try to keep rows sorted by name -->
 <!-- To add an indicator for number of users, type ![][1] for none, through ![][5] for very many -->
 
-If you run a public server, feel free to list it here:
+If you run a public server, feel free to list it here. We gladly help - just let us know!
 
 | Server | Location | Language | Users | Hostname | Port | Auth | Websocket Port | Allows Unreg | Statistics | Owner |
 | --- |:---:| --- |:---:| --- | ---:| --- | ---:| ---:| --- | --- |
