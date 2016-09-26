@@ -18,6 +18,7 @@
 - [[Themes]]
 
 **Servatrice Server**
+- [List of Public Servers](https://github.com/Cockatrice/Cockatrice/wiki/Public-Servers)
 - [[Setting up Servatrice]]
 - [Server Maintenance](https://github.com/Cockatrice/Cockatrice/wiki/Servatrice-Server-Maintenance)
 - [FAQ / Troubleshooting](https://github.com/Cockatrice/Cockatrice/wiki/Servatrice-FAQ---Troubleshooting)
