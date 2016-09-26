@@ -6,10 +6,10 @@ If you run a public server, feel free to list it here:
 
 | Server | Location | Language | Users | Hostname | Port | Auth | Websocket Port | Allows Unreg | Statistics | Owner |
 | --- |:---:| --- |:---:| --- | ---:| --- | ---:| ---:| --- | --- |
-| [Chickatrice](http://www.chickatrice.net/) | <img src=https://cdn.rawgit.com/Cockatrice/Cockatrice/master/cockatrice/resources/countries/us.svg title="US East (New York)" height="20"> | English | ![][2] | chickatrice.net | 4747 | Yes |  | Yes |  | [Lachee](https://twitter.com/Lachee_) |
-| [Poixen](http://www.poixen.com/) | <img src=https://upload.wikimedia.org/wikipedia/commons/b/b7/Flag_of_Europe.svg title="EU Central" height="20" /> | English | ![][2] | vps.poixen.com | 4747 |  |  | No | [Info](http://poixen.com/dashboard) | [poixen](https://github.com/poixen) |
-| Tetrarch | <img src="https://cdn.rawgit.com/Cockatrice/Cockatrice/master/cockatrice/resources/countries/us.svg" title="US East" height="20"> | English | ![][2] | mtg.tetrarch.co | 4747 | Yes | N/A | No |  | [skwerlman](https://twitter.com/skwerlman) |
-| [Woogerworks](http://www.woogerworks.com/) | <img src=https://cdn.rawgit.com/Cockatrice/Cockatrice/master/cockatrice/resources/countries/us.svg title="US East" height="20"> | English  | ![][4] | cockatrice.woogerworks.com | 4747 443 | Yes | 4748 | No | [Info](http://cockatrice.woogerworks.com/statistics.php) | [woogerboy](https://twitter.com/woogerworks) |
+| [Chickatrice](http://www.chickatrice.net/) | <img src=https://cdn.rawgit.com/Cockatrice/Cockatrice/master/cockatrice/resources/countries/us.svg title="US East (New York)" height="20"> | English | ![][2] | **chickatrice.net** | **4747** | Yes |  | Yes |  | [Lachee](https://twitter.com/Lachee_) |
+| [Poixen](http://www.poixen.com/) | <img src=https://upload.wikimedia.org/wikipedia/commons/b/b7/Flag_of_Europe.svg title="EU Central" height="20" /> | English | ![][2] | **vps.poixen.com** | **4747** |  |  | No | [Info](http://poixen.com/dashboard) | [poixen](https://github.com/poixen) |
+| [Tetrarch](https://skwerlman.github.io/) | <img src="https://cdn.rawgit.com/Cockatrice/Cockatrice/master/cockatrice/resources/countries/us.svg" title="US East" height="20"> | English | ![][2] | **mtg.tetrarch.co** | **4747** | Yes | N/A | No |  | [skwerlman](https://twitter.com/skwerlman) |
+| [Woogerworks](http://www.woogerworks.com/) | <img src=https://cdn.rawgit.com/Cockatrice/Cockatrice/master/cockatrice/resources/countries/us.svg title="US East" height="20"> | English  | ![][4] | **cockatrice.woogerworks.com** | **4747** <br> 443 | Yes | 4748 | No | [Info](http://cockatrice.woogerworks.com/statistics.php) | [woogerboy](https://twitter.com/woogerworks) |
 *Servers listed in alphabetical order*
 
 <!--
