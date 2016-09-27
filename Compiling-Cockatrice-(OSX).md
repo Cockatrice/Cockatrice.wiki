@@ -1,9 +1,16 @@
 # Compiling On OS X
 To compile Cockatrice on OSX you need to first install the dependencies with [Homebrew](http://brew.sh/)
 
-For just Cockatrice: `brew install qt5 cmake protobuf`.
+For just Cockatrice: `brew install cmake protobuf qt5 git`.
 
-For both Cockatrice & Servatrice: `brew install cmake protobuf libgcrypt qt5 --with-mysql`. Note that this requires compiling mysql, which can take a long time. It may be easier to use the servatrice docker container instead.
+For both Cockatrice & Servatrice: `brew install cmake protobuf qt5 git libgcrypt --with-mysql`. Note that this requires compiling mysql, which can take a long time. It may be easier to use the servatrice docker container instead.
+
+Use Git to download the source code:
+```bash
+cd ~
+git clone https://github.com/Cockatrice/Cockatrice
+cd Cockatrice
+```
 
 To build, you'll need to tell CMake where QT5 is located. This will be something like `/usr/local/Cellar/qt5/5.6.0` The exact version number may differ, check the version you have installed.
 ```bash
