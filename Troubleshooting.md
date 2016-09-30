@@ -11,11 +11,11 @@
 - ["This app can't run on your PC"](#not-a-valid-win32-application-0xc000007b)
 - ["Unknown Error: -1" message upon login](#unknown-error--1-message-upon-login)
 - ["Missing Features" error upon login](#missing-features-message-upon-login)
-- ["Socket Error: xxx" error messages explained](#socket-error--xxx-error-messages-explained)
+- ["Socket Error: xxx" error messages explained](#socket-error-xxx-error-messages-explained)
 - [Cockatrice crashes when I try to save or load a deck](#cockatrice-crashes-when-i-try-to-save-or-load-a-deck)
 - [Cockatrice can't load my gtk theme](#cockatrice-cant-load-my-gtk-theme)
 - [Menus are not visible on Ubuntu 14.04 when not using Unity](#menus-are-not-visible-on-ubuntu-1404-when-not-using-unity)
-- [I have problems with the Interface, some parts/widgets are missing!](#How-to-reset-the-interface-to-default-view)
+- [I have problems with the Interface, some parts/widgets are missing!](#how-to-reset-the-interface-to-default-view)
 
 
 ## I don't have sounds
