@@ -11,9 +11,12 @@
 - ["This app can't run on your PC"](#not-a-valid-win32-application-0xc000007b)
 - ["Unknown Error: -1" message upon login](#unknown-error--1-message-upon-login)
 - ["Missing Features" error upon login](#missing-features-message-upon-login)
+- ["Socket Error: xxx" error messages explained](#socket-error--xxx-error-messages-explained)
 - [Cockatrice crashes when I try to save or load a deck](#cockatrice-crashes-when-i-try-to-save-or-load-a-deck)
 - [Cockatrice can't load my gtk theme](#cockatrice-cant-load-my-gtk-theme)
 - [Menus are not visible on Ubuntu 14.04 when not using Unity](#menus-are-not-visible-on-ubuntu-1404-when-not-using-unity)
+- [I have problems with the Interface, some parts/widgets are missing!](#How-to-reset-the-interface-to-default-view)
+
 
 ## I don't have sounds
 
@@ -21,9 +24,11 @@ Check your settings. Make sure that sounds are enabled. If enabled, check that t
 
 On Ubuntu, make sure you have both `libqt5multimedia5` and `libqt5multimedia5-plugins` installed.
 
+
 ## I'm missing images for some cards
 
 Check out [the FAQ wiki page](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#some-of-my-cards-dont-have-art) for more info.
+
 
 ## "Failed start because MSVCP{XXX}.dll was not found"
 
@@ -49,9 +54,11 @@ If your PC is running a 64-bit copy of Windows and reinstalling the "vcredist_x6
 
 The long solution is to inspect all the library dependencies of cockatrice with something like [Dependency Walker](http://www.dependencywalker.com/) in order to find out which library is causing the wrong version of MSVCRXXX.dll to be loaded and try to uninstall the related software until you get Cockatrice to load the correct version. Not exactly an easy and advised procedure, since it could break other software running on your pc.
 
+
 ## Avast Antivirus is flagging Cockatrice as a potential threat
 
 The Oracle tool incorporates the zlib libraries to handle zip files. At some point someone submitted a profile to avast that also included the zlib libraries, and now anything that uses those same libraries will show as infected, because the zlib dlls will be flagged.
+
 
 ## "Application failed to initiate correctly (0xc000001d)"
 
@@ -71,6 +78,7 @@ Check this link (https://support.microsoft.com/en-us/kb/827218) to make sure whi
 
 [Download Cockatrice (32 bit) from Bintray](https://bintray.com/cockatrice/Cockatrice/Cockatrice/_latestVersion#files)
 
+
 ## `Unknown Error: -1` message upon login
 
 The server you are trying to connect with is requiring you to have a newer Cockatrice client, but your client is too old to understand that, and instead displays the `Error: -1` message.
@@ -79,9 +87,21 @@ You need to **upgrade your client**.
 
 If you have attempted to install the updated client and still receive this message the install was not completed successfully. Close all clients, backup your deck files, and reboot the PC you're on. Remove the current client and verify all the files in the install directory are gone. Finally re-run the new client installer.
 
+
 ## `Missing Features` message upon login
 
 The owner of the server you are trying to connect with is requiring a set of features your client does not have.  In order to connect you will need to upgrade your client. To upgrade, download the most recent client.  Close the current client you have and backup your deck files.  Run the installer for the new client and install the client as you did when originally installing the application.
+
+
+## `Socket Error: xxx` error messages explained
+
+<kbd>Socket Error: **Connection timed out**</kbd> or <kbd>Socket Error: **Host not found**</kbd><br>
+First make sure that you entered all server information correctly. Match the data with our [[Public Servers]] list, especially **host name/address** and **port**!
+You can also check if there are any known issues with the server at the moment on the linked server pages, additionally you should check out the server statistics or up time and the server administrator tweets for announcements for example.<br>
+Furthermore you should make sure that the server name is resolving to the proper IP address to see if there are any problems with your DNS resolution.
+From there work your way down the connection path. For example, next check that you don't have any type of firewall or malware type product preventing inbound/outbound connections to the server your trying to connect to.
+Next make sure you're not behind any type of proxy or firewall outside your personal PC or home network. Many places such as schools or work facilities have proxies that prevent lots of port connections outside the usual 80/443 type ports. If that's the case you can try a server which offers connection abilities on the 443 port.
+
 
 ## Cockatrice crashes when I try to save or load a deck
 
@@ -104,6 +124,7 @@ If this is the case, try uninstalling or installing a newer version of the softw
 - Double click on it in order to run it
 - Test if deck loading is working. If this fixes your problem, it's due to some internal windows black magic [(source)](https://bugreports.qt.io/browse/QTBUG-33119)
 
+
 ## Cockatrice can't load my gtk theme
 The issue is apparently solved if libgnome package is installed in your system, but there's a way to fix this without having to install it. Edit your ~/.config/Trolltech.conf file and add the following lines
 
@@ -118,3 +139,6 @@ The package `appmenu-qt5` attempts to make the menus of Qt programs fit with Uni
 ```
 sudo apt-get remove appmenu-qt5
 ```
+
+## How to reset the interface to default view
+Try to select `View > Reset layout` in the menu.
