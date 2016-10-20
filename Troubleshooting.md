@@ -62,7 +62,7 @@ The Oracle tool incorporates the zlib libraries to handle zip files. At some poi
 
 ## "Application failed to initiate correctly (0xc000001d)"
 
-This can be caused by a couple of issue's.  The first may be your computer processor is missing some instructions needed to run software made with Qt5: you should stick with a Cockatrice version built with Qt4, still compatible with your computer's processor.
+This can be caused by a couple of issues.  The first may be your computer processor is missing some instructions needed to run software made with Qt5: you should stick with a Cockatrice version built with Qt4, still compatible with your computer's processor.
 
 Technical details: since version 5.3, the Qt libraries used by Cockatrice are compiled by default with [SSE2](https://en.wikipedia.org/wiki/SSE2) support enabled. More details if needed: [#219](https://github.com/Cockatrice/Cockatrice/issues/219)
 
