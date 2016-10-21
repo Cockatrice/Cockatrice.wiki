@@ -81,12 +81,15 @@ Check this link (https://support.microsoft.com/en-us/kb/827218) to make sure whi
 
 ## `Unknown Error: -1` message upon login
 
+This message can be caused by one of two things:
+
+### Your Cockatrice client is out of date
 The server you are trying to connect with is requiring you to have a newer Cockatrice client, but your client is too old to understand that, and instead displays the `Error: -1` message.
 
-You need to **upgrade your client**.
+In this case, you need to **update your client**.
 
-If you have attempted to install the updated client and still receive this message the install was not completed successfully. Close all clients, backup your deck files, and reboot the PC you're on. Remove the current client and verify all the files in the install directory are gone. Finally re-run the new client installer.
-
+### The server supports max user limits, but your client doesn't
+The server is trying to tell your client that the maximum user limit has been reached, but your client doesn't understand the message, and displays the `Error: -1` message. This will no longer occur in the next release of Cockatrice.
 
 ## `Missing Features` message upon login
 
