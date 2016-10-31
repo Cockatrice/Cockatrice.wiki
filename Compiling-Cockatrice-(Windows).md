@@ -12,7 +12,7 @@ Use [this](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice/e4
 
 02. [Qt libraries](https://download.qt.io/official_releases/online_installers/qt-unified-windows-x86-online.exe)
 
-    > You only need to install Qt->Qt5.6->msvc2015 32-bit
+    > You only need to install Qt->Qt5.7->msvc2015 32-bit
 
 03. [CMake](https://cmake.org/files/v3.6/cmake-3.6.1-win32-x86.zip) 
 
@@ -74,7 +74,7 @@ If all goes well, each should compile successfully.  You can now close the MSBui
 "c:\Program Files (x86)\Git\bin\git.exe" clone https://github.com/Cockatrice/Cockatrice c:\Cockatrice
 mkdir c:\Cockatrice\build
 cd c:\Cockatrice\build
-cmake -DWITH_SERVER=1 -DCMAKE_PREFIX_PATH="C:\Qt\5.6\msvc2015\lib\cmake;C:\protobuf\src;C:\protobuf\vsprojects\Release" ..
+cmake -DWITH_SERVER=1 -DCMAKE_PREFIX_PATH="C:\Qt\5.7\msvc2015\lib\cmake;C:\protobuf\src;C:\protobuf\vsprojects\Release" ..
 msbuild C:\Cockatrice\build\PACKAGE.vcxproj /p:Configuration=Release ..
 ```
 
