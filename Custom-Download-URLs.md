@@ -4,6 +4,10 @@ When adding a custom download link, you'll probably need to use a few references
     + Example: Polukranos, World Eater
 + **!name_lower!** &rarr; Card Name (lowercase)
     + Example: polukranos, world eater
++ **!corrected_name!** &rarr; Corrected Card Name
+    + Example: FireIce (instead of Fire // Ice)
++ **!corrected_name_lower!** &rarr; Corrected Card Name (lowercase)
+    + Example: fireice (instead of Fire // Ice)
 + **!cardid!** &rarr; Card ID
     + Example: 373549
 + **!setcode!** &rarr; Three Letter Set Code
