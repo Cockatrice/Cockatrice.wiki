@@ -1,25 +1,25 @@
 When adding a custom download link, you'll probably need to use a few references in order to find the exact card you're looking for. Here's a list of all the current reference points we support. If there's one that you feel should be added, please open a ticket.
 
 + **!name!** &rarr; Card Name
-    + Example: Polukranos, World Eater
+    + Example: `Polukranos, World Eater`
 + **!name_lower!** &rarr; Card Name (lowercase)
-    + Example: polukranos, world eater
+    + Example: `polukranos, world eater`
 + **!corrected_name!** &rarr; Corrected Card Name
-    + Example: FireIce (instead of Fire // Ice)
+    + Example: `FireIce` (instead of "Fire // Ice")
 + **!corrected_name_lower!** &rarr; Corrected Card Name (lowercase)
-    + Example: fireice (instead of Fire // Ice)
+    + Example: `fireice` (instead of "fire // ice")
 + **!cardid!** &rarr; Card ID
-    + Example: 373549
+    + Example: `373549`
 + **!setcode!** &rarr; Three Letter Set Code
-    + Example: THS
+    + Example: `THS`
 + **!setcode_lower!** &rarr; Three Letter Set Code (lowercase)
-    + Example: ths
+    + Example: `ths`
 + **!setname!** &rarr; Set Name
-    + Example: Theros
+    + Example: `Theros`
 + **!setname_lower!** &rarr; Set Name (lowercase)
-    + Example: theros
+    + Example: `theros`
 + **!collectornumber!** &rarr; Number of the card in the set (previously called !setnumber!)
-    + Example: 5
+    + Example: `5`
 
 <hr>
 
