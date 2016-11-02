@@ -13,7 +13,7 @@
 
 **Customizing Cockatrice**
 - [[Custom Cards & Sets]]
-- [[Custom Download URLs]]
+- [[Custom Picture Download URLs]]
 - [[Custom Keyboard Shortcuts]]
 - [[Sound Themes]]
 - [[Themes]]
