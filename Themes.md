@@ -229,4 +229,6 @@ In this section, you can see some of the awesome themes our players have created
 
 * [Ahzmund's Tabletop Theme](https://drive.google.com/file/d/0Bz_nsOG3JWn5TWhtamg1a3lvbms/view?usp=sharing) | [Screenshots](https://imgur.com/a/fMTbf) | Special thanks to Fizztastic for his DarkMatter Theme. All contents in the img sub-folder belong to him, and I used his css style sheet as a template for my own.
 
+* [Kitchen Table - by Yami](http://www.mediafire.com/file/s9ie7bx1e1df1z4/Kitchen+Table+-+by+Yami.zip) | [Screenshots](http://i.imgur.com/oUzyrMB.jpg)
+
 Feel free to mix and match assets from themes.
