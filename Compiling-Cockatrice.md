@@ -3,7 +3,7 @@
 OS-Specific instructions are available at their respective pages:
 
 - [**Windows**](/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Windows))
-- [**macOS**](/Cockatrice/wiki/Compiling-Cockatrice-(macOS))
+- [**macOS**](/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(macOS))
 - [**Linux**](/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux))
 
 <br>
