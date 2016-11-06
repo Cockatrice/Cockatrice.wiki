@@ -1,4 +1,4 @@
-# Compiling on macOS
+# Compiling On macOS
 To compile Cockatrice on macOS you need to first install the dependencies with [Homebrew](http://brew.sh/)
 
 For just Cockatrice: `brew install cmake protobuf qt5 git`.
