@@ -7,10 +7,10 @@
 [Ubuntu 14.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#ubuntu-14xx) | 
 [Ubuntu 16.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#ubuntu-16xx)
 
-<pre>
+```
 Notes on Compiling
 When building, replace `make -j2` with `make -j[N]` where `[N]` is the number of CPU threads on your machine.
-</pre>
+```
 <br>
 
 ## Arch Linux
@@ -196,7 +196,7 @@ make install
 ```
 <br>
 
-## Ubuntu 14.xx
+## Ubuntu 14.xx Linux
 These instructions have been tested on Ubuntu 14.04 LTS (Trusty Tahr).
 You first need to install some prerequisite packages:
 ```bash
@@ -247,7 +247,7 @@ sudo apt-get remove appmenu-qt5
 ```
 <br>
 
-## Ubuntu 16.xx
+## Ubuntu 16.xx Linux
 This version of Ubuntu is recent enough to provide up-to-date dependencies,
 so you won't need to add any external repository. Just ensure you installed
 all the prerequisite packages:
