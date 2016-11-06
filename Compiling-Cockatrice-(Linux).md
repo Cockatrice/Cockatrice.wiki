@@ -4,8 +4,7 @@
 [Fedora/CentOS](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#fedora--centos-linux) | 
 [Gentoo](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#gentoo-linux) | 
 [Sabayon](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#sabayon-linux) | 
-[Ubuntu 14.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#ubuntu-14xx) | 
-[Ubuntu 16.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#ubuntu-16xx)
+[Ubuntu](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#ubuntu-linux)
 
 ```
 Notes on Compiling
@@ -61,6 +60,11 @@ sudo apt-get install cmake
 <br>
 
 ## Fedora / CentOS Linux
+[CentOS 6](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#centos-6) |
+[CentOS 7](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#centos-7) |
+[Fedora 21](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#fedora-21) |
+[Fedora 22](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#fedora-22)
+
 > This section needs some work/restructuring
 
 An unofficial Fedora build maintained by @subpop is [available on copr](https://copr.fedoraproject.org/coprs/linkdupont/fedora-link-extras/package/cockatrice/). You can also compile with the instructions below:
@@ -196,7 +200,11 @@ make install
 ```
 <br>
 
-## Ubuntu 14.xx Linux
+## Ubuntu Linux
+[Ubuntu 14.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#ubuntu-14xx) |
+[Ubuntu 16.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#ubuntu-16xx)
+
+### Ubuntu 14.xx
 These instructions have been tested on Ubuntu 14.04 LTS (Trusty Tahr).
 You first need to install some prerequisite packages:
 ```bash
@@ -247,7 +255,7 @@ sudo apt-get remove appmenu-qt5
 ```
 <br>
 
-## Ubuntu 16.xx Linux
+### Ubuntu 16.xx
 This version of Ubuntu is recent enough to provide up-to-date dependencies,
 so you won't need to add any external repository. Just ensure you installed
 all the prerequisite packages:
