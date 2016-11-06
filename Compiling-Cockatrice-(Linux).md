@@ -1,7 +1,8 @@
 # Compiling On Linux
 [Arch](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#arch-linux) | 
+[CentOS](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#centos-linux) | 
 [Debian](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#debian-linux) | 
-[Fedora/CentOS](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#fedora--centos-linux) | 
+[Fedora](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#fedora-linux) | 
 [Gentoo](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#gentoo-linux) | 
 [Sabayon](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#sabayon-linux) | 
 [Ubuntu](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#ubuntu-linux)
@@ -14,6 +15,73 @@ When building, replace `make -j2` with `make -j[N]` where `[N]` is the number of
 
 ## Arch Linux
 Cockatrice is available compiled with Qt5 in the AUR as [cockatrice-git](https://aur.archlinux.org/packages/cockatrice-git/)
+<br><br>
+
+## CentOS Linux
+>Install the dependencies<br>
+
+>CentOS 6:
+```bash
+cd ~
+sudo yum -y groupinstall "development tools"
+sudo rpm -Uvh http://dl.fedoraproject.org/pub/epel/6/${PROCARC}/epel-release-6-8.noarch.rpm
+sudo yum -y install wget qt5* cmake28 libgcrypt-devel
+```
+
+>CentOS 7:
+```bash
+cd ~
+sudo yum -y groupinstall "development tools"
+sudo yum install epel-release
+sudo yum -y install wget qt5* cmake3 libgcrypt-devel haveged
+```
+
+<br>
+>Download protobuf and compile
+```bash
+cd ~
+git clone https://github.com/google/protobuf
+cd protobuf
+./autogen.sh
+./configure
+make -j2
+```
+
+<br>
+>Install the protobuf components
+```bash
+sudo make install
+```
+
+<br>
+>Configure your linked libraries to locate protobuf
+>```bash
+sudo echo "/usr/local/lib" >> /etc/ld.so.conf
+sudo ldconfig
+
+<br>
+> Download the Cockatrice source and compile<br><br>
+> On **CentOS 6**, replace `cmake3 ..` line below with `cmake28 ..`<br>
+> If you would like to install the **server** along with the client replace the `cmake3 ..` line with `cmake3 -DWITH_SERVER=1 ..`
+```bash
+cd ~
+git clone https://github.com/Cockatrice/Cockatrice
+cd Cockatrice
+mkdir build
+cd build
+cmake3 ..
+make -j2
+```
+
+<br>
+>Install the client/server components
+```bash
+sudo make install
+```
+
+<br>
+The client will install to the `/usr/local/bin/` folder.<br>
+Icons for the client *should* be created in your Gnome Menu as well.
 <br><br>
 
 ## Debian Linux
@@ -59,33 +127,16 @@ sudo apt-get install cmake
 ```
 <br>
 
-## Fedora / CentOS Linux
-[CentOS 6](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#centos-6) |
-[CentOS 7](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#centos-7) |
+## Fedora Linux
 [Fedora 21](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#fedora-21) |
 [Fedora 22](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#fedora-22)
 
 > This section needs some work/restructuring
 
-An unofficial Fedora build maintained by @subpop is [available on copr](https://copr.fedoraproject.org/coprs/linkdupont/fedora-link-extras/package/cockatrice/). You can also compile with the instructions below:
+An unofficial Fedora build maintained by @subpop is [available on copr](https://copr.fedoraproject.org/coprs/linkdupont/fedora-link-extras/package/cockatrice/).<br>
+You can also compile with the instructions below:
 
 Install the dependencies:
-#### CentOS 6:
-```bash
-cd ~
-sudo yum -y groupinstall "development tools"
-sudo rpm -Uvh http://dl.fedoraproject.org/pub/epel/6/${PROCARC}/epel-release-6-8.noarch.rpm
-sudo yum -y install wget qt5* cmake28 libgcrypt-devel
-```
-
-#### CentOS 7:
-```bash
-cd ~
-sudo yum -y groupinstall "development tools"
-sudo yum install epel-release
-sudo yum -y install wget qt5* cmake3 libgcrypt-devel haveged
-```
-
 #### Fedora 21:
 ```bash
 sudo yum -y groupinstall "development tools"
@@ -128,8 +179,6 @@ cd build
 cmake3 ..
 make -j2
 ```
-> On CentOS 6, replace "cmake3 .." line above with "cmake28 .."
-> If you would like to install the server along with the client replace the "cmake3 .." line above with "cmake3 -DWITH_SERVER=1 .."
 
 Install the client/server components
 ```bash
@@ -253,7 +302,6 @@ so you may want to remove it in order to get working hotkeys.
 ```bash
 sudo apt-get remove appmenu-qt5
 ```
-<br>
 
 ### Ubuntu 16.xx
 This version of Ubuntu is recent enough to provide up-to-date dependencies,
