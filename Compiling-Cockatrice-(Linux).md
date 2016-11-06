@@ -11,7 +11,7 @@
 Notes on Compiling
 When building, replace `make -j2` with `make -j[N]` where `[N]` is the number of CPU threads on your machine to speed the process up.
 
-⚠ On very old hardware with just one core and one thread you have to use simply `make`!
+⚠ On very old hardware (1 core and 1 thread) you have to use simply `make`! ⚠
 ```
 <br>
 
