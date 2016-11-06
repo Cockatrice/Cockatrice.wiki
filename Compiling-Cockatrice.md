@@ -2,16 +2,16 @@
 
 OS-Specific instructions are available at their respective pages:
 
-- [Windows](/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Windows))
-- [OSX](/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(OSX))
-- [Linux](/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux))
-  - [Ubuntu 14.xx](/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#ubuntu-14xx)
-  - [Ubuntu 16.xx](/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#ubuntu-16xx)
+- [**Windows**](/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Windows))
+- [**macOS**](/Cockatrice/wiki/Compiling-Cockatrice-(macOS))
+- [**Linux**](/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux))
   - [Arch](/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#arch-linux)
-  - [Fedora/CentOS](/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#fedora--centos-linux)
+  - [CentOS](/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#centos-linux)
   - [Debian](/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#debian-linux)
+  - [Fedora](/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#fedora-linux)
   - [Gentoo](/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#gentoo-linux)
   - [Sabayon](/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#sabayon-linux)
+  - [Ubuntu](/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#ubuntu-linux)
 
-_Note that ready-to-install dev builds of Cockatrice are hosted on [bintray.com](https://bintray.com/cockatrice/Cockatrice/Cockatrice-git/#files)._
-_These are provided for Windows, OSX, and Debian-based systems._
+*Note that ready-to-install dev builds of Cockatrice are hosted on [bintray.com](https://bintray.com/cockatrice/Cockatrice/Cockatrice-git/#files).*<br>
+*These are provided for Windows, macOS and Ubuntu. Note the minimum requirements for them on our [website](https://cockatrice.github.io).*
