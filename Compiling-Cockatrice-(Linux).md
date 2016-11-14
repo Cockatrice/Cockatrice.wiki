@@ -35,7 +35,7 @@ sudo yum -y install wget qt5* cmake28 libgcrypt-devel
 cd ~
 sudo yum -y groupinstall "development tools"
 sudo yum install epel-release
-sudo yum -y install wget qt5* cmake3 libgcrypt-devel
+sudo yum -y install wget qt5* cmake3 libgcrypt-devel mariadb-devel
 ```
 
 <br>
