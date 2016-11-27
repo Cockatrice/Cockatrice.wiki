@@ -1,3 +1,5 @@
+[&nbsp; &larr; Back to Compiling Overview](/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice)
+
 # Compiling On Windows
 
 The windows compiling instructions have been tested successfully using a Windows 7 SP1 OR Windows 10 computer when using Visual Studio 2015 community edition.  When using a Visual Studio version other than 2015 you will need to substitute the correct version number in place of apps/commands that contain 2015 in the instructions listed below. Also, Qt only supports Visual Studio 2015 starting at version 5.6.  I believe the command line build instructions below should work for Visual Studio 2013 (Desktop Edition) but has not been tested using that version of Visual Studios.  Building of the client has been tested using Visual Studio 2010, 2013 and 2015 and has been verified to work when using the IDE (GUI) across all editions.
