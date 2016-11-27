@@ -1,5 +1,9 @@
 [&nbsp; &larr; Back to Compiling Overview](/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice)
 
+```
+⚠ "OS X" and "Mac OS" are legacy terms of former versions of the Apple OS! ⚠
+```
+
 # Compiling On macOS
 To compile Cockatrice on macOS you need to first install the dependencies with [Homebrew](http://brew.sh/)
 
