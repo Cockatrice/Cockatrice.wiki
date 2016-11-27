@@ -1,3 +1,5 @@
+[&nbsp; &larr; Back to Compiling Overview](/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice)
+
 # Compiling On Linux
 [Arch](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#arch-linux) | 
 [CentOS](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#centos-linux) | 
