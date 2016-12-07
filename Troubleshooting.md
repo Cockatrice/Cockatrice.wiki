@@ -157,5 +157,4 @@ Provided you did not change the default locations, you can delete the following 
 ~/Library/Preferences/de.cockatrice.Cockatrice.plist
 ~/Library/Saved Application State/com.cockatrice.cockatrice.savedState
 ~/Library/Saved Application State/com.cockatrice.oracle.savedState
-
 ```
