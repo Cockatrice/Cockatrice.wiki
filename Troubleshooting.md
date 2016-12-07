@@ -149,6 +149,8 @@ Try to select `View > Reset layout` in the menu.
 ## How do I uninstall Cockatrice and all settings (Mac OS X)
 Provided you did not change the default locations, you can delete the following directories/files:
 ```
+/Applications/Cockatrice.app
+/Applications/Oracle.app
 ~/Library/Application Support/Cockatrice/Cockatrice
 ~/Library/Preferences/com.cockatrice.cockatrice.plist
 ~/Library/Preferences/com.cockatrice.oracle.plist
