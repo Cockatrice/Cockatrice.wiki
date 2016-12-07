@@ -16,7 +16,7 @@
 - [Cockatrice can't load my gtk theme](#cockatrice-cant-load-my-gtk-theme)
 - [Menus are not visible on Ubuntu 14.04 when not using Unity](#menus-are-not-visible-on-ubuntu-1404-when-not-using-unity)
 - [I have problems with the Interface, some parts/widgets are missing!](#how-to-reset-the-interface-to-default-view)
-
+- [How do I uninstall Cockatrice and all settings (Mac OS X)](#how-do-i-uninstall-cockatrice-and-all-settings-mac-os-x)
 
 ## I don't have sounds
 
@@ -145,3 +145,15 @@ sudo apt-get remove appmenu-qt5
 
 ## How to reset the interface to default view
 Try to select `View > Reset layout` in the menu.
+
+## How do I uninstall Cockatrice and all settings (Mac OS X)
+Provided you did not change the default locations, you can delete the following directories/files:
+```
+~/Library/Application Support/Cockatrice/Cockatrice
+~/Library/Preferences/com.cockatrice.cockatrice.plist
+~/Library/Preferences/com.cockatrice.oracle.plist
+~/Library/Preferences/de.cockatrice.Cockatrice.plist
+~/Library/Saved Application State/com.cockatrice.cockatrice.savedState
+~/Library/Saved Application State/com.cockatrice.oracle.savedState
+
+```
