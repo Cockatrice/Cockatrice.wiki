@@ -5,11 +5,12 @@ By default, servatrice requires no database connection to allow game play.  How 
 - [User Authentication, Registration and Management](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-servatrice#user-authentication-registration-and-management)
 - [Using Docker](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-Servatrice#using-docker)
 - [Additional References](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-servatrice#additional-references)
+- [Additional Servatrice Configuration Options](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-servatrice#additional-servatrice-configuration-options)
 
 ```
 future sections (not existing yet)
 - [Server Requirements and Scaling](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-servatrice#server-requirements-and-scaling)
-- [Additional Servatrice Configuration Options](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-servatrice#additional-servatrice-configuration-options)
+
 ```
 
 If you're about to run (or are already running) your own Servatrice server for Cockatrice make sure to check these topics as well:
@@ -143,10 +144,12 @@ Connect Cockatrice to $(docker-machine ip main-docker) port 4747.
 docker logs -f (container-name) #output from docker run
 ```
 
-<!--### Additional Servatrice Configuration Options
-TBD
+### Additional Servatrice Configuration Options
+Configuration file can be passed to the servatrice excutable with the '--config' parameter
 
-### Ongoing Servatrice Server Maintenance
+`servatrice --config /path/to/servatrice.ini`
+
+<!--### Ongoing Servatrice Server Maintenance
 TBD
 
 ### Server Requirements and Scaling
