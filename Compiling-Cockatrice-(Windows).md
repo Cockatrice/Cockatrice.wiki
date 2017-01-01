@@ -36,7 +36,7 @@ Use [this](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice/e4
 
     > Win32 Open-SSL (**NOT** Light version)
 
-08. [MariaDB Database Server](https://downloads.mariadb.org/interstitial/mariadb-10.1.12/win32-packages/mariadb-10.1.12-win32.msi/from/http%3A//nyc2.mirrors.digitalocean.com/mariadb/)
+08. [MariaDB Database Server](https://downloads.mariadb.org/)
     > Only needed for servatrice, install x86 **NOT** x64
     > As of this writing version 10.1.12 of the server has been tested.
 
