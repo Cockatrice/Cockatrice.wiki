@@ -79,6 +79,9 @@ If all goes well, each should compile successfully.  You can now close the MSBui
 
 ## Compiling Cockatrice
 01. Open the MSBuild Command Prompt for VS2015.
+
+    > On newer versions of windws, click the start button and begin typing "msbuild" and the shortcut to the build prompt should appear.
+
 02. Execute the following commands from inside the shell window:
 
 ```bat
