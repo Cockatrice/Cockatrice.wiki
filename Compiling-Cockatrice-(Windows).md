@@ -56,6 +56,11 @@ As protobuf provides neither an installer nor the libraries needed for Cockatric
 ```bat
 "c:\Program Files (x86)\Git\bin\git.exe" clone -b v2.6.1 https://github.com/google/protobuf c:\protobuf
 "C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE\devenv.exe" /upgrade c:\protobuf\vsprojects\protobuf.sln
+
+!!!
+THE UPGRADE COMMAND RETURNS INSTANTLY IN THE COMMAND PROMPT, THE COMMAND IS NOT COMPLETE.  OPEN THE TASK MANAGER AND WATCH FOR THE UPGRADE PROCESS TO COMPLETE AND CLEAR THE PROCESS LIST BEFORE CONTINUING.
+!!!
+
 copy /Y C:\protobuf\src\google\protobuf\stubs\hash.h C:\protobuf\src\google\protobuf\stubs\hash.tmp
 echo #define _SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS 1 > C:\protobuf\src\google\protobuf\stubs\hash.h
 type C:\protobuf\src\google\protobuf\stubs\hash.tmp >> C:\protobuf\src\google\protobuf\stubs\hash.h
