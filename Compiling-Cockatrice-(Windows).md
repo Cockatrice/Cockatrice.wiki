@@ -53,8 +53,8 @@ As protobuf provides neither an installer nor the libraries needed for Cockatric
 
 02. Execute the following commands from inside the shell window:
 
-    > Note:  It may take some time for the upgrade process to complete. 
-    > When executing the upgrade command, the command will return instantly, however the upgrade is not complete.
+    > Note:  It may take some time for the upgrade process to complete (2nd command below). 
+    > When executing the upgrade command, the command will return instantly however the upgrade is not complete.
     > Please open the task manager and watch for the "Visual Studio" process to complete before continuing. 
     > Also check to make sure `c:\protobuf\vsprojects\libprotobuf.vcxproj` exists before executing the `msbuild` commands.
 
