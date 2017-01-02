@@ -53,17 +53,16 @@ As protobuf provides neither an installer nor the libraries needed for Cockatric
 
 02. Execute the following commands from inside the shell window:
 
-    > Note: it may take some time for the upgrade process to complete. Check to make sure 
-    > `c:\protobuf\vsprojects\libprotobuf.vcxproj` exists before executing the `msbuild` commands
+    > Note:  It may take some time for the upgrade process to complete. 
+    > When executing the upgrade command, the command will return instantly, however the upgrade is not complete.
+    > Please open the task manager and watch for the "Visual Studio" process to complete before continuing. 
+    > Also check to make sure `c:\protobuf\vsprojects\libprotobuf.vcxproj` exists before executing the `msbuild` commands.
 
 ```bat
 "c:\Program Files (x86)\Git\bin\git.exe" clone -b v2.6.1 https://github.com/google/protobuf c:\protobuf
 "C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE\devenv.exe" /upgrade c:\protobuf\vsprojects\protobuf.sln
 
-!!!
-THE UPGRADE COMMAND RETURNS INSTANTLY IN THE COMMAND PROMPT, THE COMMAND IS NOT COMPLETE.  OPEN THE TASK MANAGER AND WATCH FOR THE UPGRADE PROCESS TO COMPLETE AND CLEAR THE PROCESS LIST BEFORE CONTINUING.
-THE PROCESS TO WAIT FOR HAS THE NAME "VISUAL STUDIO" IN IT AND SHOULD BE CONSUMING MOST YOUR PROCESSOR RESOURCES DURING THE UPGRADE.
-!!!
+!!! STOP HERE AND VERIFY THE UPGRADE PROCESS COMPLETED SUCCESSFULLY AS NOTED ABOVE BEFORE YOU CONTINUE !!!
 
 copy /Y C:\protobuf\src\google\protobuf\stubs\hash.h C:\protobuf\src\google\protobuf\stubs\hash.tmp
 echo #define _SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS 1 > C:\protobuf\src\google\protobuf\stubs\hash.h
