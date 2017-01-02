@@ -48,6 +48,9 @@ Use [this](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice/e4
 As protobuf provides neither an installer nor the libraries needed for Cockatrice, you have to build those with Visual Studio from the protobuf sources.
 
 01. Open the MSBuild Command Prompt for VS2015.
+
+    > On newer versions of windws, click the start button and begin typing "msbuild" and the shortcut to the build prompt should appear.
+
 02. Execute the following commands from inside the shell window:
 
     > Note: it may take some time for the upgrade process to complete. Check to make sure 
