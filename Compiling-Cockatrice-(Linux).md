@@ -225,7 +225,7 @@ make install
 ## Sabayon Linux
 Install `qtcore`, `qtmultimedia` and `protobuf` and you should be ready to compile.
 
-If compiling servatrice, you'll also need `dev-qt/qtwebsockets:5`.
+If compiling servatrice, you'll also need `dev-qt/qtwebsockets:5` and `dev-qt/qtsql:5`.
 
 Note that Sabayon does not have `gcc` or `cmake` installed by default, so you'll need to install those as well.
 ```bash
