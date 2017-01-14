@@ -11,7 +11,7 @@ This page will list all frequently asked questions by the players of Cockatrice 
 * [How do I add custom art for a single card?](#how-do-i-add-custom-art-for-a-single-card)
 * [Where are replay files saved?](#where-are-replay-files-saved)
 * [I want to play other game variants - am I covered?](#i-want-to-play-other-game-variants---am-i-covered)
-* [What do all the different pawn colors and combinations mean?]
+* [What do all the different pawn colors and combinations mean?](#what-do-the-different-pawn-combinations-mean)
 
 
 ##How to register an account?
@@ -128,3 +128,4 @@ For MtG we know about these:
 - [MoJhoSto Generator](https://tmiguelt.github.io/MormirGenerator/), created by a user ([release announcement](https://www.reddit.com/r/Cockatrice/comments/4c9nq9/i_made_a_card_generator_for_playing_mormir/))
 
 ##What do the different pawn combinations mean?
+For the _default_ options based on the main repository, [check this page](https://github.com/Cockatrice/Cockatrice/wiki/Pawn-Identification-Chart) for more information.
