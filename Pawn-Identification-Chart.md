@@ -16,3 +16,5 @@ On a Cockatrice server, these are the default values for all gummies (server ope
 | Registered                         | NONE                   |   <img src="https://cdn.rawgit.com/Cockatrice/Cockatrice/master/cockatrice/resources/userlevels/registered.svg" height="20">   |  <img src="https://cdn.rawgit.com/Cockatrice/Cockatrice/master/cockatrice/resources/userlevels/registered_buddy.svg" height="20">   |
 |  |  |  |  |
 | Unregistered                     | NONE                    |  <img src="https://cdn.rawgit.com/Cockatrice/Cockatrice/master/cockatrice/resources/userlevels/normal.svg" height="20">   |  N/A  |
+
+This table is accurate for all builds released on or after January 14th, 2017.
