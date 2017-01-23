@@ -21,6 +21,7 @@
 **Servatrice Server**
 - [[Setting up Servatrice]]
 - [Server Maintenance](https://github.com/Cockatrice/Cockatrice/wiki/Servatrice-Server-Maintenance)
+- [`servatrice` Command Line Reference](https://github.com/Cockatrice/Cockatrice/wiki/Servatrice-Command-Line-Reference) 
 - [FAQ / Troubleshooting](https://github.com/Cockatrice/Cockatrice/wiki/Servatrice-FAQ---Troubleshooting)
 
 
