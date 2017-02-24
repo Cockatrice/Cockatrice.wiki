@@ -32,7 +32,7 @@ Use [this](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice/e4
     > To resolve edit c:\program files (x86)\GnuWin32\include\zconf.h with admin rights.
     > At line #287 and change `#if 1` to `#ifdef HAVE_UNISTD_H`
 
-07. [OpenSSL for Windows](http://slproweb.com/products/Win32OpenSSL.html)
+07. [OpenSSL for Windows 1.0.2k](http://slproweb.com/products/Win32OpenSSL.html)
 
     > Win32 Open-SSL (**NOT** Light version)
 
