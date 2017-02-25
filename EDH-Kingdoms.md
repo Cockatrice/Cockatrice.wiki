@@ -1,5 +1,3 @@
-### Edh Kingdoms
-
 Players Only:
 This is a Format of edh that many people play. It has a few rules, https://www.reddit.com/r/EDH/comments/1plyyj/kingdoms_edh_variant/
 
