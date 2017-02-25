@@ -5,7 +5,7 @@
 - [[Updating Cockatrice]]
 - [[Tutorials]]
 - [[Public Servers]]
-- [[Kingdoms]]
+- [[EDH Kingdoms]]
 
 **Debugging Cockatrice**
 - [[Frequently Asked Questions]]
