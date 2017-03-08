@@ -223,6 +223,8 @@ You can see more examples in the [Qt documentation.](https://doc.qt.io/qt-4.8/st
 
 In this section, you can see some of the awesome themes our players have created. Please note that nothing in this section is affiliated with any of the developers who have or currently work on the project and this is a user-editable section of the wiki.
 
+* [Filk's MtG Fabric Theme](https://drive.google.com/file/d/0B5Jr8335mkRTN0FhNklpaUV1bDQ/view?usp=sharing) | [Screenshots](http://i.imgur.com/hBNM8y9.jpg)
+
 * [VampiricPie's Purple Theme](https://drive.google.com/folderview?id=0B4eBMTyHqGYYZThsX2VVdTN3dDg&usp=sharing) | [Screenshots](https://www.reddit.com/r/Cockatrice/comments/3mn6d2/made_my_own_theme_for_the_new_version_phases/)
 
 * [Fizztastic's DarkMatter Theme](https://drive.google.com/file/d/0B1jkgVUKX7JjLS1oRGhLMVhWSmc/) | [Screenshots](https://imgur.com/a/al51s)
