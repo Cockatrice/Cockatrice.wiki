@@ -35,6 +35,7 @@ Use [this](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice/e4
 07. [OpenSSL for Windows 1.0.2k](http://slproweb.com/products/Win32OpenSSL.html)
 
     > Win32 Open-SSL (**NOT** Light version)
+    > Avoid version 1.1.x as it is not compatible with Qt right now
 
 08. [MariaDB Database Server](https://downloads.mariadb.org/)
     > Only needed for servatrice, install x86 **NOT** x64
