@@ -1,6 +1,7 @@
 **Welcome to Cockatrice**
 - [[One Minute Game Guide]]
 - [[Getting Started]] (placeholder)
+- [[Release Channels]]
 - [[Compiling Cockatrice]]
 - [[Updating Cockatrice]]
 - [[Tutorials]]
