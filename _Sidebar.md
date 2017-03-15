@@ -6,6 +6,7 @@
 - [[Tutorials]]
 - [[Public Servers]]
 - [[EDH Kingdoms]]
+- [[Limited Formats]]
 
 **Debugging Cockatrice**
 - [[Frequently Asked Questions]]
