@@ -1,8 +1,6 @@
-**See #2473 for what should go here**
-
 ## What are release channels?
 <!-- explanation -->
-
+As of `Cockatrice: Thopter Pie Network`, release channels have been implemented into the program. These channels will allow you to choose what kinds of updates you would like to receive.
 
 <!-- how to swap channels -->
 You can change which channel you are on by going to <kbd>Cockatrice → Settings → General → Update Channel</kbd> and selecting the desired channel from the dropdown.
