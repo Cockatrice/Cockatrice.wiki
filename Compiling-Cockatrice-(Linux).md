@@ -22,27 +22,29 @@ Cockatrice is available compiled with Qt5 in the AUR as [cockatrice-git](https:/
 <br><br>
 
 ## CentOS Linux
->Install the dependencies<br>
+Install the dependencies
 
->CentOS 6:
-```bash
+> CentOS 6:
+
+```
 cd ~
 sudo yum -y groupinstall "development tools"
 sudo rpm -Uvh http://dl.fedoraproject.org/pub/epel/6/${PROCARC}/epel-release-6-8.noarch.rpm
 sudo yum -y install wget qt5* cmake28 libgcrypt-devel
 ```
 
->CentOS 7:
-```bash
+> CentOS 7:
+
+```
 cd ~
 sudo yum -y groupinstall "development tools"
 sudo yum install epel-release
 sudo yum -y install wget qt5* cmake3 libgcrypt-devel mariadb-devel
 ```
 
-<br>
->Download protobuf and compile
-```bash
+Download protobuf and compile
+
+```
 cd ~
 git clone https://github.com/google/protobuf
 cd protobuf
@@ -51,23 +53,26 @@ cd protobuf
 make -j2
 ```
 
-<br>
->Install the protobuf components
-```bash
+Install the protobuf components
+
+```
 sudo make install
 ```
 
-<br>
->Configure your linked libraries to locate protobuf
->```bash
+
+Configure your linked libraries to locate protobuf
+
+```
 sudo echo "/usr/local/lib" >> /etc/ld.so.conf
 sudo ldconfig
+```
 
-<br>
-> Download the Cockatrice source and compile<br><br>
-> On **CentOS 6**, replace `cmake3 ..` line below with `cmake28 ..`<br>
-> If you would like to install the **server** along with the client replace the `cmake3 ..` line with `cmake3 -DWITH_SERVER=1 ..`
-```bash
+
+Download the Cockatrice source and compile<br><br>
+On **CentOS 6**, replace `cmake3 ..` line below with `cmake28 ..`<br>
+If you would like to install the **server** along with the client replace the `cmake3 ..` line with `cmake3 -DWITH_SERVER=1 ..`
+
+```
 cd ~
 git clone https://github.com/Cockatrice/Cockatrice
 cd Cockatrice
@@ -77,16 +82,15 @@ cmake3 ..
 make -j2
 ```
 
-<br>
->Install the client/server components
-```bash
+
+Install the client/server components
+
+```
 sudo make install
 ```
 
-<br>
 The client will install to the `/usr/local/bin/` folder.<br>
 Icons for the client *should* be created in your Gnome Menu as well.
-<br><br>
 
 ## Debian Linux
 Install dependencies:
