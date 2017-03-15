@@ -39,7 +39,7 @@ sudo yum -y install wget qt5* cmake28 libgcrypt-devel
 cd ~
 sudo yum -y groupinstall "development tools"
 sudo yum install epel-release
-sudo yum -y install wget qt5* cmake3 libgcrypt-devel mariadb-devel
+sudo yum -y install wget qt5* cmake3 libgcrypt-devel mariadb-devel --skip-broken
 ```
 
 Download protobuf and compile
