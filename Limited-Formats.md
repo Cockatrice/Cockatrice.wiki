@@ -1,4 +1,4 @@
-This is a stub for a future guide to limited formats on Cockatrice, including:
+This is a stub for a future Guide to Limited Formats on Cockatrice, including:
 
 - Drafting
 - Cube Drafting
