@@ -16,31 +16,9 @@ If you're not down with those things, you'd be better off mastering them before 
 Booster drafting is the most common limited format on Cockatrice.  Once you understand that the rest is easy.  
 
 ### Joining a Draft
-![Joining a Draft](http://imgur.com/DCMsu5e)
+
+When connected to a server, look in the Main tab.  Be sure your filter is set to show available games.  
 
 
 
-
-
-
-
-
-
-
--    Drafting
--    Cube Drafting
--    Chaos Draft
--    Sealed
-
-
-
-
-
-
-
-
-
-
-
-
-
+_MORE TO COME_
