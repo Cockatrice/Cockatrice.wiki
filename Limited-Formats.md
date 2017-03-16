@@ -1,6 +1,6 @@
 # Limited Formats on Cockatrice
 
-You can play all manner of draft or sealed games on Cockatrice.  This guide will tell you how to do so and give some pointers on how to get the best result for yourself and your friends.  This guide assumes you already know how to:
+You can play all manner of draft or sealed games on Cockatrice.  This guide will tell you how to do so and give some pointers on show how to get the best result for yourself and your friends.  This guide assumes you already know how to:
 
 *    Build or import and save a deck
 *    Connect to a Cockatrice server
