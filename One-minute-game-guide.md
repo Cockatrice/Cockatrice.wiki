@@ -2,16 +2,16 @@
 
 To speed up the game, you'll find convenient using some key combinations:
 
-* <kbd>Ctrl+L</kbd> = Set life total
-* <kbd>Ctrl+M</kbd> = Draw your initial 7 card hand / Mulligan
-* <kbd>Crtl+U</kbd> = Untap all cards
-* <kbd>Crtl+D</kbd> = Draw card
-* <kbd>Crtl+T</kbd> = Make token
-* <kbd>Ctrl+W</kbd> = Scry
-* <kbd>Ctrl+I</kbd> = Dice roll
-* <kbd>Ctrl+R</kbd> = Remove arrows
-* <kbd>Ctrl+F3</kbd> = Look at sideboard during game (useful for edh)
-* <kbd>Ctrl+F2</kbd> = Concede the game
+* <kbd>Ctrl</kbd> <kbd>L</kbd> = Set life total
+* <kbd>Ctrl</kbd> <kbd>M</kbd> = Draw your initial 7 card hand / Mulligan
+* <kbd>Crtl</kbd> <kbd>U</kbd> = Untap all cards
+* <kbd>Crtl</kbd> <kbd>D</kbd> = Draw card
+* <kbd>Crtl</kbd> <kbd>T</kbd> = Make token
+* <kbd>Ctrl</kbd> <kbd>W</kbd> = Scry
+* <kbd>Ctrl</kbd> <kbd>I</kbd> = Dice roll
+* <kbd>Ctrl</kbd> <kbd>R</kbd> = Remove arrows
+* <kbd>Ctrl</kbd> <kbd>F3</kbd> = Look at sideboard during game (useful for edh)
+* <kbd>Ctrl</kbd> <kbd>F2</kbd> = Concede the game
 
 Most players prefer that you finish your turn by clicking on the "End" phase button rather than using the pass action.
 
@@ -30,4 +30,4 @@ You can draw arrows from one card to another card or player to indicate targetin
 * For a blue arrow, hold <kbd>Alt</kbd> while you right-click and drag.
 * For a yellow arrow, hold <kbd>Ctrl</kbd> while you right-click and drag.
 
-You can erase all your drawn arrows with <kbd>Ctrl+R</kbd>
+You can erase all your drawn arrows with <kbd>Ctrl</kbd> <kbd>R</kbd>
