@@ -9,13 +9,12 @@
 [Sabayon](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#sabayon-linux) | 
 [Ubuntu](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#ubuntu-linux)
 
-```
-Notes on Compiling
+
+### Notes on Compiling
 When building, replace `make -j2` with `make -j[N]` where `[N]` is the number of CPU threads on your machine to speed the process up.
 
-⚠ On very old hardware (1 core and 1 thread) you have to use simply `make`! ⚠
-```
-<br>
+:warning: On very old hardware (1 core and 1 thread) you have to use just `make` or else you will experience problems!
+
 
 ## Arch Linux
 Cockatrice is available compiled with Qt5 in the AUR as [cockatrice-git](https://aur.archlinux.org/packages/cockatrice-git/)
