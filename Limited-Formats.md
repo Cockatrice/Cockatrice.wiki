@@ -23,9 +23,14 @@ Nothing will lose you friends faster than that.  The reason is that seven other 
 
 When connected to a server, look in the Main tab.  Be sure your filter is set to show available games.  Look for a game that has 8 players, type Limited.  Click on it and press `Join`, or double-click on it.  You'll enter a room with at least one person and up to six others.  When eight people are in the room, the host will post a link, like:
 
-<http://dr4ft.com/#g/kwuxg1mlnn06vi6mf2wj6ecdi>
+http://dr4ft.com/#g/kwuxg1mlnn06vi6mf2wj6ecdi
 
-Click that link and you will go to a draft simulation site that allows 
+Click that link and you will go to a draft simulation site that allows the eight of you to draft.  There are a few different ones but http://dr4ft.com seems to be the most common.  
+
+### Drafting
+
+IF this is your first visit to the site, or you have cleared your cookies recently, you will have to give yourself a name.  Please make it the same as or similar to your name on Cockatrice, so the host can tell you are there.  You do this by typing `/nick yourname` in the chat text box.  
+
 
 
 
