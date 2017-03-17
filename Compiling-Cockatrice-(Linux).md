@@ -9,22 +9,24 @@
 [Sabayon](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#sabayon-linux) | 
 [Ubuntu](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#ubuntu-linux)
 
+<br>
 
-### Notes on Compiling
-When building, replace `make -j2` with `make -j[N]` where `[N]` is the number of CPU threads on your machine to speed the process up.
+>### Notes on Compiling
+>When building, replace `make -j2` with `make -j[N]`, where `[N]` is the number of CPU threads on your machine to speed the process up.
+>
+>:warning: On very old hardware (1 core and 1 thread) you have to use just `make` or else you will experience problems!
 
-:warning: On very old hardware (1 core and 1 thread) you have to use just `make` or else you will experience problems!
-
+<br>
 
 ## Arch Linux
 Cockatrice is available compiled with Qt5 in the AUR as [cockatrice-git](https://aur.archlinux.org/packages/cockatrice-git/)
 <br><br>
 
 ## CentOS Linux
-Install the dependencies
 
-> CentOS 6:
+#### Install the dependencies
 
+*CentOS 6:*
 ```
 cd ~
 sudo yum -y groupinstall "development tools"
@@ -32,8 +34,7 @@ sudo rpm -Uvh http://dl.fedoraproject.org/pub/epel/6/${PROCARC}/epel-release-6-8
 sudo yum -y install wget qt5* cmake28 libgcrypt-devel
 ```
 
-> CentOS 7:
-
+*CentOS 7:*
 ```
 cd ~
 sudo yum -y groupinstall "development tools"
@@ -41,7 +42,7 @@ sudo yum install epel-release
 sudo yum -y install wget qt5* cmake3 libgcrypt-devel mariadb-devel --skip-broken
 ```
 
-Download protobuf and compile
+#### Download protobuf and compile
 
 ```
 cd ~
@@ -52,23 +53,21 @@ cd protobuf
 make -j2
 ```
 
-Install the protobuf components
+#### Install the protobuf components
 
 ```
 sudo make install
 ```
 
-
-Configure your linked libraries to locate protobuf
+#### Configure your linked libraries to locate protobuf
 
 ```
 sudo echo "/usr/local/lib" >> /etc/ld.so.conf
 sudo ldconfig
 ```
 
-
-Download the Cockatrice source and compile<br><br>
-On **CentOS 6**, replace `cmake3 ..` line below with `cmake28 ..`<br>
+#### Download the Cockatrice source and compile
+> On *CentOS 6*, replace `cmake3 ..` line below with `cmake28 ..`<br>
 If you would like to install the **server** along with the client replace the `cmake3 ..` line with `cmake3 -DWITH_SERVER=1 ..`
 
 ```
@@ -81,8 +80,7 @@ cmake3 ..
 make -j2
 ```
 
-
-Install the client/server components
+#### Install the client/server components
 
 ```
 sudo make install
@@ -90,21 +88,25 @@ sudo make install
 
 The client will install to the `/usr/local/bin/` folder.<br>
 Icons for the client *should* be created in your Gnome Menu as well.
+<br><br>
 
 ## Debian Linux
-Install dependencies:
+
+#### Install dependencies:
+
 ```bash
 sudo apt-get install build-essential g++ cmake \
     qt5-default qtbase5-dev-tools libprotobuf-dev \
     protobuf-compiler git
 ```
 
-On Debian Stretch (current testing release) you'll need 3 other packages:
-```bash
-sudo apt-get install qttools5-dev-tools libqt5svg5-dev qtmultimedia5-dev
-```
+> On Debian Stretch (current testing release) you'll need 3 other packages:
+> ```bash
+> sudo apt-get install qttools5-dev-tools libqt5svg5-dev qtmultimedia5-dev
+> ```
 
-Download and build the sources:
+#### Download and build the sources:
+
 ```bash
 git clone git://github.com/Cockatrice/Cockatrice
 cd Cockatrice
@@ -115,48 +117,50 @@ make -j2
 sudo make install
 ```
 
-NOTE: Cockatrice will require you to have a 3.10 or higher version of `cmake`. The current Debian stable repository only has version 3.0.2 of `cmake`. The rest of the packages should work on their supported version of Debian stable, so you might want to install them first and install `cmake` separately after that (recommended). 
-
-You will need to enable the testing repository in order to install a `cmake` version that works with Cockatrice. Edit your `/etc/apt/sources.list` file and add the following lines.
-```
-deb http://ftp.us.debian.org/debian/ stretch main contrib 
-deb-src http://ftp.us.debian.org/debian/ stretch main contrib 
-```
-
-Once you're done with that, update `apt-get` to download the package lists from testing repository.
-```bash
-sudo apt-get update
-```
-
-Now you can install a suitable version of the `cmake` package.
-```bash
-sudo apt-get install cmake
-```
+>NOTE: Cockatrice will require you to have a 3.10 or higher version of `cmake`. The current Debian stable repository only has version 3.0.2 of `cmake`. The rest of the packages should work on their supported version of Debian stable, so you might want to install them first and install `cmake` separately after that (recommended). 
+>
+>You will need to enable the testing repository in order to install a `cmake` version that works with Cockatrice. Edit your `/etc/apt/sources.list` file and add the following lines.
+>```
+>deb http://ftp.us.debian.org/debian/ stretch main contrib 
+>deb-src http://ftp.us.debian.org/debian/ stretch main contrib 
+>```
+>
+>Once you're done with that, update `apt-get` to download the package lists from testing repository.
+>```bash
+>sudo apt-get update
+>```
+>
+>Now you can install a suitable version of the `cmake` package.
+>```bash
+>sudo apt-get install cmake
+>```
 <br>
 
 ## Fedora Linux
-[Fedora 21](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#fedora-21) |
-[Fedora 22](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#fedora-22)
 
-> This section needs some work/restructuring
+> :warning: This section needs some work/restructuring
 
 An unofficial Fedora build maintained by @subpop is [available on copr](https://copr.fedoraproject.org/coprs/linkdupont/fedora-link-extras/package/cockatrice/).<br>
 You can also compile with the instructions below:
 
-Install the dependencies:
-#### Fedora 21:
+#### Install the dependencies:
+
+*Fedora 21:*
+
 ```bash
 sudo yum -y groupinstall "development tools"
 sudo yum -y install wget qt5* c-development cmake libgcrypt-devel dh-autoreconf
 ```
 
-#### Fedora 22:
+*Fedora 22:*
+
 ```bash
 sudo /usr/bin/dnf -y groupinstall "development tools"
 sudo /usr/bin/dnf -y install wget qt5* cmake libgcrypt-devel dh-autoreconf gcc-c++
 ```
 
-Download protobuf and compile
+#### Download protobuf and compile
+
 ```bash
 cd ~
 git clone https://github.com/google/protobuf
@@ -165,18 +169,22 @@ cd protobuf
 ./configure
 make -j2
 ```
-Install the protobuf components
+
+#### Install the protobuf components
+
 ```bash
 sudo make install
 ```
 
-Configure your linked libraries to locate protobuf
+#### Configure your linked libraries to locate protobuf
+
 ```bash
 sudo echo "/usr/local/lib" >> /etc/ld.so.conf
 sudo ldconfig
 ```
 
-Download the Cockatrice source and compile
+#### Download the Cockatrice source and compile
+
 ```bash
 cd ~
 git clone https://github.com/Cockatrice/Cockatrice
@@ -187,12 +195,13 @@ cmake3 ..
 make -j2
 ```
 
-Install the client/server components
+#### Install the client/server components
+
 ```bash
 sudo make install
 ```
 
-The client will install to the /usr/local/bin/ folder. 
+The client will install to the /usr/local/bin/ folder.<br>
 Icons for the client *should* be created in your Gnome Menu as well.
 <br><br>
 
@@ -205,20 +214,23 @@ If compiling servatrice, you'll also need `dev-qt/qtwebsockets:5`.
 sudo emerge -av qt5-meta libprotobuf
 ```
 
-Then clone Cockatrice
+#### Clone Cockatrice
+
 ```bash
 git clone git://github.com/Cockatrice/Cockatrice
 cd Cockatrice
 ```
 
-Afterwards, you can create a build directory and cmake inside it
+#### Create a build directory and cmake inside it
+
 ```bash
 mkdir build
 cd build
 cmake [OPTIONS] ../
 ```
 
-When `cmake` finishes, it's all downhill from there:
+#### When `cmake` finishes, it's all downhill from there:
+
 ```bash
 make -j2
 make install
@@ -226,7 +238,8 @@ make install
 <br>
 
 ## Sabayon Linux
-Install `qtcore`, `qtmultimedia` and `protobuf` and you should be ready to compile.
+
+#### Install `qtcore`, `qtmultimedia` and `protobuf` and you should be ready to compile.
 
 If compiling servatrice, you'll also need `dev-qt/qtwebsockets:5` and `dev-qt/qtsql:5`.
 
@@ -236,20 +249,23 @@ Note that Sabayon does not have `gcc` or `cmake` installed by default, so you'll
 equo i -av dev-qt/qtcore:5 dev-qt/qtmultimedia:5 dev-libs/protobuf dev-util/cmake sys-devel/gcc
 ```
 
-Then clone Cockatrice
+#### Clone Cockatrice
+
 ```bash
 git clone git://github.com/Cockatrice/Cockatrice
 cd Cockatrice
 ```
 
-Afterwards, you can create a build directory and cmake inside it
+#### Create a build directory and cmake inside it
+
 ```bash
 mkdir build
 cd build
 cmake ..
 ```
 
-When `cmake` finishes, it's all downhill from there:
+#### When `cmake` finishes, it's all downhill from there:
+
 ```bash
 make -j2
 make install
@@ -262,7 +278,9 @@ make install
 
 ### Ubuntu 14.xx
 These instructions have been tested on Ubuntu 14.04 LTS (Trusty Tahr).
-You first need to install some prerequisite packages:
+
+#### You first need to install some prerequisite packages:
+
 ```bash
 # This repository contains a recent version of cmake
 sudo add-apt-repository -y ppa:smspillaz/cmake-master
@@ -277,7 +295,8 @@ sudo apt-get install -y git build-essential g++ cmake \
     qtmultimedia5-dev libqt5multimedia5-plugins libqt5svg5-dev libqt5sql5-mysql
 ```
 
-Then, grab the cockatrice source code and create a directory to host the build:
+#### Then, grab the cockatrice source code and create a directory to host the build:
+
 ```bash
 # Get a copy of Cockatrice's source code
 git clone git://github.com/Cockatrice/Cockatrice
@@ -287,7 +306,8 @@ mkdir build
 cd build
 ```
 
-Now, configure the build and create a deb package
+#### Now, configure the build and create a deb package
+
 ```bash
 # Configure the build
 cmake .. -DWITH_SERVER=1
@@ -298,24 +318,26 @@ cmake .. -DWITH_SERVER=1
 make package -j2
 ```
 
-At last, install the package.
+#### At last, install the package.
+
 ```bash
 # Install the package
 sudo dpkg -i Cockatrice*.deb
 ```
 
-Currently the appmenu-qt5 package is broken in Ubuntu 14.xx (https://bugs.launchpad.net/appmenu-qt5/+bug/1380702),
-so you may want to remove it in order to get working hotkeys.
-```bash
-sudo apt-get remove appmenu-qt5
-```
+>Currently the appmenu-qt5 package is broken in Ubuntu 14.xx (https://bugs.launchpad.net/appmenu-qt5/+bug/1380702),
+>so you may want to remove it in order to get working hotkeys.
+>```bash
+>sudo apt-get remove appmenu-qt5
+>```
 
 ### Ubuntu 16.xx
 This version of Ubuntu is recent enough to provide up-to-date dependencies,
 so you won't need to add any external repository. Just ensure you installed
 all the prerequisite packages:
 
-You first need to install some prerequisite packages:
+#### You first need to install some prerequisite packages:
+
 ```bash
 # Update packages list
 sudo apt-get update
@@ -327,7 +349,8 @@ sudo apt-get install -y git build-essential g++ cmake \
     libqt5sql5-mysql libqt5websockets5-dev
 ```
 
-Then, grab the cockatrice source code and create a directory to host the build:
+#### Then, grab the cockatrice source code and create a directory to host the build:
+
 ```bash
 # Get a copy of Cockatrice's source code
 git clone git://github.com/Cockatrice/Cockatrice
@@ -337,7 +360,8 @@ mkdir build
 cd build
 ```
 
-Now, configure the build and create a deb package
+#### Now, configure the build and create a deb package
+
 ```bash
 # Configure the build
 cmake .. -DWITH_SERVER=1
@@ -348,13 +372,14 @@ cmake .. -DWITH_SERVER=1
 make package -j2
 ```
 
-At last, install the package.
+#### At last, install the package.
+
 ```bash
 # Install the package
 sudo dpkg -i Cockatrice*.deb
 ```
 
-As with Ubuntu 14, hotkeys don't work by default, so you'll probably want to disable the menu integration in order to enable them.
-```bash
-sudo apt-get remove appmenu-qt5
-```
+>As with Ubuntu 14, hotkeys don't work by default, so you'll probably want to disable the menu integration in order to >enable them.
+>```bash
+>sudo apt-get remove appmenu-qt5
+>```
