@@ -15,6 +15,11 @@
 >When building, replace `make -j2` with `make -j[N]`, where `[N]` is the number of CPU threads on your machine to speed the process up.
 >
 >:warning: On very old hardware (1 core and 1 thread) you have to use just `make` or else you will experience problems!
+<br>
+
+>**ToDo**:
+>Add freebsd (https://github.com/Cockatrice/Cockatrice/issues/2482)<br>
+>"Just a note that I've added this to FreeBSD Ports and the Package for this is being built by the FreeBSD packaging system. Works great and does all the things."
 
 <br>
 
