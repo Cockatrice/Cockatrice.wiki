@@ -211,13 +211,16 @@ Icons for the client *should* be created in your Gnome Menu as well.
 <br><br>
 
 ## Gentoo Linux
-Emerge qt5-meta and libprotobuf and you should be ready to compile
 
-If compiling servatrice, you'll also need `dev-qt/qtwebsockets:5`.
+#### Install dependencies
+
+Emerge `qt5-met` and `libprotobuf` and you should be ready to compile.
 
 ```bash
 sudo emerge -av qt5-meta libprotobuf
 ```
+
+>If compiling servatrice, you'll also need `dev-qt/qtwebsockets:5`.
 
 #### Clone Cockatrice
 
@@ -244,15 +247,17 @@ make install
 
 ## Sabayon Linux
 
-#### Install `qtcore`, `qtmultimedia` and `protobuf` and you should be ready to compile.
+#### Install dependencies
 
-If compiling servatrice, you'll also need `dev-qt/qtwebsockets:5` and `dev-qt/qtsql:5`.
+Emerge `qtcore`, `qtmultimedia` and `protobuf` and you should be ready to compile.<br>
+Sabayon does not have `gcc` or `cmake` installed by default, so you'll need to install those as well.
 
-Note that Sabayon does not have `gcc` or `cmake` installed by default, so you'll need to install those as well.
 ```bash
 # as root:
 equo i -av dev-qt/qtcore:5 dev-qt/qtmultimedia:5 dev-libs/protobuf dev-util/cmake sys-devel/gcc
 ```
+
+>If compiling servatrice, you'll also need `dev-qt/qtwebsockets:5` and `dev-qt/qtsql:5`.
 
 #### Clone Cockatrice
 
