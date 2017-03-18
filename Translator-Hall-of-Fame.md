@@ -3,9 +3,10 @@ _This is a page to show our appreciation and recognize all of the hard working i
 [Click here if you'd like to help translate!](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ)
 
 <br>
-<pre>
-This page is outdated at the moment... come back later.
-</pre>
+
+>This page is outdated at the moment... come back later.<br>
+To see a complete list of contributors click [here](https://www.transifex.com/cockatrice/collaborators/)! (login to transifex requiered)
+
 <br>
 
 # Translators
