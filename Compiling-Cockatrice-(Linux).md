@@ -11,12 +11,6 @@
 
 <br>
 
->### Notes on Compiling
->When building, replace `make -j2` with `make -j[N]`, where `[N]` is the number of CPU threads on your machine to speed the process up.
->
->:warning: On very old hardware (1 core and 1 thread) you have to use just `make` or else you will experience problems!
-<br>
-
 >**ToDo**:
 >Add freebsd (https://github.com/Cockatrice/Cockatrice/issues/2482)<br>
 >"Just a note that I've added this to FreeBSD Ports and the Package for this is being built by the FreeBSD packaging system. Works great and does all the things."
@@ -55,7 +49,7 @@ git clone https://github.com/google/protobuf
 cd protobuf
 ./autogen.sh
 ./configure
-make -j2
+make -j
 ```
 
 #### Install the protobuf components
@@ -82,7 +76,7 @@ cd Cockatrice
 mkdir build
 cd build
 cmake3 ..
-make -j2
+make -j
 ```
 
 #### Install the client/server components
@@ -118,7 +112,7 @@ cd Cockatrice
 mkdir build
 cd build
 cmake ..
-make -j2
+make -j
 sudo make install
 ```
 
@@ -172,7 +166,7 @@ git clone https://github.com/google/protobuf
 cd protobuf
 ./autogen.sh
 ./configure
-make -j2
+make -j
 ```
 
 #### Install the protobuf components
@@ -203,7 +197,7 @@ cd Cockatrice
 mkdir build
 cd build
 cmake3 ..
-make -j2
+make -j
 ```
 
 #### Install the client/server components
@@ -246,7 +240,7 @@ cmake [OPTIONS] ../
 #### When `cmake` finishes, it's all downhill from there:
 
 ```bash
-make -j2
+make -j
 make install
 ```
 <br>
@@ -283,7 +277,7 @@ cmake ..
 #### When `cmake` finishes, it's all downhill from there:
 
 ```bash
-make -j2
+make -j
 make install
 ```
 <br>
@@ -331,7 +325,7 @@ cmake .. -DWITH_SERVER=1
 # cmake .. -DWITH_SERVER=1 -DCMAKE_BUILD_TYPE=Debug
 
 # Compile Cockatrice and build a debian package
-make package -j2
+make package -j
 ```
 
 #### At last, install the package.
@@ -385,7 +379,7 @@ cmake .. -DWITH_SERVER=1
 # cmake .. -DWITH_SERVER=1 -DCMAKE_BUILD_TYPE=Debug
 
 # Compile Cockatrice and build a debian package
-make package -j2
+make package -j
 ```
 
 #### At last, install the package.
