@@ -187,6 +187,12 @@ sudo make install
 sudo echo "/usr/local/lib" >> /etc/ld.so.conf
 sudo ldconfig
 ```
+*Fedora 25:*
+```bash
+su
+echo "/usr/local/lib" >> /etc/ld.so.conf
+ldconfig
+```
 
 #### Download the Cockatrice source and compile
 
