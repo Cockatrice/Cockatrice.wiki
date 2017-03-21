@@ -24,12 +24,10 @@ mkdir build
 cd build
 QT5_DIR="/usr/local/Cellar/qt5/5.6.0"
 cmake .. -DWITH_SERVER=0 -DCMAKE_PREFIX_PATH=$QT5_DIR/  # Use -DWITH_SERVER=1 to include servatrice.
-make -j2
+make -j
 make package
 open Cockatrice*.dmg
 ```
-> If your system has more than 2 CPU threads, you can replace `make -j2` with `make -j[N]`
-> where `[N]` is the number of CPU threads your computer has. This can speed up compilation considerably.
 
 You can then install the application from the dmg as normal.
 
