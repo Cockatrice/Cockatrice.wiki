@@ -183,9 +183,8 @@ sudo ldconfig
 ```
 *Fedora 25:*
 ```bash
-su
-echo "/usr/local/lib" >> /etc/ld.so.conf
-ldconfig
+su -c 'echo "/usr/local/lib" >> /etc/ld.so.conf'
+sudo ldconfig
 ```
 
 #### Download the Cockatrice source and compile
