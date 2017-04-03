@@ -14,7 +14,7 @@ This page will list all frequently asked questions by the players of Cockatrice 
 * [What do all the different pawn colors and combinations mean?](#what-do-the-different-pawn-combinations-mean)
 
 
-##How to register an account?
+## How to register an account?
 First, make sure you're using a recently downloaded version of the client.<br>
 If you're on **Windows**, click on the <kbd>Cockatrice</kbd> menu and then <kbd>Register to server...</kbd><br>
 If you're on **Mac OS X**, click on <kbd>Actions</kbd> and then on <kbd>Register to server...</kbd>
@@ -29,7 +29,7 @@ For example, this is the information for the commonly used [Woogerworks server](
     Port: 4747
 
 
-##How do I draft on Cockatrice?
+## How do I draft on Cockatrice?
 
 **Same applies to other limited formats like `Sealed`, `Chaos Draft` or `Cubes`!**
 
@@ -62,7 +62,7 @@ Here's a guide for dr4ft.com or drafts.ninja:
 
 6. Go into Cockatrice, and when you're prompted to select your deck, select this file
 
-##How do I update my card database to have the latest cards?
+## How do I update my card database to have the latest cards?
 You update your card database by running the `Oracle` application:
 * **Windows**:<br>
 Inside Cockatrice, go to **"Cockatrice &rarr; Check for Card Updates..."** and Oracle will open.
@@ -77,7 +77,7 @@ Inside Cockatrice, go to **"Cockatrice &rarr; Check for Card Updates..."** and O
 During spoilers season, you may want to use another tool to generate an additional card database with unreleased cards. Check out the [custom cards wiki page](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets#follow-the-steps-if-youd-like-to-add-your-own-custom-cards-to-cockatrice) for more information.
 
 
-##How do I update my tokens to have the latest ones?
+## How do I update my tokens to have the latest ones?
 
 - **update automatically**<br>
   - Newer versions of Cockatrice support token data fetching within Oracle.
@@ -89,7 +89,7 @@ Oracle will fetch new or changed card & token data and automatically includes th
 This file will be updated whenever new sets or products are released.
   - Move the `tokens.xml` file to the location specified in **Settings &rarr; Paths / Token Database**, or change the path in the `Token Database` field to where you store the file.
 
-##I can't see a game another player made
+## I can't see a game another player made
 1. In the main chat room, click on "Filter games"
 
 2. In the popup menu, click "Show unavailable games" and "Show password protected games"
@@ -98,7 +98,7 @@ This file will be updated whenever new sets or products are released.
 
 4. If you still can't see your friend's game, please contact an in-client moderator (they have a black & white user icon, and are at the top of the user list).
 
-##I'm not sure what just happened and need a judge
+## I'm not sure what just happened and need a judge
 The ***recommended*** way to ask for a judge ruling is through the Judge channel
 
 1. Go to [http://chat.magicjudges.org/mtgrules/](http://chat.magicjudges.org/mtgrules/)
@@ -109,23 +109,23 @@ The ***recommended*** way to ask for a judge ruling is through the Judge channel
 
 * In addition, you may also ask in the Cockatrice main chat as we have a number of players who are certified Rules Advisors or Judges.
 
-##Are there shortcuts for Cockatrice?
+## Are there shortcuts for Cockatrice?
 Yes! Check out [the shortcuts wiki page](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Keyboard-Shortcuts) to learn how to customize them.
 
-##How do I add custom art for a single card?
+## How do I add custom art for a single card?
 Check out [this page](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets) for more assistance!
 
-##Where are replay files saved?
+## Where are replay files saved?
 *(This just applies to downloaded replays from the server for sure!)*
  * **Windows**: `Users/appdata/local/Cocaktrice/Cockatrice/replays`
  * **Mac**: `~/Library/Application Support/Cockatrice/Cockatrice/replays`
 
-##I want to play other game variants - am I covered?
+## I want to play other game variants - am I covered?
 We can't tell for sure, but the app itself is designed to support many different games and game variants!
 
 For MtG we know about these:
 - [Momir Generator](http://magic-league.com/zach/momir/), created by a team member
 - [MoJhoSto Generator](https://tmiguelt.github.io/MormirGenerator/), created by a user ([release announcement](https://www.reddit.com/r/Cockatrice/comments/4c9nq9/i_made_a_card_generator_for_playing_mormir/))
 
-##What do the different pawn combinations mean?
+## What do the different pawn combinations mean?
 For the _default_ options based on the main repository, [check this page](https://github.com/Cockatrice/Cockatrice/wiki/Pawn-Identification-Chart) for more information.
