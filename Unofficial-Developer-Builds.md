@@ -3,7 +3,7 @@ These images were not built by the Cockatrice core developers, and are unsupport
 
 ## Unofficial Builds
 
-Provided by [skwerlman](https://github.com/skwerlman)
+Provided by [skwerlman](https://github.com/skwerlman). Build logs are accessible [here](https://gitlab.tetrarch.co/cockatrice/cockatrice/builds).
 
 OS | Release | Debug 
 ---|---|---
