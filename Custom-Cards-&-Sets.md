@@ -1,7 +1,7 @@
-- [Adding Custom Card Art](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets#to-add-custom-art-for-cards-the-easiest-way-is-to-use-the-custom-folder)
-- [Adding Custom Cards](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets#to-add-your-own-custom-cards-follow-these-steps)
-- [Adding Custom Sets](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets#to-add-custom-sets-follow-these-steps)
-- [How to Fix your Card Database](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets#i-modified-my-cardsxml-and-it-isnt-working-properly)
+- [Adding Custom Card Art](#to-add-custom-art-for-cards-the-easiest-way-is-to-use-the-custom-folder)
+- [Adding Custom Cards](#to-add-your-own-custom-cards-follow-these-steps)
+- [Adding Custom Sets](#to-add-custom-sets-follow-these-steps)
+- [How to Fix your Card Database](#i-modified-my-cardsxml-and-it-isnt-working-properly)
 
 ---
 
@@ -14,6 +14,8 @@
 * Example: If you'd like to use the [promo image for Polukranos, World Eater](http://new.tinygrab.com/fbab5a54fc009eeefc1d0cbd2bcc880e033a8b2c26.png), then you'd name this image `Polukranos, World Eater.png` and save it to the `CUSTOM` folder.
 
 3) Restart Cockatrice to enable the new pictures you placed into the `CUSTOM` folder.
+
+*Note: Split cards should be stored as `FirstcardSecondcard.jpg`; for example, **Fire // Ice** should be stored as `FireIce.jpg`.*
 
 ***
 
