@@ -15,7 +15,7 @@ To speed up the game, you'll find convenient using some key combinations:
 
 Most players prefer that you finish your turn by clicking on the "End" phase button rather than using the pass action.
 
-Most objects on the board can be right-clicked to show you possible actions.. All game actions are available from the "Game" application menu.
+Most objects on the board can be right-clicked to show you possible actions. All game actions are available from the "Game" application menu.
 
 ### Drafting/Sealed
 
