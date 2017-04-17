@@ -2,7 +2,7 @@
 
 To speed up the game, you'll find convenient using some key combinations:
 
-* <kbd>Ctrl</kbd> <kbd>L</kbd> = Set life total
+* <kbd>Ctrl</kbd> <kbd>L</kbd> = Set life totals
 * <kbd>Ctrl</kbd> <kbd>M</kbd> = Draw your initial 7 card hand / Mulligan
 * <kbd>Crtl</kbd> <kbd>U</kbd> = Untap all cards
 * <kbd>Crtl</kbd> <kbd>D</kbd> = Draw card
