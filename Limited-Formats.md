@@ -23,11 +23,11 @@ Nothing will lose you friends faster than that.  The reason is that seven other 
 
 When connected to a server, look in the Main tab.  Be sure your filter is set to show available games.  Look for a game that has 8 players, type Limited, something like this: 
 
-<img width="800" alt="Joining a Draft" src="https://cloud.githubusercontent.com/assets/13475808/25413818/283729dc-29fb-11e7-9b67-5e49749a8256.jpg">
+<img alt="Joining a Draft" src="https://cloud.githubusercontent.com/assets/13475808/25413818/283729dc-29fb-11e7-9b67-5e49749a8256.jpg">
 
 Click on it and press `Join`, or double-click on it.  You'll enter a room with at least one person and up to six others.  When eight people are in the room, the host will post a link, like:
 
-<img width="418" alt="Draft Link" src="https://cloud.githubusercontent.com/assets/13475808/25413613/afb59134-29f9-11e7-945e-d206a12be068.jpg">
+<img alt="Draft Link" src="https://cloud.githubusercontent.com/assets/13475808/25413613/afb59134-29f9-11e7-945e-d206a12be068.jpg">
 
 Click the link they post (not the one just above here) and you will go to a draft simulation site that allows the eight of you to draft.  There are a few different ones but <a target="_ " href="http://dr4ft.com">http://dr4ft.com</a> seems to be the most common.  If you've just done another draft, be sure to close any old draft tabs in your browser.  Otherwise the program can get confused.
 
@@ -35,34 +35,41 @@ Click the link they post (not the one just above here) and you will go to a draf
 
 If this is your first visit to the drafting site, or you have cleared your cookies recently, you will have to give yourself a name.  Please make it the same as or similar to your name on Cockatrice, so the host can tell you are there.  You do this by typing `/nick yourname` in the chat text box.  
 
-<img alt="Draft Link" src="https://cloud.githubusercontent.com/assets/13475808/25414077/4ff86272-29fd-11e7-908a-92cdd86c24c1.jpg">
+<img alt="Nickname" src="https://cloud.githubusercontent.com/assets/13475808/25414077/4ff86272-29fd-11e7-908a-92cdd86c24c1.jpg">
 
 Here's what it looks like:
 
 <img alt="8-Man Draft" src="https://cloud.githubusercontent.com/assets/13475808/25416067/bbfba55e-2a09-11e7-86f5-77af2612c524.jpg">
 
-Notice one person's name is dr4fter.  That's because they didn't set their nickname.  Don't be that guy.   Notice your name is highlighted in green.  Another person's is highlighted in red.  That is your opponent in the first round.
+Notice one person's name is dr4fter.  That's because they didn't set their nickname.  Don't be that guy.   Notice your name is highlighted in green.  Another person's is highlighted in red.  That person will be your opponent in the first round.
 
 While you're waiting for the draft to start, pay attention to the chat in the draft site as well as in Cockatrice.  The host will be trying to get everyone to join.  Sometimes there will be difficulties that make the host have to crate a new draft room, in which case they'll post a new link.  Close out of the old tab and click the new link.  The host might actually kick you from the old room.  Don't take offense, they're just making sure you know the room moved on.  Otherwise you might be kicking around in the old room for some time.  
 
-There are some settings that will help you:
+Here are some settings that will help you:
 
 <img alt="Settings" src="https://cloud.githubusercontent.com/assets/13475808/25416213/96ac3e34-2a0a-11e7-827b-90e56632ef15.jpg">
 
 The Beep is handy for being alerted when there is a new pack to pick from, in case you get distracted.  Column View will sort your picks into columns according the sort order you choose.  Sort order also sorts each pack's display, which is useful.  
 
 When all players have assembled in the draft site room, the host will start the draft.  A pack of 14 or 15 cards will appear.  Double click on a card to pick it and add it to your pool.  Notice you have a timer.  If your timer runs out, the site will pick a card for you.  You can single-click a card to reserve it as your choice in case your timer runs out while you're thinking.  But if you click it just one more time later it will be selected, even if you didn't double-click it. 
- Click a card in your pool to move it to your sideboard and vice versa.  Shift-click a card to move it to your Junk pile.  Later, in Cockatrice, cards in this pile won't show up in your sideboard.
-
-
-Once all picks are made the site will allow you to add lands. add the lands you want to your deck (you may add to sideboard also in case you want more land sin other games) Once you are done hit the "download as" button to get your deck. 
+ Click a card in your pool to move it to your sideboard and vice versa.  Shift-click a card to move it to your Junk pile.  Later, in Cockatrice, cards in this pile won't show up in your sideboard.  Oh, and:
 
 **NEVER QUIT IN THE MIDDLE OF DRAFTING**
 
-Notice the player names. yours is highlighted and so is another. That is your opponent. report back to cockatrice and make another room (or maybe they already have, in that case look for it) and you will play your match. Best of 3 games. After games report back to the drafting room on cockatrice that you either won or lost. If you won, stick around and ask for a round 2. If you lost, then sorry have a nice day, you may stay in the room and try for a loser's bracket round 2. but it's not very likely.  Round 2 pairs up as the 1st 2 people done, then the next 2 people done. 
+Once all picks are made your pool will look like this:
 
+<img alt="Drafted Deck" src="https://cloud.githubusercontent.com/assets/13475808/25416897/62ffd63c-2a0e-11e7-9fd0-6a64228422c5.jpg:>
 
+The site will allow you to add lands.  Add the lands you want to your deck (you may add to sideboard also in case you want more lands in other games).  Once you are ready hit the `Download as` button to save your deck.  Save it as type `cod` and note where you saved it.
 
+<img alt="Building" src="https://cloud.githubusercontent.com/assets/13475808/25416703/2cd40d18-2a0d-11e7-88f3-9844fac36eac.jpg">
 
+Go back to Cockatrice.  if you arrive before your opponent, make a new 2-player game in the Main room and put your opponent's name in the Comments section.  Let them know the game's ready in the chat.  Then your opponent can right-click your name and do `Show this user's games` and join the game.  Or, if you arrive second you can join their game.  When you join the game, click `Load deck...` and navigate to where your browser saved the `cod` file:
+
+<img alt="Load Deck" src="https://cloud.githubusercontent.com/assets/13475808/25417004/220858e2-2a0f-11e7-9fd4-292b8b06d758.jpg">
+
+You are generally expected to play at least best 2 of 3 games, both because that is how limited is usually played, and because your opponent just spent a lot of time drafting and building a deck and they want to get the most out of it.  If you both are having fun after three games, why not play more?  
+
+After your games report back to the drafting room on cockatrice that you either won or lost. If you won, you can stick around and ask for Round 2 from another winner. If you lost, then sorry have a nice day, you may stay in the room and try for a loser's bracket round 2. but it's not very likely.  Round 2 pairs up as the 1st 2 people done, then the next 2 people done. 
 
 _MORE TO COME_
