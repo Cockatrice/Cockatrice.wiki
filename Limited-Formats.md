@@ -35,6 +35,8 @@ Click the link they post (not the one just above here) and you will go to a draf
 
 If this is your first visit to the drafting site, or you have cleared your cookies recently, you will have to give yourself a name.  Please make it the same as or similar to your name on Cockatrice, so the host can tell you are there.  You do this by typing `/nick yourname` in the chat text box.  
 
+<img width="341" alt="Draft Link" src="https://cloud.githubusercontent.com/assets/13475808/25414077/4ff86272-29fd-11e7-908a-92cdd86c24c1.jpg">
+
 When all players have assembled in the draft site room, the Host will hit the start and the draft will commence. Double click cards to pick them add them to your pool. Once all picks are made the site will allow you to add lands. add the lands you want to your deck (you may add to sideboard also in case you want more land sin other games) Once you are done hit the "download as" button to get your deck. 
 
 Notice the player names. yours is highlighted and so is another. That is your opponent. report back to cockatrice and make another room (or maybe they already have, in that case look for it) and you will play your match. Best of 3 games. After games report back to the drafting room on cockatrice that you either won or lost. If you won, stick around and ask for a round 2. If you lost, then sorry have a nice day, you may stay in the room and try for a loser's bracket round 2. but it's not very likely.  Round 2 pairs up as the 1st 2 people done, then the next 2 people done. 
