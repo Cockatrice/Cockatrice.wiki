@@ -23,7 +23,7 @@ Nothing will lose you friends faster than that.  The reason is that seven other 
 
 When connected to a server, look in the Main tab.  Be sure your filter is set to show available games.  Look for a game that has 8 players, type Limited, something like this: 
 
-<img width="800" alt="Joining a Draft" src="https://cloud.githubusercontent.com/assets/13475808/25413613/afb59134-29f9-11e7-945e-d206a12be068.jpg">
+<img width="800" alt="Joining a Draft" src="https://cloud.githubusercontent.com/assets/13475808/25413818/283729dc-29fb-11e7-9b67-5e49749a8256.jpg">
 
 Click on it and press `Join`, or double-click on it.  You'll enter a room with at least one person and up to six others.  When eight people are in the room, the host will post a link, like:
 
