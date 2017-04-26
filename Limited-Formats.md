@@ -29,7 +29,7 @@ Click on it and press `Join`, or double-click on it.  You'll enter a room with a
 
 <img width="418" alt="Draft Link" src="https://cloud.githubusercontent.com/assets/13475808/25413613/afb59134-29f9-11e7-945e-d206a12be068.jpg">
 
-Click the link they post (not the one just above here) and you will go to a draft simulation site that allows the eight of you to draft.  There are a few different ones but <a target="_ " href="http://dr4ft.com">http://dr4ft.com</a> seems to be the most common.  
+Click the link they post (not the one just above here) and you will go to a draft simulation site that allows the eight of you to draft.  There are a few different ones but <a target="_ " href="http://dr4ft.com">http://dr4ft.com</a> seems to be the most common.  If you've just done another draft, be sure to close any old draft tabs in your browser.  Otherwise the program can get confused.
 
 ### Drafting
 
@@ -37,7 +37,9 @@ If this is your first visit to the drafting site, or you have cleared your cooki
 
 <img alt="Draft Link" src="https://cloud.githubusercontent.com/assets/13475808/25414077/4ff86272-29fd-11e7-908a-92cdd86c24c1.jpg">
 
-When all players have assembled in the draft site room, the Host will hit the start and the draft will commence. Double click cards to pick them add them to your pool. Once all picks are made the site will allow you to add lands. add the lands you want to your deck (you may add to sideboard also in case you want more land sin other games) Once you are done hit the "download as" button to get your deck. 
+While you're waiting for the draft to start, pay attention to the chat in the draft site as well as in Cockatrice.  The host will be trying to get everyone to join.  Sometimes there will be difficulties that make the host have to crate a new draft room, in which case they'll post a new link.  Close out of the old tab and click the new link.  The host might actually kick you from the old room.  Don't take offense, they're just making sure you know the room moved on.  Otherwise you might be kicking around in the old room for some time.  
+
+When all players have assembled in the draft site room, the host will start draft.  Double click cards to pick them add them to your pool. Once all picks are made the site will allow you to add lands. add the lands you want to your deck (you may add to sideboard also in case you want more land sin other games) Once you are done hit the "download as" button to get your deck. 
 
 Notice the player names. yours is highlighted and so is another. That is your opponent. report back to cockatrice and make another room (or maybe they already have, in that case look for it) and you will play your match. Best of 3 games. After games report back to the drafting room on cockatrice that you either won or lost. If you won, stick around and ask for a round 2. If you lost, then sorry have a nice day, you may stay in the room and try for a loser's bracket round 2. but it's not very likely.  Round 2 pairs up as the 1st 2 people done, then the next 2 people done. 
 
