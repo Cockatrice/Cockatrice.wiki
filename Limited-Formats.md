@@ -23,9 +23,9 @@ Nothing will lose you friends faster than that.  The reason is that seven other 
 
 When connected to a server, look in the Main tab.  Be sure your filter is set to show available games.  Look for a game that has 8 players, type Limited.  Click on it and press `Join`, or double-click on it.  You'll enter a room with at least one person and up to six others.  When eight people are in the room, the host will post a link, like:
 
-http://dr4ft.com/#g/kwuxg1mlnn06vi6mf2wj6ecdi
+<img width="418" alt="Draft Link" src="https://cloud.githubusercontent.com/assets/13475808/25413613/afb59134-29f9-11e7-945e-d206a12be068.jpg">
 
-Click that link and you will go to a draft simulation site that allows the eight of you to draft.  There are a few different ones but http://dr4ft.com seems to be the most common.  
+Click the link they post (not the one just above here) and you will go to a draft simulation site that allows the eight of you to draft.  There are a few different ones but http://dr4ft.com seems to be the most common.  
 
 ### Drafting
 
