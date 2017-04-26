@@ -17,7 +17,7 @@ Booster drafting is the most common limited format on Cockatrice.  Once you unde
 
 **NEVER QUIT IN THE MIDDLE OF DRAFTING**
 
-Nothing will lose you friends faster than that.  The reason is that seven other people have invested their time into this draft and if you quit you are causing all those other people to waste their time.  There is nothing more disrespectful than that.  So, if you are thinking of drafting, make sure you have about an hour of time available.  Of course, people lose network connections due to things like thunderstorms and no one can't do anything about that.  The absolutely worst thing is for someone to drop out because they just didn't like their cards.  If you are having a bad draft, at least have the decency to finish it out.  Then if you want to concede before your match at least you're only screwing one person.
+Nothing will lose you friends faster than that.  The reason is that seven other people have invested their time into this draft and if you quit you are causing all those other people to waste their time.  There is nothing more disrespectful than that.  So, if you are thinking of drafting, make sure you have about an hour of time available.  Of course, people lose network connections due to things like thunderstorms and no one can't do anything about that.  The absolutely worst thing is for someone to drop out because they just didn't like their cards.  If you are having a bad draft, at least have the decency to finish it out.  Then if you must concede before your match at least you're only screwing one person.
 
 ### Joining a Draft
 
@@ -37,9 +37,27 @@ If this is your first visit to the drafting site, or you have cleared your cooki
 
 <img alt="Draft Link" src="https://cloud.githubusercontent.com/assets/13475808/25414077/4ff86272-29fd-11e7-908a-92cdd86c24c1.jpg">
 
+Here's what it looks like:
+
+<img alt="8-Man Draft" src="https://cloud.githubusercontent.com/assets/13475808/25416067/bbfba55e-2a09-11e7-86f5-77af2612c524.jpg">
+
+Notice one person's name is dr4fter.  That's because they didn't set their nickname.  Don't be that guy.   Notice your name is highlighted in green.  Another person's is highlighted in red.  That is your opponent in the first round.
+
 While you're waiting for the draft to start, pay attention to the chat in the draft site as well as in Cockatrice.  The host will be trying to get everyone to join.  Sometimes there will be difficulties that make the host have to crate a new draft room, in which case they'll post a new link.  Close out of the old tab and click the new link.  The host might actually kick you from the old room.  Don't take offense, they're just making sure you know the room moved on.  Otherwise you might be kicking around in the old room for some time.  
 
-When all players have assembled in the draft site room, the host will start draft.  Double click cards to pick them add them to your pool. Once all picks are made the site will allow you to add lands. add the lands you want to your deck (you may add to sideboard also in case you want more land sin other games) Once you are done hit the "download as" button to get your deck. 
+There are some settings that will help you:
+
+<img alt="Settings" src="https://cloud.githubusercontent.com/assets/13475808/25416213/96ac3e34-2a0a-11e7-827b-90e56632ef15.jpg">
+
+The Beep is handy for being alerted when there is a new pack to pick from, in case you get distracted.  Column View will sort your picks into columns according the sort order you choose.  Sort order also sorts each pack's display, which is useful.  
+
+When all players have assembled in the draft site room, the host will start the draft.  A pack of 14 or 15 cards will appear.  Double click on a card to pick it and add it to your pool.  Notice you have a timer.  If your timer runs out, the site will pick a card for you.  You can single-click a card to reserve it as your choice in case your timer runs out while you're thinking.  But if you click it just one more time later it will be selected, even if you didn't double-click it. 
+ Click a card in your pool to move it to your sideboard and vice versa.  Shift-click a card to move it to your Junk pile.  Later, in Cockatrice, cards in this pile won't show up in your sideboard.
+
+
+Once all picks are made the site will allow you to add lands. add the lands you want to your deck (you may add to sideboard also in case you want more land sin other games) Once you are done hit the "download as" button to get your deck. 
+
+**NEVER QUIT IN THE MIDDLE OF DRAFTING**
 
 Notice the player names. yours is highlighted and so is another. That is your opponent. report back to cockatrice and make another room (or maybe they already have, in that case look for it) and you will play your match. Best of 3 games. After games report back to the drafting room on cockatrice that you either won or lost. If you won, stick around and ask for a round 2. If you lost, then sorry have a nice day, you may stay in the room and try for a loser's bracket round 2. but it's not very likely.  Round 2 pairs up as the 1st 2 people done, then the next 2 people done. 
 
