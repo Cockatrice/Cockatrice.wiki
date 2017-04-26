@@ -58,7 +58,7 @@ When all players have assembled in the draft site room, the host will start the 
 
 Once all picks are made your pool will look like this:
 
-<img alt="Drafted Deck" src="https://cloud.githubusercontent.com/assets/13475808/25416897/62ffd63c-2a0e-11e7-9fd0-6a64228422c5.jpg:>
+<img alt="Drafted Deck" src="https://cloud.githubusercontent.com/assets/13475808/25416897/62ffd63c-2a0e-11e7-9fd0-6a64228422c5.jpg">
 
 The site will allow you to add lands.  Add the lands you want to your deck (you may add to sideboard also in case you want more lands in other games).  Once you are ready hit the `Download as` button to save your deck.  Save it as type `cod` and note where you saved it.
 
