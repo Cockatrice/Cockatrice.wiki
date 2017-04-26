@@ -15,7 +15,7 @@ If you're not down with those things, you'd be better off mastering them before 
 
 Booster drafting is the most common limited format on Cockatrice.  Once you understand that the rest is easy.  Before we get into the mechanics, though, there is one thing you absolutely must know before all else:
 
-**	NEVER QUIT IN THE MIDDLE OF DRAFTING**
+**NEVER QUIT IN THE MIDDLE OF DRAFTING**
 
 Nothing will lose you friends faster than that.  The reason is that seven other people have invested their time into this draft and if you quit you are causing all those other people to waste their time.  There is nothing more disrespectful than that.  So, if you are thinking of drafting, make sure you have about an hour of time available.  Of course, people lose network connections due to things like thunderstorms and no one can't do anything about that.  The absolutely worst thing is for someone to drop out because they just didn't like their cards.  If you are having a bad draft, at least have the decency to finish it out.  Then if you want to concede before your match at least you're only screwing one person.
 
