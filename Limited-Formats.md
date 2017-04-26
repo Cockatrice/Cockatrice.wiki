@@ -29,7 +29,7 @@ Click on it and press `Join`, or double-click on it.  You'll enter a room with a
 
 <img width="418" alt="Draft Link" src="https://cloud.githubusercontent.com/assets/13475808/25413613/afb59134-29f9-11e7-945e-d206a12be068.jpg">
 
-Click the link they post (not the one just above here) and you will go to a draft simulation site that allows the eight of you to draft.  There are a few different ones but <a href="http://dr4ft.com" target="_blank">http://dr4ft.com</a> seems to be the most common.  
+Click the link they post (not the one just above here) and you will go to a draft simulation site that allows the eight of you to draft.  There are a few different ones but <a target="_ " href="http://dr4ft.com">http://dr4ft.com</a> seems to be the most common.  
 
 ### Drafting
 
