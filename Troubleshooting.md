@@ -5,6 +5,7 @@
 - ["Failed start because MSVCP**100**.dll was not found"](#failed-start-because-msvcpxxxdll-was-not-found)
 - ["Failed start because MSVCP**120**.dll was not found"](#failed-start-because-msvcpxxxdll-was-not-found)
 - ["Failed start because MSVCP**140**.dll was not found"](#failed-start-because-msvcpxxxdll-was-not-found)
+- ["Entry Point Not Found", "The procedure entry point _except1 could not be located in the dynamic link library"](#entry-point-not-found-the-procedure-entry-point-_except1-could-not-be-located-in-the-dynamic-link-library)
 - [Avast Antivirus is flagging Cockatrice as a potential threat](#avast-antivirus-is-flagging-cockatrice-as-a-potential-threat)
 - ["Application failed to initiate correctly (0xc000001d)"](#application-failed-to-initiate-correctly-0xc000001d)
 - ["Not a valid Win32 application (0xc000007b)"](#not-a-valid-win32-application-0xc000007b)
@@ -53,6 +54,11 @@ If you're unsure on what version of Cockatrice you're trying to run, check the f
 If your PC is running a 64-bit copy of Windows and reinstalling the "vcredist_x64.exe" file didn't solve the issue, a possible workaround is to try running the 32-bit version of cockatrice, hoping that it will pick up the correct version of the library.
 
 The long solution is to inspect all the library dependencies of cockatrice with something like [Dependency Walker](http://www.dependencywalker.com/) in order to find out which library is causing the wrong version of MSVCRXXX.dll to be loaded and try to uninstall the related software until you get Cockatrice to load the correct version. Not exactly an easy and advised procedure, since it could break other software running on your pc.
+
+
+## Entry Point Not Found, The procedure entry point _except1 could not be located in the dynamic link library
+
+QT5 requires updated versions of the vcredist package. [Follow the directions to install MSVPC**120**.dll above.](#failed-start-because-msvcpxxxdll-was-not-found)
 
 
 ## Avast Antivirus is flagging Cockatrice as a potential threat
