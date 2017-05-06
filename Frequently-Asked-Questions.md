@@ -3,7 +3,7 @@ This page will list all frequently asked questions by the players of Cockatrice 
 
 * [How to register an account?](#how-to-register-an-account) 
 * [How do I draft on Cockatrice?](#how-do-i-draft-on-cockatrice)
-* [How do I update Cockatrice?](#how-do-i-update-cockatrice)
+* [How do I update Cockatrice?](#how-do-i-update-cockatrice-application)
 * [How do I update my database to have the latest cards?](#how-do-i-update-my-card-database-to-have-the-latest-cards)
 * [How do I update my tokens to have the latest ones?](#how-do-i-update-my-tokens-to-have-the-latest-ones)
 * [I can't see a game another player made](#i-cant-see-a-game-another-player-made)
@@ -63,11 +63,13 @@ Here's a guide for dr4ft.com or drafts.ninja:
 
 6. Go into Cockatrice, and when you're prompted to select your deck, select this file
 
-## How do I update Cockatrice?
+## How do I update Cockatrice Application?
 There is an build-in client updater which checks for software update.<br>
 Just click on <kbd>Help &rarr; Check for Client Updates</kbd>
 
 Check [this wiki page](https://github.com/Cockatrice/Cockatrice/wiki/Updating-Cockatrice) for details and help on the process.
+
+Keep in mind, this doesn't update your Card Database, you need to [run Oracle](#how-do-i-update-my-card-database-to-have-the-latest-cards) for that.
 
 ## How do I update my card database to have the latest cards?
 You update your card database by running the `Oracle` application:
