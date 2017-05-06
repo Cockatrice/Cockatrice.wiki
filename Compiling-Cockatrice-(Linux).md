@@ -379,6 +379,9 @@ cmake .. -DWITH_SERVER=1
 
 # Compile Cockatrice and build a debian package
 make package -j
+# Run the command without the -j flag is safier
+# on some OS the -j flag causes cmake to fill the system memory 
+# and makes the system to freeze/crash
 ```
 
 #### At last, install the package.
