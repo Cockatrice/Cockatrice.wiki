@@ -17,7 +17,7 @@ Booster drafting is the most common limited format on Cockatrice.  Once you unde
 
 **NEVER QUIT IN THE MIDDLE OF DRAFTING**
 
-Nothing will lose you friends faster than that.  The reason is that seven other people have invested their time into this draft and if you quit you are causing all those other people to waste their time.  There is nothing more disrespectful than that.  So, if you are thinking of drafting, make sure you have about an hour of time available.  Of course, people lose network connections due to things like thunderstorms and no one can't do anything about that.  The absolutely worst thing is for someone to drop out because they just didn't like their cards.  If you are having a bad draft, at least have the decency to finish it out.  Then if you must concede before your match at least you're only screwing one person.
+Nothing will lose you friends faster than that.  The reason is that seven other people have invested their time into this draft and if you quit you are causing all those other people to waste their time.  There is nothing more disrespectful than that.  So, if you are thinking of drafting, make sure you have about an hour of time available.  Of course, people lose network connections due to things like thunderstorms and no one can do anything about that.  So if you must quit, try to make it look like you had a power outage.  If you do it repeatedly, many people will block you.
 
 ### Joining a Draft
 
@@ -25,11 +25,11 @@ When connected to a server, look in the Main tab.  Be sure your filter is set to
 
 <img alt="Joining a Draft" src="https://cloud.githubusercontent.com/assets/13475808/25413818/283729dc-29fb-11e7-9b67-5e49749a8256.jpg">
 
-Click on it and press `Join`, or double-click on it.  You'll enter a room with at least one person and up to six others.  When eight people are in the room, the host will post a link, like:
+Click on it and press `Join`, or double-click on it.  You'll enter a room with at least one person and up to seven others.  When eight people are in the room, the host will post a link, like:
 
 <img alt="Draft Link" src="https://cloud.githubusercontent.com/assets/13475808/25413613/afb59134-29f9-11e7-945e-d206a12be068.jpg">
 
-Click the link they post (not the one just above here) and you will go to a draft simulation site that allows the eight of you to draft.  There are a few different ones but <a target="_ " href="http://dr4ft.com">http://dr4ft.com</a> seems to be the most common.  If you've just done another draft, be sure to close any old draft tabs in your browser.  Otherwise the program can get confused.
+Click that link (making sure first it really points to a drafting site you recognize) and you will go to a draft simulation site that allows the eight of you to draft.  There are a few different ones but <a target="_ " href="http://dr4ft.com">http://dr4ft.com</a> seems to be the most common.  If you've just done another draft, be sure to close any old draft tabs in your browser.  Otherwise the program can get confused.
 
 ### Drafting
 
