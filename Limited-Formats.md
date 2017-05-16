@@ -74,29 +74,32 @@ You are generally expected to play at least best 2 of 3 games, both because that
 
 After your games, report back to the drafting room on Cockatrice that you either won or lost. If you won (or lost for that matter), you can stick around and ask for Round 2 from another player.  Most people leave after one round and jump into another queue.  But Round 2 matches do happen.
 
-### Hosting a Draft
+## Hosting a Draft
 
-After you've drafted a few times you might want to draft but there's no game to join.  Now's your chance to host a game.  here are some tips for managing a smooth game.  
+After you've drafted a few times you might want to draft but there's no game to join.  Now's your chance to host a game.  Here are some tips for managing a smooth game.  
 
-When you start the game, here are the important settings highlighted in yellow:
+The important Create Game dialog settings are highlighted below:
 
 <img alt="Hosting" src="https://cloud.githubusercontent.com/assets/13475808/26090015/0fc74992-39d0-11e7-986f-7c5c9a21898a.jpg">
 
-In the Description put the type of draft (the current standard sets, cube, chaos, etc.).  Make sure you can accept 8 players.  Flag it as limited.  Finally, it is important to now allow spectators.  See if you can figure out why!
+In the Description put the type of draft (the current standard sets, cube, chaos, etc.).  Make sure you can accept 8 players.  Flag the game as limited (perhaps this is not even necessary).  Finally, it is important to now allow spectators.  See if you can figure out why!
 
-Don't spam the Main room chat to attract players.  people can see the available game easily enough.  However, when you have 7 players, it is okay to type something like `Cube draft 7/8`, because people like to join a queue when they are the eighth person!  
+Don't spam the Main room chat to attract players.  People can see the available game easily enough.  However, when you have 7 players, it is okay to type something like `Cube draft 7/8`, because people like to join a queue when they are the 8th person!  
 
-Meanwhile go to http:\\dr4ft.com or your favorite draft simulator:
+Meanwhile go to [http:\\dr4ft.com] or your favorite draft simulator to set up the draft:
 
 <img alt="Dr4ft" src="https://cloud.githubusercontent.com/assets/13475808/26090160/0eb5a2b4-39d1-11e7-875d-9d0fa3b55cbf.jpg">
 
-The defaults are whatever you chose last time.  Click `Create Room` copy the new URL and paste it in the Cockatrice game room.  Now you get to herd cats!
+The defaults are whatever you chose last time.  Click `Create Room`, copy the new URL, and paste it in the Cockatrice game room.  Now you get to herd cats!
 
-As people join be prepared to explain to some how to set their nicknames.  When there only a couple of people left to join, you have to compare the two lists to find out who the stragglers are.  There are several ways to get their attention.  First, you can mention them in the chat, preferably using the @ notation to highlight their names.  But if they're not paying attention this is not likely to reach them.  Better, send them a Private Chat.  If they have their game settings right this could cause a Notification to appear at their Windows taskbar (Linux behavior?).  That stands a chance to reach someone browsing or watching Twitch.  
+As people join be prepared to explain to someone how to set their nicknames.  Experience has shown that some people will require multiple attempts before they are successful.  
 
-The absolute best way to get their attention, however, is to kick them from the game.  You can do that because you're the host!  Now don't get kick-happy but don't be shy either.  A 
-http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=386688
-and you know who they are, you have to get their attention back from the TV or 
+When there only a couple of people left to join, it is your job to compare the two lists to find out who the stragglers are.  There are several ways to get their attention.  First, you can mention them in the chat, preferably using the @ notation to highlight their names.  But if they're not paying attention this is not likely to reach them.  Better, send them a Private Chat.  If they have their game settings right this could cause a Notification to appear at their Windows taskbar (what is Linux behavior?).  That stands a chance to reach someone browsing or watching Twitch.  
+
+The absolute best way to get their attention, however, is to kick them from the game.  You can do that because you're the host!  Now don't get kick-happy but don't be shy either.  After a reasonable time, a [Swift Kick](http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=386688) is beneficial to all.  It certainly benefits the players who have been paying attention and don't deserve to wait.  But it also benefits the person who was kicked.  Half the time they will rejoin in short order.  And if not, they weren't even at their computers anyway, so it opens up a slot for someone else to join.  
+
+
+
 
 
 
