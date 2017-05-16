@@ -86,7 +86,7 @@ In the Description put the type of draft (the current standard sets, cube, chaos
 
 Don't spam the Main room chat to attract players.  People can see the available game easily enough.  However, when you have 7 players, it is okay to type something like `Cube draft 7/8`, because people like to join a queue when they are the 8th person!  
 
-Meanwhile go to [http:\\dr4ft.com](http:\\dr4ft.com) or your favorite draft simulator to set up the draft:
+Meanwhile go to [http://dr4ft.com](http://dr4ft.com) or your favorite draft simulator to set up the draft:
 
 <img alt="Dr4ft" src="https://cloud.githubusercontent.com/assets/13475808/26090809/38e08546-39d5-11e7-84e8-058c309b096d.jpg">
 
