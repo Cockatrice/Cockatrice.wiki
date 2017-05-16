@@ -88,7 +88,7 @@ Don't spam the Main room chat to attract players.  People can see the available 
 
 Meanwhile go to [http:\\dr4ft.com] or your favorite draft simulator to set up the draft:
 
-<img alt="Dr4ft" src="https://cloud.githubusercontent.com/assets/13475808/26090160/0eb5a2b4-39d1-11e7-875d-9d0fa3b55cbf.jpg">
+<img alt="Dr4ft" src="https://cloud.githubusercontent.com/assets/13475808/26090782/1ad1edd8-39d5-11e7-907f-719f3a7e1e25.jpg">
 
 The defaults are whatever you chose last time.  Click `Create Room`, copy the new URL, and paste it in the Cockatrice game room.  Now you get to herd cats!
 
