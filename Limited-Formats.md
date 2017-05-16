@@ -82,7 +82,7 @@ The important Create Game dialog settings are highlighted below:
 
 <img alt="Hosting" src="https://cloud.githubusercontent.com/assets/13475808/26090015/0fc74992-39d0-11e7-986f-7c5c9a21898a.jpg">
 
-In the Description put the type of draft (the current standard sets, cube, chaos, etc.).  Make sure you can accept 8 players.  Flag the game as limited (perhaps this is not even necessary).  Finally, it is important to now allow spectators.  See if you can figure out why!
+In the Description put the type of draft (the current standard sets, cube, chaos, etc.).  Make sure you can accept 8 players.  Flag the game as limited (perhaps this is not even necessary).  Finally, it is important to not allow spectators.  See if you can figure out why!
 
 Don't spam the Main room chat to attract players.  People can see the available game easily enough.  However, when you have 7 players, it is okay to type something like `Cube draft 7/8`, because people like to join a queue when they are the 8th person!  
 
