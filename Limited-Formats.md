@@ -88,7 +88,7 @@ Don't spam the Main room chat to attract players.  People can see the available 
 
 Meanwhile go to [http:\\dr4ft.com] or your favorite draft simulator to set up the draft:
 
-<img alt="Dr4ft" src="https://cloud.githubusercontent.com/assets/13475808/26090782/1ad1edd8-39d5-11e7-907f-719f3a7e1e25.jpg">
+<img alt="Dr4ft" src="https://cloud.githubusercontent.com/assets/13475808/26090809/38e08546-39d5-11e7-84e8-058c309b096d.jpg">
 
 The defaults are whatever you chose last time.  Click `Create Room`, copy the new URL, and paste it in the Cockatrice game room.  Now you get to herd cats!
 
@@ -96,9 +96,9 @@ As people join be prepared to explain to someone how to set their nicknames.  Ex
 
 When there only a couple of people left to join, it is your job to compare the two lists to find out who the stragglers are.  There are several ways to get their attention.  First, you can mention them in the chat, preferably using the @ notation to highlight their names.  But if they're not paying attention this is not likely to reach them.  Better, send them a Private Chat.  If they have their game settings right this could cause a Notification to appear at their Windows taskbar (what is Linux behavior?).  That stands a chance to reach someone browsing or watching Twitch.  
 
-The absolute best way to get their attention, however, is to kick them from the game.  You can do that because you're the host!  Now don't get kick-happy but don't be shy either.  After a reasonable time, a [Swift Kick](http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=386688) is beneficial to all.  It certainly benefits the players who have been paying attention and don't deserve to wait.  But it also benefits the person who was kicked.  Half the time they will rejoin in short order.  And if not, they weren't even at their computers anyway, so it opens up a slot for someone else to join.  
+But actually best way to get their attention, as needed, is to kick them from the game.  You can do that because you're the host!  Now don't get kick happy but don't be shy either.  After a reasonable time, a [Swift Kick](http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=386688) is beneficial to all.  It certainly benefits the players who have been paying attention and don't deserve to wait.  But it also benefits the person who was kicked.  Half the time they will rejoin in short order.  And if not, they weren't even at their computers anyway, so justice is served, and it opens up a slot for someone else to join.  
 
-
+MORE TO COME
 
 
 
