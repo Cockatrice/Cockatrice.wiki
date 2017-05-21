@@ -68,18 +68,18 @@ Just click on <kbd>Help &rarr; Check for Client Updates</kbd> to run it.
 
 Check [this wiki page](https://github.com/Cockatrice/Cockatrice/wiki/Updating-Cockatrice) for details and help on the process.
 
->Keep in mind, that **this doesn't update your card database**, you need to [run Oracle](#how-do-i-update-my-card-database-to-have-the-latest-cards) additionally for that!<br>
+>Keep in mind, that **this doesn't update your card database**, you need to [run Oracle](#how-do-i-update-my-card-database-to-have-the-latest-cards) additionally for that!
+>
 >We recommend doing so after each update of Cockatrice in case the database structure changed for example. This could cause several problems, like certain features couldn't be available or Cockatrice couldn't read all card information correctly.
 
 ## How do I update my card database to have the latest cards?
 You update your card database by running the `Oracle` application:
 * **Windows & Linux**:<br>
-Inside Cockatrice, click on <kbd>Cockatrice &rarr; Check for Card Updates...</kbd> and Oracle will open.
+Inside Cockatrice, click on <kbd>Cockatrice &rarr; Check for Card Updates...</kbd> and "Oracle" will open.
 
 * **macOS**:<br>
-Inside Cockatrice, click on <kbd>Actions &rarr; Check for Card Updates...</kbd> and Oracle will open.
+Inside Cockatrice, click on <kbd>Actions &rarr; Check for Card Updates...</kbd> and "Oracle" will open.
 
-<br>
 During spoilers season, you may want to use another tool to generate an additional card database with unreleased cards. Check out the [custom cards wiki page](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-%26-Sets#to-add-custom-sets-follow-these-steps) for more information.
 
 
