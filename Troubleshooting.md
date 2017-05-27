@@ -48,7 +48,7 @@ If you're unsure on what version of Cockatrice you're trying to run, check the f
 
 `Failed start because MSVCP100.dll was not found` → [Download "MSVCP**100**.dll" from Microsoft](https://www.microsoft.com/en-us/download/details.aspx?id=5555)<br>
 
-`Failed start because MSVCP120.dll was not found` → [Download "MSVCP**120**.dll" from Microsoft](https://www.microsoft.com/en-us/download/details.aspx?id=40784)<br>
+`Failed start because MSVCP120.dll was not found` → [Download "MSVCP**120**.dll" from Microsoft](https://support.microsoft.com/en-us/help/3179560/update-for-visual-c-2013-and-visual-c-redistributable-package)<br>
 
 `Failed start because MSVCP140.dll was not found` → [Download "MSVCP**140**.dll" from Microsoft](https://www.microsoft.com/en-us/download/details.aspx?id=48145)<br>
 
