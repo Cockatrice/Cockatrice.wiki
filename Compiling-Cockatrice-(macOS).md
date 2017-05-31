@@ -18,11 +18,11 @@ git clone https://github.com/Cockatrice/Cockatrice
 cd Cockatrice
 ```
 
-To build, you'll need to tell CMake where QT5 is located. This will be something like `/usr/local/Cellar/qt5/5.6.0` The exact version number may differ, check the version you have installed.
+To build, you'll need to tell CMake where QT is located. This will be something like `/usr/local/Cellar/qt/5.8.1` The exact version number may differ, check the version you have installed.
 ```bash
 mkdir build
 cd build
-QT5_DIR="/usr/local/Cellar/qt5/5.6.0"
+QT5_DIR="/usr/local/Cellar/qt/5.8.1"
 cmake .. -DWITH_SERVER=0 -DCMAKE_PREFIX_PATH=$QT5_DIR/  # Use -DWITH_SERVER=1 to include servatrice.
 make -j
 make package
