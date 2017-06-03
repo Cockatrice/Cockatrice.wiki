@@ -137,54 +137,14 @@ sudo make install
 
 ## Fedora Linux
 
-> :warning: This section needs some work/restructuring
+Fedora 24 and up include cockatrice packages in its [official repositories](https://apps.fedoraproject.org/packages/cockatrice). They can be installed either through `dnf` or `GNOME Software`.
 
-An unofficial Fedora build maintained by @subpop is [available on copr](https://copr.fedoraproject.org/coprs/linkdupont/fedora-link-extras/package/cockatrice/).<br>
 You can also compile with the instructions below:
 
 #### Install the dependencies:
 
-*Fedora 21:*
-
 ```bash
-sudo yum -y groupinstall "development tools"
-sudo yum -y install wget qt5* c-development cmake libgcrypt-devel dh-autoreconf
-```
-
-*Fedora 22+:*
-
-```bash
-sudo /usr/bin/dnf -y groupinstall "development tools"
-sudo /usr/bin/dnf -y install wget qt5* cmake libgcrypt-devel dh-autoreconf gcc-c++ git
-```
-
-#### Download protobuf and compile
-
-```bash
-cd ~
-git clone https://github.com/google/protobuf
-cd protobuf
-./autogen.sh
-./configure
-make -j
-```
-
-#### Install the protobuf components
-
-```bash
-sudo make install
-```
-
-#### Configure your linked libraries to locate protobuf
-
-```bash
-sudo echo "/usr/local/lib" >> /etc/ld.so.conf
-sudo ldconfig
-```
-*Fedora 25:*
-```bash
-su -c 'echo "/usr/local/lib" >> /etc/ld.so.conf'
-sudo ldconfig
+sudo dnf install cmake protobuf-devel qt5-qttools-devel qt5-qtsvg-devel qt5-qtmultimedia-devel zlib-devel sqlite-devel qt5-qtwebsockets-devel libappstream-glib desktop-file-utils wget hicolor-icon-theme
 ```
 
 #### Download the Cockatrice source and compile
