@@ -1,5 +1,6 @@
 ## Read this first!
-These images were not built by the Cockatrice core developers, and are unsupported. **Use at your own risk.**
+These images were not built by the Cockatrice core developers, and are unsupported.<br>
+**Use at your own risk.**
 
 ## Unofficial Builds
 
@@ -14,4 +15,5 @@ Fedora 22 | [Download](https://gitlab.tetrarch.co/cockatrice/cockatrice/builds/a
 
 ### Fedora Linux Packages ###
 
-Fedora 24 and up include cockatrice packages in its [official repositories](https://apps.fedoraproject.org/packages/cockatrice). They can be installed either through `dnf` or `GNOME Software`.
+Fedora 24 and up include cockatrice packages in its [official repositories](https://apps.fedoraproject.org/packages/cockatrice). (maintained by [subpop](https://github.com/subpop))<br>
+They can be installed either through `dnf` or `GNOME Software`.
