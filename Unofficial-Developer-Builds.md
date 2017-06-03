@@ -12,3 +12,6 @@ Ubuntu 16.10 | [Download](https://gitlab.tetrarch.co/cockatrice/cockatrice/build
 Debian Stretch | [Download](https://gitlab.tetrarch.co/cockatrice/cockatrice/builds/artifacts/master/download?job=build_rc_stretch) | N/A 
 Fedora 22 | [Download](https://gitlab.tetrarch.co/cockatrice/cockatrice/builds/artifacts/master/download?job=build_rc_fedora22) | [Download](https://gitlab.tetrarch.co/cockatrice/cockatrice/builds/artifacts/master/download?job=build_debug_fedora22) 
 
+### Fedora Linux Packages ###
+
+Fedora 24 and up include cockatrice packages in its [official repositories](https://apps.fedoraproject.org/packages/cockatrice). They can be installed either through `dnf` or `GNOME Software`.
