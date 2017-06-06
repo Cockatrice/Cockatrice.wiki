@@ -46,11 +46,10 @@ If you're running a 64-bit (x86_64) version of Cockatrice, download and run the 
 If you're unsure on what version of Cockatrice you're trying to run, check the file name of the Cockatrice setup and look if it contains the "x86_64" term. Most likely you're using the 64-bit version of the app.
 
 
-`Failed start because MSVCP100.dll was not found` → [Download "MSVCP**100**.dll" from Microsoft](https://www.microsoft.com/en-us/download/details.aspx?id=5555)<br>
-
-`Failed start because MSVCP120.dll was not found` → [Download "MSVCP**120**.dll" from Microsoft](https://support.microsoft.com/en-us/help/3179560/update-for-visual-c-2013-and-visual-c-redistributable-package)<br>
-
-`Failed start because MSVCP140.dll was not found` → [Download "MSVCP**140**.dll" from Microsoft](https://www.microsoft.com/en-us/download/details.aspx?id=48145)<br>
+Official downloads from Microsoft:
+- `Failed start because MSVCP100.dll was not found` → [Fix "MSVCP**100**.dll"](https://www.microsoft.com/en-us/download/details.aspx?id=5555)<br>
+- `Failed start because MSVCP120.dll was not found` → [Fix "MSVCP**120**.dll"](https://support.microsoft.com/en-us/help/3179560/update-for-visual-c-2013-and-visual-c-redistributable-package)<br>
+- `Failed start because MSVCP140.dll was not found` → [Fix "MSVCP**140**.dll"](https://www.microsoft.com/en-us/download/details.aspx?id=48145)<br>
 
 
 If your PC is running a 64-bit copy of Windows and reinstalling the "vcredist_x64.exe" file didn't solve the issue, a possible workaround is to try running the 32-bit version of cockatrice, hoping that it will pick up the correct version of the library.
