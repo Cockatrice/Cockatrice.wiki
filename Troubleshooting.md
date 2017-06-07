@@ -78,14 +78,20 @@ The other item that could cause this issue is anti malware applications preventi
 ## "Not a valid Win32 application (0xc000007b)"
 On Windows 10 the message might be **"This app can't run on your PC"**
 
-It looks like you're trying to run 64 bit binaries (x86_64) of the application on a 32 bit version of windows.<br>
+This is a generic error stating that something went wrong when trying to load Cockatrice or one of the libraries it depends on.
+
+If you're still running an old operating system like Windows XP or a 32 bit version of a newer Windows, the problem could be caused by the fact that you downloaded and tried to run the 64 bit version of Cockatrice.<br>
 Check this link (https://support.microsoft.com/en-us/kb/827218) to make sure which version of windows you're running and that the Cockatrice setup file is matching accordingly: <br>
 
-**64 bit** Windows &rarr; Cockatrice(...)x86 **_64** <br>
-**32 bit** Windows &rarr; Cockatrice(...)**x86**
+**32 bit** Windows &rarr; Cockatrice(...)**x86** <br>
+**64 bit** Windows &rarr; Cockatrice(...)x86 **_64**
 
 [Download Cockatrice (32 bit binaries at the bottom)](https://github.com/Cockatrice/Cockatrice/releases/latest)
 
+Once you are sure that the Cockatrice version you're trying to run matches the version of your OS, if you're still getting the same error it could be caused by a missing library.<br>
+The most known offender in this case is Microsoft's 
+[Visual C++ 2013 library](https://support.microsoft.com/en-us/help/3179560/update-for-visual-c-2013-and-visual-c-redistributable-package).
+From the linked page you need to download `vcredist_x86.exe` for 32 bit Cockatrice or `vcredist_x64.exe` for 64 bit Cockatrice; please ensure you download the file matching your operating system's language.
 
 ## `Unknown Error: -1` message upon login
 
