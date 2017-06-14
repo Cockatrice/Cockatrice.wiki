@@ -51,9 +51,6 @@ Official downloads from Microsoft:
 - `Failed start because MSVCP120.dll was not found` → [Fix "MSVCP**120**.dll"](https://support.microsoft.com/en-us/help/3179560/update-for-visual-c-2013-and-visual-c-redistributable-package)<br>
 - `Failed start because MSVCP140.dll was not found` → [Fix "MSVCP**140**.dll"](https://www.microsoft.com/en-us/download/details.aspx?id=48145)<br>
 
-
-If your PC is running a 64-bit copy of Windows and reinstalling the "vcredist_x64.exe" file didn't solve the issue, a possible workaround is to try running the 32-bit version of cockatrice, hoping that it will pick up the correct version of the library.
-
 The long solution is to inspect all the library dependencies of cockatrice with something like [Dependency Walker](http://www.dependencywalker.com/) in order to find out which library is causing the wrong version of MSVCRXXX.dll to be loaded and try to uninstall the related software until you get Cockatrice to load the correct version. Not exactly an easy and advised procedure, since it could break other software running on your pc.
 
 
