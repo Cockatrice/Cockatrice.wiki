@@ -36,14 +36,14 @@ For example, this is the information for the commonly used [Woogerworks server](
 
 Currently, drafting is not supported in client.<p>
 
-[dr4ft.com](http://dr4ft.com/) and its source project [drafts.ninja](http://drafts.ninja/) are web-based draft applications.<p>
+[dr4ft.com](http://dr4ft.com/) is a web-based application <p>
 
-*The huge advantage with these sites over others (like mtgen.net or magicdrafting.com for example) is that you can see your opponents `deck hash` and double check it in Cockatrice as well to make sure he's using the same deck that he actually drafted/build and isn't cheating!*
+*The huge advantage with dr4ft over other sites (like mtgen.net or magicdrafting.com for example) is that you can see your opponents `deck hash` and double check it in Cockatrice as well to make sure he's using the same deck that he actually drafted/build and isn't cheating!*
 
-Here's a guide for dr4ft.com or drafts.ninja:
+Here's a guide for dr4ft.com:
 
-1. Go to one of the linked sites above<br>
-(These draft sites are most commonly used - there might be others with different UI controls!)
+1. Go to dr4ft.com<br>
+(This draft site is most commonly used - there might be others with different UI controls!)
 
 2. Once in a draft, double click on a card to add it to your main board<br>
 (single clicking it will mark it for `autopick` when the timer ends)
@@ -60,8 +60,6 @@ Here's a guide for dr4ft.com or drafts.ninja:
    Alternatively
    a) Choose `cod` from the `file type` drop down menu<br>
    b) Click **download** and save the file<br><br>
-
-
 
 6. Go into Cockatrice, and when you're prompted to select your deck, select this file
 
