@@ -19,7 +19,7 @@ Most objects on the board can be right-clicked to show you possible actions. All
 
 ### Drafting/Sealed
 
-Join a limited room, and wait until it fills. When it does, the host will post a link, click it. Type <kbd>/nick Example</kbd> in the site's chat if you've never done so. In draft, clicking a card once will mark it for autopick when the timer runs out, clicking it again will pick it instantly.  You can click picked cards to move them between your main deck and sideboard, shift click to add cards to "junk" and add lands using the menu. When you're done with your deck, click "Make copyable text", and copy it (Ctrl+C) go to the Deck tab, and Load Deck From Clipboard (Ctrl+V). Save it, and play a best of 3 against your opponent (highlighted in red in the Players list on the drafting site) in a seperate room. After a match is concluded, if you won, play a best of 3 against any other player who has also won.
+Join a limited room, and wait until it fills. When it does, the host will post a link, click it. Set your name by typing <kbd>/nick Example</kbd> in the site's chat if you've never done so. In draft, clicking a card once will mark it for autopick when the timer runs out, clicking it again will pick it instantly.  You can click picked cards to move them between your main deck and sideboard, shift click to add cards to "junk" and add lands using the menu. When you're done with your deck, click "Make copyable text", and copy it (Ctrl+C) go to the Deck tab, and Load Deck From Clipboard (Ctrl+V). Save it, and play a best of 3 against your opponent (highlighted in red in the Players list on the drafting site) in a seperate room. After a match is concluded, if you won, play a best of 3 against any other player who has also won.
 
 ### Arrow Drawing
 
