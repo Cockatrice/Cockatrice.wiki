@@ -54,9 +54,14 @@ Here's a guide for dr4ft.com or drafts.ninja:
 4. Once your draft is complete, type a deck name in the `deckname` field
    * [Here's where to type the deckname you'd like](http://grab.by/CLl4)
 
-5. a) Choose `cod` from the `file type` drop down menu<br>
+5. a) Press "Make copyable text"
+   b) Copy the text (Ctrl+C)
+   c) In Cockatrice's Deck tab, Load deck from clipboard under Deck Editor (Ctrl+V)
+   Alternatively
+   a) Choose `cod` from the `file type` drop down menu<br>
    b) Click **download** and save the file<br><br>
-**Important:** Once you hit **download** or **copy** your `deck hash` is created and can't be changed by clicking again after making changes. So make sure that you're finished with everything and this is the deck you're going to present in game 1 to your opponent. (card count, sideboard cards, sideboard lands if needed, ...)
+
+
 
 6. Go into Cockatrice, and when you're prompted to select your deck, select this file
 
