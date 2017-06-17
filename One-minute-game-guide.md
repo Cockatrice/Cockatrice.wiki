@@ -19,7 +19,7 @@ Most objects on the board can be right-clicked to show you possible actions. All
 
 ### Drafting/Sealed
 
-enter a draft/sealed room and the host will give you a link once you reach correct number of players (most cases 8) that link will be to dr4ft.com for example ([How to play Draft/Sealed](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#how-do-i-draft-on-cockatrice)) and they allow you to draft by picking cards and building a deck, they even provide lands. It is good practice to include some lands in your sidebaord as adding them later becomes impossible. Once you build the deck you will download it You and your opponent will move to a separate room to play best of 3 games. you lose then good luck in next draft. You win then report back to the main draft lobby and inform players remaining that you are "ready for Round 2".
+Join a limited room, and wait until it fills. When it does, the host will post a link, click it. Type <kbd>/nick Example</kbd> in the site's chat if you've never done so. In draft, clicking a card once will mark it for autopick when the timer runs out, clicking it again will pick it instantly.  You can click picked cards to move them between your main deck and sideboard, shift click to add cards to "junk" and add lands using the menu. When you're done with your deck, click "Make copyable text", and copy it (Ctrl+C) go to the Deck tab, and Load Deck From Clipboard (Ctrl+V). Save it, and play a best of 3 against your opponent (highlighted in red in the Players list on the drafting site) in a seperate room. After a match is concluded, if you won, play a best of 3 against any other player who has also won.
 
 ### Arrow Drawing
 
