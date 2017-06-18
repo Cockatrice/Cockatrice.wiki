@@ -83,19 +83,28 @@ In the Description put the type of draft (the current standard sets, cube, chaos
 
 Don't spam the Main room chat to attract players.  People can see the available game easily enough.  However, when you have 7 players, it is okay to type something like `Cube draft 7/8`, because people like to join a queue when they are the 8th person!  
 
-Meanwhile go to [http://dr4ft.com](http://dr4ft.com) or your favorite draft simulator to set up the draft:
+It sometimes happens that a room will take upwards of 10 minutes to fill.  Some people feel that a fresh room (under 10 minutes, say) is more attractive because older rooms that are not full appear as games that have already started but where someone dropped out.  If your room lasts more than 10 minutes and you want to start a new room, go ahead and start it and let everyone know.  They'll drop out of the stale room and join your new room.  Or not, if they are not paying attention.  it's important to kick everyone out of the old room before you leave.  The host should be the last person out, so when the leave the memory for the game object in the server is cleared.  Otherwise, eventually, if enough "zombie" games remain, they slow down the server and can crash it.  The same goes at the end of the draft.  You need to make sure everyone is out, kicking if need be, and then the room is closed.  Generally, you should try to leave enough time for people to pair up for round 2 duels if they want to.
 
-<img alt="Dr4ft" src="https://cloud.githubusercontent.com/assets/13475808/26090809/38e08546-39d5-11e7-84e8-058c309b096d.jpg">
+When the room gets nearly full, go to [http://dr4ft.com](http://dr4ft.com) or your favorite draft simulator to set up the draft:
 
-The defaults are whatever you chose last time.  Click `Create Room`, copy the new URL, and paste it in the Cockatrice game room.  Now you get to herd cats!
+<img alt="Dr4ft" src="https://user-images.githubusercontent.com/13475808/27258040-eb164b78-53bc-11e7-8b30-6c0b667de09a.jpg">
 
-As people join be prepared to explain to someone how to set their nicknames.  Experience has shown that some people will require multiple attempts before they are successful.  
+The defaults are whatever you chose last time.  When you have 8 players, click `Create Room`, copy the new URL, and paste it in the Cockatrice game room.  It's good to paste the link soon after the eighth player joins.  Any delays will result in some people leaving.
 
-When there only a couple of people left to join, it is your job to compare the two lists to find out who the stragglers are.  There are several ways to get their attention.  First, you can mention them in the chat, preferably using the @ notation to highlight their names.  But if they're not paying attention this is not likely to reach them.  Better, send them a Private Chat.  If they have their game settings right this could cause a Notification to appear at their Windows taskbar (what is Linux behavior?).  That stands a chance to reach someone browsing or watching Twitch.  
+Now you get to herd cats!  As people join be prepared to explain to someone how to set their nicknames.  Experience has shown that some people will require multiple attempts before they are successful.  
 
-But actually best way to get their attention, as needed, is to kick them from the game.  You can do that because you're the host!  Now don't get kick happy but don't be shy either.  After a reasonable time, a [Swift Kick](http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=386688) is beneficial to all.  It certainly benefits the players who have been paying attention and don't deserve to wait.  But it also benefits the person who was kicked.  Half the time they will rejoin in short order.  And if not, they weren't even at their computers anyway, so justice is served, and it opens up a slot for someone else to join.  
+When there only a couple of people left to join, it is your job to compare the two lists to find out who the stragglers are.  You may have to persuade some people to set their nicknames on dr4ft, so you know who is left.  Don't wait too long to do this.  Once you identify the stragglers, try to get their attention, then give them a short interval to join or be kicked.  
 
-MORE TO COME
+There are several ways to get their attention.  First, you can mention them in the chat, preferably using the @ notation to highlight their names.  But if they're not paying attention this is not likely to reach them.  Better, send them a Private Chat.  If they have their game settings right this could cause a Notification to appear at their Windows taskbar (what is Linux behavior?).  That stands a chance to reach someone browsing or watching Twitch.  
+
+But actually best way to get their attention, as needed, is to kick them from the game.  You can do that because you're the host!  Now don't get kick happy, but don't be shy either.  After a reasonable time, a [Swift Kick](http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=386688) is beneficial to all.  It certainly benefits the players who have been paying attention and don't deserve to wait.  But it also benefits the person who was kicked.  Half the time they will rejoin in short order.  And if not, they weren't even at their computers anyway, so justice is served, and it opens up a slot for someone else to join.  
+
+Sometimes there will be glitches in the dr4ft room software that causes someone to be unable to join, or they have joined but no one sees them.  This can sometimes be solved by having people refresh their browser tabs.  But if that doesn't work you'll need to create a new dr4ft room.  Create the new room and post the new URL in the cockatrice (your draft room, not the main room, duh).  Announce the new room in cockatrice, and also be sure to announce it in the old dr4ft room because some people will have that as their sole focus.  If there are stragglers in the old room, you can kick them from there as well and that's often the best line of play.
+
+
+
+
+
 
 
 
