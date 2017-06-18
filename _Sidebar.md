@@ -29,6 +29,7 @@
 
 
 **Helping Cockatrice**
+- [[Contributing Code]]
 - [[Translation FAQ]]
 - [[Translator Hall of Fame]]
 - [[Donations]]
