@@ -116,7 +116,7 @@ You will get shown a message box that asks you if you want to enable the newly f
 2) Grab the "cards.xsd" schema file from the "doc" subdirectory of your Cockatrice installation directory. An updated copy is also available [here](https://raw.githubusercontent.com/Daenyth/Cockatrice/master/doc/cards.xsd).
 
 3) You'll need `xmllint`:
-* Linux → it's available on the libxm2 package
+* Linux → it's available on the libxml2 package (`libxml2-utils` on ubuntu)
 * OSX → it's available in the developer tools
 * Windows → you can download a binary package [here](http://xmlsoft.org/downloads.html)
 
