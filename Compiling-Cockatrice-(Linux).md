@@ -284,7 +284,7 @@ cmake .. -DWITH_SERVER=1
 # cmake .. -DWITH_SERVER=1 -DCMAKE_BUILD_TYPE=Debug
 
 # Compile Cockatrice and build a debian package
-make package -j
+make package
 ```
 
 #### At last, install the package.
