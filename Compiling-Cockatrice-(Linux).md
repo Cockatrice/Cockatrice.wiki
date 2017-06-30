@@ -338,10 +338,7 @@ cmake .. -DWITH_SERVER=1
 # cmake .. -DWITH_SERVER=1 -DCMAKE_BUILD_TYPE=Debug
 
 # Compile Cockatrice and build a debian package
-make package -j
-# Run the command without the -j flag is safier
-# on some OS the -j flag causes cmake to fill the system memory 
-# and makes the system to freeze/crash
+make package
 ```
 
 #### At last, install the package.
