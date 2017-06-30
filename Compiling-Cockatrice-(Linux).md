@@ -76,7 +76,7 @@ cd Cockatrice
 mkdir build
 cd build
 cmake3 ..
-make -j
+make -j 4
 ```
 
 #### Install the client/server components
@@ -112,7 +112,7 @@ cd Cockatrice
 mkdir build
 cd build
 cmake ..
-make -j
+make -j 4
 sudo make install
 ```
 
@@ -156,7 +156,7 @@ cd Cockatrice
 mkdir build
 cd build
 cmake3 ..
-make -j
+make -j 4
 ```
 
 #### Install the client/server components
@@ -199,7 +199,7 @@ cmake [OPTIONS] ../
 #### When `cmake` finishes, it's all downhill from there:
 
 ```bash
-make -j
+make -j 4
 make install
 ```
 <br>
@@ -236,7 +236,7 @@ cmake ..
 #### When `cmake` finishes, it's all downhill from there:
 
 ```bash
-make -j
+make -j 4
 make install
 ```
 <br>
