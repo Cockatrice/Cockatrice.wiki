@@ -49,7 +49,7 @@ git clone https://github.com/google/protobuf
 cd protobuf
 ./autogen.sh
 ./configure
-make -j
+make -j 4
 ```
 
 #### Install the protobuf components
