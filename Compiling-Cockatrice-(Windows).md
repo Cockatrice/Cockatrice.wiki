@@ -2,94 +2,127 @@
 
 # Compiling On Windows
 
-The windows compiling instructions have been tested successfully using a Windows 7 SP1 OR Windows 10 computer when using Visual Studio 2015 community edition.  When using a Visual Studio version other than 2015 you will need to substitute the correct version number in place of apps/commands that contain 2015 in the instructions listed below. Also, Qt only supports Visual Studio 2015 starting at version 5.6.  I believe the command line build instructions below should work for Visual Studio 2013 (Desktop Edition) but has not been tested using that version of Visual Studios.  Building of the client has been tested using Visual Studio 2010, 2013 and 2015 and has been verified to work when using the IDE (GUI) across all editions.
-
-Use [this](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice/e4d3d6217cd3683c0e28ff2adbae792af24a630f#on-windows) guide if you wish to compile from source using the IDE (GUI).
+The windows compiling instructions have been tested successfully using a Windows 7 SP1 and Windows 10 computer when using Visual Studio 2015 and 2017 community editions.
 
 ## Required Software
-01. [Visual Studio](https://go.microsoft.com/?linkid=9832280)
+01. [Visual Studio 2017](https://go.microsoft.com/?linkid=9832280)
 
-    > 2015 Community edition is recommended. 
-    > When installing, you need to select "Custom" under the type of installation. On the next screen, expand the Programming Languages" section at the top of the features list, and check "Visual C++". It is NOT checked by default. 
+<details><summary>When installing, you need to select the following options</summary>
+
+```
+Visual Studio Community Edition
+    -> Workloads
+        -> Desktop development with C++
+        -> Check all boxes under summary section (right side of window)
+
+    -> Individual components
+        (.NET)
+        -> .NET Framework 4.6.1 SDK
+        -> .NET Framework 4.6.1 targeting pack
+        (Code tools)
+        -> Git for Windows
+        -> GitHub extension for Visual Studio
+        -> Static analysis tools
+        -> Text Template Transformation
+        (Compilers, build tools, and runtimes)
+        -> C# and Visual Basic Roslyn compilers
+        -> C++/CLI support
+        -> Clang/C2 (experimental)
+        -> IncrediBuild
+        -> MSBuild
+        -> Standard Library Modules
+        -> VC++ 2015.3 v140 toolset (x86_64)
+        -> VC++ 2017 v141 toolset (x86_64)
+        -> Visual C++ Tools for CMake
+        -> Windows Universal CRT SDK
+        -> Windows XP support for C++
+        (Debugging and testing
+        -> C++ profiling tools
+        -> Just-In-Time debugger
+        (Development activities)
+        -> Visual Studio C++ core features
+        (Games and Graphics)
+        -> Grpahics debugger and GPU profiler for DirectX
+        (SDKs, libraries and frameworks)
+        -> Graphics Tools Windows 8.1 SDK
+        -> MFC and ATL support (x86 and x64)
+        -> Visual C++ ATL support
+        -> Windows 10 SDK (10.0.10240.0)
+        -> Windows 10 SDK (10.0.10586.0)
+        -> Windows 10 SDK (10.0.14393.0)
+        -> Windows 10 SDK (10.0.15063.0) for Desktop C++ x86 and x64)
+        -> Windows 8.1 SDK
+``` 
+</details>
 
 02. [Qt libraries](https://download.qt.io/official_releases/online_installers/qt-unified-windows-x86-online.exe)
 
-    > You only need to install Qt->Qt5.7->msvc2015 32-bit
+    > You only need to install **Qt &rarr; Qt5.7 &rarr; msvc2015 32-bit**
 
-03. [CMake](https://cmake.org/files/v3.6/cmake-3.6.1-win32-x86.zip) 
+03. [CMake](https://cmake.org/files/v3.9/cmake-3.9.0-win32-x86.msi) 
 
     > Choose to add CMake to the System path for all users.
 
-04. [GitHub for Windows](https://github.com/git-for-windows/git/releases/download/v2.7.2.windows.1/Git-2.7.2-32-bit.exe)
+04. [Git for Windows](https://github.com/git-for-windows/git/releases/download/v2.13.3.windows.1/Git-2.13.3-32-bit.exe)
 
-    > During installation select the defaults with the exception of "Use Git from the Windows Command Prompt" and "Use Windows default console window".
+    > During installation select the defaults with the exception of<br>
+    > **Use Git from Git Bash only &rarr; Use Git from the Windows Command Prompt**<br>
+    > **Use MinTTY &rarr; Use Windows default console window**
 
 05. [Nullsoft Scriptable Install System ](https://prdownloads.sourceforge.net/nsis/nsis-3.0b1-setup.exe?download)
 06. [GnuWin zLib](http://gnuwin32.sourceforge.net/downlinks/zlib.php)
 
-    > There's an known bug in the gnuwin32's zlib package.
-    > (https://sourceforge.net/p/gnuwin32/bugs/169/)
-    > To resolve edit c:\program files (x86)\GnuWin32\include\zconf.h with admin rights.
+    > **[There's an known bug in the gnuwin32's zlib package](https://sourceforge.net/p/gnuwin32/bugs/169/)**<br>
+    > To resolve edit `C:\program files (x86)\GnuWin32\include\zconf.h` with admin rights.<br>
     > At line #287 and change `#if 1` to `#ifdef HAVE_UNISTD_H`
 
-07. [OpenSSL for Windows 1.0.2k](http://slproweb.com/products/Win32OpenSSL.html)
+07. [OpenSSL for Windows 1.0.2L](https://slproweb.com/download/Win32OpenSSL-1_0_2L.exe)
 
     > Win32 Open-SSL (**NOT** Light version)<br>
-    > Avoid version 1.1.x as it is not compatible with Qt right now --> [Source](https://bugreports.qt.io/browse/QTBUG-52905)
+    > Avoid version 1.1.x as it is [not compatible with Qt right now](https://bugreports.qt.io/browse/QTBUG-52905)
 
-08. [MariaDB Database Server](https://downloads.mariadb.org/)
-    > Only needed for servatrice, install x86 **NOT** x64
-    > As of this writing version 10.1.12 of the server has been tested.
+08. [MariaDB Database Server (optional)](https://downloads.mariadb.org/mariadb/10.2.7/)
+    > This is only needed if you want to run Servatrice<br>
+    > **Install the x86 version *NOT* the x64 version**<br>
 
 09. [Powershell Version 4.0](http://social.technet.microsoft.com/wiki/contents/articles/21016.how-to-install-windows-powershell-4-0.aspx)
 
-    > Windows 7,8,2008R2 & 2012 (8.1,10 & 2012R2 Powershell version 4.0 is built in)
+    > If you are on Windows 7 or 8, you will need to do this step<br>
+    > Windows 8.1 and 10 have Powershell Version 4.0 built in
 
 ## Compiling Protobuf
 As protobuf provides neither an installer nor the libraries needed for Cockatrice, you have to build those with Visual Studio from the protobuf sources.
 
-01. Open the MSBuild Command Prompt for VS2015.
+1. Open a Git Shell
+2. Execute the following commands from inside the shell window:<br>
+        
+        git clone -b v2.6.1 https://github.com/google/protobuf C:\protobuf
 
-    > On newer versions of windows, click the start button and begin typing "msbuild" and the shortcut to the build prompt should appear.
+3. Open Visual Studio and open the protobuf.sln project located under C:\protobuf\vsprojects
+* Upon first opening the solution file you will be prompted to perform a one way conversion. Click ok to begin the conversion and once completed you can close the migration report open in a web browser.
 
-02. Execute the following commands from inside the shell window:
+4. View the code to the hash header (libprotobuf &rarr; Header Files &rarr; hash.h) file and add the following line to the top of the file.<br>
+        
+        #define _SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS 1
 
-    > Note:  It may take some time for the upgrade process to complete (2nd command below). 
-    > When executing the upgrade command, the command will return instantly however the upgrade is not complete.
-    > Please open the task manager and watch for the "Visual Studio" process to complete before continuing. 
-    > Also check to make sure `c:\protobuf\vsprojects\libprotobuf.vcxproj` exists before executing the `msbuild` commands.
+5. Choose **"Release"** in the Solutions Configurations drop down along the top toolbar. Failure to do so will result in build errors.
+6. Right click and choose build for the following projects in the solutions explorer along the right.
 
-```bat
-"c:\Program Files (x86)\Git\bin\git.exe" clone -b v2.6.1 https://github.com/google/protobuf c:\protobuf
-"C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE\devenv.exe" /upgrade c:\protobuf\vsprojects\protobuf.sln
+        libprotobuf, libprotobuf-lite, libprotoc, protoc
 
-!!! STOP HERE AND VERIFY THE UPGRADE PROCESS COMPLETED SUCCESSFULLY AS NOTED ABOVE BEFORE YOU CONTINUE !!!
-
-copy /Y C:\protobuf\src\google\protobuf\stubs\hash.h C:\protobuf\src\google\protobuf\stubs\hash.tmp
-echo #define _SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS 1 > C:\protobuf\src\google\protobuf\stubs\hash.h
-type C:\protobuf\src\google\protobuf\stubs\hash.tmp >> C:\protobuf\src\google\protobuf\stubs\hash.h
-del /F C:\protobuf\src\google\protobuf\stubs\hash.tmp
-msbuild c:\protobuf\vsprojects\libprotobuf.vcxproj /p:Configuration=Release
-msbuild c:\protobuf\vsprojects\libprotobuf-lite.vcxproj /p:Configuration=Release
-msbuild c:\protobuf\vsprojects\libprotoc.vcxproj /p:Configuration=Release
-msbuild c:\protobuf\vsprojects\protoc.vcxproj /p:Configuration=Release
-```
-
-If all goes well, each should compile successfully.  You can now close the MSBuild Command Prompt for VS2015.
 
 ## Compiling Cockatrice
-01. Open the MSBuild Command Prompt for VS2015.
-
-    > On newer versions of windows, click the start button and begin typing "msbuild" and the shortcut to the build prompt should appear.
-
+01. Open Git Shell
 02. Execute the following commands from inside the shell window:
 
 ```bat
-"c:\Program Files (x86)\Git\bin\git.exe" clone https://github.com/Cockatrice/Cockatrice c:\Cockatrice
-mkdir c:\Cockatrice\build
-cd c:\Cockatrice\build
-cmake -DWITH_SERVER=1 -DCMAKE_PREFIX_PATH="C:\Qt\5.7\msvc2015\lib\cmake;C:\protobuf\src;C:\protobuf\vsprojects\Release" ..
-msbuild C:\Cockatrice\build\PACKAGE.vcxproj /p:Configuration=Release ..
+$ git clone https://github.com/Cockatrice/Cockatrice C:\Cockatrice
+$ mkdir C:\Cockatrice\build
+$ cd C:\Cockatrice\build
+$ cmake .. -DCMAKE_PREFIX_PATH="C:\Qt\5.7\msvc2015\lib\cmake;C:\protobuf\src;C:\protobuf\vsprojects\Release"
 ```
+03. Open VS2017 and open the Cockatrice.sln project (C:\Cockatrice\build)
+04. Choose "Release" in the Solutions Configurations drop down along the top toolbar.
+05. Right click and choose build for the following projects in the solutions explorer along the right.
 
-If all goes well, each should compile successfully.  Once completed there will be an executable installer file located under the `C:\Cockatrice\build` directory. You can now close the MSBuild Command Prompt for VS2015.
+If all goes well, each should compile successfully. Once completed there will be an executable installer file located under the `C:\Cockatrice\build` directory.
