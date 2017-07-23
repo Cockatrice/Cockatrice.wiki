@@ -125,6 +125,6 @@ $ cmake .. -DCMAKE_PREFIX_PATH="C:\Qt\5.7\msvc2015\lib\cmake;C:\protobuf\src;C:\
 04. Choose "Release" in the Solutions Configurations drop down along the top toolbar.
 05. Right click and choose build for the following projects in the solutions explorer along the right.
 
-    > PACKAGE
+        PACKAGE
 
 If all goes well, each should compile successfully. Once completed there will be an executable installer file located under the `C:\Cockatrice\build` directory.
