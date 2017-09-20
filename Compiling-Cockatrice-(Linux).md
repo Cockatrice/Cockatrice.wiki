@@ -8,7 +8,7 @@
 [Gentoo](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#gentoo-linux) | 
 [Sabayon](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#sabayon-linux) | 
 [Ubuntu](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#ubuntu-linux) | 
-[RaspberryPi](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#RaspberryPi-linux)
+[RaspberryPi](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#RaspberryPi)
 
 <br>
 
@@ -377,4 +377,4 @@ make
 sudo make install
 ```
 
->NOTE: If you would like to install both cockatrice (client) and servatrice (server) run the command ```cmake -DWITH_SERVER=1 ..``` in place of ```cmake ..``
+>NOTE: If you would like to install both cockatrice (client) and servatrice (server) run the command ```cmake -DWITH_SERVER=1 ..``` in place of ```cmake ..```
