@@ -7,7 +7,8 @@
 [Fedora](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#fedora-linux) | 
 [Gentoo](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#gentoo-linux) | 
 [Sabayon](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#sabayon-linux) | 
-[Ubuntu](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#ubuntu-linux)
+[Ubuntu](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#ubuntu-linux) | 
+[RaspberryPi](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#RaspberryPi-linux)
 
 <br>
 
@@ -352,3 +353,28 @@ sudo dpkg -i Cockatrice*.deb
 >```bash
 >sudo apt-get remove appmenu-qt5
 >```
+
+
+## RaspberryPi
+
+In order to install Cockatrice (or Servatrice) on the raspberry pi you will need to be running raspbian stretch. Due to the amount of memory that is required in order to compile the application if you are running a raspberry pi a OR a raspberry pi zero you will also need to make sure you have at least 2GB of swap space configured.  If you are unfamiliar with how to increase your swap file size on the raspberry pi one decent article available is located at http://raspberrypimaker.com/adding-swap-to-the-raspberrypi/ .
+
+#### Install dependencies:
+
+```bash
+sudo apt-get install build-essential g++ cmake qt5-default qtbase5-dev-tools libprotobuf-dev protobuf-compiler git libqt5websockets5 libqt5websockets5-dev libmariadb-dev-compat qttools5-dev-tools libqt5svg5-dev qtmultimedia5-dev
+```
+
+#### Download and build the sources:
+
+```bash
+git clone git://github.com/Cockatrice/Cockatrice
+cd Cockatrice
+mkdir build
+cd build
+cmake ..
+make
+sudo make install
+```
+
+>NOTE: If you would like to install both cockatrice (client) and servatrice (server) run the command ```cmake -DWITH_SERVER=1 ..``` in place of ```cmake ..``
