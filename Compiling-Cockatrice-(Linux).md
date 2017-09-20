@@ -377,4 +377,6 @@ make
 sudo make install
 ```
 
+Once completed, it is recommended to restart your raspberry pi.  This will allow for the X Windows manager to shutdown properly and upon restart add the Cockatrice application shortcut to the Games menu.
+
 >NOTE: If you would like to install both cockatrice (client) and servatrice (server) run the command ```cmake -DWITH_SERVER=1 ..``` in place of ```cmake ..```
