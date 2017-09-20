@@ -362,7 +362,7 @@ In order to install Cockatrice (or Servatrice) on the raspberry pi you will need
 #### Install dependencies:
 
 ```bash
-sudo apt-get install build-essential g++ cmake qt5-default qtbase5-dev-tools libprotobuf-dev protobuf-compiler git libqt5websockets5 libqt5websockets5-dev libmariadb-dev-compat qttools5-dev-tools libqt5svg5-dev qtmultimedia5-dev
+sudo apt-get install build-essential g++ cmake qt5-default qtbase5-dev-tools libprotobuf-dev protobuf-compiler git libqt5websockets5 libqt5websockets5-dev libmariadb-dev-compat qttools5-dev-tools libqt5svg5-dev qtmultimedia5-dev libqt5sql5-mysql
 ```
 
 #### Download and build the sources:
