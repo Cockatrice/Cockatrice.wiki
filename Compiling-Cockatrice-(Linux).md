@@ -357,7 +357,7 @@ sudo dpkg -i Cockatrice*.deb
 
 ## RaspberryPi
 
-In order to install Cockatrice (or Servatrice) on the raspberry pi you will need to be running raspbian stretch. Due to the amount of memory that is required in order to compile the application if you are running a raspberry pi a OR a raspberry pi zero you will also need to make sure you have at least 2GB of swap space configured.  If you are unfamiliar with how to increase your swap file size on the raspberry pi one decent article available is located at http://raspberrypimaker.com/adding-swap-to-the-raspberrypi/ .
+In order to install Cockatrice (or Servatrice) on the raspberry pi you will need to be running raspbian stretch. Due to the amount of memory that is required in order to compile the application you will also need to make sure you have at least 2GB of swap space configured.  If you are unfamiliar with how to increase your swap file size on the raspberry pi one decent article available is located at http://raspberrypimaker.com/adding-swap-to-the-raspberrypi/ .
 
 #### Install dependencies:
 
