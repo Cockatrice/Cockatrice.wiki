@@ -8,7 +8,7 @@
 [Gentoo](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#gentoo-linux) | 
 [Sabayon](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#sabayon-linux) | 
 [Ubuntu](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#ubuntu-linux) | 
-[RaspberryPi](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#RaspberryPi)
+[RaspberryPi](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#raspberrypi)
 
 <br>
 
