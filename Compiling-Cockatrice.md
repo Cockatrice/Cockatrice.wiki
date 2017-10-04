@@ -2,9 +2,9 @@
 
 OS-Specific instructions are available at their respective pages:
 
-- [**Windows**](/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Windows))
-- [**macOS**](/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(macOS))
 - [**Linux**](/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux))
+- [**macOS**](/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(macOS))
+- [**Windows**](/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Windows))
 
 
 *Note that ready-to-install official development builds of Cockatrice are hosted on [GitHub Releases](https://github.com/Cockatrice/Cockatrice/releases) (tagged as **"Pre-release"**!).*  
