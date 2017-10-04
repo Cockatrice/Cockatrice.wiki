@@ -6,9 +6,9 @@
 [Debian](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#debian-linux) | 
 [Fedora](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#fedora-linux) | 
 [Gentoo](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#gentoo-linux) | 
+[Raspberry Pi](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#raspberrypi) |
 [Sabayon](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#sabayon-linux) | 
-[Ubuntu](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#ubuntu-linux) | 
-[RaspberryPi](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#raspberrypi)
+[Ubuntu](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#ubuntu-linux) 
 
 <br>
 
@@ -138,7 +138,8 @@ sudo make install
 
 ## Fedora Linux
 
-Fedora 24 and up include cockatrice packages in its [official repositories](https://apps.fedoraproject.org/packages/cockatrice). They can be installed either through `dnf` or `GNOME Software`.
+Fedora 24 and up include Cockatrice packages in its [official repositories](https://apps.fedoraproject.org/packages/cockatrice) (maintained by [subpop](https://github.com/subpop)).<br>
+They can be installed either through `dnf` or `GNOME Software`.
 
 You can also compile with the instructions below:
 
