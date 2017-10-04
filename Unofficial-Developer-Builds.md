@@ -16,5 +16,5 @@ Debian Stretch | [Download](https://gitlab.tetrarch.co/cockatrice/cockatrice/bui
 
 ### Fedora Linux Packages ###
 
-Fedora 24 and up include cockatrice packages in its [official repositories](https://apps.fedoraproject.org/packages/cockatrice). (maintained by [subpop](https://github.com/subpop))<br>
+Fedora 24 and up include Cockatrice packages in its [official repositories](https://apps.fedoraproject.org/packages/cockatrice) (maintained by [subpop](https://github.com/subpop)).<br>
 They can be installed either through `dnf` or `GNOME Software`.
