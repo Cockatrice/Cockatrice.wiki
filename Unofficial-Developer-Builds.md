@@ -4,9 +4,12 @@ These images were not built by the Cockatrice core developers, and are unsupport
 Use at your own risk!
 </pre>
 
-## Unofficial Builds
+# Unofficial Builds
 
-Provided by [skwerlman](https://github.com/skwerlman). Build logs are accessible [here](https://gitlab.tetrarch.co/cockatrice/cockatrice/builds).
+### Debian/Ubuntu Linux Packages ###
+
+Provided by [skwerlman](https://github.com/skwerlman).
+Build logs are accessible [here](https://gitlab.tetrarch.co/cockatrice/cockatrice/builds).
 
 OS | Release | Debug 
 ---|---|---
