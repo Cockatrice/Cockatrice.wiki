@@ -4,8 +4,6 @@ These images were not built by the Cockatrice core developers, and are unsupport
 Use at your own risk!
 </pre>
 
-# Unofficial Builds
-
 ### Debian/Ubuntu Linux Packages ###
 
 Provided by [skwerlman](https://github.com/skwerlman).
