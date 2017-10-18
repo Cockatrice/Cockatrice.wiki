@@ -13,8 +13,10 @@
 <br>
 
 >**ToDo**:
->Add freebsd (https://github.com/Cockatrice/Cockatrice/issues/2482)<br>
+>- Add freebsd (https://github.com/Cockatrice/Cockatrice/issues/2482)<br>
 >"Just a note that I've added this to FreeBSD Ports and the Package for this is being built by the FreeBSD packaging system. Works great and does all the things."
+>
+> - Include flatpak hint: https://github.com/Cockatrice/Cockatrice/wiki/Unofficial-Developer-Builds#flatpak
 
 <br>
 
