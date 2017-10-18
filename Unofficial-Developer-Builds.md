@@ -1,6 +1,8 @@
-## Read this first!
-These images were not built by the Cockatrice core developers, and are unsupported.<br>
-**Use at your own risk.**
+<pre>
+These images were not built by the Cockatrice core developers, and are unsupported.
+
+Use at your own risk!
+</pre>
 
 ## Unofficial Builds
 
