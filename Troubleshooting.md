@@ -41,9 +41,10 @@ You need to download and run the installer version matching the Cockatrice versi
 
 **Read all of the instructions here first!**
 
-If you're running a 32-bit (x86) version of Cockatrice, download and run the "vcredist_x86.exe" file.
-If you're running a 64-bit (x86_64) version of Cockatrice, download and run the "vcredist_x64.exe" file.
-If you're unsure on what version of Cockatrice you're trying to run, check the file name of the Cockatrice setup and look if it contains the "x86_64" term. Most likely you're using the 64-bit version of the app.
+If you're running a 64-bit (x86_64) version of Cockatrice, download and run the "vcredist_x64.exe" file.<br>
+If you're running a 32-bit (x86) version of Cockatrice, download and run the "vcredist_x86.exe" file.<br>
+Most likely you're using the 64-bit version of the app.
+If you're unsure on what version of Cockatrice you're trying to run, check the file name of the Cockatrice setup and look if it contains the "x86_64" or "x86" term.
 
 
 Official downloads from Microsoft:
@@ -51,7 +52,8 @@ Official downloads from Microsoft:
 - `Failed start because MSVCP120.dll was not found` → [Fix "MSVCP**120**.dll"](https://support.microsoft.com/en-us/help/3179560/update-for-visual-c-2013-and-visual-c-redistributable-package)<br>
 - `Failed start because MSVCP140.dll was not found` → [Fix "MSVCP**140**.dll"](https://www.microsoft.com/en-us/download/details.aspx?id=48145)<br>
 
-The long solution is to inspect all the library dependencies of cockatrice with something like [Dependency Walker](http://www.dependencywalker.com/) in order to find out which library is causing the wrong version of MSVCRXXX.dll to be loaded and try to uninstall the related software until you get Cockatrice to load the correct version. Not exactly an easy and advised procedure, since it could break other software running on your pc.
+>**This should not be needed!**<br>
+>The long solution is to inspect all the library dependencies of cockatrice with something like [Dependency Walker](http://www.dependencywalker.com/) in order to find out which library is causing the wrong version of MSVCRXXX.dll to >be loaded and try to uninstall the related software until you get Cockatrice to load the correct version. Not exactly >an easy and advised procedure, since it could break other software running on your pc.
 
 
 ## Entry Point Not Found, The procedure entry point _except1 could not be located in the dynamic link library
