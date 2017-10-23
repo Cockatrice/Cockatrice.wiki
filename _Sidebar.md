@@ -15,7 +15,7 @@
 - [[Debugging]]
 
 **Customizing Cockatrice**
-- [[Custom Cards & Sets]]
+- [Custom Cards & Sets](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets)
 - [[Custom Picture Download URLs]]
 - [[Custom Keyboard Shortcuts]]
 - [[Sound Themes]]
