@@ -148,7 +148,7 @@ You can also compile with the instructions below:
 #### Install the dependencies:
 
 ```bash
-sudo dnf install cmake protobuf-devel qt5-qttools-devel qt5-qtsvg-devel qt5-qtmultimedia-devel zlib-devel sqlite-devel qt5-qtwebsockets-devel libappstream-glib desktop-file-utils wget hicolor-icon-theme
+sudo dnf install cmake protobuf-devel qt5-qttools-devel qt5-qtsvg-devel qt5-qtmultimedia-devel zlib-devel sqlite-devel qt5-qtwebsockets-devel libappstream-glib desktop-file-utils wget hicolor-icon-theme gcc-c++
 ```
 
 #### Download the Cockatrice source and compile
