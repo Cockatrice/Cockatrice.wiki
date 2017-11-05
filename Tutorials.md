@@ -5,6 +5,7 @@ Setting up Cockatrice and get ready to play:
 - "Tutorial and Gameplay" video by "Hedron Alignment": https://www.youtube.com/watch?v=k1fzBBcNtXU
 ____
 
+<br>
 _Below is some discussion about future tutorial topics_
 
 Tutorials that we try to provide at one point:
@@ -21,5 +22,5 @@ Tutorials that we try to provide at one point:
 
 ____
 
-##How to check for card updates in client
+## How to check for card updates in client
 While the programs differ slightly between OS's (Mac, Windows, Linux), the general way to do things is similar.
