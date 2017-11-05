@@ -1,11 +1,12 @@
 Do you need a step-by-step guide to solve common issues on Cockatrice? Click one of the links below for assistance!
 
-Setting up Cockatrice and get ready to play:
+**Setting up Cockatrice and get ready to play:**
 - "Quick Start" video guide by "MTG Tutor": https://www.youtube.com/watch?v=iOAduzbnFPI
 - "Tutorial and Gameplay" video by "Hedron Alignment": https://www.youtube.com/watch?v=k1fzBBcNtXU
 ____
 
 <br>
+
 _Below is some discussion about future tutorial topics_
 
 Tutorials that we try to provide at one point:
