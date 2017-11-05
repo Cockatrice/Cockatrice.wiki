@@ -1,5 +1,3 @@
-# <b>Welcome to the Cockatrice Wiki</b>
-
 <br>
 <p align='center'><img src=https://raw.githubusercontent.com/Cockatrice/cockatrice.github.io/master/images/cockatrice_logo.png></p>
 
