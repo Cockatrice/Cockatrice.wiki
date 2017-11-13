@@ -180,3 +180,5 @@ Because of prior implementations of the client update system, it took a couple r
 ## Where can I download a 32bit version of Cockatrice?
 Because all modern PC's can run 64bit applications for years now, we default the link on our website to the version over 95% of players use on Windows. If you happen to run on old hardware/operating system and your combination is still dependent on 32bit only, we have you covered though!<br>
 Check the `Downloads` section of our most recent release [here](https://github.com/Cockatrice/Cockatrice/releases/latest) and download the `x86` installer of Cockatrice.
+
+*A more detailed and technical explanation of why we have to switch to 64bit can be found [on reddit](https://www.reddit.com/r/Cockatrice/comments/7cj5qh/why_no_32_bit_support/).*
