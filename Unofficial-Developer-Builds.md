@@ -4,10 +4,10 @@ These images were not built by the Cockatrice core developers, and are unsupport
 Use at your own risk!
 </pre>
 
-### Debian/Ubuntu Linux Packages ###
+## Debian/Ubuntu Linux Packages ##
 
-Provided by [skwerlman](https://github.com/skwerlman).
-Build logs are accessible [here](https://gitlab.tetrarch.co/cockatrice/cockatrice/builds).
+Build logs are accessible [here](https://gitlab.tetrarch.co/cockatrice/cockatrice/builds).<br>
+*Provided by: [skwerlman](https://github.com/skwerlman)*
 
 OS | Release | Debug 
 ---|---|---
@@ -17,14 +17,20 @@ Ubuntu 17.04 | [Download](https://gitlab.tetrarch.co/cockatrice/cockatrice/build
 Ubuntu 17.10 | [Download](https://gitlab.tetrarch.co/cockatrice/cockatrice/builds/artifacts/master/download?job=build_rc_1710) | N/A 
 Debian Stretch | [Download](https://gitlab.tetrarch.co/cockatrice/cockatrice/builds/artifacts/master/download?job=build_rc_stretch) | N/A 
 
-### Fedora Linux Packages ###
 
-Recent Fedora versions include *stable releases* of Cockatrice in their [official repositories](https://apps.fedoraproject.org/packages/cockatrice) (maintained by [subpop](https://github.com/subpop)).<br>
+## Fedora Linux Packages ##
+
+Recent Fedora versions include *stable releases* of Cockatrice in their [official repositories](https://apps.fedoraproject.org/packages/cockatrice).<br>
+*Maintained by: [subpop](https://github.com/subpop)*<br>
+<br>
 They can be installed either through `dnf` or `GNOME Software`.
 
-### Flatpak ###
 
-Cockatrice is available as a Flatpak bundle for *stable releases*, hosted by [Flathub](https://flathub.org) (maintained by [subpop](https://github.com/subpop)).<br>
+## Flatpak ##
+
+Cockatrice is available as a Flatpak bundle for *stable releases*, hosted by [Flathub](https://flathub.org).<br>
+*Maintained by: [subpop](https://github.com/subpop)<br>
+<br>*
 To install, first [get Flatpak for your distro](http://flatpak.org/getting.html) and install the Flathub repository:
 
 ```
