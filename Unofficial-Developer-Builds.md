@@ -19,12 +19,12 @@ Debian Stretch | [Download](https://gitlab.tetrarch.co/cockatrice/cockatrice/bui
 
 ### Fedora Linux Packages ###
 
-Fedora 24 and up include Cockatrice packages in their [official repositories](https://apps.fedoraproject.org/packages/cockatrice) (maintained by [subpop](https://github.com/subpop)).<br>
+Recent Fedora versions include *stable releases* of Cockatrice in their [official repositories](https://apps.fedoraproject.org/packages/cockatrice) (maintained by [subpop](https://github.com/subpop)).<br>
 They can be installed either through `dnf` or `GNOME Software`.
 
 ### Flatpak ###
 
-Cockatrice is now also available as a Flatpak bundle, hosted by [Flathub](https://flathub.org) (maintained by [subpop](https://github.com/subpop)).<br>
+Cockatrice is available as a Flatpak bundle for *stable releases*, hosted by [Flathub](https://flathub.org) (maintained by [subpop](https://github.com/subpop)).<br>
 To install, first [get Flatpak for your distro](http://flatpak.org/getting.html) and install the Flathub repository:
 
 ```
