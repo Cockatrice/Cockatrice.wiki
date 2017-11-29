@@ -1,3 +1,5 @@
+[&nbsp; &larr; Back to Compiling Overview](/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice)
+
 <pre>
 These images were not built by the Cockatrice core developers, and are unsupported.
 
