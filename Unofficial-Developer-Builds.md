@@ -6,8 +6,9 @@ Use at your own risk!
 
 ## Debian/Ubuntu Linux Packages ##
 
+Cockatrice is available as .deb package for the *latest commit to `master` branch*.<br>
 Build logs are accessible [here](https://gitlab.tetrarch.co/cockatrice/cockatrice/builds).<br>
-*Provided by: [skwerlman](https://github.com/skwerlman)*
+*Hosted and provided by: [skwerlman](https://github.com/skwerlman)*
 
 OS | Release | Debug 
 ---|---|---
@@ -28,7 +29,7 @@ They can be installed either through `dnf` or `GNOME Software`.
 
 ## Flatpak ##
 
-Cockatrice is available as a Flatpak bundle for *stable releases*, hosted by [Flathub](https://flathub.org).<br>
+Cockatrice is available as Flatpak bundle for *stable releases*, hosted by [Flathub](https://flathub.org).<br>
 *Maintained by: [subpop](https://github.com/subpop)<br>
 <br>*
 To install, first [get Flatpak for your distro](http://flatpak.org/getting.html) and install the Flathub repository:
