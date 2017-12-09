@@ -117,7 +117,7 @@ First make sure that you entered all server information correctly. Match the dat
 You can also check if there are any known issues with the server at the moment on the linked server pages, additionally you should check out the server statistics or up time and the server administrator tweets for announcements for example.<br>
 Furthermore you should make sure that the server name is resolving to the proper IP address to see if there are any problems with your DNS resolution.
 From there work your way down the connection path. For example, next check that you don't have any type of firewall or malware type product preventing inbound/outbound connections to the server your trying to connect to.
-Next make sure you're not behind any type of proxy or firewall outside your personal PC or home network. Many places such as schools or work facilities have proxies that prevent lots of port connections outside the usual 80/443 type ports. If that's the case you can try a server which offers connection abilities on the 443 port.
+Next make sure you're not behind any type of proxy or firewall outside your personal PC or home network. Many places such as schools or work facilities have proxies that prevent lots of port connections outside the usual 80/443 type ports. If that's the case you can try a server which offers connection abilities on these ports.
 
 
 ## Cockatrice crashes when I try to save or load a deck
