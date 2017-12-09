@@ -22,14 +22,8 @@ If you're on **Windows**, click on the <kbd>Cockatrice</kbd> menu and then <kbd>
 If you're on **Mac OS X**, click on <kbd>Actions</kbd> and then on <kbd>Register to server...</kbd>
 
 
-When the register to server dialogue appears input the desired server information.<br>
-*You'll most likely find them on the server's website.*
-
-For example, this is the information for the commonly used [Woogerworks server](http://woogerworks.com):
-
-    Host: cockatrice.woogerworks.com
-    Port: 4747
-
+When the dialogue appears, fill out the desired server information.<br>
+*You'll most likely find them on the server's website or in our [list of public servers](https://github.com/Cockatrice/Cockatrice/wiki/Public-Servers)!*
 
 ## How do I draft on Cockatrice?
 
