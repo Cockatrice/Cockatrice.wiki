@@ -13,7 +13,7 @@ This page will list all frequently asked questions by the players of Cockatrice 
 * [Where are replay files saved?](#where-are-replay-files-saved)
 * [I want to play other game variants - am I covered?](#i-want-to-play-other-game-variants---am-i-covered)
 * [What do all the different pawn colors and combinations mean?](#what-do-the-different-pawn-combinations-mean)
-* [How does Cockatrice perform a deck shuffle? Is shuffling broken?](#how-does-cockatrice-perform-a-deck-shuffle-is-shuffling-broken)
+* [How does Cockatrice perform a shuffle? Is shuffling broken?](#how-does-cockatrice-perform-a-shuffle-is-shuffling-broken)
 
 
 ## How to register an account?
@@ -138,5 +138,5 @@ For MtG we know about these:
 ## What do the different pawn combinations mean?
 For the _default_ options based on the main repository, [check this page](https://github.com/Cockatrice/Cockatrice/wiki/Pawn-Identification-Chart) for more information.
 
-## How does Cockatrice perform a deck shuffle? Is shuffling broken?
+## How does Cockatrice perform a shuffle? Is shuffling broken?
 See a [simple and quick answer](https://github.com/Cockatrice/Cockatrice/issues/2945#issuecomment-350475733) or a [more technical one](https://github.com/Cockatrice/Cockatrice/issues/475#issuecomment-65662556).
