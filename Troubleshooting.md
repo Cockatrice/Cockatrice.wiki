@@ -6,12 +6,13 @@
 - ["Failed start because MSVCP**120**.dll was not found"](#failed-start-because-msvcpxxxdll-was-not-found)
 - ["Failed start because MSVCP**140**.dll was not found"](#failed-start-because-msvcpxxxdll-was-not-found)
 - ["Entry Point Not Found", "The procedure entry point _except1 could not be located in the dynamic link library"](#entry-point-not-found-the-procedure-entry-point-_except1-could-not-be-located-in-the-dynamic-link-library)
-- [System Error: "api-ms-win-crt-runtime-l1-1-0.dll" missing](#system-error-api-ms-win-crt-runtime-l1-1-0dll-missing) 
+- ["api-ms-win-crt-runtime-l1-1-0.dll" missing](#api-ms-win-crt-runtime-l1-1-0dll-missing) 
 - ["Application failed to initiate correctly (0xc000001d)"](#application-failed-to-initiate-correctly-0xc000001d)
 - ["Not a valid Win32 application (0xc000007b)"](#not-a-valid-win32-application-0xc000007b)
 - ["This app can't run on your PC"](#not-a-valid-win32-application-0xc000007b)
+- ["Unspecified" or "Windows Update" error (0x80240017)](#unspecified-or-windows-update-error-0x80240017)
 - [Avast Antivirus is flagging Cockatrice as a potential threat](#avast-antivirus-is-flagging-cockatrice-as-a-potential-threat)
-- ["Unknown Error: -1" message upon login](#unknown-error--1-message-upon-login)
+- ["Unknown Error: -1" message upon login](#unknown-error--1-message-upon-server-login)
 - ["Missing Features" error upon login](#missing-features-message-upon-login)
 - ["Socket Error: xxx" error messages explained](#socket-error-xxx-error-messages-explained)
 - [Cockatrice crashes when I try to save or load a deck](#cockatrice-crashes-when-i-try-to-save-or-load-a-deck)
@@ -65,7 +66,7 @@ QT5 requires updated versions of the vcredist package.<br>
 [Follow the directions to install MSVPC**120**.dll above.](#failed-start-because-msvcpxxxdll-was-not-found)
 
 
-## System Error: "api-ms-win-crt-runtime-l1-1-0.dll" missing 
+## "api-ms-win-crt-runtime-l1-1-0.dll" missing 
 
 You are missing "Visual C++ Redistributable for Visual Studio 2015".<br>
 [Follow the directions to install MSVPC**140**.dll above.](#failed-start-because-msvcpxxxdll-was-not-found)
@@ -91,12 +92,17 @@ Check this link (https://support.microsoft.com/en-us/kb/827218) to make sure whi
 **32 bit** Windows &rarr; Cockatrice(...)**x86** <br>
 **64 bit** Windows &rarr; Cockatrice(...)x86 **_64**
 
-[Download Cockatrice (see 32 bit binaries in Assets)](https://github.com/Cockatrice/Cockatrice/releases/latest)
+[Where to download Cockatrice (32 bit)](#where-can-i-download-a-32bit-version-of-cockatrice)
 
 Once you are sure that the Cockatrice version you're trying to run matches the version of your OS, if you're still getting the same error it could be caused by a missing library.<br>
 The most known offender in this case is Microsoft's 
-[Visual C++ 2013 library](https://support.microsoft.com/en-us/help/3179560/update-for-visual-c-2013-and-visual-c-redistributable-package).
+[Visual C++ 2013 redistributable library](https://support.microsoft.com/en-us/help/3179560/update-for-visual-c-2013-and-visual-c-redistributable-package).
 From the linked page you need to download `vcredist_x86.exe` for 32 bit Cockatrice or `vcredist_x64.exe` for 64 bit Cockatrice; please ensure you download the file matching your operating system's language.
+
+
+## "Unspecified" or "Windows Update" error (0x80240017)
+
+See [this question and it's replies](https://answers.microsoft.com/en-us/windows/forum/windows_10-update-winpc/windows-update-error-0x80240017/2d3adf3f-1fe6-49a5-b2d6-bdca5cbb63d9) in the Microsoft community.
 
 
 ## Avast Antivirus is flagging Cockatrice as a potential threat
@@ -104,17 +110,15 @@ From the linked page you need to download `vcredist_x86.exe` for 32 bit Cockatri
 The Oracle tool incorporates the zlib libraries to handle zip files. At some point someone submitted a profile to avast that also included the zlib libraries, and now anything that uses those same libraries will show as infected, because the zlib dlls will be flagged.
 
 
-## `Unknown Error: -1` message upon login
+## `Unknown Error: -1` message upon server login
 
 This message can be caused by one of two things:
+- **Your Cockatrice client is out of date**<br>
+The server you are trying to connect with is requiring you to have a newer Cockatrice client, but your client is too old to understand that, and instead displays the `Error: -1` message. In this case, you need to **update your client**.
 
-### Your Cockatrice client is out of date
-The server you are trying to connect with is requiring you to have a newer Cockatrice client, but your client is too old to understand that, and instead displays the `Error: -1` message.
-
-In this case, you need to **update your client**.
-
-### The server supports max user limits, but your client doesn't
+- **The server supports max user limits, but your client doesn't**<br>
 The server is trying to tell your client that the maximum user limit has been reached, but your client doesn't understand the message, and displays the `Error: -1` message. This will no longer occur in the next release of Cockatrice.
+
 
 ## `Missing Features` message upon login
 
@@ -145,7 +149,6 @@ Known offenders are:
 If this is the case, try uninstalling or installing a newer version of the software.
 
 ***Second:*** can you try to:
-
 - Close cockatrice
 - Browse to Cockatrice's installation folder (Usually `C:\Program Files\Cockatrice` or `C:\Program Files (x86)\Cockatrice`)
 - Rename `cockatrice.exe` to `cockatrice2.exe`
@@ -154,6 +157,7 @@ If this is the case, try uninstalling or installing a newer version of the softw
 
 
 ## Cockatrice can't load my gtk theme
+
 The issue is apparently solved if libgnome package is installed in your system, but there's a way to fix this without having to install it. Edit your ~/.config/Trolltech.conf file and add the following lines
 
 ```
@@ -168,10 +172,14 @@ The package `appmenu-qt5` attempts to make the menus of Qt programs fit with Uni
 sudo apt-get remove appmenu-qt5
 ```
 
+
 ## How to reset the interface to default view
+
 Try to select `View > Reset layout` in the menu.
 
+
 ## How do I uninstall Cockatrice and all settings (Mac OS X)
+
 Provided you did not change the default locations, you can delete the following directories/files:
 ```
 /Applications/Cockatrice.app
@@ -184,11 +192,14 @@ Provided you did not change the default locations, you can delete the following 
 ~/Library/Saved Application State/com.cockatrice.oracle.savedState
 ```
 
+
 ## Cockatrice fails to update
+
 Because of prior implementations of the client update system, it took a couple revisions before we settled on the client update mechanism in place today. That means that older clients may not update properly because they rely on code which no longer functions as expected or download links that no longer exist. [Please download and install the latest release.](https://github.com/Cockatrice/Cockatrice/releases/latest) Once this is installed, you can update your client in the future through the normal process: `Help → Check for Client Updates`.
 
 
 ## Where can I download a 32bit version of Cockatrice?
+
 Because all modern PC's can run 64bit applications for years now, we default the link on our website to the version over 95% of players use on Windows. If you happen to run on old hardware/operating system and your combination is still dependent on 32bit only, we have you covered though!<br>
 Check the `Downloads` section of our most recent release [here](https://github.com/Cockatrice/Cockatrice/releases/latest) and download the `x86` installer of Cockatrice.
 
