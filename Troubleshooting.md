@@ -35,23 +35,25 @@ On Ubuntu, make sure you have both `libqt5multimedia5` and `libqt5multimedia5-pl
 
 ## "Failed start because MSVCP{XXX}.dll was not found"
 
-Your installation of windows is missing the Visual C++ runtime libraries required by Cockatrice, or Cockatrice is loading a wrong version of the libraries that has been previously installed by other software.
-This can be solved by using the appropriate Visual C++ runtime library installer from Microsoft.
-You need to download and run the installer version matching the Cockatrice version you're running.
+>**IMPORTANT:**<br>
+>Do not download `.dll` files from any dll download website!<br>
+>Not only are the dll files there mostly not up-to-date, but also the source isn’t approved and they might harm your system.
 
 **Read all of the instructions here first!**
 
-If you run a 64-bit (x86_64) version of Cockatrice, download and run the "vcredist_x64.exe" file.<br>
-If you're running a 32-bit (x86) version of Cockatrice, download and run the "vcredist_x86.exe" file.<br>
+Your installation of Windows is missing the Visual C++ runtime libraries required by Cockatrice, or Cockatrice is loading a wrong version of the libraries that has been previously installed by other software.
+This can be solved by installing the appropriate "Visual C++ Redistributable for Visual Studio" package from Microsoft. You need to download and run the installer version matching the Cockatrice version you're running:
+ - If you run a 64-bit (x86_64) version of Cockatrice, download and run the "vcredist_x64.exe" file.
+ - If you're running a 32-bit (x86) version of Cockatrice, download and run the "vcredist_x86.exe" file.
+
 Most likely you're using the 64-bit version of the app.
 If you're unsure on what version of Cockatrice you're trying to run, check the file name of the Cockatrice setup and look if it contains the "x86_64" or "x86" term.
 
 Official download from Microsoft:
 - `Failed start because MSVCP140.dll was not found` → [Fix "MSVCP140.dll"](https://www.microsoft.com/en-us/download/details.aspx?id=48145)<br>
 
->**IMPORTANT:**<br>
->Do not download `.dll` files from any dll download website!<br>
->Not only are the dll files there mostly not up-to-date, but also the source isn’t approved and they might harm your system.
+>**Background information:**<br>
+Cockatrice needs the same version of the runtime files that are defined in the compiler when creating the application package. In our case we are compiling with AppVeyor CI. You can check the version of Visual Studio we use [in this file](https://github.com/Cockatrice/Cockatrice/blob/master/.appveyor.yml).
 
 
 ## "Entry point not found" dynamic link library error
@@ -209,5 +211,5 @@ Check the `Downloads` section of our most recent release [here](https://github.c
 
 <br>
 <sub>
-TODO: group problems by os, better+general vcredist explanation (matching bit+visual studio version)
+TODO: group problems by os
 </sub>
