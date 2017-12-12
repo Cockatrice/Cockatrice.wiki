@@ -47,7 +47,7 @@ Most likely you're using the 64-bit version of the app.
 If you're unsure on what version of Cockatrice you're trying to run, check the file name of the Cockatrice setup and look if it contains the "x86_64" or "x86" term.
 
 Official download from Microsoft:
-- `Failed start because MP140.dll was not found` → [Fix "MSVCP140.dll"](https://www.microsoft.com/en-us/download/details.aspx?id=48145)<br>
+- `Failed start because MSVCP140.dll was not found` → [Fix "MSVCP140.dll"](https://www.microsoft.com/en-us/download/details.aspx?id=48145)<br>
 
 >**IMPORTANT:**<br>
 >Do not download `.dll` files from any dll download website!<br>
@@ -58,13 +58,13 @@ Official download from Microsoft:
 
 "The procedure entry point *XXX* could not be located in the dynamic link library."<br>
 With *XXX* being `_except1` or `_seh_filter_dll` for example, means that a library like Qt5 requires updated versions of the vcredist package.<br>
-[Follow the directions to install MSVPC**140**.dll above.](#failed-start-because-msvcpxxxdll-was-not-found)
+[Follow the directions to install MSVPC140.dll above.](#failed-start-because-msvcpxxxdll-was-not-found)
 
 
 ## "api-ms-win-crt-runtime-l1-1-0.dll" missing 
 
 You are missing "Visual C++ Redistributable for Visual Studio 2015".<br>
-[Follow the directions to install MSVPC**140**.dll above.](#failed-start-because-msvcpxxxdll-was-not-found)
+[Follow the directions to install MSVPC140.dll above.](#failed-start-because-msvcpxxxdll-was-not-found)
 (or [read this](https://www.drivereasy.com/knowledge/api-ms-win-crt-runtime-l1-1-0-dll-missing-error-solved/))
 
 
