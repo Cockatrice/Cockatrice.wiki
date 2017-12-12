@@ -6,10 +6,11 @@
 - ["Failed start because MSVCP**120**.dll was not found"](#failed-start-because-msvcpxxxdll-was-not-found)
 - ["Failed start because MSVCP**140**.dll was not found"](#failed-start-because-msvcpxxxdll-was-not-found)
 - ["Entry Point Not Found", "The procedure entry point _except1 could not be located in the dynamic link library"](#entry-point-not-found-the-procedure-entry-point-_except1-could-not-be-located-in-the-dynamic-link-library)
-- [Avast Antivirus is flagging Cockatrice as a potential threat](#avast-antivirus-is-flagging-cockatrice-as-a-potential-threat)
+- [System Error: "api-ms-win-crt-runtime-l1-1-0.dll" missing](#system-error-api-ms-win-crt-runtime-l1-1-0.dll-missing) 
 - ["Application failed to initiate correctly (0xc000001d)"](#application-failed-to-initiate-correctly-0xc000001d)
 - ["Not a valid Win32 application (0xc000007b)"](#not-a-valid-win32-application-0xc000007b)
 - ["This app can't run on your PC"](#not-a-valid-win32-application-0xc000007b)
+- [Avast Antivirus is flagging Cockatrice as a potential threat](#avast-antivirus-is-flagging-cockatrice-as-a-potential-threat)
 - ["Unknown Error: -1" message upon login](#unknown-error--1-message-upon-login)
 - ["Missing Features" error upon login](#missing-features-message-upon-login)
 - ["Socket Error: xxx" error messages explained](#socket-error-xxx-error-messages-explained)
@@ -53,8 +54,9 @@ Official downloads from Microsoft:
 - `Failed start because MSVCP120.dll was not found` → [Fix "MSVCP**120**.dll"](https://support.microsoft.com/en-us/help/3179560/update-for-visual-c-2013-and-visual-c-redistributable-package)<br>
 - `Failed start because MSVCP140.dll was not found` → [Fix "MSVCP**140**.dll"](https://www.microsoft.com/en-us/download/details.aspx?id=48145)<br>
 
->**This should not be needed!**<br>
->The long solution is to inspect all the library dependencies of cockatrice with something like [Dependency Walker](http://www.dependencywalker.com/) in order to find out which library is causing the wrong version of MSVCRXXX.dll to >be loaded and try to uninstall the related software until you get Cockatrice to load the correct version. Not exactly >an easy and advised procedure, since it could break other software running on your pc.
+>**IMPORTANT:**<br>
+>Do not download `.dll` files from any dll download website!<br>
+>Not only are the dll files there mostly not up-to-date, but also the source isn’t approved.
 
 
 ## Entry Point Not Found, The procedure entry point _except1 could not be located in the dynamic link library
@@ -62,9 +64,10 @@ Official downloads from Microsoft:
 QT5 requires updated versions of the vcredist package. [Follow the directions to install MSVPC**120**.dll above.](#failed-start-because-msvcpxxxdll-was-not-found)
 
 
-## Avast Antivirus is flagging Cockatrice as a potential threat
+## System Error: "api-ms-win-crt-runtime-l1-1-0.dll" missing 
 
-The Oracle tool incorporates the zlib libraries to handle zip files. At some point someone submitted a profile to avast that also included the zlib libraries, and now anything that uses those same libraries will show as infected, because the zlib dlls will be flagged.
+You are missing "Visual C++ Redistributable for Visual Studio 2015". [Follow the directions to install MSVPC**140**.dll above.](#failed-start-because-msvcpxxxdll-was-not-found)
+(or [read this](https://www.drivereasy.com/knowledge/api-ms-win-crt-runtime-l1-1-0-dll-missing-error-solved/))
 
 
 ## "Application failed to initiate correctly (0xc000001d)"
@@ -86,12 +89,18 @@ Check this link (https://support.microsoft.com/en-us/kb/827218) to make sure whi
 **32 bit** Windows &rarr; Cockatrice(...)**x86** <br>
 **64 bit** Windows &rarr; Cockatrice(...)x86 **_64**
 
-[Download Cockatrice (32 bit binaries at the bottom)](https://github.com/Cockatrice/Cockatrice/releases/latest)
+[Download Cockatrice (see 32 bit binaries in Assets)](https://github.com/Cockatrice/Cockatrice/releases/latest)
 
 Once you are sure that the Cockatrice version you're trying to run matches the version of your OS, if you're still getting the same error it could be caused by a missing library.<br>
 The most known offender in this case is Microsoft's 
 [Visual C++ 2013 library](https://support.microsoft.com/en-us/help/3179560/update-for-visual-c-2013-and-visual-c-redistributable-package).
 From the linked page you need to download `vcredist_x86.exe` for 32 bit Cockatrice or `vcredist_x64.exe` for 64 bit Cockatrice; please ensure you download the file matching your operating system's language.
+
+
+## Avast Antivirus is flagging Cockatrice as a potential threat
+
+The Oracle tool incorporates the zlib libraries to handle zip files. At some point someone submitted a profile to avast that also included the zlib libraries, and now anything that uses those same libraries will show as infected, because the zlib dlls will be flagged.
+
 
 ## `Unknown Error: -1` message upon login
 
