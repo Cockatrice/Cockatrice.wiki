@@ -1,4 +1,4 @@
-# How to solve common Cockatrice problems?
+# How to solve common Cockatrice problems
 
 - [I don't have sounds](#i-dont-have-sounds)
 - [I'm missing images for some cards](#im-missing-images-for-some-cards)
@@ -38,7 +38,7 @@ On Ubuntu, make sure you have both `libqt5multimedia5` and `libqt5multimedia5-pl
 ## "Failed start because MSVCP{XXX}.dll was not found"
 
 Your installation of windows is missing the Visual C++ runtime libraries required by Cockatrice, or Cockatrice is loading a wrong version of the libraries that has been previously installed by other software.
-This can be solved by using the appropriate visual c++ runtime library installer from Microsoft.
+This can be solved by using the appropriate Visual C++ runtime library installer from Microsoft.
 You need to download and run the installer version matching the Cockatrice version you're running.
 
 **Read all of the instructions here first!**
@@ -48,15 +48,12 @@ If you're running a 32-bit (x86) version of Cockatrice, download and run the "vc
 Most likely you're using the 64-bit version of the app.
 If you're unsure on what version of Cockatrice you're trying to run, check the file name of the Cockatrice setup and look if it contains the "x86_64" or "x86" term.
 
-
-Official downloads from Microsoft:
-- `Failed start because MSVCP100.dll was not found` → [Fix "MSVCP**100**.dll"](https://www.microsoft.com/en-us/download/details.aspx?id=5555)<br>
-- `Failed start because MSVCP120.dll was not found` → [Fix "MSVCP**120**.dll"](https://support.microsoft.com/en-us/help/3179560/update-for-visual-c-2013-and-visual-c-redistributable-package)<br>
-- `Failed start because MSVCP140.dll was not found` → [Fix "MSVCP**140**.dll"](https://www.microsoft.com/en-us/download/details.aspx?id=48145)<br>
+Official download from Microsoft:
+- `Failed start because MP140.dll was not found` → [Fix "MSVCP**140**.dll"](https://www.microsoft.com/en-us/download/details.aspx?id=48145)<br>
 
 >**IMPORTANT:**<br>
 >Do not download `.dll` files from any dll download website!<br>
->Not only are the dll files there mostly not up-to-date, but also the source isn’t approved.
+>Not only are the dll files there mostly not up-to-date, but also the source isn’t approved and they might harm your system.
 
 
 ## "Entry point not found" dynamic link library error
@@ -75,11 +72,7 @@ You are missing "Visual C++ Redistributable for Visual Studio 2015".<br>
 
 ## "Application failed to initiate correctly (0xc000001d)"
 
-This can be caused by a couple of issues.  The first may be your computer processor is missing some instructions needed to run software made with Qt5: you should stick with a Cockatrice version built with Qt4, still compatible with your computer's processor.
-
-Technical details: since version 5.3, the Qt libraries used by Cockatrice are compiled by default with [SSE2](https://en.wikipedia.org/wiki/SSE2) support enabled. More details if needed: [#219](https://github.com/Cockatrice/Cockatrice/issues/219)
-
-The other item that could cause this issue is anti malware applications preventing the cockatrice program from running. If you have a program such as Malware Bytes verify that the cockatrice application is not being blocked from running by your malware application.
+This can be caused by anti malware applications preventing the Cockatrice program from running. If you have a program such as Malware Bytes, verify that the Cockatrice application is not being blocked from running by your malware software.
 
 
 ## "Not a valid Win32 application (0xc000007b)"
@@ -214,3 +207,9 @@ Because all modern PC's can run 64bit applications for years now, we default the
 Check the `Downloads` section of our most recent release [here](https://github.com/Cockatrice/Cockatrice/releases/latest) and download the `x86` installer of Cockatrice.
 
 *A more detailed and technical explanation of why we have to switch to 64bit can be found [on reddit](https://www.reddit.com/r/Cockatrice/comments/7cj5qh/why_no_32_bit_support/).*
+
+
+<br>
+<sub>
+TODO: group problems by os, better+general vcredist explanation (matching bit+visual studio version)
+</sub>
