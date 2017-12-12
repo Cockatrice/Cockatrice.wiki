@@ -48,7 +48,8 @@ But you can also solve it by installing the appropriate "Visual C++ Redistributa
  - If you're running a 32-bit (x86) version of Cockatrice, download and run the "vcredist_x86.exe" file.
 
 Most likely you're using the 64-bit version of the app.
-If you're unsure on what version of Cockatrice you're trying to run, check the file name of the Cockatrice setup and look if it contains the "x86_64" or "x86" term.
+If you're unsure on what version of Cockatrice you're trying to run, check the file name of the Cockatrice setup and look if it contains the "x86_64" or "x86" term.<br>
+**Make sure that the file you download+install matches your operating system's language!**
 
 Official download from Microsoft:
 - `Failed start because MSVCP140.dll was not found` → [Fix "MSVCP140.dll"](https://www.microsoft.com/en-us/download/details.aspx?id=48145)<br>
@@ -82,18 +83,16 @@ This can be caused by anti malware applications preventing the Cockatrice progra
 
 This is a generic error stating that something went wrong when trying to load Cockatrice or one of the libraries it depends on.
 
-If you're still running an old operating system like Windows XP or a 32 bit version of a newer Windows, the problem could be caused by the fact that you downloaded and tried to run the 64 bit version of Cockatrice.<br>
+If you're still running an old operating system like Windows XP or a 32bit version of a newer Windows, the problem could be caused by the fact that you downloaded and tried to run the 64bit version of Cockatrice.<br>
 Check this link (https://support.microsoft.com/en-us/kb/827218) to make sure which version of windows you're running and that the Cockatrice setup file is matching accordingly: <br>
 
 **32 bit** Windows &rarr; Cockatrice(...)**x86** <br>
 **64 bit** Windows &rarr; Cockatrice(...)x86 **_64**
 
-[Where to download Cockatrice (32 bit)](#where-can-i-download-a-32bit-version-of-cockatrice)
+[Where to download Cockatrice (32bit)](#where-can-i-download-a-32bit-version-of-cockatrice)
 
 Once you are sure that the Cockatrice version you're trying to run matches the version of your OS, if you're still getting the same error it could be caused by a missing library.<br>
-The most known offender in this case is Microsoft's 
-[Visual C++ 2013 redistributable library](https://support.microsoft.com/en-us/help/3179560/update-for-visual-c-2013-and-visual-c-redistributable-package).
-From the linked page you need to download `vcredist_x86.exe` for 32 bit Cockatrice or `vcredist_x64.exe` for 64 bit Cockatrice; please ensure you download the file matching your operating system's language.
+The most known offender in this case is Microsoft's "Visual C++ Redistributable library for Visual Studio" - [read here how to get it](https://github.com/Cockatrice/Cockatrice/wiki/Troubleshooting#failed-start-because-msvcpxxxdll-was-not-found)!
 
 
 ## "Unspecified" or "Windows Update" error (0x80240017)
