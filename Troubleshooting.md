@@ -2,9 +2,7 @@
 
 - [I don't have sounds](#i-dont-have-sounds)
 - [I'm missing images for some cards](#im-missing-images-for-some-cards)
-- ["Failed start because MSVCP**100**.dll was not found"](#failed-start-because-msvcpxxxdll-was-not-found)
-- ["Failed start because MSVCP**120**.dll was not found"](#failed-start-because-msvcpxxxdll-was-not-found)
-- ["Failed start because MSVCP**140**.dll was not found"](#failed-start-because-msvcpxxxdll-was-not-found)
+- ["Failed start because MSVCP140.dll was not found"](#failed-start-because-msvcpxxxdll-was-not-found)
 - ["Entry point not found" dynamic link library error](#entry-point-not-found-dynamic-link-library-error)
 - ["api-ms-win-crt-runtime-l1-1-0.dll" missing](#api-ms-win-crt-runtime-l1-1-0dll-missing) 
 - ["Application failed to initiate correctly (0xc000001d)"](#application-failed-to-initiate-correctly-0xc000001d)
@@ -43,13 +41,13 @@ You need to download and run the installer version matching the Cockatrice versi
 
 **Read all of the instructions here first!**
 
-If you're running a 64-bit (x86_64) version of Cockatrice, download and run the "vcredist_x64.exe" file.<br>
+If you run a 64-bit (x86_64) version of Cockatrice, download and run the "vcredist_x64.exe" file.<br>
 If you're running a 32-bit (x86) version of Cockatrice, download and run the "vcredist_x86.exe" file.<br>
 Most likely you're using the 64-bit version of the app.
 If you're unsure on what version of Cockatrice you're trying to run, check the file name of the Cockatrice setup and look if it contains the "x86_64" or "x86" term.
 
 Official download from Microsoft:
-- `Failed start because MP140.dll was not found` → [Fix "MSVCP**140**.dll"](https://www.microsoft.com/en-us/download/details.aspx?id=48145)<br>
+- `Failed start because MP140.dll was not found` → [Fix "MSVCP140.dll"](https://www.microsoft.com/en-us/download/details.aspx?id=48145)<br>
 
 >**IMPORTANT:**<br>
 >Do not download `.dll` files from any dll download website!<br>
