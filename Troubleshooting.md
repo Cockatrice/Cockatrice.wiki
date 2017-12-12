@@ -20,7 +20,7 @@
 - [Menus are not visible on Ubuntu 14.04 when not using Unity](#menus-are-not-visible-on-ubuntu-1404-when-not-using-unity)
 - [I have problems with the Interface, some parts/widgets are missing!](#how-to-reset-the-interface-to-default-view)
 - [How do I uninstall Cockatrice and all settings (Mac OS X)](#how-do-i-uninstall-cockatrice-and-all-settings-mac-os-x)
-- [Cockatrice crashes when I use "Help > Update Cockatrice" or "Cockatrice > Update Cockatrice"](#cockatrice-fails-to-update)
+- [I have problems updating Cockatrice](#cockatrice-fails-to-update)
 - [Attempting to update causes "Unfortunately there are no packages available for your operating system." and the download link is broken!](#cockatrice-fails-to-update)
 - [I own a very old PC and need a 32bit copy of Cockatrice - Where can I download it?](#where-can-i-download-a-32bit-version-of-cockatrice)
 
@@ -197,7 +197,9 @@ Provided you did not change the default locations, you can delete the following 
 
 ## Cockatrice fails to update
 
-Because of prior implementations of the client update system, it took a couple revisions before we settled on the client update mechanism in place today. That means that older clients may not update properly because they rely on code which no longer functions as expected or download links that no longer exist. [Please download and install the latest release.](https://github.com/Cockatrice/Cockatrice/releases/latest) Once this is installed, you can update your client in the future through the normal process: `Help → Check for Client Updates`.
+Because of prior implementations of the client update system, it took a couple revisions before we settled on the client update mechanism in place today. That means that older clients may not update properly because they rely on code which no longer functions as expected or download links that no longer exist.<br>
+[Please download and install the latest release manually.](https://github.com/Cockatrice/Cockatrice/releases/latest)<br>
+Once this is installed, you can update your client in the future through the normal process: `Help → Check for Client Updates`
 
 
 ## Where can I download a 32bit version of Cockatrice?
