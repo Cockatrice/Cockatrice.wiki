@@ -33,7 +33,7 @@ On Ubuntu, make sure you have both `libqt5multimedia5` and `libqt5multimedia5-pl
 
 ## I'm missing images for some cards
 
-Check out [the FAQ wiki page](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#some-of-my-cards-dont-have-art) for more info.
+>information here was outdated. new entry needed!
 
 
 ## "Failed start because MSVCP{XXX}.dll was not found"
