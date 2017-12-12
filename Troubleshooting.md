@@ -167,7 +167,9 @@ style=GTK+
 ```
 Cockatrice is able to load both gtk2 and gtk3 themes.
 
+
 ## Menus are not visible on Ubuntu 14.04 when not using Unity
+
 The package `appmenu-qt5` attempts to make the menus of Qt programs fit with Unity. This causes problems with non-Unity environments. Removing the package fixes the problem:
 ```
 sudo apt-get remove appmenu-qt5
@@ -176,7 +178,7 @@ sudo apt-get remove appmenu-qt5
 
 ## How to reset the interface to default view
 
-Try to select `View > Reset layout` in the menu.
+Try to select `View → Reset layout` in the menu, it will bring back all disabled widgets at their default positions!
 
 
 ## How do I uninstall Cockatrice and all settings (Mac OS X)
@@ -197,7 +199,8 @@ Provided you did not change the default locations, you can delete the following 
 ## Cockatrice fails to update
 
 Because of prior implementations of the client update system, it took a couple revisions before we settled on the client update mechanism in place today. That means that older clients may not update properly because they rely on code which no longer functions as expected or download links that no longer exist. [Please download and install the latest release manually](https://github.com/Cockatrice/Cockatrice/releases/latest).<br>
-Once this is installed, you can update your client in the future through the normal process: `Help → Check for Client Updates`
+Once this is installed, you can update your client in the future through the normal process:<br>
+`Help → Check for Client Updates`
 
 > **Note:** The updater only works on Windows and macOS due to generally different update policies on Linux.<br>
 
