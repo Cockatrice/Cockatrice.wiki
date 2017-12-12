@@ -5,7 +5,7 @@
 - ["Failed start because MSVCP**100**.dll was not found"](#failed-start-because-msvcpxxxdll-was-not-found)
 - ["Failed start because MSVCP**120**.dll was not found"](#failed-start-because-msvcpxxxdll-was-not-found)
 - ["Failed start because MSVCP**140**.dll was not found"](#failed-start-because-msvcpxxxdll-was-not-found)
-- ["Entry Point Not Found", "The procedure entry point _except1 could not be located in the dynamic link library"](#entry-point-not-found-the-procedure-entry-point-_except1-could-not-be-located-in-the-dynamic-link-library)
+- ["Entry point not found" error message](#entry-point-not-found-the-procedure-entry-point-_except1-could-not-be-located-in-the-dynamic-link-library)
 - ["api-ms-win-crt-runtime-l1-1-0.dll" missing](#api-ms-win-crt-runtime-l1-1-0dll-missing) 
 - ["Application failed to initiate correctly (0xc000001d)"](#application-failed-to-initiate-correctly-0xc000001d)
 - ["Not a valid Win32 application (0xc000007b)"](#not-a-valid-win32-application-0xc000007b)
@@ -59,10 +59,11 @@ Official downloads from Microsoft:
 >Not only are the dll files there mostly not up-to-date, but also the source isn’t approved.
 
 
-## Entry Point Not Found, The procedure entry point _except1 could not be located in the dynamic link library
+## "Entry point not found" error
 
-QT5 requires updated versions of the vcredist package.<br>
-[Follow the directions to install MSVPC**120**.dll above.](#failed-start-because-msvcpxxxdll-was-not-found)
+"The procedure entry point *XXX* could not be located in the dynamic link library."<br>
+With *XXX* being `_except1` or `_seh_filter_dll` for example, means that a library like Qt5 requires updated versions of the vcredist package.<br>
+[Follow the directions to install MSVPC**140**.dll above.](#failed-start-because-msvcpxxxdll-was-not-found)
 
 
 ## "api-ms-win-crt-runtime-l1-1-0.dll" missing 
@@ -80,8 +81,10 @@ Technical details: since version 5.3, the Qt libraries used by Cockatrice are co
 
 The other item that could cause this issue is anti malware applications preventing the cockatrice program from running. If you have a program such as Malware Bytes verify that the cockatrice application is not being blocked from running by your malware application.
 
+
 ## "Not a valid Win32 application (0xc000007b)"
-On Windows 10 the message might be **"This app can't run on your PC"**
+
+> On Windows 10 the message might be **"This app can't run on your PC"**
 
 This is a generic error stating that something went wrong when trying to load Cockatrice or one of the libraries it depends on.
 
