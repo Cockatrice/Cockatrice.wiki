@@ -5,7 +5,7 @@
 - ["Failed start because MSVCP**100**.dll was not found"](#failed-start-because-msvcpxxxdll-was-not-found)
 - ["Failed start because MSVCP**120**.dll was not found"](#failed-start-because-msvcpxxxdll-was-not-found)
 - ["Failed start because MSVCP**140**.dll was not found"](#failed-start-because-msvcpxxxdll-was-not-found)
-- ["Entry point not found" error message](#entry-point-not-found-the-procedure-entry-point-_except1-could-not-be-located-in-the-dynamic-link-library)
+- ["Entry point not found" dynamic link library error](#entry-point-not-found-dynamic-link-library-error)
 - ["api-ms-win-crt-runtime-l1-1-0.dll" missing](#api-ms-win-crt-runtime-l1-1-0dll-missing) 
 - ["Application failed to initiate correctly (0xc000001d)"](#application-failed-to-initiate-correctly-0xc000001d)
 - ["Not a valid Win32 application (0xc000007b)"](#not-a-valid-win32-application-0xc000007b)
@@ -59,7 +59,7 @@ Official downloads from Microsoft:
 >Not only are the dll files there mostly not up-to-date, but also the source isn’t approved.
 
 
-## "Entry point not found" error
+## "Entry point not found" dynamic link library error
 
 "The procedure entry point *XXX* could not be located in the dynamic link library."<br>
 With *XXX* being `_except1` or `_seh_filter_dll` for example, means that a library like Qt5 requires updated versions of the vcredist package.<br>
