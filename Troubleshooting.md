@@ -41,8 +41,9 @@ On Ubuntu, make sure you have both `libqt5multimedia5` and `libqt5multimedia5-pl
 
 **Read all of the instructions here first!**
 
-Your installation of Windows is missing the Visual C++ runtime libraries required by Cockatrice, or Cockatrice is loading a wrong version of the libraries that has been previously installed by other software.
-This can be solved by installing the appropriate "Visual C++ Redistributable for Visual Studio" package from Microsoft. You need to download and run the installer version matching the Cockatrice version you're running:
+Your installation of Windows is missing the Visual C++ runtime libraries required by Cockatrice, or Cockatrice is loading a wrong version of the libraries that has been previously installed by other software.<br>
+**If you run a recent Windows version and have all updates installed, this problem generally does not appear!**<br>
+But you can also solve it by installing the appropriate "Visual C++ Redistributable for Visual Studio" package from Microsoft manually. You need to download and run the installer version matching the Cockatrice version you're running:
  - If you run a 64-bit (x86_64) version of Cockatrice, download and run the "vcredist_x64.exe" file.
  - If you're running a 32-bit (x86) version of Cockatrice, download and run the "vcredist_x86.exe" file.
 
