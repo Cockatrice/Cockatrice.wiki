@@ -114,10 +114,12 @@ The Oracle tool incorporates the zlib libraries to handle zip files. At some poi
 
 This message can be caused by one of two things:
 - **Your Cockatrice client is out of date**<br>
-The server you are trying to connect with is requiring you to have a newer Cockatrice client, but your client is too old to understand that, and instead displays the `Error: -1` message. In this case, you need to **update your client**.
+The server you are trying to connect with is requiring you to have a newer Cockatrice client, but your client is too old to understand that, and instead displays the `Error: -1` message.<br>
+In this case, you need to **update your client**.
 
 - **The server supports max user limits, but your client doesn't**<br>
-The server is trying to tell your client that the maximum user limit has been reached, but your client doesn't understand the message, and displays the `Error: -1` message. This will no longer occur in the next release of Cockatrice.
+The server is trying to tell your client that the maximum user limit has been reached, but your client doesn't understand the message, and displays the `Error: -1` message.<br>
+This will no longer occur in the next release of Cockatrice.
 
 
 ## `Missing Features` message upon login
