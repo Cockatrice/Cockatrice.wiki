@@ -6,7 +6,7 @@
 - ["Failed start because MSVCP**120**.dll was not found"](#failed-start-because-msvcpxxxdll-was-not-found)
 - ["Failed start because MSVCP**140**.dll was not found"](#failed-start-because-msvcpxxxdll-was-not-found)
 - ["Entry Point Not Found", "The procedure entry point _except1 could not be located in the dynamic link library"](#entry-point-not-found-the-procedure-entry-point-_except1-could-not-be-located-in-the-dynamic-link-library)
-- [System Error: "api-ms-win-crt-runtime-l1-1-0.dll" missing](#system-error-api-ms-win-crt-runtime-l1-1-0.dll-missing) 
+- [System Error: "api-ms-win-crt-runtime-l1-1-0.dll" missing](#system-error-api-ms-win-crt-runtime-l1-1-0dll-missing) 
 - ["Application failed to initiate correctly (0xc000001d)"](#application-failed-to-initiate-correctly-0xc000001d)
 - ["Not a valid Win32 application (0xc000007b)"](#not-a-valid-win32-application-0xc000007b)
 - ["This app can't run on your PC"](#not-a-valid-win32-application-0xc000007b)
@@ -61,12 +61,14 @@ Official downloads from Microsoft:
 
 ## Entry Point Not Found, The procedure entry point _except1 could not be located in the dynamic link library
 
-QT5 requires updated versions of the vcredist package. [Follow the directions to install MSVPC**120**.dll above.](#failed-start-because-msvcpxxxdll-was-not-found)
+QT5 requires updated versions of the vcredist package.<br>
+[Follow the directions to install MSVPC**120**.dll above.](#failed-start-because-msvcpxxxdll-was-not-found)
 
 
 ## System Error: "api-ms-win-crt-runtime-l1-1-0.dll" missing 
 
-You are missing "Visual C++ Redistributable for Visual Studio 2015". [Follow the directions to install MSVPC**140**.dll above.](#failed-start-because-msvcpxxxdll-was-not-found)
+You are missing "Visual C++ Redistributable for Visual Studio 2015".<br>
+[Follow the directions to install MSVPC**140**.dll above.](#failed-start-because-msvcpxxxdll-was-not-found)
 (or [read this](https://www.drivereasy.com/knowledge/api-ms-win-crt-runtime-l1-1-0-dll-missing-error-solved/))
 
 
