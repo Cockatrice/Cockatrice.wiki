@@ -2,7 +2,7 @@
 
 - [I don't have sounds](#i-dont-have-sounds)
 - [I'm missing images for some cards](#im-missing-images-for-some-cards)
-- ["Failed start because MSVCP140.dll was not found"](#failed-start-because-msvcpxxxdll-was-not-found)
+- ["Failed start because some .dll file was not found"](#failed-start-because-msvcpxxxdll-was-not-found)
 - ["Entry point not found" dynamic link library error](#entry-point-not-found-dynamic-link-library-error)
 - ["api-ms-win-crt-runtime-l1-1-0.dll" missing](#api-ms-win-crt-runtime-l1-1-0dll-missing) 
 - ["Application failed to initiate correctly (0xc000001d)"](#application-failed-to-initiate-correctly-0xc000001d)
@@ -35,6 +35,8 @@ On Ubuntu, make sure you have both `libqt5multimedia5` and `libqt5multimedia5-pl
 
 ## "Failed start because MSVCP{XXX}.dll was not found"
 
+**The same applies to `VCRUNTIME140.dll`!**
+
 >**IMPORTANT:**<br>
 >Do not download `.dll` files from any dll download website!<br>
 >Not only are the dll files there mostly not up-to-date, but also the source isn’t approved and they might harm your system.
@@ -42,7 +44,7 @@ On Ubuntu, make sure you have both `libqt5multimedia5` and `libqt5multimedia5-pl
 **Read all of the instructions here first!**
 
 Your installation of Windows is missing the Visual C++ runtime libraries required by Cockatrice, or Cockatrice is loading a wrong version of the libraries that has been previously installed by other software.<br>
-**If you run a recent Windows version and have all updates installed, this problem generally does not appear!**<br>
+If you run a recent Windows version **and have all updates installed, this problem generally does not appear!**<br>
 But you can also solve it by installing the appropriate "Visual C++ Redistributable for Visual Studio" package from Microsoft manually. You need to download and run the installer version matching the Cockatrice version you're running:
  - If you run a 64-bit (x86_64) version of Cockatrice, download and run the "vcredist_x64.exe" file.
  - If you're running a 32-bit (x86) version of Cockatrice, download and run the "vcredist_x86.exe" file.
