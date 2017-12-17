@@ -51,10 +51,10 @@ But you can also solve it by installing the appropriate "Visual C++ Redistributa
 
 Most likely you're using the 64-bit version of the app.
 If you're unsure on what version of Cockatrice you're trying to run, check the file name of the Cockatrice setup and look if it contains the "x86_64" or "x86" term.<br>
+<br>
 **Make sure that the file you download+install matches your operating system's language!**
 
-Official download from Microsoft:
-- `Failed start because MSVCP140.dll was not found` → [Fix "MSVCP140.dll"](https://www.microsoft.com/en-us/download/details.aspx?id=48145)<br>
+Official download from Microsoft → [Visual C++ Redistributable for Visual Studio](https://www.microsoft.com/en-us/download/details.aspx?id=48145)<br>
 
 >**Background information:**<br>
 Cockatrice needs the same version of the runtime files that are defined in the compiler when creating the application package. In our case we are compiling with AppVeyor CI. You can check the version of Visual Studio we use [in this file](https://github.com/Cockatrice/Cockatrice/blob/master/.appveyor.yml).
