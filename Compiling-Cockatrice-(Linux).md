@@ -99,7 +99,7 @@ Icons for the client *should* be created in your Gnome Menu as well.
 ```bash
 sudo apt-get install build-essential g++ cmake \
     qt5-default qtbase5-dev-tools libprotobuf-dev \
-    protobuf-compiler git libqt5svg5-dev qtmultimedia5-dev
+    protobuf-compiler git
 ```
 
 > On Debian Stretch (current testing release) you'll need 3 other packages:
