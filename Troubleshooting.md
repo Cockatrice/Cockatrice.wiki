@@ -20,6 +20,9 @@
 - [How do I uninstall Cockatrice and all settings (Mac OS X)](#how-do-i-uninstall-cockatrice-and-all-settings-mac-os-x)
 - [I have problems with updating Cockatrice](#cockatrice-fails-to-update)
 - [I own a very old PC and need a 32bit copy of Cockatrice - Where can I download it?](#where-can-i-download-a-32bit-version-of-cockatrice)
+- [I own a very old PC with Windows XP - Where can I download a compatible version?](#where-can-i-download-cockatrice-for-windows-xp)
+
+
 
 ## I don't have sounds
 
@@ -210,6 +213,10 @@ Check the `Downloads` section of our most recent release [here](https://github.c
 
 *A more detailed and technical explanation of why we have to switch to 64bit can be found [on reddit](https://www.reddit.com/r/Cockatrice/comments/7cj5qh/why_no_32_bit_support/).*
 
+
+## Where can I download Cockatrice for Windows XP?
+
+The last compatible Cockatrice version with Windows XP is [v2.3.17](https://github.com/Cockatrice/Cockatrice/releases/tag/2017-05-05-Release-2.3.17). You have to download the 32bit version!
 
 <br>
 <sub>
