@@ -12,6 +12,7 @@ Cockatrice is an open source project that has been built over many years by doze
 - Contributing to the code base
 - [Let your friends know about the project and spread the word about our official page!](https://cockatrice.github.io/)
 - [Help translate the project in your language](Translation-FAQ) 
+- [\*\***New**\*\* Join the Cockatrice Beta Tester Program](https://www.reddit.com/r/Cockatrice/comments/7gyt6l/unbelievable_free_candy/)
 
 ### Donating Money
 If you'd still like to make a cash donation, individual server operators or developers can be donated to directly.
