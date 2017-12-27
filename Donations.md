@@ -23,6 +23,9 @@ If you'd still like to make a cash donation, individual server operators or deve
 - Google Wallet has a "[send payment](https://www.google.com/wallet/)" feature that can be used to send to anyone with a gmail address.
 - [Daenyth's Patreon](https://www.patreon.com/Daenyth)
     - Daenyth (Gavin Bisesi) is primarily responsible for managing the project, creating roadmap definitions, and adding to the code base when he has time.
+- [ZeldaZach's PayPal](https://www.paypal.me/ZachHalpern/)
+    - Any funds sent here will be split among all active and enfranchised developers of the Cockatrice project.
+
 
 ### Questions?
 If you'd like to chat with us, come on [gitter](https://gitter.im/Cockatrice/Cockatrice) and we can help you out
