@@ -1,9 +1,6 @@
 ## Cockatrice Project Donations
 
-The Cockatrice project **does not accept direct donations.** <br>
-Cockatrice is an open source project that has been built over many years by dozens of people; Furthermore, a large number of features are added by contributors not on the current official team, and we feel it is not fair to split up incoming donations based on who is currently an official team member.
-
-*Keep in mind that the Cockatrice project is not hosting any official servers!*
+*Please note the Cockatrice project does not host any official servers!*
 
 ### Donating Time
 - Writing documentation and user guides
