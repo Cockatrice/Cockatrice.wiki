@@ -6,6 +6,7 @@ OS-Specific instructions are available at their respective pages:
 - [**macOS**](/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(macOS))
 - [**Windows**](/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Windows))
 
+<br>
 
 *Official ready-to-install beta builds of Cockatrice (marked as <kbd>Pre-release</kbd>) are hosted on [GitHub Releases](https://github.com/Cockatrice/Cockatrice/releases). These are provided for Windows, macOS and Ubuntu - they basically share their minimum requirements with the full releases on our [website](https://cockatrice.github.io). Get that info from there!*
 
