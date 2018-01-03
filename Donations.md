@@ -6,10 +6,15 @@
 - Writing documentation and user guides
 - [Proposing new feature ideas or user interface improvements](https://github.com/Cockatrice/Cockatrice/issues)
 - [Reporting bugs so that we can fix them](https://github.com/Cockatrice/Cockatrice/issues)
-- Contributing to the code base
-- [Let your friends know about the project and spread the word about our official page!](https://cockatrice.github.io/)
+- Contributing to the code base on GitHub
 - [Help translate the project in your language](Translation-FAQ) 
-- [\*\***New**\*\* Join the Cockatrice Beta Tester Program](https://www.reddit.com/r/Cockatrice/comments/7gyt6l/unbelievable_free_candy/)
+- [\*\***New**\*\* Join the Cockatrice Beta Tester Program](https://www.reddit.com/r/Cockatrice/comments/7gyt6l/unbelievable_free_candy/) → [Release Channels](https://github.com/Cockatrice/Cockatrice/wiki/Release-Channels)
+- Spread the word:
+    - Let your friends know about the project and our official [cockatrice.github.io](https://cockatrice.github.io) page
+    - Write an article in your blog, create a tutorial (written or filmed)
+    - Stream your gameplay or publish videos
+
+In any way you should contact us to get you started or provide any additional information.
 
 ### Donating Money
 If you'd still like to make a cash donation, individual server operators or developers can be donated to directly.
