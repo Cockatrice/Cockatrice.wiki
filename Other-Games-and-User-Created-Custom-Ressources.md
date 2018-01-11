@@ -17,4 +17,5 @@
 
 
 #### Magic: The Gathering
-- Pre-constructed decks: https://github.com/Asthner/MtG-Preconstructed-decks-in-the-.cod-format
+- Pre-constructed decks: https://github.com/mtgtrice/mtg-decks/
+<br>(based on [this](https://github.com/Asthner/MtG-Preconstructed-decks-in-the-.cod-format), which got announced [here](https://www.reddit.com/r/Cockatrice/comments/6p39bi/preconstructed_decks_collection_almost_full/))
