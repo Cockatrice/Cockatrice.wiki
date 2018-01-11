@@ -7,6 +7,8 @@
 
 (maybe there exist more for *Yu-Gi-Oh!*, *Netrunner*, *My Little Pony* or other famous games)
 
+#### Other card games:
+- `Standard Card Deck` (52 Cards + Joker) for a [variety of games](https://boardgamegeek.com/wiki/page/standard_deck_playing_card_games): https://www.reddit.com/r/Cockatrice/comments/7pi5td/created_xml_for_playing_cards_standard_52_with/
 
 #### Community designed custom games or variations:
 - `Star Wars: The Gathering`: https://www.reddit.com/r/magicTCG/comments/3y674j/star_wars_the_gathering_complete_2nd_draft/
