@@ -3,7 +3,7 @@ Do you need a step-by-step guide to solve common issues on Cockatrice? Click one
 **Setting up Cockatrice and get ready to play:**
 - [Quick Start](https://www.youtube.com/watch?v=iOAduzbnFPI) video guide by "MTG Tutor"
 - [Tutorial and Gameplay](https://www.youtube.com/watch?v=k1fzBBcNtXU) video by "Hedron Alignment"
-- [How to register an account with a Server](https://www.youtube.com/watch?v=QPz0De1mAmE) video by "skwerlman"
+- [How to register an account with one of the servers](https://www.youtube.com/watch?v=QPz0De1mAmE) video by "skwerlman"
 ____
 
 <br>
