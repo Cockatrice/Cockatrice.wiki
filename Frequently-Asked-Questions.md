@@ -1,7 +1,8 @@
 # Frequently Asked Questions (F.A.Q.)
 This page will list all frequently asked questions by the players of Cockatrice with appropriate answers
 
-* [How to register an account?](#how-to-register-an-account) 
+* [How to register an account?](#how-to-register-an-account)
+* [I forgot my account password. How to reset it?](#how-to-reset-my-account-password)
 * [How do I draft on Cockatrice?](#how-do-i-draft-on-cockatrice)
 * [How do I update Cockatrice application?](#how-do-i-update-cockatrice-application)
 * [How do I update my database to have the latest cards?](#how-do-i-update-my-card-database-to-have-the-latest-cards)
@@ -21,17 +22,27 @@ First, make sure you're using a recently downloaded version of the client.<br>
 If you're on **Windows**, click on the <kbd>Cockatrice</kbd> menu and then <kbd>Register to server...</kbd><br>
 If you're on **Mac OS X**, click on <kbd>Actions</kbd> and then on <kbd>Register to server...</kbd>
 
-
 When the dialogue appears, fill out the desired server information.<br>
 *You'll most likely find them on the server's website or in our [list of public servers](https://github.com/Cockatrice/Cockatrice/wiki/Public-Servers)!*
 
-## How do I draft on Cockatrice?
+Some servers require the activation/authentication of accounts. They'll send you an email with an activation token that you have to enter during registration. **Make sure to also check your spam folder for that mail!**
 
+
+## How to reset my account password?
+First, make sure you're using a recently downloaded version of the client.<br>
+If you're on **Windows**, click on the <kbd>Cockatrice</kbd> menu and then <kbd>Connect...</kbd><br>
+If you're on **Mac OS X**, click on <kbd>Actions</kbd> and then on <kbd>Connect...</kbd>
+
+
+When the dialogue appears, click <kbd>Forgot Password</kbd>.<br>
+Double check that the popping up data are the ones you want to reset at that particular server.<br>
+You have to enter the email address associated with your account to verify yourself, you'll then get send a fresh activation token to your account email address. **Make sure to also check your spam folder for that mail!**
+
+
+## How do I draft on Cockatrice?
 **Same applies to other limited formats like `Sealed`, `Chaos Draft` or `Cubes`!**
 
-Currently, drafting is not supported in client.<p>
-
-[dr4ft.com](http://dr4ft.com/) is a web-based application <p>
+Currently, drafting is not supported in client, but there is [dr4ft.com](http://dr4ft.com/) as a web-based application.
 
 *The huge advantage with dr4ft over other sites (like mtgen.net or magicdrafting.com for example) is that you can see your opponents `deck hash` and double check it in Cockatrice as well to make sure he's using the same deck that he actually drafted/build and isn't cheating!*
 
@@ -58,6 +69,7 @@ Here's a guide for dr4ft.com:
 
 6. Go into Cockatrice, and when you're prompted to select your deck, select this file
 
+
 ## How do I update Cockatrice application?
 There is an build-in client updater which checks for software updates.<br>
 Just click on <kbd>Help &rarr; Check for Client Updates</kbd> to run it.
@@ -67,6 +79,7 @@ Check [this wiki page](https://github.com/Cockatrice/Cockatrice/wiki/Updating-Co
 >Keep in mind, that **this doesn't update your card database**, you need to [run Oracle](#how-do-i-update-my-card-database-to-have-the-latest-cards) additionally for that!
 >
 >We recommend doing so after each update of Cockatrice in case the database structure changed for example. This could cause several problems, like certain features couldn't be available or Cockatrice couldn't read all card information correctly.
+
 
 ## How do I update my card database to have the latest cards?
 You update your card database by running the `Oracle` application:
@@ -91,6 +104,7 @@ Oracle will fetch new or changed card & token data and automatically includes th
 This file will be updated whenever new sets or products are released.
   - Move the `tokens.xml` file to the location specified in **Settings &rarr; Paths / Token Database**, or change the path in the `Token Database` field to where you store the file.
 
+
 ## I can't see a game another player made
 1. In the main chat room, click on "Filter games"
 
@@ -99,6 +113,7 @@ This file will be updated whenever new sets or products are released.
 3. Click OK
 
 4. If you still can't see your friend's game, please contact an in-client moderator (they have a black & white user icon, and are at the top of the user list).
+
 
 ## I'm not sure what just happened and need a judge
 The ***recommended*** way to ask for a judge ruling is through the Judge channel
@@ -111,16 +126,20 @@ The ***recommended*** way to ask for a judge ruling is through the Judge channel
 
 * In addition, you may also ask in the Cockatrice main chat as we have a number of players who are certified Rules Advisors or Judges.
 
+
 ## Are there shortcuts for Cockatrice?
 Yes! Check out [the shortcuts wiki page](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Keyboard-Shortcuts) to learn how to customize them.
 
+
 ## How do I add custom art for a single card?
 Check out [this page](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets) for more assistance!
+
 
 ## Where are replay files saved?
 *(This just applies to downloaded replays from the server for sure!)*
  * **Windows**: `Users/appdata/local/Cocaktrice/Cockatrice/replays`
  * **Mac**: `~/Library/Application Support/Cockatrice/Cockatrice/replays`
+
 
 ## I want to play other game variants - am I covered?
 We can't tell for sure, but the app itself is designed to support many different games and game variants!
@@ -129,8 +148,10 @@ For MtG we know about these:
 - [Momir Generator](http://magic-league.com/zach/momir/), created by a team member
 - [MoJhoSto Generator](https://tmiguelt.github.io/MormirGenerator/), created by a user ([release announcement](https://www.reddit.com/r/Cockatrice/comments/4c9nq9/i_made_a_card_generator_for_playing_mormir/))
 
+
 ## What do the different pawn combinations mean?
 For the _default_ options based on the main repository, [check this page](https://github.com/Cockatrice/Cockatrice/wiki/Pawn-Identification-Chart) for more information.
+
 
 ## How does Cockatrice perform a shuffle? Is shuffling broken?
 See a [simple and quick answer](https://github.com/Cockatrice/Cockatrice/issues/2945#issuecomment-350475733) or a [more technical one](https://github.com/Cockatrice/Cockatrice/issues/475#issuecomment-65662556).
