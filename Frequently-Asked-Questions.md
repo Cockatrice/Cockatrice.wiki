@@ -25,7 +25,8 @@ If you're on **Mac OS X**, click on <kbd>Actions</kbd> and then on <kbd>Register
 When the dialogue appears, fill out the desired server information.<br>
 *You'll most likely find them on the server's website or in our [list of public servers](https://github.com/Cockatrice/Cockatrice/wiki/Public-Servers)!*
 
-Some servers require the activation/authentication of accounts. They'll send you an email with an activation token that you have to enter during registration. **Make sure to also check your spam folder for that mail!**
+Some servers require the activation/authentication of accounts. They'll send you an email with an activation token that you have to enter during registration.<br>
+**Make sure to also check your spam folder for that mail!**
 
 
 ## How to reset my account password?
@@ -36,7 +37,8 @@ If you're on **Mac OS X**, click on <kbd>Actions</kbd> and then on <kbd>Connect.
 
 When the dialogue appears, click <kbd>Forgot Password</kbd>.<br>
 Double check that the popping up data are the ones you want to reset at that particular server.<br>
-You have to enter the email address associated with your account to verify yourself, you'll then get send a fresh activation token to your account email address. **Make sure to also check your spam folder for that mail!**
+You have to enter the email address associated with your account to verify yourself, you'll then get send a fresh activation token to your account email address.<br>
+**Make sure to also check your spam folder for that mail!**
 
 
 ## How do I draft on Cockatrice?
