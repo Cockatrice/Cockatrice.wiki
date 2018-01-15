@@ -35,7 +35,7 @@ If you're on **Windows**, click on the <kbd>Cockatrice</kbd> menu and then <kbd>
 If you're on **Mac OS X**, click on <kbd>Actions</kbd> and then on <kbd>Connect...</kbd>
 
 
-When the dialogue appears, click <kbd>Forgot Password</kbd>.<br>
+When the dialogue appears, click <kbd>Forgot Password</kbd> at the bottom.<br>
 Double check that the popping up data are the ones you want to reset at that particular server.<br>
 You have to enter the email address associated with your account to verify yourself, you'll then get send a fresh activation token to your account email address.<br>
 **Make sure to also check your spam folder for that mail!**
