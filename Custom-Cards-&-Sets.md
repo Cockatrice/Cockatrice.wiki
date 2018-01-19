@@ -2,6 +2,7 @@
 - [Adding Custom Cards](#to-add-your-own-custom-cards-follow-these-steps)
 - [Adding Custom Sets](#to-add-custom-sets-follow-these-steps)
 - [How to Fix your Card Database](#i-modified-my-cardsxml-and-it-isnt-working-properly)
+- [Custom Sets by the Community **(New)**](#custom-sets-by-the-community)
 
 ---
 
@@ -126,3 +127,15 @@ xmllint --schema ./path/to/cards.xsd ./path/to/cards.xml
 ```
 
 5) The command should print a nicely formatted version of the file and report any errors found.
+
+
+***
+
+### Custom Sets by the Community
+
+Here you can find sets created by community members available for download. Feel free to add your own sets!
+
+The Cockatrice Project takes no responsibility for any cards or sets posted to the public wiki. 
+
+- [MrAmericanHam0's Playing Cards](https://drive.google.com/open?id=18X6qgkPAL-ToZfR--uGmw_xQzWCHALsg)
+- [MrAmericanHam0's Pokemon Sets](https://drive.google.com/open?id=1b8OpvER83h9H6e71kmUDbwbKJmm9kT0j)
