@@ -142,22 +142,23 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
 - `52 Standard Cards + Joker + Poker Chips/Buttons` (Playing Cards) by *[MrAmericanHam0](https://www.reddit.com/user/This_meme_is_dank)*<br>
 [Announcement & Information](https://www.reddit.com/r/Cockatrice/comments/7pi5td/created_xml_for_playing_cards_standard_52_with/) — [Download](https://drive.google.com/open?id=18X6qgkPAL-ToZfR--uGmw_xQzWCHALsg)
 
+- `Final Fantasy` (CCG) by *[attaxer](https://www.reddit.com/user/attaxer)* and *[ghorticus_ff](https://www.reddit.com/user/ghorticus_ff)*<br>
+[Announcement & Information](https://www.reddit.com/r/Cockatrice/comments/75zzrb/fftcg_opus_2_3_on_cockatrice_xpost_from_rfftcg)
+
+- `Hearthstone` (DCCG) by *Unknown Author*<br>
+[Website](https://hearthstoneport.wordpress.com/) — [Install Instructions](https://hearthstoneport.wordpress.com/userguide/)
+
 - `Pokémon` (CCG) by *[MrAmericanHam0](https://www.reddit.com/user/This_meme_is_dank)*<br>
 [Announcement & Information](https://www.reddit.com/r/Cockatrice/comments/7p9awk/i_have_created_the_first_6_sets_of_the_pok%C3%A9montcg/) — [Download](https://drive.google.com/open?id=1b8OpvER83h9H6e71kmUDbwbKJmm9kT0j)
+
+- `Star Wars: The Gathering` (Custom Game) by *[SoulofZendikar](https://www.reddit.com/user/SoulofZendikar)*<br>
+[Announcement & Information](https://www.reddit.com/r/magicTCG/comments/3y674j/star_wars_the_gathering_complete_2nd_draft/) — [Website](http://www.starwarsthegathering.com/)
 
 - `Yu-Gi-Oh!` (CCG) by [*Qriist*](https://github.com/Qriist)<br>
 [Download](https://od.lk/d/OV8xNDA3Njc1MTJf/XML%20Creator%20-%20YuGiOh.xml)
     - XML is automatically re-compiled and uploaded every Friday at 07:00 AM (UTC)
     - banned/restricted text coming soon
 
-- `Hearthstone` (DCCG) by *Unknown Author*<br>
-[Website](https://hearthstoneport.wordpress.com/) — [Install Instructions](https://hearthstoneport.wordpress.com/userguide/)
-
-- `Final Fantasy` (CCG) by *[attaxer](https://www.reddit.com/user/attaxer)* and *[ghorticus_ff](https://www.reddit.com/user/ghorticus_ff)*<br>
-[Announcement & Information](https://www.reddit.com/r/Cockatrice/comments/75zzrb/fftcg_opus_2_3_on_cockatrice_xpost_from_rfftcg)
-
-- `Star Wars: The Gathering` (Custom Game) by *[SoulofZendikar](https://www.reddit.com/user/SoulofZendikar)*<br>
-[Announcement & Information](https://www.reddit.com/r/magicTCG/comments/3y674j/star_wars_the_gathering_complete_2nd_draft/) — [Website](http://www.starwarsthegathering.com/)
 
 *The Cockatrice Project takes no responsibility for any cards or sets posted to the public wiki.*<br>
 *For problems and support with these games contact their creators/maintainers, please. Also, check [this](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets#to-add-custom-sets-follow-these-steps).*
@@ -165,7 +166,8 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
 
 ### Custom Deck Lists by the Community
 
-- Pre-constructed `Magic: The Gathering` decks (based on [this](https://github.com/Asthner/MtG-Preconstructed-decks-in-the-.cod-format), which got announced [here](https://www.reddit.com/r/Cockatrice/comments/6p39bi/preconstructed_decks_collection_almost_full/))<br>
+- `Magic: The Gathering`
+    - Pre-constructed decks (based on [this](https://github.com/Asthner/MtG-Preconstructed-decks-in-the-.cod-format), which got announced [here](https://www.reddit.com/r/Cockatrice/comments/6p39bi/preconstructed_decks_collection_almost_full/))<br>
 [Website](https://github.com/mtgtrice/mtg-decks/) — [Download](https://github.com/mtgtrice/mtg-decks/archive/master.zip)
 
 *The Cockatrice Project takes no responsibility for any deck lists posted to the public wiki.*<br>
