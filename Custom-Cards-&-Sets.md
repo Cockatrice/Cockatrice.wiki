@@ -139,3 +139,11 @@ The Cockatrice Project takes no responsibility for any cards or sets posted to t
 
 - [MrAmericanHam0's Playing Cards](https://drive.google.com/open?id=18X6qgkPAL-ToZfR--uGmw_xQzWCHALsg)
 - [MrAmericanHam0's Pokemon Sets](https://drive.google.com/open?id=1b8OpvER83h9H6e71kmUDbwbKJmm9kT0j)
+
+
+
+The following card sets are provided by Qriist. He does not play any of the following games, but did write programs that scrape certain maintained databases and output a properly formatted XMLs for Cockatrice. You may wish to install a portable copy of Cockatrice to run any of these sets, as they are entire other card games and some card names overlap between games. Where possible, the individual card text will mention if it is banned or restricted to aid in deck building.
+
+All xmls are automatically re-compiled and uploaded every Friday at 0100 Central. If there is an issue with any card (missing image, missing features, etc) please notify Qriist and boop ZeldaZach.
+- [YuGiOh (banned/restricted text coming soon.)](https://od.lk/d/OV8xNDA3NTA4NzNf/XML%20Creator%20-YuGiOh.xml)
+- Pokemon coming in the next few days.
