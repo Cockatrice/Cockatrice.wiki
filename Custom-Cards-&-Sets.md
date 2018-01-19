@@ -143,7 +143,7 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
 [Announcement & Information](https://www.reddit.com/r/Cockatrice/comments/7pi5td/created_xml_for_playing_cards_standard_52_with/) — [Download](https://drive.google.com/open?id=18X6qgkPAL-ToZfR--uGmw_xQzWCHALsg)
 
 - `Final Fantasy` (CCG) by *[attaxer](https://www.reddit.com/user/attaxer)* and *[ghorticus_ff](https://www.reddit.com/user/ghorticus_ff)*<br>
-[Announcement & Information](https://www.reddit.com/r/Cockatrice/comments/75zzrb/fftcg_opus_2_3_on_cockatrice_xpost_from_rfftcg)
+[Announcement & Information](https://www.reddit.com/r/Cockatrice/comments/75zzrb/fftcg_opus_2_3_on_cockatrice_xpost_from_rfftcg) — [Download](https://drive.google.com/file/d/0B5UwFOWCG82WQWJabjBxRFJFeUU/view?usp=sharing)
 
 - `Hearthstone` (DCCG) by *Unknown Author*<br>
 [Website](https://hearthstoneport.wordpress.com/) — [Install Instructions](https://hearthstoneport.wordpress.com/userguide/)
@@ -161,7 +161,7 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
 
 
 *The Cockatrice Project takes no responsibility for any cards or sets posted to the public wiki.*<br>
-*For problems and support with these games contact their creators/maintainers, please. Also, check [this](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets#to-add-custom-sets-follow-these-steps).*
+*For problems and support with these games contact their creators/maintainers, please. Also, check [here](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets#to-add-custom-sets-follow-these-steps) to see how to add custom sets.*
 
 
 ### Custom Deck Lists by the Community
@@ -171,4 +171,4 @@ Pre-constructed decks (based on [this](https://github.com/Asthner/MtG-Preconstru
 [Website](https://github.com/mtgtrice/mtg-decks/) — [Download](https://github.com/mtgtrice/mtg-decks/archive/master.zip)
 
 *The Cockatrice Project takes no responsibility for any deck lists posted to the public wiki.*<br>
-*For problems and support with these deck files contact their creators/maintainers, please.*
+*For problems and support with these deck files, please contact their creators/maintainers.*
