@@ -166,8 +166,8 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
 
 ### Custom Deck Lists by the Community
 
-- `Magic: The Gathering` (CCG)
-    - Pre-constructed decks (based on [this](https://github.com/Asthner/MtG-Preconstructed-decks-in-the-.cod-format), which got announced [here](https://www.reddit.com/r/Cockatrice/comments/6p39bi/preconstructed_decks_collection_almost_full/))<br>
+- `Magic: The Gathering` (CCG)<br>
+Pre-constructed decks (based on [this](https://github.com/Asthner/MtG-Preconstructed-decks-in-the-.cod-format), which got announced [here](https://www.reddit.com/r/Cockatrice/comments/6p39bi/preconstructed_decks_collection_almost_full/))<br>
 [Website](https://github.com/mtgtrice/mtg-decks/) — [Download](https://github.com/mtgtrice/mtg-decks/archive/master.zip)
 
 *The Cockatrice Project takes no responsibility for any deck lists posted to the public wiki.*<br>
