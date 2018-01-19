@@ -3,7 +3,6 @@
 - [Adding Custom Sets](#to-add-custom-sets-follow-these-steps)
 - [How to Fix your Card Database](#i-modified-my-cardsxml-and-it-isnt-working-properly)
 - [Custom Card Databases by the Community **(New)**](#custom-card-databases-by-the-community)
-- [Custom Deck Lists by the Community **(New)**](#custom-deck-lists-by-the-community)
 
 ---
 
@@ -136,6 +135,8 @@ xmllint --schema ./path/to/cards.xsd ./path/to/cards.xml
 
 Here you can find card databases created by community members available for download.<br>
 
+*The Cockatrice Project takes no responsibility for any cards, decks, or sets posted to the public wiki.*<br>
+
 As long as they are designed correctly, Cockatrice lists them as a individual set in `Edit sets...` once you import them as [Custom Set](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets#to-add-custom-sets-follow-these-steps).
 **Feel free to add your own set of cards/game to the list!**
 
@@ -159,16 +160,8 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
     - XML is automatically re-compiled and uploaded every Friday at 07:00 AM (UTC)
     - banned/restricted text coming soon
 
-
-*The Cockatrice Project takes no responsibility for any cards or sets posted to the public wiki.*<br>
-*For problems and support with these games contact their creators/maintainers, please. Also, check [here](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets#to-add-custom-sets-follow-these-steps) to see how to add custom sets.*
-
-
-### Custom Deck Lists by the Community
-
 - `Magic: The Gathering` (CCG)<br>
-Pre-constructed decks (based on [this](https://github.com/Asthner/MtG-Preconstructed-decks-in-the-.cod-format), which got announced [here](https://www.reddit.com/r/Cockatrice/comments/6p39bi/preconstructed_decks_collection_almost_full/))<br>
+Pre-constructed decks (based on [this](https://github.com/Asthner/MtG-Preconstructed-decks-in-the-.cod-format), which was announced [here](https://www.reddit.com/r/Cockatrice/comments/6p39bi/preconstructed_decks_collection_almost_full/))<br>
 [Website](https://github.com/mtgtrice/mtg-decks/) — [Download](https://github.com/mtgtrice/mtg-decks/archive/master.zip)
 
-*The Cockatrice Project takes no responsibility for any deck lists posted to the public wiki.*<br>
-*For problems and support with these deck files, please contact their creators/maintainers.*
+*For problems and support with these games, sets, and/or decks, please contact their creators/maintainers. Also, check [here](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets#to-add-custom-sets-follow-these-steps) to see how to add custom sets.*
