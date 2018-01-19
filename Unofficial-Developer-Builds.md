@@ -10,13 +10,9 @@ Cockatrice is available as .deb package for the *latest commit to `master` branc
 Build logs are accessible [here](https://gitlab.tetrarch.co/cockatrice/cockatrice/builds).<br>
 *Hosted and provided by: [skwerlman](https://github.com/skwerlman)*
 
-> At the moment (Jan 18, 2018), builds for 16.10 and 17.04 are failing for an unknown reason (possibly a Canonical infrastructure issue?), so these packages are slightly out of date. Other builds are unaffected.
-
 OS | Release | Debug 
 ---|---|---
 Ubuntu 16.04 LTS | [Download](https://gitlab.tetrarch.co/cockatrice/cockatrice/builds/artifacts/master/download?job=build_rc_1604) | [Download](https://gitlab.tetrarch.co/cockatrice/cockatrice/builds/artifacts/master/download?job=build_debug_1604) 
-Ubuntu 16.10 | [Download](https://gitlab.tetrarch.co/cockatrice/cockatrice/builds/artifacts/master/download?job=build_rc_1610) | N/A 
-Ubuntu 17.04 | [Download](https://gitlab.tetrarch.co/cockatrice/cockatrice/builds/artifacts/master/download?job=build_rc_1704) | N/A 
 Ubuntu 17.10 | [Download](https://gitlab.tetrarch.co/cockatrice/cockatrice/builds/artifacts/master/download?job=build_rc_1710) | N/A 
 Debian Stretch | [Download](https://gitlab.tetrarch.co/cockatrice/cockatrice/builds/artifacts/master/download?job=build_rc_stretch) | N/A 
 
