@@ -3,6 +3,7 @@
 - [Adding Custom Sets](#to-add-custom-sets-follow-these-steps)
 - [How to Fix your Card Database](#i-modified-my-cardsxml-and-it-isnt-working-properly)
 - [Custom Card Databases by the Community **(New)**](#custom-card-databases-by-the-community)
+- [Custom Deck Lists by the Community **(New)**](#custom-deck-lists-by-the-community)
 
 ---
 
@@ -160,3 +161,12 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
 
 *The Cockatrice Project takes no responsibility for any cards or sets posted to the public wiki.*<br>
 *For problems and support with these games contact their creators/maintainers, please. Also, check [this](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets#to-add-custom-sets-follow-these-steps).*
+
+
+### Custom Deck Lists by the Community
+
+- Pre-constructed `Magic: The Gathering` decks (based on [this](https://github.com/Asthner/MtG-Preconstructed-decks-in-the-.cod-format), which got announced [here](https://www.reddit.com/r/Cockatrice/comments/6p39bi/preconstructed_decks_collection_almost_full/))<br>
+[Website](https://github.com/mtgtrice/mtg-decks/) — [Download](https://github.com/mtgtrice/mtg-decks/archive/master.zip)
+
+*The Cockatrice Project takes no responsibility for any deck lists posted to the public wiki.*<br>
+*For problems and support with these deck files contact their creators/maintainers, please.*
