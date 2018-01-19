@@ -2,7 +2,7 @@
 - [Adding Custom Cards](#to-add-your-own-custom-cards-follow-these-steps)
 - [Adding Custom Sets](#to-add-custom-sets-follow-these-steps)
 - [How to Fix your Card Database](#i-modified-my-cardsxml-and-it-isnt-working-properly)
-- [Custom Sets by the Community **(New)**](#custom-sets-by-the-community)
+- [Custom Card Databases by the Community **(New)**](#custom-card-databases-by-the-community)
 
 ---
 
@@ -131,13 +131,32 @@ xmllint --schema ./path/to/cards.xsd ./path/to/cards.xml
 
 ***
 
-### Custom Sets by the Community
+### Custom Card Databases by the Community
 
-Here you can find sets created by community members available for download. Feel free to add your own sets!
+Here you can find card databases created by community members available for download.<br>
 
-The Cockatrice Project takes no responsibility for any cards or sets posted to the public wiki. 
+As long as they are designed correctly, Cockatrice lists them as a individual set in `Edit sets...` once you import them as [Custom Set](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets#to-add-custom-sets-follow-these-steps).
+**Feel free to add your own set of cards/game to the list!**
 
-- [MrAmericanHam0's Playing Cards](https://drive.google.com/open?id=18X6qgkPAL-ToZfR--uGmw_xQzWCHALsg)
-- [MrAmericanHam0's Pokemon Sets](https://drive.google.com/open?id=1b8OpvER83h9H6e71kmUDbwbKJmm9kT0j)
-- [Qriist's YuGiOh Cards](https://od.lk/d/OV8xNDA3NTA4NzNf/XML%20Creator%20-%20YuGiOh.xml) (banned/restricted text coming soon)
-    - XMLs are automatically re-compiled and uploaded every Friday at 0100 Central.
+- `52 Standard Cards + Joker + Poker Chips/Buttons` (Playing Cards) by *[MrAmericanHam0](https://www.reddit.com/user/This_meme_is_dank)*<br>
+[Announcement & Information](https://www.reddit.com/r/Cockatrice/comments/7pi5td/created_xml_for_playing_cards_standard_52_with/) — [Download](https://drive.google.com/open?id=18X6qgkPAL-ToZfR--uGmw_xQzWCHALsg)
+
+- `Pokémon` (CCG) by *[MrAmericanHam0](https://www.reddit.com/user/This_meme_is_dank)*<br>
+[Announcement & Information](https://www.reddit.com/r/Cockatrice/comments/7p9awk/i_have_created_the_first_6_sets_of_the_pok%C3%A9montcg/) — [Download](https://drive.google.com/open?id=1b8OpvER83h9H6e71kmUDbwbKJmm9kT0j)
+
+- `Yu-Gi-Oh!` (CCG) by [*Qriist*](https://github.com/Qriist)<br>
+[Download](https://od.lk/d/OV8xNDA3NTA4NzNf/XML%20Creator%20-%20YuGiOh.xml)
+    - XML is automatically re-compiled and uploaded every Friday at 07:00 AM (UTC)
+    - banned/restricted text coming soon
+
+- `Hearthstone` (DCCG) by *Unknown Author*<br>
+[Website](https://hearthstoneport.wordpress.com/) — [Install Instructions](https://hearthstoneport.wordpress.com/userguide/)
+
+- `Final Fantasy` (CCG) by *[attaxer](https://www.reddit.com/user/attaxer)* and *[ghorticus_ff](https://www.reddit.com/user/ghorticus_ff)*<br>
+[Announcement & Information](https://www.reddit.com/r/Cockatrice/comments/75zzrb/fftcg_opus_2_3_on_cockatrice_xpost_from_rfftcg)
+
+- `Star Wars: The Gathering` (Custom Game) by *[SoulofZendikar](https://www.reddit.com/user/SoulofZendikar)*<br>
+[Announcement & Information](https://www.reddit.com/r/magicTCG/comments/3y674j/star_wars_the_gathering_complete_2nd_draft/) — [Website](http://www.starwarsthegathering.com/)
+
+*The Cockatrice Project takes no responsibility for any cards or sets posted to the public wiki.*<br>
+*For problems and support with these games contact their creators/maintainers, please. Also, check [this](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets#to-add-custom-sets-follow-these-steps).*
