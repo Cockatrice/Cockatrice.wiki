@@ -7,7 +7,7 @@ Use at your own risk!
 ## Debian/Ubuntu Linux Packages ##
 
 Cockatrice is available as .deb package for the *latest commit to `master` branch*.<br>
-Build logs are accessible [here](https://gitlab.tetrarch.co/cockatrice/cockatrice/builds).<br>
+Build logs are accessible [here](https://gitlab.tetrarch.co/cockatrice/cockatrice/builds), and the current status of the build server can be checked [here](https://status.tetrarch.co/779771800).<br>
 *Hosted and provided by: [skwerlman](https://github.com/skwerlman)*
 
 OS | Release | Debug 
