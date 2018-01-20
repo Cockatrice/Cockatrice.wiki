@@ -81,7 +81,7 @@ Visual Studio Community Edition
     > Win32 Open-SSL (**NOT** Light version)<br>
     > Avoid version 1.1.x as it is [not compatible with Qt right now](https://bugreports.qt.io/browse/QTBUG-52905)
 
-08. [MariaDB Database Server (optional)](https://downloads.mariadb.org/mariadb/10.2.7/)
+08. [Mysql Database Server (optional)](https://dev.mysql.com/downloads/mysql/)
     > This is only needed if you want to run Servatrice<br>
     > **Install the x86 version *NOT* the x64 version**<br>
 
