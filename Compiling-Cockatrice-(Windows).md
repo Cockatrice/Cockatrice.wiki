@@ -84,6 +84,7 @@ Visual Studio Community Edition
 08. [Mysql Database Server (optional)](https://dev.mysql.com/downloads/mysql/)
     > This is only needed if you want to run Servatrice<br>
     > **Install the x86 version *NOT* the x64 version**<br>
+    > [Direct Link](https://dev.mysql.com/get/Downloads/MySQLInstaller/mysql-installer-web-community-5.7.21.0.msi)
 
 09. [Powershell Version 4.0](http://social.technet.microsoft.com/wiki/contents/articles/21016.how-to-install-windows-powershell-4-0.aspx)
 
