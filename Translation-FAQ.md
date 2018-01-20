@@ -7,13 +7,17 @@ Would you like to add that one missing word for your localization?<br>
 Would you like to edit some wrong spelling in your localization?<br>
 Are the `ALT` Shortcuts for menus and buttons messed up for your language?<br>
 
-Do it/fix it yourself! You don't need to be a code monkey, just [join our Cockatrice team on Transifex](https://www.transifex.com/projects/p/cockatrice/) and check out the FAQ below!<br>
-You'll be requested to login with an existing (github, gmail, linkedin, facebook, twitter) account or to create a new one.<br>
+**Do it/fix it yourself!**<br>
+
+You don't need to be a code monkey, just join our [Cockatrice community team on Transifex](https://www.transifex.com/projects/p/cockatrice/), check out the FAQ below and get started!<br>
+All effort put into translating strings will be useful for everybody using the Cockatrice application.<br>
+
+You'll be requested to login with an existing account (GitHub, GMail, LinkedIn, Facebook, Twitter) or to create a new one.<br>
 Once you're logged in, join the translation team of your language and start translating or request a new language you want to work on.
 
-Your contribution will be highly appreciated!
+Your contribution will be highly appreciated! ❤️ 
 
-[How to get started as translator!](http://docs.transifex.com/getting-started/translators/)<br>
+[How to get started as translator?](https://docs.transifex.com/getting-started/translators/)<br>
 [Directly jump into translating...](https://www.transifex.com/projects/p/cockatrice/translate/)
 <br><br>
 
@@ -27,7 +31,7 @@ Your contribution will be highly appreciated!
 - [What are the ⏎ symbols in translations?](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-what-are-the--symbols-in-translations)
 - [Which "You" should I go for? My language differs between informal and formal "You"!<br>(or other special characteristics related to your language)](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-which-you-should-i-go-for-my-language-differs-between-informal-and-formal-you)
 - [How to deal with diverse gender identities in messages](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-how-to-deal-with-diverse-gender-identities-in-messages)
-- [I don't know how to use the interface and the in-browser-editor...](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-i-dont-know-how-to-use-the-interface-and-the-in-browser-editor)
+- [Q: I don't know how to use the interface and the Web Editor in the browser...](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-i-dont-know-how-to-use-the-interface-and-the-web-editor-in-the-browser)
 - [I want to get notified about source file updates etc. to adjust my translation strings as soon as possible.](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-i-want-to-get-notified-about-source-file-updates-etc-to-adjust-my-translation-strings-as-soon-as-possible)
 - [How can I test my translation?](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-how-can-i-test-my-translation)
 - [I'm stuck with translations and need visual support to go on!](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-im-stuck-with-translations-and-need-visual-support-to-go-on)
@@ -67,7 +71,7 @@ Try to choose idiomatic wordings and orientate yourself towards other computer p
 #### Q: How to deal with diverse gender identities in messages?
 **A:** The better solution is to stay neutral.<br>
 Since April 2016 we decided to drop the support for different messages based upon the gender of the players. The major motivations are trying to avoid harassment between players and minimize the translator's efforts.
-All the messages should now use neutral pronouns when they are available ("they" for English, "hen" for Swedish, etc) but that if there's no acceptable method for it in your language, just use whatever makes sense.
+All the messages should now use neutral pronouns when they are available ("they" for English, "hen" for Swedish etc.) but that if there's no acceptable method for it in your language, just use whatever makes sense.
 <br><br>
 
 > *under construction!*
@@ -76,8 +80,8 @@ All the messages should now use neutral pronouns when they are available ("they"
 
 <br><br>
 
-#### Q: I don't know how to use the interface and the in-browser-editor...
-**A:** Check out the guide about the [Transifex Editor](http://docs.transifex.com/guides/txeditor)!
+#### Q: I don't know how to use the interface and the Web Editor in the browser...
+**A:** Check out the guide about the [Transifex Web Editor](https://docs.transifex.com/translation/translating-with-the-web-editor)!
 <br><br>
 
 #### Q: I want to get notified about source file updates etc. to adjust my translation strings as soon as possible.
