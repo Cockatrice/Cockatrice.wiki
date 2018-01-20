@@ -15,43 +15,6 @@ Visual Studio Community Edition
         -> Desktop development with C++
         -> Check all boxes under summary section (right side of window)
 
-    -> Individual components
-        (.NET)
-        -> .NET Framework 4.6.1 SDK
-        -> .NET Framework 4.6.1 targeting pack
-        (Code tools)
-        -> Git for Windows
-        -> GitHub extension for Visual Studio
-        -> Static analysis tools
-        -> Text Template Transformation
-        (Compilers, build tools, and runtimes)
-        -> C# and Visual Basic Roslyn compilers
-        -> C++/CLI support
-        -> Clang/C2 (experimental)
-        -> IncrediBuild
-        -> MSBuild
-        -> Standard Library Modules
-        -> VC++ 2015.3 v140 toolset (x86_64)
-        -> VC++ 2017 v141 toolset (x86_64)
-        -> Visual C++ Tools for CMake
-        -> Windows Universal CRT SDK
-        -> Windows XP support for C++
-        (Debugging and testing
-        -> C++ profiling tools
-        -> Just-In-Time debugger
-        (Development activities)
-        -> Visual Studio C++ core features
-        (Games and Graphics)
-        -> Grpahics debugger and GPU profiler for DirectX
-        (SDKs, libraries and frameworks)
-        -> Graphics Tools Windows 8.1 SDK
-        -> MFC and ATL support (x86 and x64)
-        -> Visual C++ ATL support
-        -> Windows 10 SDK (10.0.10240.0)
-        -> Windows 10 SDK (10.0.10586.0)
-        -> Windows 10 SDK (10.0.14393.0)
-        -> Windows 10 SDK (10.0.15063.0) for Desktop C++ x86 and x64)
-        -> Windows 8.1 SDK
 ``` 
 </details>
 
