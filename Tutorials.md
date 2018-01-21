@@ -1,8 +1,16 @@
 Do you need a step-by-step guide to solve common issues on Cockatrice? Click one of the links below for assistance!
 
 **Setting up Cockatrice and get ready to play:**
-- [Quick Start](https://www.youtube.com/watch?v=iOAduzbnFPI) video guide by "MTG Tutor"
-- [Tutorial and Gameplay](https://www.youtube.com/watch?v=k1fzBBcNtXU) video by "Hedron Alignment"
+- [Quick Start](https://www.youtube.com/watch?v=iOAduzbnFPI) <img src=https://cdn.rawgit.com/Cockatrice/Cockatrice/master/cockatrice/resources/countries/us.svg title="English" height="11"> video guide by "MTG Tutor"
+
+- [Quick Start](https://www.youtube.com/watch?v=yqo6fMDyIao) <img src=https://cdn.rawgit.com/Cockatrice/Cockatrice/master/cockatrice/resources/countries/es.svg title="Spanish" height="11"> video guide by "Acem"
+
+- [Quick Start](https://www.youtube.com/watch?v=TEPP-ynLwbY) <img src=https://cdn.rawgit.com/Cockatrice/Cockatrice/master/cockatrice/resources/countries/es.svg title="Spanish" height="11"> video guide by "SoloMagic"
+
+- [More Detailed Getting Started Guide](https://www.youtube.com/watch?v=F7RLt2Z3uMs) <img src=https://cdn.rawgit.com/Cockatrice/Cockatrice/master/cockatrice/resources/countries/us.svg title="English" height="11"> video guide by "Jasmine Dragon Games"
+
+- [Tutorial and Gameplay](https://www.youtube.com/watch?v=k1fzBBcNtXU) <img src=https://cdn.rawgit.com/Cockatrice/Cockatrice/master/cockatrice/resources/countries/us.svg title="English" height="11"> video by "Hedron Alignment"
+
 - [How to register an account with one of the servers](https://www.youtube.com/watch?v=QPz0De1mAmE) video by "skwerlman"
 ____
 
