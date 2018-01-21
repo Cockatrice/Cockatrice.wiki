@@ -53,7 +53,7 @@ As protobuf provides neither an installer nor the libraries needed for Cockatric
         cd C:\protobuf\cmake
         mkdir build
         cd build
-        cmake -G "Visual Studio 15 2017" -DCMAKE_INSTALL_PREFIX=../../../install -Dprotobuf_BUILD_TESTS=OFF ..
+        cmake -G "Visual Studio 15 2017" -Dprotobuf_MSVC_STATIC_RUNTIME=0 -DCMAKE_INSTALL_PREFIX=../../../install -Dprotobuf_BUILD_TESTS=OFF ..
 
 3. Open Visual Studio and open the protobuf.sln project located under C:\protobuf\cmake\build
 4. Choose **"Release"** in the Solutions Configurations drop down along the top toolbar. Failure to do so will result in build errors.
