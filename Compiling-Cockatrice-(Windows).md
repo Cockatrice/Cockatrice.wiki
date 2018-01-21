@@ -2,7 +2,7 @@
 
 # Compiling On Windows
 
-The windows compiling instructions have been tested successfully using a Windows 7 SP1 and Windows 10 computer when using Visual Studio 2015 and 2017 community editions.
+The windows compiling instructions have been tested successfully using a Windows 7 SP1 and Windows 10 computer when using Visual Studio 2017 community editions.
 
 ## Required Software
 01. [Visual Studio 2017 Community Edition](https://go.microsoft.com/?linkid=9832280)
