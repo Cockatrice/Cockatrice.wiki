@@ -37,7 +37,6 @@ The windows compiling instructions have been tested successfully using a Windows
     > Avoid version 1.1.x as it is [not compatible with Qt right now](https://bugreports.qt.io/browse/QTBUG-52905)
 
 08. [Mysql Database Server (optional)](https://dev.mysql.com/downloads/mysql/)
-    > This is only needed if you want to run Servatrice<br>
     > **Install the x86 version *NOT* the x64 version**<br>
     > [Direct Link](https://dev.mysql.com/get/Downloads/MySQLInstaller/mysql-installer-web-community-5.7.21.0.msi)
 
@@ -75,7 +74,7 @@ As protobuf provides neither an installer nor the libraries needed for Cockatric
 $ git clone https://github.com/Cockatrice/Cockatrice C:\Cockatrice
 $ mkdir C:\Cockatrice\build
 $ cd C:\Cockatrice\build
-$ cmake .. -DCMAKE_PREFIX_PATH="C:\Qt\5.7\msvc2015\lib\cmake;C:\protobuf\src;C:\protobuf\vsprojects\Release"
+$ cmake .. -DCMAKE_PREFIX_PATH="C:\Qt\5.7\msvc2015\lib\cmake;C:\protobuf\src;C:\protobuf\vsprojects\Release" -DWITH_SERVER=1
 ```
 03. Open VS2017 and open the Cockatrice.sln project (C:\Cockatrice\build)
 04. Choose "Release" in the Solutions Configurations drop down along the top toolbar.
