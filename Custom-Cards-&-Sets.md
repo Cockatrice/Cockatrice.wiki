@@ -152,6 +152,12 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
 - `Pokémon` (CCG) by *[MrAmericanHam0](https://www.reddit.com/user/This_meme_is_dank)*<br>
 [Announcement & Information](https://www.reddit.com/r/Cockatrice/comments/7p9awk/i_have_created_the_first_6_sets_of_the_pok%C3%A9montcg/) — [Download](https://drive.google.com/open?id=1b8OpvER83h9H6e71kmUDbwbKJmm9kT0j)
 
+- `Pokémon` (CCG) by [*Qriist*](https://github.com/Qriist)<br>
+[Download](https://od.lk/d/OV8xNDA3Njc1MTJf/XML%20Creator%20-%20Pokemon.xml)
+    - XML is automatically re-compiled and uploaded every Friday at 07:00 AM (UTC)
+    - Currently only the first encountered print of a particular card is available, promo images coming soon.
+    - banned/restricted text coming soon
+
 - `Star Wars: The Gathering` (Custom Game) by *[SoulofZendikar](https://www.reddit.com/user/SoulofZendikar)*<br>
 [Announcement & Information](https://www.reddit.com/r/magicTCG/comments/3y674j/star_wars_the_gathering_complete_2nd_draft/) — [Website](http://www.starwarsthegathering.com/)
 
