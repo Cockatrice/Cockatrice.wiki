@@ -67,7 +67,7 @@ As protobuf provides neither an installer nor the libraries needed for Cockatric
 
 
 ## Compiling Cockatrice
-01. Open Git Shell
+01. Open Git CMD
 02. Execute the following commands from inside the shell window:
 
 ```bat
