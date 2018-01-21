@@ -36,10 +36,9 @@ The windows compiling instructions have been tested successfully using a Windows
     > Win32 Open-SSL (**NOT** Light version)<br>
     > Avoid version 1.1.x as it is [not compatible with Qt right now](https://bugreports.qt.io/browse/QTBUG-52905)
 
-08. [MySql Database Server (optional)](https://dev.mysql.com/downloads/mysql/)
+08. [MySql Database Server (optional)](https://dev.mysql.com/get/Downloads/MySQLInstaller/mysql-installer-web-community-5.7.21.0.msi)
     > Install the x86 version **NOT** the x64 version<br>
-    > [Direct Link](https://dev.mysql.com/get/Downloads/MySQLInstaller/mysql-installer-web-community-5.7.21.0.msi)
-
+    
 09. [Powershell Version 4.0](http://social.technet.microsoft.com/wiki/contents/articles/21016.how-to-install-windows-powershell-4-0.aspx)
 
     > If you are on Windows 7 or 8, you will need to do this step<br>
