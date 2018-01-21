@@ -81,3 +81,20 @@ $ cmake .. -DCMAKE_PREFIX_PATH="C:\Qt\5.7\msvc2015\lib\cmake;C:\protobuf\src;C:\
         PACKAGE
 
 If all goes well, each should compile successfully. Once completed there will be an executable installer file located under the `C:\Cockatrice\build` directory.
+
+## Configuring Build Environment to run application from with-in Visual Studios
+
+01. Open VS2017 and open the Cockatrice.sln project (C:\Cockatrice\build)
+02. Choose "Release" in the Solutions Configurations drop down along the top toolbar.
+03. Right click and choose build for the following projects in the solutions explorer along the right.
+
+        INSTALL
+
+If all goes well, each should compile successfully.  Once completed there will be a folder under `C:\Cockatrice\build` directory named `Release` that contains all the files needed to execute the application.
+
+04. Open windows file explorer and select all the files under the `Release` folder described in step 03.
+05. Copy the selected files to `C:\Cockatrice\build\cockatrice\Release` folder choose to "skip" any files that are trying to be overwritten.
+06. Copy the selected files to `C:\Cockatrice\build\oracle\Release` folder choose to "skip" any files that are trying to be overwritten.
+07. Copy the selected files to `C:\Cockatrice\build\servatrice\Release` folder choose to "skip" any files that are trying to be overwritten.
+
+You should now be able to open the Cockatrice project in Visual Studio, right click on any of the 3 project solutions (cockatrice, oracle, or servatrice) and choose Debug &rarr; Start new instance and the application will now start from with-in Visual Studio allowing you to see various statistics and outputs.
