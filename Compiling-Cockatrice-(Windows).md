@@ -46,20 +46,18 @@ The windows compiling instructions have been tested successfully using a Windows
 ## Compiling Protobuf
 As protobuf provides neither an installer nor the libraries needed for Cockatrice, you have to build those with Visual Studio from the protobuf sources.
 
-1. Open a Git Shell
+1. Open a Git CMD
 2. Execute the following commands from inside the shell window:<br>
         
-        git clone -b v2.6.1 https://github.com/google/protobuf C:\protobuf
+        git clone https://github.com/google/protobuf C:\protobuf
+        cd C:\protobuf\cmake
+        mkdir build
+        cd build
+        cmake -G "Visual Studio 15 2017" -DCMAKE_INSTALL_PREFIX=../../../install -Dprotobuf_BUILD_TESTS=OFF ..
 
-3. Open Visual Studio and open the protobuf.sln project located under C:\protobuf\vsprojects
-* Upon first opening the solution file you will be prompted to perform a one way conversion. Click ok to begin the conversion and once completed you can close the migration report open in a web browser.
-
-4. View the code to the hash header (libprotobuf &rarr; Header Files &rarr; hash.h) file and add the following line to the top of the file.<br>
-        
-        #define _SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS 1
-
-5. Choose **"Release"** in the Solutions Configurations drop down along the top toolbar. Failure to do so will result in build errors.
-6. Right click and choose build for the following projects in the solutions explorer along the right.
+3. Open Visual Studio and open the protobuf.sln project located under C:\protobuf\cmake\build
+4. Choose **"Release"** in the Solutions Configurations drop down along the top toolbar. Failure to do so will result in build errors.
+5. Right click and choose build for the following projects in the solutions explorer along the right.
 
         libprotobuf, libprotobuf-lite, libprotoc, protoc
 
@@ -72,7 +70,7 @@ As protobuf provides neither an installer nor the libraries needed for Cockatric
 $ git clone https://github.com/Cockatrice/Cockatrice C:\Cockatrice
 $ mkdir C:\Cockatrice\build
 $ cd C:\Cockatrice\build
-$ cmake .. -DCMAKE_PREFIX_PATH="C:\Qt\5.7\msvc2015\lib\cmake;C:\protobuf\src;C:\protobuf\vsprojects\Release" -DWITH_SERVER=1
+$ cmake .. -DCMAKE_PREFIX_PATH="C:\Qt\5.7\msvc2015\lib\cmake;C:\protobuf\src;C:\protobuf\cmake\build\Release" -DWITH_SERVER=1
 ```
 03. Open VS2017 and open the Cockatrice.sln project (C:\Cockatrice\build)
 04. Choose "Release" in the Solutions Configurations drop down along the top toolbar.
