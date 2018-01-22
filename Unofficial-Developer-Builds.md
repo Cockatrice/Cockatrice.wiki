@@ -58,26 +58,12 @@ $ flatpak install flathub io.github.Cockatrice.cockatrice
 ```
 
 
-### Linuxbrew (Homebrew fork for Linux) ###
+## Homebrew/Linuxbrew ##
 
-Cockatrice is available as [Linuxbrew](http://linuxbrew.sh) package for *stable releases*, hosted by [Homebrew](http://formulae.brew.sh/repos/Homebrew/homebrew-core/formula/cockatrice).<br>
-*Maintained by: - ([easily help with keeping it up-to-date!](https://github.com/Homebrew/homebrew-core/blob/master/Formula/cockatrice.rb))*<br>
+Cockatrice *stable releases* are available as Homebrew and Linuxbrew packages.<br>
+*Maintained by: N/A ([Help us maintain this package!](https://github.com/Homebrew/homebrew-core/blob/master/Formula/cockatrice.rb))*<br>
 <br>
-To install, first [get Linuxbrew](http://linuxbrew.sh/#install-linuxbrew) and then install the `cockatrice` package:
-
-```
-$ brew install cockatrice
-```
-
-
-# macOS #
-
-### Homebrew ###
-
-Cockatrice is available as Homebrew package for *stable releases*.<br>
-*Maintained by: - ([easily help with keeping it up-to-date!](https://github.com/Homebrew/homebrew-core/blob/master/Formula/cockatrice.rb))*<br>
-<br>
-To install, you'll need to [install Homebrew](https://brew.sh) and then install the `cockatrice` package:
+To install, you'll need to install [Homebrew](https://brew.sh) or [Linuxbrew](http://linuxbrew.sh/) and then install the `cockatrice` package:
 
 ```
 $ brew install cockatrice
