@@ -11,13 +11,12 @@ Use at your own risk!
     - [Debian/Ubuntu](#debianubuntu)<br>
     - [Fedora](#fedora)<br>
     - [Flatpak](#flatpak)<br>
-    - [Linuxbrew](#linuxbrew-homebrew-fork-for-linux)<br>
+    - [Linuxbrew](#homebrewlinuxbrew)<br>
 
 - **macOS**<br>
-    - [Homebrew](#homebrew)
+    - [Homebrew](#homebrewlinuxbrew)
 
-
-# Linux #
+---
 
 ### Debian/Ubuntu ###
 
@@ -58,7 +57,7 @@ $ flatpak install flathub io.github.Cockatrice.cockatrice
 ```
 
 
-## Homebrew/Linuxbrew ##
+### Homebrew/Linuxbrew ###
 
 Cockatrice *stable releases* are available as Homebrew and Linuxbrew packages.<br>
 *Maintained by: N/A ([Help us maintain this package!](https://github.com/Homebrew/homebrew-core/blob/master/Formula/cockatrice.rb))*<br>
