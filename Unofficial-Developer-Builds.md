@@ -42,9 +42,9 @@ They can be installed either through `dnf` or `GNOME Software`.
 ### Flatpak ###
 
 Cockatrice is available as .flatpak bundle for *stable releases*, hosted by [Flathub](https://flathub.org).<br>
-*Maintained by: [subpop](https://github.com/subpop) ([easily help with keeping it up-to-date!](https://github.com/flathub/io.github.Cockatrice.cockatrice))*<br>
+*Maintained by: [subpop](https://github.com/subpop) ([Help with keeping it up-to-date!](https://github.com/flathub/io.github.Cockatrice.cockatrice))*<br>
 <br>
-To install, first [get Flatpak for your distro](https://flatpak.org/getting.html) and install the Flathub repository:
+To install, first get [Flatpak](https://flatpak.org/getting.html) for your distribution and install the Flathub repository:
 
 ```
 $ flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
@@ -60,7 +60,7 @@ $ flatpak install flathub io.github.Cockatrice.cockatrice
 ### Homebrew/Linuxbrew ###
 
 Cockatrice *stable releases* are available as Homebrew and Linuxbrew packages.<br>
-*Maintained by: N/A ([Help us maintain this package!](https://github.com/Homebrew/homebrew-core/blob/master/Formula/cockatrice.rb))*<br>
+*Maintained by: N/A ([Help with maintaining this package!](https://github.com/Homebrew/homebrew-core/blob/master/Formula/cockatrice.rb))*<br>
 <br>
 To install, you'll need to install [Homebrew](https://brew.sh) or [Linuxbrew](http://linuxbrew.sh/) and then install the `cockatrice` package:
 
