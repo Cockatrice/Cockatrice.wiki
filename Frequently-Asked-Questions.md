@@ -15,6 +15,8 @@ This page will list all frequently asked questions by the players of Cockatrice 
 * [I want to play other game variants - am I covered?](#i-want-to-play-other-game-variants---am-i-covered)
 * [What do all the different pawn colors and combinations mean?](#what-do-the-different-pawn-combinations-mean)
 * [How does Cockatrice perform a shuffle? Is shuffling broken?](#how-does-cockatrice-perform-a-shuffle-is-shuffling-broken)
+* [How can I organize a tournament with Cockatrice?](#how-can-i-organize-a-tournament-with-cockatrice)
+
 
 
 ## How to register an account?
@@ -157,3 +159,9 @@ For the _default_ options based on the main repository, [check this page](https:
 
 ## How does Cockatrice perform a shuffle? Is shuffling broken?
 See a [simple and quick answer](https://github.com/Cockatrice/Cockatrice/issues/2945#issuecomment-350475733) or a [more technical one](https://github.com/Cockatrice/Cockatrice/issues/475#issuecomment-65662556).
+
+
+## How can I organize a tournament with Cockatrice? ##
+Check out the free online service [Challonge](http://challonge.com/) to have a transparent and easy to use way for planning and organizing your tournament.<br>
+Users can signup in advance and you can choose from different tournament types and many other settings to help you with presenting rules or communicating with the participants.
+Make sure to announce your tournament in our [reddit](https://www.reddit.com/r/Cockatrice/) to let all community know!
