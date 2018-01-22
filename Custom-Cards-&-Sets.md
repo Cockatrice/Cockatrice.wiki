@@ -167,7 +167,8 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
     - banned/restricted text coming soon
 
 - `Magic: The Gathering` (CCG)<br>
- - Pre-constructed decks (based on [this](https://github.com/Asthner/MtG-Preconstructed-decks-in-the-.cod-format), which was announced [here](https://www.reddit.com/r/Cockatrice/comments/6p39bi/preconstructed_decks_collection_almost_full/))<br>
+    - Pre-constructed decks (based on [this](https://github.com/Asthner/MtG-Preconstructed-decks-in-the-.cod-format), which was announced [here](https://www.reddit.com/r/Cockatrice/comments/6p39bi/preconstructed_decks_collection_almost_full/))<br>
 [Website](https://github.com/mtgtrice/mtg-decks/) — [Download](https://github.com/mtgtrice/mtg-decks/archive/master.zip)
- - [Expanded Kingdoms role cards](https://drive.google.com/open?id=1haajKeqQ_WGWO42J4UdVcHfLXJ_qXvTg)
+    - [Expanded Kingdoms role cards](https://drive.google.com/open?id=1haajKeqQ_WGWO42J4UdVcHfLXJ_qXvTg) for the EDH variant.
+
 *For problems and support with these games, sets, and/or decks, please contact their creators/maintainers. Also, check [here](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets#to-add-custom-sets-follow-these-steps) to see how to add custom sets.*
