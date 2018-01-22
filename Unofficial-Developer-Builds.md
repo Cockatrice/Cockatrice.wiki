@@ -1,3 +1,5 @@
+[&nbsp; &larr; Back to Compiling Overview](/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice)
+
 <pre>
 These images were NOT built by the Cockatrice core developers, and are unsupported.
 
@@ -40,7 +42,7 @@ They can be installed either through `dnf` or `GNOME Software`.
 
 ### Flatpak ###
 
-Cockatrice is available as Flatpak bundle for *stable releases*, hosted by [Flathub](https://flathub.org).<br>
+Cockatrice is available as .flatpak bundle for *stable releases*, hosted by [Flathub](https://flathub.org).<br>
 *Maintained by: [subpop](https://github.com/subpop) ([easily help with keeping it up-to-date!](https://github.com/flathub/io.github.Cockatrice.cockatrice))*<br>
 <br>
 To install, first [get Flatpak for your distro](https://flatpak.org/getting.html) and install the Flathub repository:
