@@ -10,4 +10,4 @@ OS-Specific instructions are available at their respective pages:
 
 *Official ready-to-install beta builds of Cockatrice (marked as <kbd>Pre-release</kbd>) are hosted on [GitHub Releases](https://github.com/Cockatrice/Cockatrice/releases). These are provided for Windows, macOS and Ubuntu - they basically share their minimum requirements with the full releases on our [website](https://cockatrice.github.io). Get that info from there!*
 
-*Unofficial and unsupported builds for several other operating systems and packet managers are available [here](https://github.com/Cockatrice/Cockatrice/wiki/Unofficial-Developer-Builds). This includes current Linux distributions and a flatpak or homebrew package!*
+*Unofficial and unsupported installation sources for several other operating systems and package managers are available [here](https://github.com/Cockatrice/Cockatrice/wiki/Unofficial-Developer-Builds). This includes current Linux distributions as well as a Flatpak and Homebrew package!*
