@@ -166,6 +166,8 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
     - XML is automatically re-compiled and uploaded every Friday at 07:00 AM (UTC)
     - banned/restricted text coming soon
 
+<br>
+
 - `Magic: The Gathering` (CCG)<br>
     - Pre-constructed decks (based on [this](https://github.com/Asthner/MtG-Preconstructed-decks-in-the-.cod-format), which was announced [here](https://www.reddit.com/r/Cockatrice/comments/6p39bi/preconstructed_decks_collection_almost_full/))<br>
 [Website](https://github.com/mtgtrice/mtg-decks/) — [Download](https://github.com/mtgtrice/mtg-decks/archive/master.zip)
