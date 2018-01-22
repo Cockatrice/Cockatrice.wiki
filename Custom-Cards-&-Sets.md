@@ -153,7 +153,7 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
 [Announcement & Information](https://www.reddit.com/r/Cockatrice/comments/7p9awk/i_have_created_the_first_6_sets_of_the_pok%C3%A9montcg/) — [Download](https://drive.google.com/open?id=1b8OpvER83h9H6e71kmUDbwbKJmm9kT0j)
 
 - `Pokémon` (CCG) by [*Qriist*](https://www.reddit.com/u/Qriist)<br>
-[Download](https://od.lk/d/OV8xNDA4MTEzNTJf/XML%20Creator%20-%20Pokemon.xml)
+[Announcement & Information](https://www.reddit.com/r/Cockatrice/comments/7s3kti/every_pokemontcg_cards_in_one_xml/) — [Download](https://od.lk/d/OV8xNDA4MTEzNTJf/XML%20Creator%20-%20Pokemon.xml)
     - XML is automatically re-compiled and uploaded every Friday at 07:00 AM (UTC)
     - Currently only the first encountered print of a particular card is available, promo images coming soon.
     - banned/restricted text coming soon
