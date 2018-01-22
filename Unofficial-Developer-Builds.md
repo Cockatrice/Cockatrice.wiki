@@ -5,13 +5,13 @@ Use at your own risk!
 </pre>
 
 
-**Linux**<br>
-    - [Debian/Ubuntu](#debian-ubuntu)<br>
+- **Linux**<br>
+    - [Debian/Ubuntu](#debianubuntu)<br>
     - [Fedora](#fedora)<br>
     - [Flatpak](#flatpak)<br>
-    - [Linuxbrew](#linuxbrew)<br>
+    - [Linuxbrew](#linuxbrew-homebrew-fork-for-linux)<br>
 
-**macOS**<br>
+- **macOS**<br>
     - [Homebrew](#homebrew)
 
 
