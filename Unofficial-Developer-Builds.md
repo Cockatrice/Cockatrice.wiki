@@ -1,8 +1,9 @@
 <pre>
-These images were not built by the Cockatrice core developers, and are unsupported.
+These images were NOT built by the Cockatrice core developers, and are unsupported.
 
 Use at your own risk!
 </pre>
+
 
 ## Debian/Ubuntu Linux Packages ##
 
@@ -30,14 +31,38 @@ They can be installed either through `dnf` or `GNOME Software`.
 Cockatrice is available as Flatpak bundle for *stable releases*, hosted by [Flathub](https://flathub.org).<br>
 *Maintained by: [subpop](https://github.com/subpop) ([easily help with keeping it up-to-date!](https://github.com/flathub/io.github.Cockatrice.cockatrice))*<br>
 <br>
-To install, first [get Flatpak for your distro](http://flatpak.org/getting.html) and install the Flathub repository:
+To install, first [get Flatpak for your distro](https://flatpak.org/getting.html) and install the Flathub repository:
 
 ```
 $ flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
 ```
 
-Then install `io.github.Cockatrice.cockatrice`:
+Then install the `Cockatrice` bundle:
 
 ```
 $ flatpak install flathub io.github.Cockatrice.cockatrice
+```
+
+
+## Homebrew ##
+
+Cockatrice is available as [Homebrew](https://brew.sh) package for *stable releases*, hosted by [Homebrew](http://formulae.brew.sh/repos/Homebrew/homebrew-core/formula/cockatrice).<br>
+*Maintained by: - ([easily help with keeping it up-to-date!](https://github.com/Homebrew/homebrew-core/blob/master/Formula/cockatrice.rb))*<br>
+<br>
+To install, first [get Homebrew](https://brew.sh/index.html) and then install the `cockatrice` package:
+
+```
+$ brew install cockatrice
+```
+
+
+## Linuxbrew (Homebrew fork for Linux) ##
+
+Cockatrice is available as [Linuxbrew](http://linuxbrew.sh) package for *stable releases*, hosted by [Homebrew](http://formulae.brew.sh/repos/Homebrew/homebrew-core/formula/cockatrice).<br>
+*Maintained by: - ([easily help with keeping it up-to-date!](https://github.com/Homebrew/homebrew-core/blob/master/Formula/cockatrice.rb))*<br>
+<br>
+To install, first [get Linuxbrew](http://linuxbrew.sh/#install-linuxbrew) and then install the `cockatrice` package:
+
+```
+$ brew install cockatrice
 ```
