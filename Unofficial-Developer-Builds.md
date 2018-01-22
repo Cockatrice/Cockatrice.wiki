@@ -74,10 +74,10 @@ $ brew install cockatrice
 
 ### Homebrew ###
 
-Cockatrice is available as [Homebrew](https://brew.sh) package for *stable releases*, hosted by [Homebrew](http://formulae.brew.sh/repos/Homebrew/homebrew-core/formula/cockatrice).<br>
+Cockatrice is available as Homebrew package for *stable releases*.<br>
 *Maintained by: - ([easily help with keeping it up-to-date!](https://github.com/Homebrew/homebrew-core/blob/master/Formula/cockatrice.rb))*<br>
 <br>
-To install, first [get Homebrew](https://brew.sh/index.html) and then install the `cockatrice` package:
+To install, you'll need to [install Homebrew](https://brew.sh) and then install the `cockatrice` package:
 
 ```
 $ brew install cockatrice
