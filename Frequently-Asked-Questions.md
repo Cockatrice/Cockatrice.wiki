@@ -163,5 +163,5 @@ See a [simple and quick answer](https://github.com/Cockatrice/Cockatrice/issues/
 
 ## How can I organize a tournament with Cockatrice? ##
 Check out the free online service [Challonge](http://challonge.com/) to have a transparent and easy to use way for planning and organizing your tournament.<br>
-Users can signup in advance and you can choose from different tournament types and many other settings to help you with presenting rules or communicating with the participants.
-Make sure to announce your tournament in our [reddit](https://www.reddit.com/r/Cockatrice/) to let all community know!
+Users can signup in advance and you can choose from different tournament types and many other settings to help you with presenting rules or communicating with the participants.<br><br>
+Make sure to announce your tournament in our [reddit](https://www.reddit.com/r/Cockatrice/) or in the server chat to let all community know!
