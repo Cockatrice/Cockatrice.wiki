@@ -37,7 +37,7 @@ Your contribution will be highly appreciated! ❤️
 - [I'm stuck with translations and need visual support to go on!](#q-im-stuck-with-translations-and-need-visual-support-to-go-on)
 - [How can I experience the most recent strings in the client? Some strings are different or promote features not available for me!](#q-how-can-i-experience-the-most-recent-strings-in-the-client)
 <br><br>
-- [Contact & Help](#bottom)
+- [Contact & Help](#q-im-stuck-with-translations-and-need-visual-support-to-go-on)
 <br><br>
 
 ---
