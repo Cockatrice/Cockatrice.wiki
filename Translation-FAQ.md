@@ -25,19 +25,19 @@ Your contribution will be highly appreciated! ❤️
 
 ### FAQ:
 
-- [My language is not listed in the available ones, what can I do?](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-my-language-is-not-listed-in-the-available-ones-what-can-i-do)
-- [What are the `%1`, `%2`, `%3` etc. in translation strings about?](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-what-are-the-1-2-3-etc-in-translation-strings-about)
-- [What does the `&` characters in translations stand for?](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-what-does-the--characters-in-translations-stand-for)
-- [What are the ⏎ symbols in translations?](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-what-are-the--symbols-in-translations)
-- [Which "You" should I go for? My language differs between informal and formal "You"!<br>(or other special characteristics related to your language)](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-which-you-should-i-go-for-my-language-differs-between-informal-and-formal-you)
-- [How to deal with diverse gender identities in messages](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-how-to-deal-with-diverse-gender-identities-in-messages)
-- [I don't know how to use the interface and the Web Editor in the browser...](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-i-dont-know-how-to-use-the-interface-and-the-web-editor-in-the-browser)
-- [I want to get notified about source file updates etc. to adjust my translation strings as soon as possible.](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-i-want-to-get-notified-about-source-file-updates-etc-to-adjust-my-translation-strings-as-soon-as-possible)
-- [How can I test my translation?](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-how-can-i-test-my-translation)
-- [I'm stuck with translations and need visual support to go on!](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-im-stuck-with-translations-and-need-visual-support-to-go-on)
-- [How can I experience the most recent strings in the client? Some strings are different or promote features not available for me!](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-how-can-i-experience-the-most-recent-strings-in-the-client?)
+- [My language is not listed in the available ones, what can I do?](#q-my-language-is-not-listed-in-the-available-ones-what-can-i-do)
+- [What are the `%1`, `%2`, `%3` etc. in translation strings about?](#q-what-are-the-1-2-3-etc-in-translation-strings-about)
+- [What does the `&` characters in translations stand for?](#q-what-does-the--characters-in-translations-stand-for)
+- [What are the ⏎ symbols in translations?](#q-what-are-the--symbols-in-translations)
+- [Which "You" should I go for? My language differs between informal and formal "You"!<br>(or other special characteristics related to your language)](#q-which-you-should-i-go-for-my-language-differs-between-informal-and-formal-you)
+- [How to deal with diverse gender identities in messages](#q-how-to-deal-with-diverse-gender-identities-in-messages)
+- [I don't know how to use the interface and the Web Editor in the browser...](#q-i-dont-know-how-to-use-the-interface-and-the-web-editor-in-the-browser)
+- [I want to get notified about source file updates etc. to adjust my translation strings as soon as possible.](#q-i-want-to-get-notified-about-source-file-updates-etc-to-adjust-my-translation-strings-as-soon-as-possible)
+- [How can I test my translation?](#q-how-can-i-test-my-translation)
+- [I'm stuck with translations and need visual support to go on!](#q-im-stuck-with-translations-and-need-visual-support-to-go-on)
+- [How can I experience the most recent strings in the client? Some strings are different or promote features not available for me!](#q-how-can-i-experience-the-most-recent-strings-in-the-client)
 <br><br>
-- [Contact & Help](https://github.com/Cockatrice/Cockatrice/wiki/Translation-FAQ#q-im-stuck-with-translations-and-need-visual-support-to-go-on)
+- [Contact & Help](#q-im-stuck-with-translations-and-need-visual-support-to-go-on)
 <br><br>
 
 ---
