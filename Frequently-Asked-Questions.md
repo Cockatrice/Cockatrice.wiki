@@ -146,7 +146,8 @@ Check out [this page](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards
 
 
 ## I want to play other game variants - am I covered?
-We can't tell for sure, but the app itself is designed to support many different games and game variants!
+We can't tell for sure, but the app itself is designed to support many different games and game variants!<br>
+Check [this list](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets#custom-card-databases-by-the-community) to find a (incomplete) list of games and card databases created by the community.
 
 For MtG we know about these:
 - [Momir Generator](http://magic-league.com/zach/momir/), created by a team member
