@@ -56,7 +56,7 @@ Related images are grouped in subfolders. If you can't find an image in this lis
 | Image name | Description |
 |---|---|
 | cardback | card back |
-| hand |  card in hand |
+| hand |  image to visualize hand size |
 | hr | an horizontal line used in the deck print |
 | cockatrice | the application icon |
 
