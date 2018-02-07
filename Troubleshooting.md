@@ -49,11 +49,11 @@ On Ubuntu, make sure you have both `libqt5multimedia5` and `libqt5multimedia5-pl
 Your installation of Windows is missing the Visual C++ runtime libraries required by Cockatrice, or Cockatrice is loading a wrong version of the libraries that has been previously installed by other software.<br>
 If you run a recent Windows version **and have all updates installed, this problem generally does not appear!**<br>
 But you can also solve it by installing the appropriate "Visual C++ Redistributable for Visual Studio" package from Microsoft manually. You need to download and run the installer version matching the Cockatrice version you're running:
- - If you run a 64-bit (x86_64) version of Cockatrice, download and run the "vcredist_x64.exe" file.
- - If you're running a 32-bit (x86) version of Cockatrice, download and run the "vcredist_x86.exe" file.
+ - If you run a 64bit (win64) version of Cockatrice, download and run the "vcredist_x64.exe" file.
+ - If you're running a 32bit (win32) version of Cockatrice, download and run the "vcredist_x86.exe" file.
 
-Most likely you're using the 64-bit version of the app.
-If you're unsure on what version of Cockatrice you're trying to run, check the file name of the Cockatrice setup and look if it contains the "x86_64" or "x86" term.<br>
+Most likely you're using the 64bit version of the app.
+If you're unsure on what version of Cockatrice you're trying to run, check the file name of the Cockatrice setup file and look if it contains the "win64" or "win32" term.<br>
 <br>
 **Make sure that the file you download+install matches your operating system's language!**
 
@@ -91,8 +91,8 @@ This is a generic error stating that something went wrong when trying to load Co
 If you're still running an old operating system like Windows XP or a 32bit version of a newer Windows, the problem could be caused by the fact that you downloaded and tried to run the 64bit version of Cockatrice.<br>
 Check this link (https://support.microsoft.com/en-us/kb/827218) to make sure which version of windows you're running and that the Cockatrice setup file is matching accordingly: <br>
 
-**32 bit** Windows &rarr; Cockatrice(...)**x86** <br>
-**64 bit** Windows &rarr; Cockatrice(...)x86 **_64**
+**32bit** Windows &rarr; Cockatrice(...)**win32**.exe <br>
+**64bit** Windows &rarr; Cockatrice(...)**win64**.exe
 
 [Where to download Cockatrice (32bit)](#where-can-i-download-a-32bit-version-of-cockatrice)
 
@@ -209,7 +209,7 @@ Once this is installed, you can update your client in the future through the nor
 ## Where can I download a 32bit version of Cockatrice?
 
 Because all modern PC's can run 64bit applications for years now, we default the link on our website to the version over 95% of players use on Windows. If you happen to run on old hardware/operating system and your combination is still dependent on 32bit only, we have you covered though!<br>
-Check the `Downloads` section of our most recent release [here](https://github.com/Cockatrice/Cockatrice/releases/latest) and download the `x86` installer of Cockatrice.
+Check the `Downloads` section of our most recent release [here](https://github.com/Cockatrice/Cockatrice/releases/latest) and download the `win32` installer of Cockatrice.
 
 *A more detailed and technical explanation of why we have to switch to 64bit can be found [on reddit](https://www.reddit.com/r/Cockatrice/comments/7cj5qh/why_no_32_bit_support/).*
 
