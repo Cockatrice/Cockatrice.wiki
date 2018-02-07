@@ -7,8 +7,8 @@ You can change which channel you are on by going to <kbd>Cockatrice → Settings
 
 ## Stable Release Channel
 <!-- brief description of channel -->
-The **`Stable releases`** channel is for full releases of Cockatrice.
-Stable releases are also known as named releases, which have a unique name denoting the version (example: `All Hallow's Eve` and `Thopter Pie Network`).
+The **`Stable Releases`** channel is for major releases of Cockatrice.
+Stable releases are also known as named releases, which have a unique code name denoting the version (example: `All Hallow's Eve` and `Thopter Pie Network`).
 You can see the full list of past stable releases [here](https://github.com/Cockatrice/Cockatrice/releases).
 
 <!-- pros/cons -->
@@ -23,20 +23,20 @@ Cons:
 
 
 
-## Development Snapshot Channel
+## Beta Release Channel
 <!-- brief description of channel -->
-The **`Development snapshots`** channel is for development/beta releases of Cockatrice.
-These releases are usually unnamed and have a git hash in the download file (ex: `Cockatrice-0.0.1~git20170119.dab7316.exe`)
+The **`Beta Releases`** channel is for pre-released Cockatrice versions in development.
+These pre-releases are unnamed and have a <kbd>beta</kbd> tag in their file name (e.g. `Cockatrice-2.5.1-beta.3-win64.exe`)
 
 <!-- pros/cons -->
 Pros:
 - Up to date on the latest features of the program
-- Released every time a merge to master is done (every few days)
+- Released every time a important fix or several other changes piled up (every now and then)
 
 Cons:
 - Might have bugs & unfinished features
 
-If you want to help Cockatrice, you can become a beta tester by running on the Development snapshots channel. Every time you update, feel free to take a look at what changes have been made and test them out. If you find anything that seems incorrect, please [open a ticket](https://github.com/Cockatrice/Cockatrice/issues/new) so we can improve Cockatrice. You will play a key role in the Cockatrice development cycle if you are on this channel.
+If you want to help Cockatrice, you can become a beta tester by running on the `Beta Releases` channel. Every time you update, feel free to take a look at what changes have been made and test them out. If you find anything that seems incorrect, please [open a ticket](https://github.com/Cockatrice/Cockatrice/issues/new) so we can improve Cockatrice. You will play a key role in the Cockatrice development cycle if you are on this channel.
 
 <!-- how often does this channel update? -->
 
