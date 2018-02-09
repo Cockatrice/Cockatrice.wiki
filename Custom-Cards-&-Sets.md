@@ -140,6 +140,8 @@ Here you can find card databases created by community members available for down
 As long as they are designed correctly, Cockatrice lists them as a individual set in `Edit sets...` once you import them as [Custom Set](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets#to-add-custom-sets-follow-these-steps).
 **Feel free to add your own set of cards/game to the list!**
 
+**Games:**
+
 - `52 Standard Cards + Joker + Poker Chips/Buttons` (Playing Cards) by *[MrAmericanHam0](https://www.reddit.com/user/This_meme_is_dank)*<br>
 [Announcement & Information](https://www.reddit.com/r/Cockatrice/comments/7pi5td/created_xml_for_playing_cards_standard_52_with/) — [Download](https://drive.google.com/open?id=18X6qgkPAL-ToZfR--uGmw_xQzWCHALsg)
 
@@ -161,6 +163,9 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
 - `Star Wars: The Gathering` (Custom Game) by *[SoulofZendikar](https://www.reddit.com/user/SoulofZendikar)*<br>
 [Announcement & Information](https://www.reddit.com/r/magicTCG/comments/3y674j/star_wars_the_gathering_complete_2nd_draft/) — [Website](http://www.starwarsthegathering.com/)
 
+- `The Caster Chronicles` (TCG) by *[Dead](https://github.com/DeadeyeN)*<br>
+[Website & Download](https://deadeyen.github.io/The-Caster-Chronicles/)
+
 - `Yu-Gi-Oh!` (CCG) by [*Qriist*](https://www.reddit.com/u/Qriist)<br>
 [Download](https://od.lk/d/OV8xNDA3Njc1MTJf/XML%20Creator%20-%20YuGiOh.xml)
     - XML is automatically re-compiled and uploaded every Friday at 07:00 AM (UTC)
@@ -168,12 +173,13 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
 
 <br>
 
+**Additions to particular games:**
+
 - `Magic: The Gathering` (CCG)<br>
     - Pre-constructed decks (based on [this](https://github.com/Asthner/MtG-Preconstructed-decks-in-the-.cod-format), which was announced [here](https://www.reddit.com/r/Cockatrice/comments/6p39bi/preconstructed_decks_collection_almost_full/))<br>
 [Website](https://github.com/mtgtrice/mtg-decks/) — [Download](https://github.com/mtgtrice/mtg-decks/archive/master.zip)
     - [Expanded Kingdoms role cards](https://drive.google.com/open?id=1haajKeqQ_WGWO42J4UdVcHfLXJ_qXvTg) for the EDH variant.
 
-- `The Caster Chronicles` (TCG) by *[Dead](https://github.com/DeadeyeN)*<br>
-[Website (Download)](https://deadeyen.github.io/The-Caster-Chronicles/)
+<br>
 
 *For problems and support with these games, sets, and/or decks, please contact their creators/maintainers. Also, check [here](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets#to-add-custom-sets-follow-these-steps) to see how to add custom sets.*
