@@ -173,4 +173,7 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
 [Website](https://github.com/mtgtrice/mtg-decks/) — [Download](https://github.com/mtgtrice/mtg-decks/archive/master.zip)
     - [Expanded Kingdoms role cards](https://drive.google.com/open?id=1haajKeqQ_WGWO42J4UdVcHfLXJ_qXvTg) for the EDH variant.
 
+- `The Caster Chronicles` (TCG) by *[Dead](https://github.com/DeadeyeN)*<br>
+[Website (Download)](https://deadeyen.github.io/The-Caster-Chronicles/)
+
 *For problems and support with these games, sets, and/or decks, please contact their creators/maintainers. Also, check [here](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets#to-add-custom-sets-follow-these-steps) to see how to add custom sets.*
