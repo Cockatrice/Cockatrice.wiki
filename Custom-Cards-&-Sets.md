@@ -169,7 +169,7 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
 - `Yu-Gi-Oh!` (CCG) by [*Qriist*](https://www.reddit.com/u/Qriist)<br>
 [Download](https://od.lk/d/OV8xNDA3Njc1MTJf/XML%20Creator%20-%20YuGiOh.xml)
     - XML is automatically re-compiled and uploaded every Friday at 07:00 AM (UTC)
-    - banned/restricted text coming soon
+    - banned/restricted info is present in the card's text.
 
 <br>
 
