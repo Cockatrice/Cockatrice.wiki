@@ -26,7 +26,7 @@ If you'd still like to make a cash donation, individual server operators or deve
 - [Daenyth's Patreon](https://www.patreon.com/Daenyth)
     - Daenyth (Gavin Bisesi) is primarily responsible for managing the project, creating roadmap definitions, and adding to the code base when he has time.
 - [ZeldaZach's PayPal](https://www.paypal.me/ZachHalpern/)
-    - Any funds sent here will be split among all active and enfranchised developers of the Cockatrice project.
+    - Zach is one of the most active developers of the project and ensures the program has smooth release intervals, while maintaining proper quality assurance. Any funds sent to him will be split among all active and enfranchised developers of the Cockatrice project.
 
 
 ### Questions?
