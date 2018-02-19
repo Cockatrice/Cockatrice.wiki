@@ -151,6 +151,11 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
 - `Hearthstone` (DCCG) by *Unknown Author*<br>
 [Website](https://hearthstoneport.wordpress.com/) — [Install Instructions](https://hearthstoneport.wordpress.com/userguide/)
 
+- `Hearthstone` (DCCG) by [*Qriist*](https://www.reddit.com/u/Qriist)<br>
+[Download](https://od.lk/d/OV8xNDA4MTEzNTJf/XML%20Creator%20-%Hearthstone.xml)
+    - XML is automatically re-compiled and uploaded every Friday at 07:00 AM (UTC)
+    - Some cards do not have images. They will automatically be added when the API does.
+
 - `Kaijudo` (CCG) by *[Dead](https://github.com/DeadeyeN)*<br>
 [Website & Download](https://deadeyen.github.io/Kaijudo/)
 
