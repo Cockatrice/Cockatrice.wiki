@@ -152,7 +152,8 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
 [Website](https://hearthstoneport.wordpress.com/) — [Install Instructions](https://hearthstoneport.wordpress.com/userguide/)
 
 - `Hearthstone` (DCCG) by [*Qriist*](https://www.reddit.com/u/Qriist)<br>
-[Download](https://od.lk/d/OV8xNzM1OTQxOV92cW1hQg/XML%20Creator%20-%Hearthstone.xml)
+
+[Download](https://od.lk/fl/OV8xNzM1OTQxOV8)
     - XML is automatically re-compiled and uploaded every Friday at 07:00 AM (UTC)
     - Some cards do not have images. They will automatically be added when the API adds them.
 
@@ -163,7 +164,7 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
 [Announcement & Information](https://www.reddit.com/r/Cockatrice/comments/7p9awk/i_have_created_the_first_6_sets_of_the_pok%C3%A9montcg/) — [Download](https://drive.google.com/open?id=1b8OpvER83h9H6e71kmUDbwbKJmm9kT0j)
 
 - `Pokémon` (CCG) by [*Qriist*](https://www.reddit.com/u/Qriist)<br>
-[Announcement & Information](https://www.reddit.com/r/Cockatrice/comments/7s3kti/every_pokemontcg_cards_in_one_xml/) — [Download](https://od.lk/d/OV8xNzM1OTQxOV92cW1hQg/XML%20Creator%20-%20Pokemon.xml)
+[Announcement & Information](https://www.reddit.com/r/Cockatrice/comments/7s3kti/every_pokemontcg_cards_in_one_xml/) — [Download](https://od.lk/fl/OV8xNzM1OTQxOV8)
     - XML is automatically re-compiled and uploaded every Friday at 07:00 AM (UTC)
     - Currently only the first encountered print of a particular card is available, promo images coming soon.
     - banned/restricted text coming soon
@@ -175,7 +176,7 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
 [Website & Download](https://deadeyen.github.io/The-Caster-Chronicles/)
 
 - `Yu-Gi-Oh!` (CCG) by [*Qriist*](https://www.reddit.com/u/Qriist)<br>
-[Download](https://od.lk/d/OV8xNzM1OTQxOV92cW1hQg/XML%20Creator%20-%20YuGiOh.xml)
+[Download](https://od.lk/fl/OV8xNzM1OTQxOV8)
     - XML is automatically re-compiled and uploaded every Friday at 07:00 AM (UTC)
     - banned/restricted info is present in the card's text.
 
@@ -187,7 +188,7 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
     - Pre-constructed decks (based on [this](https://github.com/Asthner/MtG-Preconstructed-decks-in-the-.cod-format), which was announced [here](https://www.reddit.com/r/Cockatrice/comments/6p39bi/preconstructed_decks_collection_almost_full/))<br>
 [Website](https://github.com/mtgtrice/mtg-decks/) — [Download](https://github.com/mtgtrice/mtg-decks/archive/master.zip)
     - [Expanded Kingdoms role cards](https://drive.google.com/open?id=1haajKeqQ_WGWO42J4UdVcHfLXJ_qXvTg) for the EDH variant.
-    - [Kingdoms Role Creator](https://od.lk/d/OV8xNDE1NDExNDVf/Kingdoms%20Role%20Creator.exe) This will automatically create the role tokens for a normal or expanded kingdoms game. Place this prog in the customsets folder of cockatrice, run it, and follow the simple on-screen instructions. 
+    - [Kingdoms Role Creator](https://od.lk/fl/OV8xNzM1OTQxOV8) This will automatically create the role tokens for a normal or expanded kingdoms game. Place this prog in the customsets folder of cockatrice, run it, and follow the simple on-screen instructions. 
     - [Custom Art Repository](https://mega.nz/#F!UdYzRKRA!YD0tl9Gf4L_fFSyIrOPUYQ) Folder of custom art for 600+ MTG cards compiled by user CallMeCJ_. They are named so they can be pasted directly into the Custom Art folder and they will work. Message him on Discord @ The Batsu-sama#3012 if you would like to contribute/request a piece.
 <br>
 
