@@ -47,8 +47,8 @@ This is a generic error stating that something went wrong when trying to load Co
 If you're still running an old operating system like Windows XP or a 32bit version of a newer Windows, the problem could be caused by the fact that you downloaded and tried to run the 64bit version of Cockatrice.<br>
 Check this link (https://support.microsoft.com/en-us/kb/827218) to make sure which version of windows you're running and that the Cockatrice setup file is matching accordingly: <br>
 
-**32bit** Windows &rarr; Cockatrice(...)**win32**.exe <br>
-**64bit** Windows &rarr; Cockatrice(...)**win64**.exe
+**32bit** Windows &rarr; Cockatrice(...)-**win32**.exe <br>
+**64bit** Windows &rarr; Cockatrice(...)-**win64**.exe
 
 [Where to download Cockatrice (32bit)](#where-can-i-download-a-32bit-version-of-cockatrice)
 
