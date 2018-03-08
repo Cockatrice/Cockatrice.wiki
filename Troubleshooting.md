@@ -2,9 +2,6 @@
 
 - [I don't have sounds](#i-dont-have-sounds)
 - [I'm missing images for some cards](#im-missing-images-for-some-cards)
-- ["Failed start because some .dll file was not found"](#failed-start-because-msvcpxxxdll-was-not-found)
-- ["Entry point not found" dynamic link library error](#entry-point-not-found-dynamic-link-library-error)
-- ["api-ms-win-crt-runtime-l1-1-0.dll" missing](#api-ms-win-crt-runtime-l1-1-0dll-missing) 
 - ["Application failed to initiate correctly (0xc000001d)"](#application-failed-to-initiate-correctly-0xc000001d)
 - ["Not a valid Win32 application (0xc000007b)"](#not-a-valid-win32-application-0xc000007b)
 - ["This app can't run on your PC"](#not-a-valid-win32-application-0xc000007b)
@@ -36,47 +33,6 @@ On Ubuntu, make sure you have both `libqt5multimedia5` and `libqt5multimedia5-pl
 >information here was outdated. new entry needed!
 
 
-## "Failed start because MSVCP{XXX}.dll was not found"
-
-**The same applies to `VCRUNTIME140.dll`!**
-
->**IMPORTANT:**<br>
->Do not download `.dll` files from any dll download website!<br>
->Not only are the dll files there mostly not up-to-date, but also the source isn’t approved and they might harm your system.
-
-**Read all of the instructions here first!**
-
-Your installation of Windows is missing the Visual C++ runtime libraries required by Cockatrice, or Cockatrice is loading a wrong version of the libraries that has been previously installed by other software.<br>
-If you run a recent Windows version **and have all updates installed, this problem generally does not appear!**<br>
-But you can also solve it by installing the appropriate "Visual C++ Redistributable for Visual Studio" package from Microsoft manually. You need to download and run the installer version matching the Cockatrice version you're running:
- - If you run a 64bit (win64) version of Cockatrice, download and run the "vcredist_x64.exe" file.
- - If you're running a 32bit (win32) version of Cockatrice, download and run the "vcredist_x86.exe" file.
-
-Most likely you're using the 64bit version of the app.
-If you're unsure on what version of Cockatrice you're trying to run, check the file name of the Cockatrice setup file and look if it contains the "win64" or "win32" term.<br>
-<br>
-**Make sure that the file you download+install matches your operating system's language!**
-
-Official download from Microsoft → [Visual C++ Redistributable for Visual Studio](https://www.microsoft.com/en-us/download/details.aspx?id=48145)<br>
-
->**Background information:**<br>
-Cockatrice needs the same version of the runtime files that are defined in the compiler when creating the application package. In our case we are compiling with AppVeyor CI. You can check the version of Visual Studio we use [in this file](https://github.com/Cockatrice/Cockatrice/blob/master/.appveyor.yml).
-
-
-## "Entry point not found" dynamic link library error
-
-"The procedure entry point *XXX* could not be located in the dynamic link library."<br>
-With *XXX* being `_except1` or `_seh_filter_dll` for example, means that a library like Qt5 requires updated versions of the vcredist package.<br>
-[Follow the directions to install MSVPC140.dll above.](#failed-start-because-msvcpxxxdll-was-not-found)
-
-
-## "api-ms-win-crt-runtime-l1-1-0.dll" missing 
-
-You are missing "Visual C++ Redistributable for Visual Studio 2015".<br>
-[Follow the directions to install MSVPC140.dll above.](#failed-start-because-msvcpxxxdll-was-not-found)
-(or [read this](https://www.drivereasy.com/knowledge/api-ms-win-crt-runtime-l1-1-0-dll-missing-error-solved/))
-
-
 ## "Application failed to initiate correctly (0xc000001d)"
 
 This can be caused by anti malware applications preventing the Cockatrice program from running. If you have a program such as Malware Bytes, verify that the Cockatrice application is not being blocked from running by your malware software.
@@ -95,9 +51,6 @@ Check this link (https://support.microsoft.com/en-us/kb/827218) to make sure whi
 **64bit** Windows &rarr; Cockatrice(...)**win64**.exe
 
 [Where to download Cockatrice (32bit)](#where-can-i-download-a-32bit-version-of-cockatrice)
-
-Once you are sure that the Cockatrice version you're trying to run matches the version of your OS, if you're still getting the same error it could be caused by a missing library.<br>
-The most known offender in this case is Microsoft's "Visual C++ Redistributable library for Visual Studio" - [read here how to get it](https://github.com/Cockatrice/Cockatrice/wiki/Troubleshooting#failed-start-because-msvcpxxxdll-was-not-found)!
 
 
 ## "Unspecified" or "Windows Update" error (0x80240017)
