@@ -160,6 +160,10 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
 - `Kaijudo` (CCG) by *[Dead](https://github.com/DeadeyeN)*<br>
 [Website & Download](https://deadeyen.github.io/Kaijudo/)
 
+- `Lightseekers` (CCG) by [*Qriist*](https://www.reddit.com/u/Qriist)<br>
+[Download](https://od.lk/fl/OV8xNzM1OTQxOV8)
+    - XML is automatically re-compiled and uploaded every Friday at 07:00 AM (UTC)
+
 - `Pokémon` (CCG) by *[MrAmericanHam0](https://www.reddit.com/user/This_meme_is_dank)*<br>
 [Announcement & Information](https://www.reddit.com/r/Cockatrice/comments/7p9awk/i_have_created_the_first_6_sets_of_the_pok%C3%A9montcg/) — [Download](https://drive.google.com/open?id=1b8OpvER83h9H6e71kmUDbwbKJmm9kT0j)
 
