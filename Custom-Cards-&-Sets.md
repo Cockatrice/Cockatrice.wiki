@@ -152,7 +152,6 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
 [Website](https://hearthstoneport.wordpress.com/) — [Install Instructions](https://hearthstoneport.wordpress.com/userguide/)
 
 - `Hearthstone` (DCCG) by [*Qriist*](https://www.reddit.com/u/Qriist)<br>
-
 [Download](https://od.lk/fl/OV8xNzM1OTQxOV8)
     - XML is automatically re-compiled and uploaded every Friday at 07:00 AM (UTC)
     - Some cards do not have images. They will automatically be added when the API adds them.
