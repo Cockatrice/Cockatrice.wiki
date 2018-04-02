@@ -1,7 +1,5 @@
 ## Cockatrice Project Donations
 
-*Please note the Cockatrice project does not host any official servers!*
-
 ### Donating Time
 - Writing documentation and user guides
 - [Proposing new feature ideas or user interface improvements](https://github.com/Cockatrice/Cockatrice/issues)
