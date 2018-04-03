@@ -18,8 +18,8 @@ In any way you should contact us to get you started or provide any additional in
 If you'd still like to make a cash donation, individual server operators or developers can be donated to directly.
 
 **Options that we are aware of:**
-- [WoogerWorks infrastructure costs](http://woogerworks.com)
-    - WoogerWorks provides the most popular community server for the Cockatrice project. They also host a testing server used in development.
+- [Rooster Ranges infrastructure costs](http://cockatrice.us/donate)
+    - Rooster Ranges provides the most popular community server for the Cockatrice project. They also host a testing server used in development.
 - Google Wallet has a "[send payment](https://www.google.com/wallet/)" feature that can be used to send to anyone with a gmail address.
 - [Daenyth's Patreon](https://www.patreon.com/Daenyth)
     - Daenyth (Gavin Bisesi) is primarily responsible for managing the project, creating roadmap definitions, and adding to the code base when he has time.
