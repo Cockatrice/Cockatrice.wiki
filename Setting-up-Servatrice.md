@@ -159,4 +159,5 @@ TBD
 TBD-->
 
 ### Additional References
-Servatrice Web Admin UI: https://github.com/woogerboy21/servatriceadminwebui
+- Servatrice Web Admin UI: https://github.com/woogerboy21/servatriceadminwebui
+- Netdata Chart Plugin: https://github.com/skwerlman/netdata-cockatrice-plugin
