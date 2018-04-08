@@ -175,7 +175,7 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
 - `Star Wars: The Gathering` (Custom Game) by *[SoulofZendikar](https://www.reddit.com/user/SoulofZendikar)*<br>
 [Announcement & Information](https://www.reddit.com/r/magicTCG/comments/3y674j/star_wars_the_gathering_complete_2nd_draft/) — [Website](http://www.starwarsthegathering.com/)
 
-- `The Caster Chronicles` (TCG) by *[Dead](https://github.com/DeadeyeN)*<br>
+- `The Caster Chronicles` (CCG) by *[Dead](https://github.com/DeadeyeN)*<br>
 [Website & Download](https://deadeyen.github.io/The-Caster-Chronicles/)
 
 - `Yu-Gi-Oh!` (CCG) by [*Qriist*](https://www.reddit.com/u/Qriist)<br>
