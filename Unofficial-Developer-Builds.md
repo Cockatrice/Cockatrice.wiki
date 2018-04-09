@@ -41,7 +41,7 @@ They can be installed either through `dnf` or `GNOME Software`.
 
 ### Flatpak ###
 
-Cockatrice is available as .flatpak bundle for *stable releases*, hosted by [Flathub](https://flathub.org).<br>
+Cockatrice is available as .flatpak bundle for *stable releases*, hosted on [Flathub](https://flathub.org/apps/details/io.github.Cockatrice.cockatrice).<br>
 *Maintained by: [subpop](https://github.com/subpop) ([Help with keeping it up-to-date!](https://github.com/flathub/io.github.Cockatrice.cockatrice))*<br>
 <br>
 To install, first get [Flatpak](https://flatpak.org/getting.html) for your distribution and install the Flathub repository:
