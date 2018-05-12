@@ -21,7 +21,7 @@
 <br>
 
 ## Arch Linux
-Cockatrice is available compiled with Qt5 in the AUR as [cockatrice-git](https://aur.archlinux.org/packages/cockatrice-git/)
+You can compile the newest Cockatrice version on Archlinux by using the AUR package [cockatrice-client-git](https://aur.archlinux.org/packages/cockatrice-client-git/).
 <br><br>
 
 ## CentOS Linux
