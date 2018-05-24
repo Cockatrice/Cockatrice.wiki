@@ -247,7 +247,7 @@ make install
 
 ## Ubuntu Linux
 [Ubuntu 14.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#ubuntu-14xx) |
-[Ubuntu 16.xx/17.xx/18.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#ubuntu-16.xx)
+[Ubuntu 16.xx/17.xx/18.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#ubuntu-16.xx/17.xx/18.xx)
 
 ### Ubuntu 14.xx
 These instructions have been tested on Ubuntu 14.04 LTS (Trusty Tahr).
@@ -307,9 +307,9 @@ sudo dpkg -i Cockatrice*.deb
 ### Ubuntu 16.xx/17.xx/18.xx
 
 These instructions have been tested on:
-* 16.04 LTS (Xenial Xerus)
-* 17.10 (Artful Aardvark)
-* 18.04 LTS (Bionic Beaver)
+* Ubuntu 16.04 LTS (Xenial Xerus)
+* Ubuntu 17.10 (Artful Aardvark)
+* Ubuntu 18.04 LTS (Bionic Beaver)
 
 These versions of Ubuntu are recent enough to provide up-to-date dependencies,
 so you won't need to add any external repository. Just ensure you installed
