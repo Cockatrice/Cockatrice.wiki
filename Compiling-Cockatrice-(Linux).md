@@ -247,7 +247,7 @@ make install
 
 ## Ubuntu Linux
 [Ubuntu 14.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#ubuntu-14xx) |
-[Ubuntu 16.xx/17.xx/18.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#ubuntu-16.xx/17.xx/18.xx)
+[Ubuntu 16.xx/17.xx/18.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#ubuntu-16.xx)
 
 ### Ubuntu 14.xx
 These instructions have been tested on Ubuntu 14.04 LTS (Trusty Tahr).
@@ -361,13 +361,6 @@ sudo dpkg -i Cockatrice*.deb
 ```bash
 sudo make install
 ```
-
->As with Ubuntu 14, hotkeys don't work by default, so you'll probably want to disable the menu integration in order to >enable them.
->```bash
->sudo apt-get remove appmenu-qt5
->```
-
-
 ## Raspberry Pi
 
 In order to install Cockatrice (or Servatrice) on the Raspberry Pi you will need to be running raspbian stretch. Due to the amount of memory that is required in order to compile the application you will also need to make sure you have at least 2GB of swap space configured.  If you are unfamiliar with how to increase your swap file size on the Raspberry Pi one decent article available is located at http://raspberrypimaker.com/adding-swap-to-the-raspberrypi/ .
