@@ -297,6 +297,10 @@ make package
 # Install the package
 sudo dpkg -i Cockatrice*.deb
 ```
+#### Alternatively, you can install Cockatrice directly
+```bash
+sudo make install
+```
 
 >Currently the appmenu-qt5 package is broken in Ubuntu 14.xx (https://bugs.launchpad.net/appmenu-qt5/+bug/1380702),
 >so you may want to remove it in order to get working hotkeys.
