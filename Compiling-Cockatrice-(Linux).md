@@ -247,7 +247,7 @@ make install
 
 ## Ubuntu Linux
 [Ubuntu 14.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#ubuntu-14xx) |
-[Ubuntu 16.xx/17.xx/18.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#ubuntu-16.xx/17.xx/18.xx)
+[Ubuntu 16.xx,17.xx,18.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#ubuntu-16.xx,17.xx,18.xx)
 
 ### Ubuntu 14.xx
 These instructions have been tested on Ubuntu 14.04 LTS (Trusty Tahr).
@@ -304,7 +304,7 @@ sudo dpkg -i Cockatrice*.deb
 >sudo apt-get remove appmenu-qt5
 >```
 
-### Ubuntu 16.xx/17.xx/18.xx
+### Ubuntu 16.xx,17.xx,18.xx
 
 These instructions have been tested on:
 * Ubuntu 16.04 LTS (Xenial Xerus)
