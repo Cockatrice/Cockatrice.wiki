@@ -1,3 +1,9 @@
+# NOTE ABOUT THIS PAGE
+
+This page contains some updated instructions for compiling on windows; if someone with experience compiling on windows could merge this into https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Windows) it would be very much appreciated.
+
+Related ticket: https://github.com/Cockatrice/Cockatrice/issues/2147
+
 ## On Windows
 02/28/2015
 
