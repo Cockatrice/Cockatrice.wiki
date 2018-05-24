@@ -247,7 +247,7 @@ make install
 
 ## Ubuntu Linux
 [Ubuntu 14.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#ubuntu-14xx) |
-[Ubuntu 16.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#ubuntu-16xx)
+[Ubuntu 16.xx/17.xx/18.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#ubuntu-16.xx/17.xx/18.xx)
 
 ### Ubuntu 14.xx
 These instructions have been tested on Ubuntu 14.04 LTS (Trusty Tahr).
@@ -304,8 +304,14 @@ sudo dpkg -i Cockatrice*.deb
 >sudo apt-get remove appmenu-qt5
 >```
 
-### Ubuntu 16.xx
-This version of Ubuntu is recent enough to provide up-to-date dependencies,
+### Ubuntu 16.xx/17.xx/18.xx
+
+These instructions have been tested on:
+* 16.04 LTS (Xenial Xerus)
+* 17.10 (Artful Aardvark)
+* 18.04 LTS (Bionic Beaver)
+
+These versions of Ubuntu are recent enough to provide up-to-date dependencies,
 so you won't need to add any external repository. Just ensure you installed
 all the prerequisite packages:
 
@@ -346,10 +352,14 @@ make package
 ```
 
 #### At last, install the package.
-
 ```bash
 # Install the package
 sudo dpkg -i Cockatrice*.deb
+```
+
+#### Alternatively, you can install Cockatrice directly
+```bash
+sudo make install
 ```
 
 >As with Ubuntu 14, hotkeys don't work by default, so you'll probably want to disable the menu integration in order to >enable them.
