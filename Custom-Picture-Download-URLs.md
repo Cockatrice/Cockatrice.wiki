@@ -40,8 +40,8 @@ Will NOT Work:
 ---
 
 Some potential custom URLs for better quality MtG images are:<br>
-- Scryfall: https://api.scryfall.com/cards/multiverse/!cardid!?format=image<br>
-https://api.scryfall.com/cards/!setcode_lower!/!collectornumber!?format=image
+- Scryfall: `https://api.scryfall.com/cards/multiverse/!cardid!?format=image` or<br>
+`https://api.scryfall.com/cards/!setcode_lower!/!collectornumber!?format=image`
 
-- Magiccards.info
-http://magiccards.info/scans/en/!setcode_lower!/!collectornumber!.jpg
+- Magiccards.info:<br>
+`https://magiccards.info/scans/en/!setcode_lower!/!collectornumber!.jpg`
