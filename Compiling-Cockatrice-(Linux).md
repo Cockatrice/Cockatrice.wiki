@@ -285,7 +285,7 @@ cd build
 # Configure the build
 cmake .. -DWITH_SERVER=1
 # Alternatively, if you want to create a debug build to troubleshoot issues:
-# cmake .. -DWITH_SERVER=1 -DCMAKE_BUILD_TYPE=Debug
+# cmake .. -DWITH_SERVER=1 -DCMAKE_BUILD_TYPE=Debug -DWARNING_AS_ERROR=0
 
 # Compile Cockatrice and build a debian package
 make package
