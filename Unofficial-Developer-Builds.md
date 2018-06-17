@@ -72,10 +72,10 @@ $ brew install cockatrice
 
 ### Homebrew Cask ###
 
-Cockatrice *stable releases* are available as Homebrew Cask packages.<br>
-*Maintained by: N/A ([Help with maintaining this package!](https://github.com/Homebrew/homebrew-cask/blob/master/Casks/cockatrice.rb))*<br>
+Cockatrice *stable releases* are available as Homebrew Cask binaries.<br>
+*Maintained by: N/A ([Help with maintaining this binaries!](https://github.com/Homebrew/homebrew-cask/blob/master/Casks/cockatrice.rb))*<br>
 <br>
-To install, you'll need to install [Homebrew Cask](https://caskroom.github.io/) and then install the `cockatrice` package:
+To install, you'll need to install [Homebrew Cask](https://caskroom.github.io/) and then install the `cockatrice` binary:
 
 ```
 $ brew cask install cockatrice
