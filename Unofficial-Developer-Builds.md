@@ -11,10 +11,8 @@ Use at your own risk!
     - [Debian/Ubuntu](#debianubuntu)<br>
     - [Fedora](#fedora)<br>
     - [Flatpak](#flatpak)<br>
-    - [Linuxbrew](#homebrewlinuxbrew)<br>
 
 - **macOS**<br>
-    - [Homebrew](#homebrewlinuxbrew)
     - [Homebrew Cask](#homebrew-cask)
 
 ---
@@ -42,41 +40,34 @@ They can be installed either through `dnf` or `GNOME Software`.
 
 ### Flatpak ###
 
+>Flatpak is already included in recent versions of `Endless OS` and `Linux Mint` for example!
+
 Cockatrice is available as .flatpak bundle for *stable releases*, hosted on [Flathub](https://flathub.org/apps/details/io.github.Cockatrice.cockatrice).<br>
 *Maintained by: [subpop](https://github.com/subpop) ([Help with keeping it up-to-date!](https://github.com/flathub/io.github.Cockatrice.cockatrice))*<br>
 <br>
-To install, first get [Flatpak](https://flatpak.org/getting.html) for your distribution and install the Flathub repository:
-
+To use [flatpak](https://flatpak.org), first [get setup for your distribution](https://flatpak.org/setup) and add the flathub repository:
 ```
 $ flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
 ```
 
 Then install the `Cockatrice` bundle:
-
 ```
 $ flatpak install flathub io.github.Cockatrice.cockatrice
 ```
 
-
-### Homebrew/Linuxbrew ###
-
-Cockatrice *stable releases* are available as Homebrew and Linuxbrew packages.<br>
-*Maintained by: N/A ([Help with maintaining this package!](https://github.com/Homebrew/homebrew-core/blob/master/Formula/cockatrice.rb))*<br>
 <br>
-To install, you'll need to install [Homebrew](https://brew.sh) or [Linuxbrew](http://linuxbrew.sh/) and then install the `cockatrice` package:
-
-```
-$ brew install cockatrice
-```
-
 
 ### Homebrew Cask ###
 
 Cockatrice *stable releases* are available as Homebrew Cask binaries.<br>
 *Maintained by: N/A ([Help with maintaining this binaries!](https://github.com/Homebrew/homebrew-cask/blob/master/Casks/cockatrice.rb))*<br>
 <br>
-To install, you'll need to install [Homebrew Cask](https://caskroom.github.io/) and then install the `cockatrice` binary:
+To use [Homebrew Cask](https://caskroom.github.io/), you have to install [Homebrew](https://brew.sh):
+```
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
 
+Then install the `cockatrice` binary:
 ```
 $ brew cask install cockatrice
 ```
