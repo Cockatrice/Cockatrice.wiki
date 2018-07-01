@@ -263,12 +263,12 @@ Compile Cockatrice and build a debian package:
 $ make package
 ```
 
-#### At last, install the package.
-
+At last, install the package:
 ```
 # dpkg -i Cockatrice*.deb
 ```
-#### Alternatively, you can install Cockatrice directly
+
+Alternatively, you can install Cockatrice directly:
 ```
 # make install
 ```
