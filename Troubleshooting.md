@@ -44,7 +44,7 @@ This can be caused by anti malware applications preventing the Cockatrice progra
 
 This is a generic error stating that something went wrong when trying to load Cockatrice or one of the libraries it depends on.
 
-If you're still running an old operating system like Windows XP or a 32bit version of a newer Windows, the problem could be caused by the fact that you downloaded and tried to run the 64bit version of Cockatrice.<br>
+If you're still running an old 32bit version of Windows, the problem could be caused by the fact that you downloaded and tried to run the 64bit version of Cockatrice.<br>
 Check this link (https://support.microsoft.com/en-us/kb/827218) to make sure which version of windows you're running and that the Cockatrice setup file is matching accordingly: <br>
 
 **32bit** Windows &rarr; Cockatrice(...)-**win32**.exe <br>
@@ -169,7 +169,9 @@ Check the `Downloads` section of our most recent release [here](https://github.c
 
 ## Where can I download Cockatrice for Windows XP?
 
-The last compatible Cockatrice version with Windows XP is [v2.3.17](https://github.com/Cockatrice/Cockatrice/releases/tag/2017-05-05-Release-2.3.17). You have to download the 32bit version!
+The last compatible Cockatrice version with Windows XP is [v2.3.17](https://github.com/Cockatrice/Cockatrice/releases/tag/2017-05-05-Release-2.3.17). You have to download the 32bit version!<br>
+<br>
+*Since July 2018 the major servers require Cockatrice 2.6.1 though, so you wouldn't be able to connect to a server with such an old, unsupported and unsafe operating system.*
 
 <br>
 <sub>
