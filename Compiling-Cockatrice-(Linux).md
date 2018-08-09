@@ -162,6 +162,16 @@ The client will install to the /usr/local/bin/ folder.<br>
 Icons for the client *should* be created in your Gnome Menu as well.
 <br><br>
 
+*Note*: Some of the debug logging functionality (`qDebug()` output) of the Debug builds (`-DCMAKE_BUILD_TYPE=Debug`) may not work immediately with Fedora.  Qt logging is turned off system-wide, but cant be enabled by creating a `qtlogging.ini` file at `~/.config/QtProject/qtlogging.ini`, and adding the following rules into it:
+```
+[Rules]
+*.debug=true
+qt.*.debug=false
+```
+[https://brendanwhitfield.wordpress.com/2016/06/08/enabling-qdebug-on-fedora/](https://brendanwhitfield.wordpress.com/2016/06/08/enabling-qdebug-on-fedora/)
+
+[https://ask.fedoraproject.org/en/question/87522/qt-56-qdebug-and-qlog-no-longer-work/](https://ask.fedoraproject.org/en/question/87522/qt-56-qdebug-and-qlog-no-longer-work/)
+
 ## Gentoo Linux
 
 Install dependencies:
