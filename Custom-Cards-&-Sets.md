@@ -145,6 +145,9 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
 - `52 Standard Cards + Joker + Poker Chips/Buttons` (Playing Cards) by *[MrAmericanHam0](https://www.reddit.com/user/This_meme_is_dank)*<br>
 [Announcement & Information](https://www.reddit.com/r/Cockatrice/comments/7pi5td/created_xml_for_playing_cards_standard_52_with/) — [Download](https://drive.google.com/open?id=18X6qgkPAL-ToZfR--uGmw_xQzWCHALsg)
 
+- `Conspiracy: Game of Thrones` (Custom Game) by *[SchecterDjentleman37](https://www.reddit.com/user/SchecterDjentleman37)*<br>
+[Announcement & Information](https://www.reddit.com/r/Cockatrice/comments/9f2usc/conspiracy_game_of_thrones_cockatrice_drafts/) — [Website](http://www.planesculptors.net/set/conspiracy-game-of-thrones)
+
 - `Final Fantasy` (CCG) by *[attaxer](https://www.reddit.com/user/attaxer)* and *[ghorticus_ff](https://www.reddit.com/user/ghorticus_ff)*<br>
 [Announcement & Information](https://www.reddit.com/r/Cockatrice/comments/75zzrb/fftcg_opus_2_3_on_cockatrice_xpost_from_rfftcg) — [Download](https://drive.google.com/file/d/0B5UwFOWCG82WQWJabjBxRFJFeUU/view?usp=sharing)
 
