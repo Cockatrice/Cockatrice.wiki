@@ -16,7 +16,7 @@ Cockatrice and Servatrice (the Cockatrice server) need to exchange information b
 
 Cockatrice uses Google's [protobuf](https://github.com/google/protobuf) library to handle communications between the server and the client. Protobuf consists of:
 * a pseudo language used to define data structures (usually in ".proto" files)
-* a "compiler" that translates proto files to a representation usable in your favorite programming language (es. to a c++ class);
+* a "compiler" that translates proto files to a representation usable in your favorite programming language (i.e. to a c++ class);
 
 Cockatrice's protobuf definition files live in the [common/pb](https://github.com/Cockatrice/Cockatrice/tree/master/common/pb) directory. Documentation for the file format is available in the [official documentation](https://developers.google.com/protocol-buffers/docs/proto).
 Each file contains one or more message definitions, their variables, constraints and any related information.
