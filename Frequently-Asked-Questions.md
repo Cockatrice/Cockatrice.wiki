@@ -2,6 +2,7 @@
 This page will list all frequently asked questions by the players of Cockatrice with appropriate answers
 
 * [How to register an account?](#how-to-register-an-account)
+* [Where to enter the activation token?](#where-to-enter-the-activation-token)
 * [I forgot my account password. How to reset it?](#how-to-reset-my-account-password)
 * [How do I draft on Cockatrice?](#how-do-i-draft-on-cockatrice)
 * [How do I update Cockatrice application?](#how-do-i-update-cockatrice-application)
@@ -28,7 +29,14 @@ When the dialogue appears, fill out the desired server information.<br>
 *You'll most likely find them on the server's website or in our [list of public servers](https://github.com/Cockatrice/Cockatrice/wiki/Public-Servers)!*
 
 Some servers require the activation/authentication of accounts. They'll send you an email with an activation token that you have to enter during registration.<br>
-**Make sure to also check your spam folder for that mail!**
+**Make sure to also check your spam folder for that mail!**<br>
+Problems with entering the activation token? [Click here!](#where-to-enter-the-activation-token)
+
+
+## Where to enter the activation token?
+
+*Placeholder*
+
 
 
 ## How to reset my account password?
