@@ -36,6 +36,8 @@ Problems with entering your activation token? [Click here!](#where-to-enter-my-a
 
 ## Where to enter my account activation token?
 
+Sometimes users have an issue with activating their accounts because the window to input the activation token is already closed.
+
 >Try to register the account again. Instead of letting you go through the motions it will open up the window for the registration token
 
 >If you attempt to login with that same name, you'll be prompted again to input the key.
