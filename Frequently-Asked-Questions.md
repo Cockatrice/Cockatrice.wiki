@@ -38,9 +38,10 @@ Problems with entering your activation token? [Click here!](#where-to-enter-my-a
 
 Sometimes users have an issue with activating their accounts because the window to input the activation token is already closed.
 
->Try to register the account again. Instead of letting you go through the motions it will open up the window for the registration token
-
->If you attempt to login with that same name, you'll be prompted again to input the key.
+Connect to the server using the `username` and `password` you used when registering.
+Upon connection, you will be asked to enter your activation token.
+ - If it tells you that's something wrong about your credentials, than you are using the wrong password.
+ - If it tells you that's something wrong about your registration, than you are using the wrong username. The correct username is usually cited in the email.
 
 
 ## How to reset my account password?
