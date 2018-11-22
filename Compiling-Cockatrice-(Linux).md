@@ -138,6 +138,7 @@ You can also compile with the instructions below:
 
 Install the dependencies:
 ```
+# dnf install @development-tools
 # dnf install cmake protobuf-devel gcc-c++ wget desktop-file-utils
 # dnf install {zlib,sqlite}-devel libappstream-glib hicolor-icon-theme
 # dnf install qt5-{qttools,qtsvg,qtmultimedia,qtwebsockets}-devel
