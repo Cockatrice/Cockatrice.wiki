@@ -3,7 +3,7 @@
 <pre>
 These images were NOT built by the Cockatrice core developers, and are unsupported.
 
-Use at your own risk!
+They might be outdated, too. Use at your own risk!
 </pre>
 
 
