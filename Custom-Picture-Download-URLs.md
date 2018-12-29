@@ -8,8 +8,10 @@ When adding a custom download link, you'll probably need to use a few references
     + Example: `FireIce` (instead of "Fire // Ice")
 + **!corrected_name_lower!** &rarr; Corrected Card Name (lowercase)
     + Example: `fireice` (instead of "fire // ice")
-+ **!cardid!** &rarr; Card ID
++ **!cardid!** &rarr; Card ID (Gatherer Multiverse ID)
     + Example: `373549`
++ **!uuid!** &rarr; Universally Unique Identifier (by [mtgjson](https://mtgjson.com/docs.html))
+    + Example: `0b23cdc8-d413-4fb1-8470-474221b10fe2`
 + **!setcode!** &rarr; Three Letter Set Code
     + Example: `THS`
 + **!setcode_lower!** &rarr; Three Letter Set Code (lowercase)
