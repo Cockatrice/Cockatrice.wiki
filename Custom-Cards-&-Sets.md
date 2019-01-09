@@ -165,6 +165,12 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
 - `Kaijudo` (CCG) by *[Dead](https://github.com/DeadeyeN)*<br>
 [Website & Download](https://deadeyen.github.io/Kaijudo/)
 
+- `KeyForge` (?) by *[Jason200101](https://www.reddit.com/user/Jason200101)*<br>
+[Announcement & Information](https://www.reddit.com/r/KeyforgeGame/comments/a0ijqc/keyforge_on_cockatrice/) — [Download](https://mega.nz/#!AhxGXQ6L!UcWs0GLEaCSgnmvMlqwMbTMv1k32Q4gWx3eTAcBUOEg)
+
+- `KeyForge` (?) by *[This_meme_is_dank](https://www.reddit.com/user/This_meme_is_dank)*<br>
+[Announcement](https://www.reddit.com/r/Cockatrice/comments/acsgp8/any_interest_in_a_keyforge_xml/) — [Download missing as of now]()
+
 - `Lightseekers` (CCG) by [*Qriist*](https://www.reddit.com/u/Qriist)<br>
 [Download](https://od.lk/fl/OV8xNzM1OTQxOV8)
     - XML is automatically re-compiled and uploaded every Friday at 07:00 AM (UTC)
