@@ -1,12 +1,12 @@
 # FAQ & Troubleshooting (Servatrice server related)
 This page will list all frequently asked questions by the admins of Cockatrice servers (Servatrice) with appropriate answers, supplemented by a section about troubleshooting.
 
-[Frequently Asked Questions](#frequently-asked-questions) | [Troubleshooting](#troubleshooting)
+[Frequently Asked Questions](#frequently-asked-questions-faq) | [Troubleshooting](#troubleshooting)
 
 <br><br>
 
 #### Frequently Asked Questions (FAQ)
-* [Quick Start Guide "How to set up a server?"](https://github.com/Cockatrice/Cockatrice/wiki/Servatrice-FAQ---Troubleshooting/#newly-created-server-rooms-dont-show-up-in-the-server-tab)
+* [Quick Start Guide "How to set up a server?"](https://github.com/Cockatrice/Cockatrice/wiki/Servatrice-FAQ---Troubleshooting#quick-start-guide-how-to-set-up-a-server)
 
 ___
 ### Quick Start Guide "How to set up a server?"
