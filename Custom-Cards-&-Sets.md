@@ -2,7 +2,7 @@
 - [Adding Custom Cards](#to-add-your-own-custom-cards-follow-these-steps)
 - [Adding Custom Sets](#to-add-custom-sets-follow-these-steps)
 - [How to Fix your Card Database](#i-modified-my-cardsxml-and-it-isnt-working-properly)
-- [Custom Card Databases by the Community **(New)**](#custom-card-databases-by-the-community)
+- [Custom Card Databases by the Community](#custom-card-databases-by-the-community)
 
 ---
 
