@@ -10,7 +10,7 @@ When adding a custom download link, you'll probably need to use a few references
     + Example: `fireice` (instead of "fire // ice")
 + **!cardid!** &rarr; Card ID (Gatherer Multiverse ID)
     + Example: `373549`
-+ **!uuid!** &rarr; Universally Unique Identifier (by [mtgjson](https://mtgjson.com/docs.html))
++ **!uuid!** &rarr; Universally Unique Identifier (by [Scryfall](https://scryfall.com/))
     + Example: `0b23cdc8-d413-4fb1-8470-474221b10fe2`
 + **!setcode!** &rarr; Three Letter Set Code
     + Example: `THS`
