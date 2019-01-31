@@ -119,30 +119,75 @@ ____
 
 ### Using Docker
 
-docker-machine steps can be ignored completely if running on linux.
-```
-# OSX specific steps
-brew install protobuf cmake Caskroom/cask/dockertoolbox
-docker-machine create --driver virtualbox --virtualbox-memory 8192 main-docker
-eval $(docker-machine env main-docker)
+> Note: these instructions are only valid once [#3540](https://github.com/Cockatrice/Cockatrice/pull/3540) is merged.
 
-# for ubuntu, `alias docker='sudo docker'`
-mkdir mysql-db
-docker create -v "$PWD/mysql-db" --name servatrice-db mysql  /bin/true
-docker run --name servatrice-mysql -e MYSQL_ROOT_PASSWORD=password -p 3306:3306 --volumes-from servatrice-db -d mysql
-docker run -it --link servatrice-mysql:mysql --rm -v $(pwd)/servatrice/servatrice.sql:/tmp/import_database.sql mysql sh -c 'exec mysql -h"$MYSQL_PORT_3306_TCP_ADDR" -P"$MYSQL_PORT_3306_TCP_PORT" -uroot -p"$MYSQL_ENV_MYSQL_ROOT_PASSWORD"'
-> set @@global.sql_mode = '';
-> create database servatrice;
-> use servatrice;
-> source /tmp/import_database.sql
-> insert into servatrice.cockatrice_users (admin,name,password_sha512,active) values (1,'servatrice','jbB4kSWDmjaVzMNdU13n73SpdBCJTCJ/JYm5ZBZvfxlzbISbXir+e/aSvMz86KzOoaBfidxO0s6GVd8t00qC0TNPl+udHfECaF7MsA==',1);
-docker build -t servatrice .
-cp servatrice/servatrice.ini.example servatrice/servatrice.ini
-vim servatrice/servatrice.ini # configure mysql - hostname = servatrice-mysql, password = password
-docker run -it -d --link servatrice-mysql -v $(pwd)/servatrice/servatrice.ini:/tmp/servatrice.ini -p 4747:4747 servatrice --config /tmp/servatrice.ini --log-to-console
-Connect Cockatrice to $(docker-machine ip main-docker) port 4747.
-docker logs -f (container-name) #output from docker run
-```
+You can use Docker to set up the database and build Servatrice with possibly minimal hassle. 
+Follow these steps:
+
+#### 1. Database setup
+
+**1.1. Clone the Cockatrice repository locally**
+
+    git clone <repo_url>
+    cd Cockatrice
+
+**1.2. Create the containers to run the MySQL database**
+
+    docker create -v ./mysql-db --name servatrice-db mysql /bin/true
+    docker run --name servatrice-mysql -e MYSQL_ROOT_PASSWORD=password -p 3306:3306 --volumes-from servatrice-db -d mysql
+
+> Don't worry about the MySQL root password being `password`; this container is only visible internally within Docker.
+
+**1.3. Create and run a quick SQL script to set up the database schema**
+
+This script uses the `servatrice/servatrice.sql` schema file, with a header and footer to (respectively)
+create the database before running it, then populate it with the admin user after it is initialized.
+
+    echo "
+    create database servatrice;
+    use servatrice;
+    " > db_setup.sql
+    cat ./servatrice/servatrice.sql >> db_setup.sql
+    echo "
+    insert into servatrice.cockatrice_users (admin,name,password_sha512,active) values (1,'servatrice','jbB4kSWDmjaVzMNdU13n73SpdBCJTCJ/JYm5ZBZvfxlzbISbXir+e/aSvMz86KzOoaBfidxO0s6GVd8t00qC0TNPl+udHfECaF7MsA==',1);
+    " >> db_setup.sql
+
+Then, run it using this command:
+
+    docker run -i --link servatrice-mysql:mysql --rm mysql \
+        bash -c 'mysql -h"$MYSQL_PORT_3306_TCP_ADDR" -P"$MYSQL_PORT_3306_TCP_PORT" -uroot -p"$MYSQL_ENV_MYSQL_ROOT_PASSWORD" --wait' \
+        < db_setup.sql
+
+If it fails with MySQL status 111, wait a few seconds. The MySQL server may have still been starting up.
+
+#### 2. Servatrice server build and setup
+
+Once you have the database going, you can look at Servatrice itself.
+
+**2.1. Build Servatrice**
+
+    docker build -t servatrice .
+
+> This takes a LONG time.
+
+**2.2 Configure Servatrice**
+
+    cp ./servatrice/servatrice.ini.example servatrice.ini
+
+Then, edit `servatrice.ini` to your pleasure. Most importantly, make sure your database settings are as below:
+
+    hostname=servatrice-mysql
+    password=password
+
+**2.3 Run Servatrice**
+
+    docker run -it -d --link servatrice-mysql \
+        -v ./servatrice.ini:/tmp/servatrice.ini \
+        -p 4747:4747 \
+        --name servatrice \
+        servatrice --config /tmp/servatrice.ini --log-to-console
+
+That's it!
 
 ### Additional Servatrice Configuration Options
 Configuration file can be passed to the servatrice excutable with the '--config' parameter
