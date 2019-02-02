@@ -119,8 +119,6 @@ ____
 
 ### Using Docker
 
-> Note: these instructions are only valid once [#3540](https://github.com/Cockatrice/Cockatrice/pull/3540) is merged.
-
 You can use Docker to set up the database and build Servatrice with possibly minimal hassle. 
 Follow these steps:
 
@@ -182,7 +180,7 @@ Then, edit `servatrice.ini` to your pleasure. Most importantly, make sure your d
 **2.3 Run Servatrice**
 
     docker run -it -d --link servatrice-mysql \
-        -v ./servatrice.ini:/tmp/servatrice.ini \
+        --mount type=bind,source=$PWD/servatrice.ini,target=/tmp/servatrice.ini \
         -p 4747:4747 \
         --name servatrice \
         servatrice --config /tmp/servatrice.ini --log-to-console
