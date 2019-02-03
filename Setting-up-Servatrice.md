@@ -4,6 +4,7 @@ By default, servatrice requires no database connection to allow game play.  How 
 - [Updating Servatrice Configuration to use the Database](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-servatrice#updating-servatrice-configuration-to-use-the-database)
 - [User Authentication, Registration and Management](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-servatrice#user-authentication-registration-and-management)
 - [Using Docker](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-Servatrice#using-docker)
+- [Hosting servatrice on PaaS platforms like Heroku](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-Servatrice#hosting-servatrice-on-paas-platforms-like-heroku)
 - [Additional References](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-servatrice#additional-references)
 - [Additional Servatrice Configuration Options](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-servatrice#additional-servatrice-configuration-options)
 
@@ -186,6 +187,12 @@ Then, edit `servatrice.ini` to your pleasure. Most importantly, make sure your d
         servatrice --config /tmp/servatrice.ini --log-to-console
 
 That's it!
+
+### Hosting servatrice on PaaS platforms like Heroku
+
+Servatrice will respect the `PORT` and `DATABASE_URL` environmental variables, using them instead of a config file if present.
+When the `DATABASE_URL` variable is present, servatrice also assumes the `cockatrice` table prefix as well as `sql` mode for authentication and room creation.
+`DATABASE_URL` should be a full mysql connection string: ex. `mysql://user:pass@host.com/database`
 
 ### Additional Servatrice Configuration Options
 Configuration file can be passed to the servatrice excutable with the '--config' parameter
