@@ -1,7 +1,7 @@
 ## Background
 Since [#3545](https://github.com/Cockatrice/Cockatrice/pull/3545) was merged, Servatrice now allows users to connect using websockets instead of raw TCP streams. We can take advantage of this to allow clients to leverage SSL to protect sensitive information sent to the server, such as their password.
 
-## Iportant Notes
+## Important Notes
 * In order to prevent ban evasion, it's recommended that you use a copy of Servatrice compiled with QT 5.6 or newer. Older versions of QT don't provide some features used by Servatrice to determine the real IP of proxied users.
 * If you want to support non-ssl websockets, it is important to not allow unproxied connections, since a user could spoof their IP by sending an `X-Real-IP` header.
 * Please don't use the below configs as-is. There are parts which NEED to be changed to match your specific system.
