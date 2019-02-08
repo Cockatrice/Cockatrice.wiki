@@ -358,6 +358,7 @@ Before installing:
 
 The cards database has grown lately. So to be sure to correctly update it, you have to had swap on your Raspberry.
 So:
+***
 1- Edit the /etc/dphys-swapfile
 ```
 $ make package
