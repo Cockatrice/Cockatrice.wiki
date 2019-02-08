@@ -359,9 +359,9 @@ Before installing:
 The cards database has grown lately. So to be sure to correctly update it, you have to had swap on your Raspberry.
 So:
 1- Edit the /etc/dphys-swapfile
-...
-# sudo /etc/dphys-swapfile
-...
+```
+$ make package
+```
 2- Uncomment the CONF_SWAPFILE=/var/swap line.
 3- Uncomment the CONF_SWAPFACTOR=2 line.
 4- Check that the CONF_SWAPSIZE=800 line is commented.
