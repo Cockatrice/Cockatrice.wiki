@@ -356,9 +356,8 @@ In order to install Cockatrice (or Servatrice) on the Raspberry Pi you will need
 
 Before installing:
 
-The cards database has grown lately. So to be sure to correctly update it, you have to had swap on your Raspberry.
-So:
-***
+The cards database has grown lately. So to be sure to correctly update it, you have to had swap on your Raspberry.<br>
+So:<br>
 1- Edit the /etc/dphys-swapfile
 ```
 $ make package
