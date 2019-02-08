@@ -356,16 +356,18 @@ In order to install Cockatrice (or Servatrice) on the Raspberry Pi you will need
 
 Before installing:
 
-The cards database has grown lately. So to be sure to correctly update it, you have to had swap on your Raspberry.<br>
-So:<br>
+The cards database has grown lately and Oracle needs more memory. So to be sure to correctly update your database, you have to had swap on your Raspberry. So:<br>
 1- Edit the /etc/dphys-swapfile
 ```
-$ make package
+$ sudo vi /etc/dphys-swapfile
 ```
-2- Uncomment the CONF_SWAPFILE=/var/swap line.
-3- Uncomment the CONF_SWAPFACTOR=2 line.
-4- Check that the CONF_SWAPSIZE=800 line is commented.
+2- Uncomment the CONF_SWAPFILE=/var/swap line.<br>
+3- Uncomment the CONF_SWAPFACTOR=2 line.<br>
+4- Check that the CONF_SWAPSIZE=800 line is commented.<br>
 5- Restart the swap process.
+```
+$ sudo vi /etc/dphys-swapfile
+```
 
 Install dependencies:
 ```
