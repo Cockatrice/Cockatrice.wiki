@@ -354,6 +354,14 @@ Alternatively, you can install Cockatrice directly:
 
 In order to install Cockatrice (or Servatrice) on the Raspberry Pi you will need to be running raspbian stretch. Due to the amount of memory that is required in order to compile the application you will also need to make sure you have at least 2GB of swap space configured.  If you are unfamiliar with how to increase your swap file size on the Raspberry Pi one decent article available is located at http://raspberrypimaker.com/adding-swap-to-the-raspberrypi/ .
 
+Before installing:
+
+The cards database has grown lately. So to be sure to correctly update it, you have to had swap on your Raspberry.
+So:
+1- Edit the /etc/dphys-swapfile
+# sudo /etc/dphys-swapfile
+
+2- 
 Install dependencies:
 ```
 # apt install build-essential g++ cmake git
