@@ -235,4 +235,6 @@ In this section, you can see some of the awesome themes our players have created
 
 * [Kitchen Table - by Yami](http://www.mediafire.com/file/s9ie7bx1e1df1z4/Kitchen+Table+-+by+Yami.zip) | [Screenshots](http://i.imgur.com/oUzyrMB.jpg)
 
+* [Night - by TheRogueGrunt](https://drive.google.com/file/d/1PppH83zgw5tkrab0UE4XURzulU1XAl-v/view?usp=sharing) | [Screenshots](https://i.imgur.com/okqnrDs.jpg) | Made with bits and pieces of most of the other themes with a handful of new images, so kudos to those people.
+
 Feel free to mix and match assets from themes.
