@@ -47,7 +47,8 @@ Now, we need to tell nginx where to listen for incoming connections. This is don
 
 ```nginx
 server {
-    # Our server needs to accept connections using ssl on port 443, so we using the listen directive to declare that:
+    # Our server needs to accept connections using ssl on port 443,
+    # so we using the listen directive to declare that:
     listen 443 ssl;
 
     # Here, we specify the hostname of this server. Yours WILL be different
