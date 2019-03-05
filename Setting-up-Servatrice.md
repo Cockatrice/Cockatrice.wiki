@@ -103,18 +103,28 @@ insert into servatrice.cockatrice_users (admin,name,password_sha512,active) valu
 ```
 
 * _**Note**_: Passwords in the servatrice database are stored using an SHA / salted hash. You can **NOT** simply add the users password in clear text into the database as it will not properly be hashed and result in user authentication failures.  The following PHP based function can be used to convert user passwords to hashed values that can then be used to insert into the database user account information.
-```
-function crypt_password($password, $salt = ''){
-                if ($salt == '') {
-                        $saltChars = 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890';
-                        for ($i = 0; $i < 16; ++$i)
-                        $salt .= $saltChars[rand(0, strlen($saltChars) - 1)];
-                }
-                $key = $salt . $password;
-                for ($i = 0; $i < 1000; ++$i)
-                $key = hash('sha512', $key, true);
-                return $salt . base64_encode($key);
+```php
+function crypt_password($password, $salt = '') {
+    if ($salt == '') {
+        /* A salt is a 16-char random string that needs to be generated only the first time the
+         * password is hashed. If no salt has been externally provided, we generate one here.
+         */
+        $saltChars = 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890';
+        for ($i = 0; $i < 16; ++$i) {
+            $salt .= $saltChars[rand(0, strlen($saltChars) - 1)];
         }
+    }
+    // the salt gets prepended to the user-provided password
+    $key = $salt . $password;
+    for ($i = 0; $i < 1000; ++$i) {
+        // 1000 rounds of sha512
+        $key = hash('sha512', $key, true);
+    }
+    /* The hashed password can contain binary, unreadable characters. To avoid problems
+     * in storing it, we get its base64 representation. The plaintext salt used is prepended
+     * in order to be able to recalculate the same hash when checking the user password.
+    return $salt . base64_encode($key);
+}
 ```
 ____
 
