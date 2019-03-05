@@ -123,6 +123,7 @@ function crypt_password($password, $salt = '') {
     /* The hashed password can contain binary, unreadable characters. To avoid problems
      * in storing it, we get its base64 representation. The plaintext salt used is prepended
      * in order to be able to recalculate the same hash when checking the user password.
+     */
     return $salt . base64_encode($key);
 }
 ```
