@@ -5,7 +5,7 @@
 Would you like to see Cockatrice translated in your own language?<br>
 Would you like to add that one missing word for your localization?<br>
 Would you like to edit some wrong spelling in your localization?<br>
-Are the `ALT` Shortcuts for menus and buttons messed up for your language?<br>
+Are the <kbd>ALT</kbd> Shortcuts for menus and buttons messed up for your language?<br>
 
 **Do it/fix it yourself!**<br>
 
