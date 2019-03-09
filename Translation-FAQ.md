@@ -121,7 +121,7 @@ More information, guides and tutorials can be found here: [Transifex Documentati
 ___
 
 Feel always free to contact and join us at:<br>
-[GitHub](https://github.com/Cockatrice/Cockatrice) | [Gitter Chat](https://gitter.im/Cockatrice/Cockatrice) | [Reddit](https://www.reddit.com/r/Cockatrice/) | Or try to catch us on a server...
+[GitHub](https://github.com/Cockatrice/Cockatrice) | [Discord Chat](https://discord.gg/3Z9yzmA) | [Gitter Chat](https://gitter.im/Cockatrice/Cockatrice) | [Reddit](https://www.reddit.com/r/Cockatrice/) | Or try to catch us on a server...
 
 You can also write us a message on [Transifex](https://www.transifex.com/projects/p/cockatrice/) for sure.
 
