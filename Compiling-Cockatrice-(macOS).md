@@ -5,24 +5,29 @@
 ```
 
 # Compiling On macOS
-To compile Cockatrice on macOS you need to first install the dependencies with [Homebrew](http://brew.sh/)
 
-For just Cockatrice: `brew install cmake protobuf qt5 git`.
+1) To compile Cockatrice on macOS you need to first **install the dependencies manager**, [Homebrew](http://brew.sh/).
 
-For both Cockatrice & Servatrice: `brew install cmake protobuf qt5 git libgcrypt --with-mysql`. Note that this requires compiling mysql, which can take a long time. It may be easier to use the servatrice docker container instead.
+2) Install the dependencies:
+    - Cockatrice: **`brew install cmake protobuf qt5 git`**
+    - Cockatrice & Servatrice: **`brew install cmake protobuf qt5 git libgcrypt --with-mysql`**
+        - Note that this requires compiling mysql, which can take a long time. It may be easier to use the servatrice docker container instead.
 
-Use Git to download the source code:
+3) Download the Cockatrice source code:
 ```bash
 cd ~
 git clone https://github.com/Cockatrice/Cockatrice
 cd Cockatrice
 ```
 
-To build, you'll need to tell CMake where QT is located. This will be something like `/usr/local/Cellar/qt/5.8.1` The exact version number may differ, check the version you have installed.
+4) Determine the location of Qt on your system.
+    - **`ls /usr/local/Cellar/qt/`** will give you a number (5.9.2, 5.12.1, etc.)
+
+5) 
 ```bash
 mkdir build
 cd build
-QT5_DIR="/usr/local/Cellar/qt/5.8.1"
+QT5_DIR="/usr/local/Cellar/qt/NUMBER_FOUND_IN_STEP_4"
 cmake .. -DWITH_SERVER=0 -DCMAKE_PREFIX_PATH=$QT5_DIR/  # Use -DWITH_SERVER=1 to include servatrice.
 make -j
 make package
@@ -31,6 +36,7 @@ open Cockatrice*.dmg
 
 You can then install the application from the dmg as normal.
 
+**ADVANCED**
 ## About using Qt's official packages
 If you plan to use Qt's official packages from https://www.qt.io/download-open-source/ to build servatrice, you'll get an error when building the package. This is due to the fact that the Qt's Mysql plugin is built with an hardcoded path that needs to be fixed depending on where MySql / MariaDB has been installed on your box.
 
