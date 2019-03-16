@@ -31,7 +31,7 @@ The windows compiling instructions have been tested successfully using a Windows
     > To resolve edit `C:\program files (x86)\GnuWin32\include\zconf.h` with admin rights.<br>
     > At line #287 and change `#if 1` to `#ifdef HAVE_UNISTD_H`
 
-07. [OpenSSL for Windows 1.0.2n](https://slproweb.com/download/Win32OpenSSL-1_0_2n.exe)
+07. [OpenSSL for Windows 1.0.2r](https://slproweb.com/download/Win64OpenSSL-1_0_2r.exe)
 
     > Win32 Open-SSL (**NOT** Light version)<br>
     > Avoid version 1.1.x as it is [not compatible with Qt right now](https://bugreports.qt.io/browse/QTBUG-52905)
