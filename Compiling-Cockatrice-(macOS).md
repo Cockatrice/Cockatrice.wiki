@@ -1,8 +1,5 @@
 [&nbsp; &larr; Back to Compiling Overview](/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice)
 
-```
-⚠ "OS X" and "Mac OS" are legacy terms of former versions of the Apple OS! ⚠
-```
 
 # Compiling On macOS
 
@@ -23,7 +20,7 @@ cd Cockatrice
 4) Determine the location of Qt on your system.
     - **`ls /usr/local/Cellar/qt/`** will give you a number (5.9.2, 5.12.1, etc.)
 
-5) 
+5) Make the installer and open it
 ```bash
 mkdir build
 cd build
