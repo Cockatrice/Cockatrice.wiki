@@ -4,7 +4,7 @@
 These images were NOT built by the Cockatrice core developers, and are unsupported.<br>
 
 They might be outdated, too. Use at your own risk!
-For comparison, check the newest official release here: [Latest Release](https://github.com/Cockatrice/Cockatrice/releases/latest)
+For comparison, check the newest official + stable release here: [Latest Release](https://github.com/Cockatrice/Cockatrice/releases/latest)
 </pre>
 
 
@@ -12,6 +12,7 @@ For comparison, check the newest official release here: [Latest Release](https:/
     - [Debian/Ubuntu](#debianubuntu)<br>
     - [Fedora](#fedora)<br>
     - [Flatpak](#flatpak)<br>
+    - [Homebrew Cask on Linux](#homebrew-cask-on-linux)<br>
 
 - **macOS**<br>
     - [Homebrew Cask](#homebrew-cask)
@@ -57,6 +58,14 @@ Then install the `Cockatrice` bundle:
 ```
 $ flatpak install flathub io.github.Cockatrice.cockatrice
 ```
+
+<br>
+
+
+### Homebrew Cask on Linux ###
+
+See https://docs.brew.sh/Homebrew-on-Linux for setup.<br>
+Then read the [Homebrew Cask](#homebrew-cask) section below for the Cockatrice installation.
 
 <br>
 
