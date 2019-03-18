@@ -40,6 +40,8 @@ They can be installed either through `dnf` or `GNOME Software`.
 
 ### Flatpak ###
 
+<a href='https://flathub.org/apps/details/io.github.Cockatrice.cockatrice'><img width='240' alt='Download Cockatrice on Flathub' src='https://flathub.org/assets/badges/flathub-badge-en.svg'/></a>
+
 >Flatpak is already included in recent versions of `Endless OS` and `Linux Mint` for example!
 
 Cockatrice is available as .flatpak bundle for *stable releases*, hosted on [Flathub](https://flathub.org/apps/details/io.github.Cockatrice.cockatrice).<br>
