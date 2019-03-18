@@ -1,5 +1,9 @@
 [&nbsp; &larr; Back to Compiling Overview](/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice)
 
+> **TODO:** <br>
+> Instructions miss xz support (oracle)<br>
+> Instructions are for compiling a 32bit version only
+
 # Compiling On Windows
 
 The windows compiling instructions have been tested successfully using a Windows 7 SP1 and Windows 10 computer when using Visual Studio 2017 community editions.
