@@ -1,14 +1,14 @@
 [&nbsp; &larr; Back to Compiling Overview](/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice)
 
 # Compiling On Linux
-[Arch](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#arch-linux) | 
-[CentOS](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#centos-linux) | 
-[Debian](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#debian-linux) | 
-[Fedora](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#fedora-linux) | 
-[Gentoo](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#gentoo-linux) | 
+[Arch](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#arch) | 
+[CentOS](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#centos) | 
+[Debian](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#debian) | 
+[Fedora](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#fedora) | 
+[Gentoo](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#gentoo) | 
 [Raspberry Pi](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#raspberry-pi) |
-[Sabayon](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#sabayon-linux) | 
-[Ubuntu](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#ubuntu-linux) 
+[Sabayon](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#sabayon) | 
+[Ubuntu](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#ubuntu) 
 
 <br>
 
@@ -16,14 +16,17 @@
 >- Add freebsd (https://github.com/Cockatrice/Cockatrice/issues/2482)<br>
 >"Just a note that I've added this to FreeBSD Ports and the Package for this is being built by the FreeBSD packaging system. Works great and does all the things."
 >
-> - Include flatpak hint: https://github.com/Cockatrice/Cockatrice/wiki/Unofficial-Developer-Builds#flatpak
+> - Include flatpak hint: https://github.com/Cockatrice/Cockatrice/wiki/Unofficial-Developer-Builds#flatpak<br>
+(Maybe also https://github.com/Cockatrice/Cockatrice/wiki/Unofficial-Developer-Builds#homebrew-cask-on-linux)
 
 <br>
 
-## Note
+### Note
 All command lines indicated by `$` are to be run as a normal user, while `#` requires root privilege, for example by prefacing it with `sudo` or executing through `sudo sh -c 'command'` or `su -c 'command'`.
 
-## Arch Linux
+<br>
+
+## Arch
 You can compile the newest Cockatrice version on Archlinux by using the AUR package [cockatrice-client-git](https://aur.archlinux.org/packages/cockatrice-client-git/).
 
 ```
@@ -33,9 +36,10 @@ cd cockatrice-client-git
 extra-x86_64-build
 sudo pacman -U cockatrice-*.pkg.tar.xz
 ```
-<br><br>
 
-## CentOS Linux
+<br>
+
+## CentOS
 
 Install the dependencies:
 
@@ -92,9 +96,10 @@ Install the client/server components:
 
 The client will install to the `/usr/local/bin/` folder.<br>
 Icons for the client *should* be created in your Gnome Menu as well.
-<br><br>
 
-## Debian Linux
+<br>
+
+## Debian
 
 Install dependencies:
 ```
@@ -135,9 +140,10 @@ $ make -j 4
 >```
 ># apt install cmake
 >```
+
 <br>
 
-## Fedora Linux
+## Fedora
 
 Fedora 24 and up include Cockatrice packages in its [official repositories](https://apps.fedoraproject.org/packages/cockatrice) (maintained by [subpop](https://github.com/subpop)).<br>
 They can be installed either through `dnf` or `GNOME Software`.
@@ -181,7 +187,9 @@ qt.*.debug=false
 
 [https://ask.fedoraproject.org/en/question/87522/qt-56-qdebug-and-qlog-no-longer-work/](https://ask.fedoraproject.org/en/question/87522/qt-56-qdebug-and-qlog-no-longer-work/)
 
-## Gentoo Linux
+<br>
+
+## Gentoo
 
 Install dependencies:
 ```
@@ -204,9 +212,54 @@ When `cmake` finishes, it's all downhill from there:
 $ make -j 4
 # make install
 ```
+
 <br>
 
-## Sabayon Linux
+## Raspberry Pi
+
+In order to install Cockatrice (or Servatrice) on the Raspberry Pi you will need to be running Raspbian Stretch. Due to the amount of memory that is required in order to compile the application you will also need to make sure you have at least 2GB of swap space configured.  If you are unfamiliar with how to increase your swap file size on the Raspberry Pi one decent article available is located at http://raspberrypimaker.com/adding-swap-to-the-raspberrypi.
+
+Before installing:
+
+The cards database has grown lately and Oracle needs now more memory. So to be sure to correctly update your database, you have to had swap on your Raspberry. So, to have dynamic swap, let's do that:<br><br>
+1- Edit the /etc/dphys-swapfile
+```
+$ sudo vi /etc/dphys-swapfile
+```
+2- Uncomment the **CONF_SWAPFILE=/var/swap** line.<br>
+3- Uncomment the **CONF_SWAPFACTOR=2** line.<br>
+4- Check that the **CONF_SWAPSIZE=100** line stays commented.<br>
+5- Restart the swap process.
+```
+$ sudo /etc/init.d/dphys-swapfile restart
+```
+
+Install dependencies:
+```
+# apt install build-essential g++ cmake git
+# apt install libprotobuf-dev protobuf-compiler
+# apt install qt5-default qtbase5-dev-tools libqt5websockets5 libqt5websockets5-dev
+# apt install libmariadb-dev-compat qttools5-dev-tools libqt5svg5-dev qtmultimedia5-dev libqt5sql5-mysql
+```
+
+Download and build the sources:
+```
+$ git clone git://github.com/Cockatrice/Cockatrice
+$ cd Cockatrice
+$ mkdir build
+$ cd build
+$ cmake ..
+$ make
+# make install
+```
+
+Once completed, it is recommended to restart your Raspberry Pi.  This will allow for the X Windows manager to shutdown properly and upon restart add the Cockatrice application shortcut to the Games menu.
+
+>NOTE: If you would like to install both cockatrice (client) and servatrice (server) run the command ```cmake -DWITH_SERVER=1 ..``` in place of ```cmake ..```
+
+<br>
+
+## Sabayon
 
 Install dependencies:
 >Sabayon does not have `gcc` or `cmake` installed by default, so you'll need to install those as well.
@@ -230,9 +283,10 @@ When `cmake` finishes, it's all downhill from there:
 $ make -j 4
 # make install
 ```
+
 <br>
 
-## Ubuntu Linux
+## Ubuntu
 [Ubuntu 14.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#ubuntu-14xx) |
 [Ubuntu 16.xx,17.xx,18.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#ubuntu-16xx17xx18xx)
 
@@ -298,6 +352,8 @@ Alternatively, you can install Cockatrice directly:
 ># apt remove appmenu-qt5
 >```
 
+<br>
+
 ### Ubuntu 16.xx,17.xx,18.xx
 
 These instructions have been tested on:
@@ -358,47 +414,3 @@ Alternatively, you can install Cockatrice directly:
 ```
 # make install
 ```
-
-<br>
-
-## Raspberry Pi
-
-In order to install Cockatrice (or Servatrice) on the Raspberry Pi you will need to be running Raspbian Stretch. Due to the amount of memory that is required in order to compile the application you will also need to make sure you have at least 2GB of swap space configured.  If you are unfamiliar with how to increase your swap file size on the Raspberry Pi one decent article available is located at http://raspberrypimaker.com/adding-swap-to-the-raspberrypi.
-
-Before installing:
-
-The cards database has grown lately and Oracle needs now more memory. So to be sure to correctly update your database, you have to had swap on your Raspberry. So, to have dynamic swap, let's do that:<br><br>
-1- Edit the /etc/dphys-swapfile
-```
-$ sudo vi /etc/dphys-swapfile
-```
-2- Uncomment the **CONF_SWAPFILE=/var/swap** line.<br>
-3- Uncomment the **CONF_SWAPFACTOR=2** line.<br>
-4- Check that the **CONF_SWAPSIZE=100** line stays commented.<br>
-5- Restart the swap process.
-```
-$ sudo /etc/init.d/dphys-swapfile restart
-```
-
-Install dependencies:
-```
-# apt install build-essential g++ cmake git
-# apt install libprotobuf-dev protobuf-compiler
-# apt install qt5-default qtbase5-dev-tools libqt5websockets5 libqt5websockets5-dev
-# apt install libmariadb-dev-compat qttools5-dev-tools libqt5svg5-dev qtmultimedia5-dev libqt5sql5-mysql
-```
-
-Download and build the sources:
-```
-$ git clone git://github.com/Cockatrice/Cockatrice
-$ cd Cockatrice
-$ mkdir build
-$ cd build
-$ cmake ..
-$ make
-# make install
-```
-
-Once completed, it is recommended to restart your Raspberry Pi.  This will allow for the X Windows manager to shutdown properly and upon restart add the Cockatrice application shortcut to the Games menu.
-
->NOTE: If you would like to install both cockatrice (client) and servatrice (server) run the command ```cmake -DWITH_SERVER=1 ..``` in place of ```cmake ..```
