@@ -1,9 +1,10 @@
 [&nbsp; &larr; Back to Compiling Overview](/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice)
 
-<pre>
-These images were NOT built by the Cockatrice core developers, and are unsupported.
+<br><pre>
+These images were NOT built by the Cockatrice core developers, and are unsupported.<br>
 
 They might be outdated, too. Use at your own risk!
+For comparison, check the newest official release here: [Latest Release](https://github.com/Cockatrice/Cockatrice/releases/latest)
 </pre>
 
 
