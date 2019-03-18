@@ -4,7 +4,7 @@
 These images were NOT built by the Cockatrice core developers, and are unsupported.<br>
 
 They might be outdated, too. Use at your own risk!
-For comparison, check the newest official + stable release here: [Latest Release](https://github.com/Cockatrice/Cockatrice/releases/latest)
+For comparison, check the newest releases here: [Official Releases](https://github.com/Cockatrice/Cockatrice/releases)
 </pre>
 
 
