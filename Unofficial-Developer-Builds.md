@@ -11,6 +11,7 @@ For comparison, check the newest official + stable release here: [Latest Release
 - **Linux**<br>
     - [Debian/Ubuntu](#debianubuntu)<br>
     - [Fedora](#fedora)<br>
+    - [Arch](#Arch)<br>
     - [Flatpak](#flatpak)<br>
     - [Homebrew Cask on Linux](#homebrew-cask-on-linux)<br>
 
@@ -31,6 +32,7 @@ Ubuntu 16.04 LTS | [Download](https://gitlab.tetrarch.co/cockatrice/cockatrice/b
 Ubuntu 17.10 | [Download](https://gitlab.tetrarch.co/cockatrice/cockatrice/builds/artifacts/master/download?job=build_rc_1710) | N/A 
 Debian Stretch | [Download](https://gitlab.tetrarch.co/cockatrice/cockatrice/builds/artifacts/master/download?job=build_rc_stretch) | N/A 
 
+<br>
 
 ### Fedora ###
 
@@ -39,6 +41,14 @@ Debian Stretch | [Download](https://gitlab.tetrarch.co/cockatrice/cockatrice/bui
 <br>
 They can be installed either through `dnf` or `GNOME Software`.
 
+<br>
+
+### Arch ###
+
+*Stable releases* of Cockatrice are available in the [official AUR (Arch user repositories)](https://aur.archlinux.org/packages/cockatrice-client-git/).<br>
+*Maintained by: [FFY00](https://github.com/FFY00)*<br>
+
+<br>
 
 ### Flatpak ###
 
@@ -61,13 +71,15 @@ $ flatpak install flathub io.github.Cockatrice.cockatrice
 
 <br>
 
-
 ### Homebrew Cask on Linux ###
 
 See https://docs.brew.sh/Homebrew-on-Linux for setup.<br>
 Then read the [Homebrew Cask](#homebrew-cask) section below for the Cockatrice installation.
 
 <br>
+
+---
+
 
 ### Homebrew Cask ###
 
