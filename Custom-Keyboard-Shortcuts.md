@@ -1,3 +1,8 @@
+>**TODO:**<br>
+>Update screens/description with new table style in settings for adjusting shorcuts
+
+<br>
+
 If you're looking to change up the default shortcuts in client, you find the options to do so under Settings → Shortcuts.<br><br>
 Here is some relevant information that can help you.
 
