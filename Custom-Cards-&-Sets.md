@@ -1,3 +1,8 @@
+>**TODO:**<br>
+>Adjust explanation regarding to new xml format, see https://github.com/Cockatrice/Cockatrice/pull/3511
+
+<br>
+
 - [Adding Custom Card Art](#to-add-custom-art-for-cards-the-easiest-way-is-to-use-the-custom-folder)
 - [Adding Custom Cards](#to-add-your-own-custom-cards-follow-these-steps)
 - [Adding Custom Sets](#to-add-custom-sets-follow-these-steps)
