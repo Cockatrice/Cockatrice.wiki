@@ -1,10 +1,7 @@
->**TODO:**<br>
->Adjust explanation regarding to new xml format, see https://github.com/Cockatrice/Cockatrice/pull/3511
-
-<br>
 
 - [Adding Custom Card Art](#to-add-custom-art-for-cards-the-easiest-way-is-to-use-the-custom-folder)
-- [Adding Custom Cards](#to-add-your-own-custom-cards-follow-these-steps)
+- [Adding Custom Cards: Cockatrice v4 format](#to-add-your-own-custom-cards-follow-these-steps)
+- [Adding Custom Cards: old Cockatrice v3 format](#custom-cards-for-old-v3-format)
 - [Adding Custom Sets](#to-add-custom-sets-follow-these-steps)
 - [How to Fix your Card Database](#i-modified-my-cardsxml-and-it-isnt-working-properly)
 - [Custom Card Databases by the Community](#custom-card-databases-by-the-community)
@@ -34,8 +31,149 @@
 2) When you're in the folder, create a new XML file and give it a name starting with a number.
 * Example: `01.customcards.xml`
 
-3) In this new file you've made, start with the following information:
+3) Open this file with a decent text editor that supports UTF-8 like [Notepad++](https://notepad-plus-plus.org/) or [Sublime Text](https://www.sublimetext.com/). Dumb editors like Windows's notepad will break on special characters and vowels with accent marks. In this new file you've made, start with the following information:
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<cockatrice_carddatabase version="4">
+  <sets>
+  ...
+  </sets>
+  <cards>
+  ...
+  </cards>
+</cockatrice_carddatabase>
 ```
+
+4) Define new sets in the card database. If all the cards will be defined as part of sets that already exists on another card database, the sets don't need to be declared again.
+For each set that you want to define, inside the `<sets>...</sets>` section add a new set definition:
+```xml
+<set>
+  <name>XXX</name>
+  <longname>My awesome custom card set</longname>
+  <settype>Custom</settype>
+  <releasedate>2019-04-20</releasedate>
+</set>
+```
+
+The following information will give you assistance in filling in the set fields you see above:
+
+* Place the set code in between the <kbd>name</kbd> tags. Set codes are usually a short 3-4 characters identification code.
+
+* Place a longer set description between the <kbd>longname</kbd> tags.
+
+* State the set type between the <kbd>settype</kbd> tags, eg. Core, Expansion or Promo. This information can be useful to sort or filter sets in the set editor.
+
+* Place the set release date between the <kbd>releasedate</kbd> tags; ensure it is in the yyyy-mm-dd format. This information can be useful to sort or filter sets in the set editor.
+
+5) Add custom cards by adding one <kbd>card</kbd> tag for each card inside the `<cards>...</cards>` section:
+```xml
+<card>
+  <name>Card name</name>
+  <text>Card description and oracle text, including actions, effects, etc..</text>
+  <token>1</token>
+  <cipt>1</cipt>
+  <upsidedown>1</upsidedown>
+  <tablerow>3</tablerow>
+  <set rarity="common" uuid="12345678-abcd-1234-abcd-1234567890ab" num="42" muid="123456" picurl="http://.../image.jpg">XXX</set>
+  <related>Another card name</related>
+  <reverse-related>Another card name</reverse-related>
+  <prop>
+    <layout>normal</layout>
+    <side>front</side>
+    <type>Instant</type>
+    <maintype>Instant</maintype>
+    <manacost>R</manacost>
+    <cmc>1</cmc>
+    <colors>R</colors>
+    <coloridentity>R</coloridentity>
+    <pt>0/2</pt>
+    <loyalty>4</loyalty>
+    <format-standard>legal</format-standard>
+    <format-commander>legal</format-commander>
+    <format-modern>legal</format-modern>
+    <format-pauper>legal</format-pauper>
+  </prop>
+</card>
+```
+
+The following information will give you assistance in filling in the card fields you see above:
+* Place the card's name in between the <kbd>name</kbd> tags.
+
+* Place the card's description and oracle text (including actions, effects, etc..) in between the <kbd>text</kbd> tags.
+
+* If the card is a token (thus a card that can't be played in a deck and is created somehow by other card interactions), place a '1' in between the <kbd>token</kbd> tags. If not, then you must remove this tag.
+
+* If the card comes into play tapped, place a '1' in between the <kbd>cipt</kbd> tags. If not, then you must remove this tag.
+
+* If the card's picture must be shown upside down (eg. flip cards), place a '1' in between the <kbd>upsidedown</kbd> tags. If not, then you must remove this tag.
+
+* Place the corresponding number, as found below, in between the <kbd>tablerow</kbd> tags to allow the card to appear in the correct row in game: 
+
+  * **0** → lands
+  * **1** → non-creature, non-land permanents (like Planeswalkers, Enchantments, and Artifacts)
+  * **2** → creatures (this includes all cards that have the "creature" type like "Enchantment Creature")
+  * **3** → non-permanent cards (like Instants and Sorceries)
+
+* For each set this card appears in, add a correspondent <kbd>set</kbd> tag. You need to add at least one <kbd>set</kbd> tag on a card to actually exists. The minimal set declaration must contain at least the set code:
+```
+  <set>XXX</set>
+``` 
+
+* Optional attributes can be used to add specific informations about the card in that set.
+These are the attributes that are commonly used:
+
+| Attribute name | Description |
+|:--- |:---:|
+| rarity | A textual description of the card's rarity in that set. This information can be useful to sort or filter cards in the deck editor. Common values are <kbd>rare</kbd>, <kbd>uncommon</kbd>, <kbd>common</kbd>. |
+| uuid | A [universally unique identifier](https://www.wikipedia.org/wiki/Universally_unique_identifier) of this card in this set that must be unique for every single card. This can be used to reference the card on external resources, eg. to load a card picture from a website. |
+| num | The card's collector number in the set. This can be used to reference the card on external resources, eg. to load a card picture from a website. |
+| muid | The card's multiverse id. This is a special code assigned to each card in a specific game (MtG). |
+| picurl | The complete URL (including the protocol prefix, eg. http://) to a picture of this card. This url will be used to download the card picture. |
+
+* If the card can create or transform itself into another card (eg. create a token or flip), you can add one or more <kbd>related</kbd> tags, adding the related card name inside the tag.
+
+* Instead, if the card can be created by another card (eg. this card is a token that can be created by another card), you can add one or more <kbd>reverse-related</kbd> tags, adding the reverse-related card name inside the tag.
+
+* There's no need to create both relationships between 2 cards. You just need to add the <kbd>related</kbd> tag to the original card (eg. a Sorcery that spawn tokens) _or_ the <kbd>reverse-related</kbd> tag to the token card, but not both.
+
+* Card relations can accept these optional attributes:
+
+| Attribute name | Description |
+|:--- |:---:|
+| count | The number of cards that will be created; eg. for a card that creates three equal tokens, set it to 3 ) |
+| attach | If the created card must be attached to the original card, set it to <kbd>attach</kbd> |
+| exclude | If you want the "Create all related cards" action to exclude this card from being created, set it to <kbd>exclude</kbd> |
+
+* All the generic card properties are nested inside the <kbd>prop</kbd> tag.
+Each property is represented by a new tag that must be added inside the <kbd>prop</kbd> tag and contain a value.
+These are the properties that are normally used:
+
+| Property name | Description |
+|:--- |:---:|
+| layout | The card layout, eg. <kbd>normal</kbd>, <kbd>split</kbd>, <kbd>transform</kbd> |
+| side | For normal cards this property defaults to <kbd>front</kbd>. Set it to <kbd>back</kbd> to specify that this card is the back side of another card. |
+| type | The full type of the card, eg. Legendary Creature — Spirit Cleric |
+| maintype | The main type of the card, eg. Creature |
+| manacost | Card mana cost, eg. 1WU |
+| cmc | Card converted mana cost, eg. 3 |
+| colors | card colors, eg. UW. If your card is colorless, then you may safely omit this tag. |
+| coloridentity | Card color identity, eg. WU. If your card is colorless, then you may safely omit this tag. |
+| pt | Card's power/toughness. If the card doesn't have a p/t, you may safely omit this tag. |
+| loyalty | Card's starting loyalty total. If the card doesn't have a starting loyalty, you may safely omit this tag. |
+| format-* | Specify that the card is legal of that game format, where <kbd>*</kbd> is the game format, eg. <kbd>standard</kbd>, <kbd>modern</kbd>. The property value must be <kbd>legal</kbd>. You can add one or more <kbd>format-*</kbd> tags for each format |
+
+5) Once you've saved this database and are ready for it to be used by the client, restart Cockatrice.
+* Please note that you may only have up to **25 additional databases** and they are loaded in numerical/alphabetical order. (If there's a card in database `01.custom.xml` and you have the same card name in `02.custom.xml`, then it will load the card from the 01 database and ignore the 02 databases' version of the card.)
+
+***
+
+### Custom cards for old v3 format.
+
+* Cockatrice version before 2.7 only supported the "version 3" card database format.
+* This section describes the how to create a card database using the old format.
+
+1) Create a new card database file and start with the following information:
+```xml
 <cockatrice_carddatabase version="3">
   <cards>
   ...
@@ -43,8 +181,8 @@
 </cockatrice_carddatabase>
 ```
 
-4) To add your custom cards, replace the `...` with as many <kbd>card</kbd> tags as necessary, found below.
-```
+2) To add your custom cards, replace the `...` with as many <kbd>card</kbd> tags as necessary, found below.
+```xml
 <card>
     <name></name>
     <set picURL=""></set>
@@ -93,9 +231,6 @@ The following information will give you assistance in filling in the card fields
 * If your card is a token (thus a card that can't be played in a deck and is created somehow by other card interactions), place a '1' in between the <kbd>token</kbd> tags. If not, then you may safely remove this tag.
 
 * If your card comes into play tapped, place a '1' in between the <kbd>cipt</kbd> tags. If not, then you may safely remove this tag.
-
-5) Once you've saved this database and are ready for it to be used by the client, restart Cockatrice.
-* Please note that you may only have up to **25 additional databases** and they are loaded in numerical/alphabetical order. (If there's a card in database `01.custom.xml` and you have the same card name in `02.custom.xml`, then it will load the card from the 01 database and ignore the 02 databases' version of the card.)
 
 ***
 
