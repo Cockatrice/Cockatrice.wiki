@@ -13,14 +13,18 @@ For comparison, check the newest releases here: [Official Releases](https://gith
     - [Fedora](#fedora)<br>
     - [Arch](#Arch)<br>
     - [Flatpak](#flatpak)<br>
-    - [Homebrew Cask on Linux](#homebrew-cask-on-linux)<br>
+    - [Homebrew Cask on Linux](#homebrew-cask-linux)<br>
 
 - **macOS**<br>
-    - [Homebrew Cask](#homebrew-cask)
+    - [Homebrew Cask](#homebrew-cask-macos)
+
+<br>
 
 ---
 
-### Debian/Ubuntu ###
+<br>
+
+## Debian/Ubuntu ##
 
 Cockatrice is available as .deb package for the *latest commit to `master` branch*.<br>
 Build logs are accessible [here](https://gitlab.tetrarch.co/cockatrice/cockatrice/builds), and the current status of the build server can be checked [here](https://status.tetrarch.co/779771800).<br>
@@ -34,7 +38,7 @@ Debian Stretch | [Download](https://gitlab.tetrarch.co/cockatrice/cockatrice/bui
 
 <br>
 
-### Fedora ###
+## Fedora ##
 
 *Stable releases* of Cockatrice are available in the [official Fedora repositories](https://apps.fedoraproject.org/packages/cockatrice), hosted by the [Fedora Project](https://getfedora.org/).<br>
 *Maintained by: [subpop](https://github.com/subpop)*<br>
@@ -43,22 +47,22 @@ They can be installed either through `dnf` or `GNOME Software`.
 
 <br>
 
-### Arch ###
+## Arch ##
 
 *Stable releases* of Cockatrice are available in the [official AUR (Arch user repositories)](https://aur.archlinux.org/packages/cockatrice-client-git/).<br>
 *Maintained by: [FFY00](https://github.com/FFY00)*<br>
 
 <br>
 
-### Flatpak ###
-
-<a href='https://flathub.org/apps/details/io.github.Cockatrice.cockatrice'><img width='240' alt='Download Cockatrice on Flathub' src='https://flathub.org/assets/badges/flathub-badge-en.svg'/></a>
-
->Flatpak is already included in recent versions of `Endless OS` and `Linux Mint` for example!
+## Flatpak ##
 
 Cockatrice is available as .flatpak bundle for *stable releases*, hosted on [Flathub](https://flathub.org/apps/details/io.github.Cockatrice.cockatrice).<br>
 *Maintained by: [subpop](https://github.com/subpop) ([Help with keeping it up-to-date!](https://github.com/flathub/io.github.Cockatrice.cockatrice))*<br>
 <br>
+<a href='https://flathub.org/apps/details/io.github.Cockatrice.cockatrice'><img width='240' alt='Download Cockatrice on Flathub' src='https://flathub.org/assets/badges/flathub-badge-en.svg'/></a>
+
+>Flatpak is already included in recent versions of `Endless OS` and `Linux Mint` for example!
+
 To use [flatpak](https://flatpak.org), first [get setup for your distribution](https://flatpak.org/setup) and add the flathub repository:
 ```
 $ flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
@@ -71,27 +75,30 @@ $ flatpak install flathub io.github.Cockatrice.cockatrice
 
 <br>
 
-### Homebrew Cask on Linux ###
+## Homebrew Cask (Linux) ##
 
-See https://docs.brew.sh/Homebrew-on-Linux for setup.<br>
-Then read the [Homebrew Cask](#homebrew-cask) section below for the Cockatrice installation.
+To use Homebrew Cask on Linux, you have to install Homebrew first. Check the [setup instructions](https://docs.brew.sh/Homebrew-on-Linux) for Linux.<br>
+
+Then read the second part of the [Homebrew Cask](#homebrew-cask) section below for the Cockatrice installation.
 
 <br>
 
 ---
 
+<br>
 
-### Homebrew Cask ###
+## Homebrew Cask (macOS) ##
 
 Cockatrice *stable releases* are available as Homebrew Cask binaries.<br>
 *Maintained by: N/A ([Help with maintaining this binaries!](https://github.com/Homebrew/homebrew-cask/blob/master/Casks/cockatrice.rb))*<br>
 <br>
-To use [Homebrew Cask](https://caskroom.github.io/), you have to install [Homebrew](https://brew.sh):
-```
-/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-```
 
-Then install the `cockatrice` binary:
-```
-$ brew cask install cockatrice
-```
+>1. To use [Homebrew Cask](https://caskroom.github.io/), you have to install [Homebrew](https://brew.sh):
+>```
+>/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+>```
+
+>2. Then install the `cockatrice` binary:
+>```
+>$ brew cask install cockatrice
+>```
