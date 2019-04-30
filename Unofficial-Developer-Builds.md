@@ -9,9 +9,9 @@ For comparison, check the newest releases here: [Official Releases](https://gith
 
 
 - **Linux**<br>
+    - [Arch](#Arch)<br>
     - [Debian/Ubuntu](#debianubuntu)<br>
     - [Fedora](#fedora)<br>
-    - [Arch](#Arch)<br>
     - [Flatpak](#flatpak)<br>
     - [Homebrew Cask on Linux](#homebrew-cask-linux)<br>
 
@@ -21,6 +21,13 @@ For comparison, check the newest releases here: [Official Releases](https://gith
 <br>
 
 ---
+
+<br>
+
+## Arch ##
+
+*Stable releases* of Cockatrice are available in the [official AUR (Arch user repositories)](https://aur.archlinux.org/packages/cockatrice-client-git/).<br>
+*Maintained by: [FFY00](https://github.com/FFY00)*<br>
 
 <br>
 
@@ -44,13 +51,6 @@ Debian Stretch | [Download](https://gitlab.tetrarch.co/cockatrice/cockatrice/bui
 *Maintained by: [subpop](https://github.com/subpop)*<br>
 <br>
 They can be installed either through `dnf` or `GNOME Software`.
-
-<br>
-
-## Arch ##
-
-*Stable releases* of Cockatrice are available in the [official AUR (Arch user repositories)](https://aur.archlinux.org/packages/cockatrice-client-git/).<br>
-*Maintained by: [FFY00](https://github.com/FFY00)*<br>
 
 <br>
 
