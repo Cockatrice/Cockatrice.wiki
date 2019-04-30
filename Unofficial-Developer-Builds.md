@@ -77,7 +77,7 @@ $ flatpak install flathub io.github.Cockatrice.cockatrice
 
 ## Homebrew Cask (Linux) ##
 
-To use Homebrew Cask on Linux, you have to install Homebrew first. Check the [setup instructions](https://docs.brew.sh/Homebrew-on-Linux) for Linux.<br>
+To use Homebrew Cask on Linux, you have to install Homebrew first. (→ [Setup instructions](https://docs.brew.sh/Homebrew-on-Linux))<br>
 
 Then read the second part of the [Homebrew Cask](#homebrew-cask-macos) section below for the Cockatrice installation.
 
