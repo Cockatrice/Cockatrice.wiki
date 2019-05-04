@@ -111,6 +111,23 @@ Icons for the client *should* be created in your Gnome Menu as well.
 
 ## Debian
 
+### Debian 9 (Stretch) Quick instructions
+
+```
+# Installs necessary packages, clones the repo, makes the build directory, cmakes, compiles, installs on Debian 9
+# Run the following as root:
+apt-get update
+apt-get upgrade
+apt-get install  build-essential cmake git qt5-default qtbase5-dev qttools5-dev-tools libqt5websockets5 libqt5svg5-dev protobuf-compiler libprotoc10 libprotobuf10 libprotobuf-dev
+git clone https://github.com/Cockatrice/Cockatrice.git
+mkdir /root/Cockatraice/build
+cd /root/Cockatrice/build
+cmake -DWITH_SERVER=1 -DWITH_CLIENT=0 ..
+make
+make install
+```
+### Debian Instructions
+
 Install dependencies:
 ```
 # apt install build-essential g++ cmake git
