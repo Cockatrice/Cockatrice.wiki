@@ -172,7 +172,7 @@ $ make -j 4
 
 ## Fedora
 
-Fedora 24 and up include Cockatrice packages in its [official repositories](https://apps.fedoraproject.org/packages/cockatrice) (maintained by [subpop](https://github.com/subpop)).<br>
+Fedora includes Cockatrice packages in its [official repositories](https://apps.fedoraproject.org/packages/cockatrice) (maintained by [subpop](https://github.com/subpop)).<br>
 They can be installed either through `dnf` or `GNOME Software`.
 
 You can also compile with the instructions below:
