@@ -8,10 +8,8 @@ When adding a custom download link, you'll probably need to use a few references
     + Example: `FireIce` (instead of "Fire // Ice")
 + **!corrected_name_lower!** &rarr; Corrected Card Name (lowercase)
     + Example: `fireice` (instead of "fire // ice")
-+ **!cardid!** &rarr; Card ID (Gatherer Multiverse ID)
-    + Example: `373549`
-+ **!uuid!** &rarr; Universally Unique Identifier (by [Scryfall](https://scryfall.com/))
-    + Example: `0b23cdc8-d413-4fb1-8470-474221b10fe2`
++ **!sflang!** &rarr; Language shorthand for scryfall according to current language setting, languages that lack localized card images will default to English.
+    + Examples: `en`, `zhs`
 + **!setcode!** &rarr; Three Letter Set Code
     + Example: `THS`
 + **!setcode_lower!** &rarr; Three Letter Set Code (lowercase)
@@ -20,13 +18,33 @@ When adding a custom download link, you'll probably need to use a few references
     + Example: `Theros`
 + **!setname_lower!** &rarr; Set Name (lowercase)
     + Example: `theros`
-+ **!collectornumber!** &rarr; Number of the card in the set (previously called !setnumber!)
-    + Example: `5`
++ **!set:___!** &rarr; Properties specific to to this print of the card
+    Example values:
+    + **!set:muid!** &rarr; Card ID (Gatherer Multiverse ID)
+        + Example: `373549`
+    + **!set:uuid!** &rarr; Universally Unique Identifier (by [Scryfall](https://scryfall.com/))
+        + Example: `0b23cdc8-d413-4fb1-8470-474221b10fe2`
+    + **!set:num!** &rarr; Number of the card in the set, also known as the collectorsnumber
+        + Example: `5`
+    + **!set:rarity!** &rarr; Printed rarity in this set
+        + Examples: `rare`, `mythic`
++ **!prop:___!** &rarr; Properties of this card
+    Example values:
+    + **!prop:side!** &rarr; Card side, only relevant for two sided cards, defaults to front
+        + Examples: `front`, `back`
+    + **!prop:colors!** &rarr; Card colors, in uppercase shorthand
+        + Examples: `B`, `WUB`
+    + All other values like cmc, coloridentity, type, pt, and legality statuses are also available. See our documentation for writing custom card xml files for more information on these.
 
 <hr>
 
-The default URL is to Gatherer:
-+ `http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=!cardid!`
+Example URLs:
++ `https://api.scryfall.com/cards/!set:uuid!?format=image&face=!prop:side!` fetches a card from scryfall based on its scryfall id, selecting the correct cardface
++ `http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=!cardid!` fetches from WOTC's website based on its multiverse id, lower quality
++ `https://api.scryfall.com/cards/!setcode_lower!/!set:num!/!sflang!?format=image&face=!prop:side!` searches for the setcode and setnumber together with the language, fetches an image in the currently set language. The `!sflang!` property can be manually set to a language shorthand to separate it from the current language setting.
++ `https://img.scryfall.com/cards/small/!sflang!/!setcode_lower!/!set:num!.jpg` fetches a small image instead of a large one. Based on the language, setcode, and setnumber. Unfortunately fails on multisided cards because the a/b isn't appended.
+
+See scryfall's [api documentation](https://scryfall.com/docs/api) for more information.
 
 <hr> 
 
@@ -38,9 +56,3 @@ Will Work:
 
 Will NOT Work:
 + `example.com/`
-
----
-
-Some potential custom URLs for better quality MtG images are:<br>
-- Scryfall: `https://api.scryfall.com/cards/multiverse/!cardid!?format=image` or<br>
-`https://api.scryfall.com/cards/!setcode_lower!/!collectornumber!?format=image`
