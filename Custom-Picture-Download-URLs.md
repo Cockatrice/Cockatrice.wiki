@@ -38,7 +38,7 @@ When adding a custom download link, you'll probably need to use a few references
 
 <hr>
 
-Example URLs:
+### Example URLs:
 + `https://api.scryfall.com/cards/!set:uuid!?format=image&face=!prop:side!`<br>
 Fetches a card from scryfall based on its scryfall id, selecting the correct cardface.
 + `http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=!cardid!`<br>
