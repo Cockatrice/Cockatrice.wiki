@@ -39,10 +39,15 @@ When adding a custom download link, you'll probably need to use a few references
 <hr>
 
 Example URLs:
-+ `https://api.scryfall.com/cards/!set:uuid!?format=image&face=!prop:side!` fetches a card from scryfall based on its scryfall id, selecting the correct cardface
-+ `http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=!cardid!` fetches from WOTC's website based on its multiverse id, lower quality
-+ `https://api.scryfall.com/cards/!setcode_lower!/!set:num!/!sflang!?format=image&face=!prop:side!` searches for the setcode and setnumber together with the language, fetches an image in the currently set language. The `!sflang!` property can be manually set to a language shorthand to separate it from the current language setting.
-+ `https://api.scryfall.com/cards/!set:uuid!?format=image&face=!prop:side!&version=small` fetches a small image instead of a large one. Based on its scryfall id, selecting the correct cardface.
++ `https://api.scryfall.com/cards/!set:uuid!?format=image&face=!prop:side!`<br>
+Fetches a card from scryfall based on its scryfall id, selecting the correct cardface
++ `http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=!cardid!`<br>
+Fetches from WOTC's website based on its multiverse id, lower quality
++ `https://api.scryfall.com/cards/!setcode_lower!/!set:num!/!sflang!?format=image&face=!prop:side!`<br>
+Searches for the setcode and setnumber together with the language, fetches an image in the currently used client language.<br>
+The `!sflang!` property can be manually exchanged for a [supported language code](https://scryfall.com/docs/api/languages), e.g. `en` or `ja`, to separate it from the current language setting.
++ `https://api.scryfall.com/cards/!set:uuid!?format=image&face=!prop:side!&version=small`<br>
+Fetches a small image instead of a large one. Based on its scryfall id, selecting the correct cardface.
 
 See scryfall's [api documentation](https://scryfall.com/docs/api) for more information.
 
