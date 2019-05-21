@@ -118,7 +118,7 @@ Icons for the client *should* be created in your Gnome Menu as well.
 # Run the following as root:
 apt-get update
 apt-get upgrade
-apt-get install  build-essential cmake git qt5-default qtbase5-dev qttools5-dev-tools libqt5websockets5 libqt5svg5-dev protobuf-compiler libprotoc10 libprotobuf10 libprotobuf-dev
+apt-get install  build-essential cmake git qt5-default qtbase5-dev qttools5-dev-tools libqt5websockets5 libqt5websockets5-dev libqt5svg5-dev protobuf-compiler libprotoc10 libprotobuf10 libprotobuf-dev
 git clone https://github.com/Cockatrice/Cockatrice.git
 mkdir /root/Cockatraice/build
 cd /root/Cockatrice/build
@@ -136,7 +136,7 @@ Install dependencies:
 
 > On Debian Stretch (current testing release) you'll need 3 other packages:
 > ```
-> # apt install qttools5-dev-tools {libqt5svg5,qtmultimedia5}-dev
+> # apt install qttools5-dev-tools {libqt5svg5,qtmultimedia5,libqt5websockets5}-dev
 > ```
 
 Download and build the sources:
