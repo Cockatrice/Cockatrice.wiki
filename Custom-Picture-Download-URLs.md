@@ -34,7 +34,7 @@ When adding a custom download link, you'll probably need to use a few references
         + Examples: `front`, `back`
     + **!prop:colors!** &rarr; Card colors, in uppercase shorthand
         + Examples: `B`, `WUB`
-    + All other values like cmc, coloridentity, type, pt, and legality statuses are also available. See our documentation for writing custom card xml files for more information on these.
+    + All other values like cmc, coloridentity, type, pt, and legality statuses are also available. See our documentation on writing custom card xml files for more information on these.
 
 <hr>
 
