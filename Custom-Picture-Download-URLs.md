@@ -18,7 +18,7 @@ When adding a custom download link, you'll probably need to use a few references
     + Example: `Theros`
 + **!setname_lower!** &rarr; Set Name (lowercase)
     + Example: `theros`
-+ **!set:___!** &rarr; Properties specific to to this print of the card
++ **!set:___!** &rarr; Properties specific to to this print of the card<br>
     Example values:
     + **!set:muid!** &rarr; Card ID (Gatherer Multiverse ID)
         + Example: `373549`
@@ -28,7 +28,7 @@ When adding a custom download link, you'll probably need to use a few references
         + Example: `5`
     + **!set:rarity!** &rarr; Printed rarity in this set
         + Examples: `rare`, `mythic`
-+ **!prop:___!** &rarr; Properties of this card
++ **!prop:___!** &rarr; Properties of this card<br>
     Example values:
     + **!prop:side!** &rarr; Card side, only relevant for two sided cards, defaults to front
         + Examples: `front`, `back`
