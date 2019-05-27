@@ -27,25 +27,25 @@ All command lines indicated by `$` are to be run as a normal user, while `#` req
 <br>
 
 ## Arch
+Install the dependencies:
+```
+# pacman --sync --needed base-devel cmake git protobuf qt5-base qt5-multimedia qt5-svg qt5-tools qt5-websockets
+```
 
->**This section needs some work**
->
-> **AUR package outdated!**<br>
->Manual instructions should be added in this section to be independent from external sources.<br>
->The AUR package should only be linked [here](https://github.com/Cockatrice/Cockatrice/wiki/Unofficial-Developer-Builds#Arch)
- next to the other externally maintained sources!
->
-><br>
->
->You can compile the newest Cockatrice version on Archlinux by using the AUR package [cockatrice-client-git](https://aur.archlinux.org/packages/cockatrice-client-git/).
->
->```
->sudo pacman -S devtools
->git clone https://aur.archlinux.org/cockatrice-client-git.git
->cd cockatrice-client-git
->extra-x86_64-build
->sudo pacman -U cockatrice-*.pkg.tar.xz
->```
+Setup and compile:
+```
+$ git clone https://github.com/Cockatrice/Cockatrice
+$ cd Cockatrice
+$ mkdir build
+$ cd build
+$ cmake ..
+$ make
+```
+
+Install:
+```
+# make install
+```
 
 <br>
 
