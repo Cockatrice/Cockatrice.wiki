@@ -297,6 +297,9 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
 - `Final Fantasy` (CCG) by *[attaxer](https://www.reddit.com/user/attaxer)* and *[ghorticus_ff](https://www.reddit.com/user/ghorticus_ff)*<br>
 [Announcement & Information](https://www.reddit.com/r/Cockatrice/comments/75zzrb/fftcg_opus_2_3_on_cockatrice_xpost_from_rfftcg) — [Download](https://drive.google.com/file/d/0B5UwFOWCG82WQWJabjBxRFJFeUU/view?usp=sharing)
 
+- `Final Fantasy` (CCG) by *[Japnix](https://github.com/japnix)*<br>
+[Download](https://github.com/japnix)
+
 - `Hearthstone` (DCCG) by *Unknown Author*<br>
 [Website](https://hearthstoneport.wordpress.com/) — [Install Instructions](https://hearthstoneport.wordpress.com/userguide/)
 
