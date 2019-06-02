@@ -1,16 +1,10 @@
-<br>
-<pre>
-This is not useful at the moment. Many parts are broken. Work in progress... check back later!
-</pre>
-<pre>
-(mostly just a simple copy&paste from old and outdated manual.pdf file!)
-</pre>
-<pre>
-Good write-up of similar content:
-https://www.reddit.com/r/Cockatrice/comments/8rke0a/etiquette_and_cockatrice_mechanics/
-</pre>
-<br>
-<br>
+# NOTICE
+> This is not useful at the moment. Many parts are broken. Work in progress... check back later!  
+> (mostly just a simple copy&paste from old and outdated manual.pdf file!)
+>
+> Good write-up of similar content:
+> https://www.reddit.com/r/Cockatrice/comments/8rke0a/etiquette_and_cockatrice_mechanics/
+
 
 Preface
 =======
