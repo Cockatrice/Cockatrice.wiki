@@ -4,6 +4,7 @@
 
 The windows compiling instructions have been tested successfully using a Windows 7 SP1 and Windows 10 computer when using Visual Studio 2017 community editions.
 The following instructions refers to building a 64-bit package using 64-bit libraries (the most common configuration on new pcs). If you want to build a 32-bit package instead, ensure to install the 32-bit libraries.
+As an additional reference, you can check out the script we use to build the official packages on Appveyor: [.appveyor.yml](https://github.com/Cockatrice/Cockatrice/blob/master/.appveyor.yml)
 
 ## Required Software
 01. [Visual Studio 2017 Community Edition](https://go.microsoft.com/?linkid=9832280)
@@ -62,9 +63,13 @@ $ vcpkg install openssl protobuf liblzma zlib
 $ git clone https://github.com/Cockatrice/Cockatrice C:\Cockatrice
 $ mkdir C:\Cockatrice\build
 $ cd C:\Cockatrice\build
-$ cmake .. -DCMAKE_PREFIX_PATH="C:\Qt\5.x\msvc2017\lib\cmake;C:\vcpkg\installed\" -DWITH_SERVER=1
+$ cmake .. \
+-DCMAKE_TOOLCHAIN_FILE=c:\vcpkg\scripts\buildsystems\vcpkg.cmake \
+-DCMAKE_PREFIX_PATH="C:\Qt\5.x\msvc2017\lib\cmake;C:\Tools\vcpkg\installed\x64-windows\bin" \
+-DMYSQLCLIENT_LIBRARIES=C:\Program Files\MySQL\MySQL Server 5.7\lib\libmysql.dll \
+-DWITH_SERVER=1
 ```
-If you get any error about missing libraries, check in what directory the needed files have been installed inside c:\vcpkg\ and add it to the `-DCMAKE_PREFIX_PATH` parameter.
+If you get any error about missing libraries, check in what directory the needed files have been installed inside c:\vcpkg\installed\ and add it to the `-DCMAKE_PREFIX_PATH` parameter.
 
 03. Open VS2017 and open the Cockatrice.sln project (C:\Cockatrice\build)
 04. Choose "Release" in the Solutions Configurations drop down along the top toolbar.
