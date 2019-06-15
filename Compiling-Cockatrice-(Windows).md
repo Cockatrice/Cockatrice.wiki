@@ -33,17 +33,20 @@ The following instructions refers to building a 64-bit package using 64-bit libr
 06. [Vcpkg](https://github.com/Microsoft/vcpkg)
 
     > Vcpkg it's a library manager and is the easiest way to install all the other needed dependencies; to install it, follow the official instructions:
-
-> From a command prompt, run:
-> $ cd \
-> $ git clone https://github.com/Microsoft/vcpkg.git c:\vcpkg
-> $ cd vcpkg
-From a powershell prompt, then run
-> PS> .\bootstrap-vcpkg.bat
-
-Once vcpkg is installed, you can then run it to fetch and install the needed development libraries:
-    > $ vcpkg install openssl protobuf liblzma zlib
-
+    > From a command prompt, run:
+```bat
+$ cd \
+$ git clone https://github.com/Microsoft/vcpkg.git c:\vcpkg
+$ cd vcpkg
+```
+    > From a powershell prompt, then run
+```ps
+PS> .\bootstrap-vcpkg.bat
+```
+    > Once vcpkg is installed, you can then run it to fetch and install the needed development libraries:
+```bat
+$ vcpkg install openssl protobuf liblzma zlib
+```
 08. [MySql Database Connector](https://dev.mysql.com/downloads/installer/)
    > The Mysql Database connector is only needed by servatrice to support storing the configuration on a database.
     
