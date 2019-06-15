@@ -1,9 +1,5 @@
 [&nbsp; &larr; Back to Compiling Overview](/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice)
 
-> **TODO:** <br>
-> Instructions miss xz support (oracle)<br>
-> Instructions are for compiling a 32bit version only
-
 # Compiling On Windows
 
 The windows compiling instructions have been tested successfully using a Windows 7 SP1 and Windows 10 computer when using Visual Studio 2017 community editions.
@@ -14,58 +10,42 @@ The windows compiling instructions have been tested successfully using a Windows
     > Workloads
     >    &rarr; Desktop development with C++ &rarr; Check all boxes under summary section (right side of window)
 
-02. [Qt libraries](https://download.qt.io/official_releases/online_installers/qt-unified-windows-x86-online.exe)
+02. [Qt libraries](https://download.qt.io/official_releases/online_installers/)
 
-    > You only need to install **Qt &rarr; Qt5.7 &rarr; msvc2015 32-bit**
+    > Download the windows installer, usually named qt-unified-windows-x86-online.exe
+    > You only need to install **Qt &rarr; Qt5.x &rarr; msvc2017 32-bit**
 
-03. [CMake](https://cmake.org/files/v3.9/cmake-3.9.0-win32-x86.msi) 
-
+03. [CMake](https://cmake.org/download/) 
+    > Download the Windows win32-x86 Installer, usually named cmake-3.x.x-win32-x86.msi
     > Choose to add CMake to the System path for all users.
 
-04. [Git for Windows](https://github.com/git-for-windows/git/releases/download/v2.13.3.windows.1/Git-2.13.3-32-bit.exe)
+04. [Git for Windows](https://github.com/git-for-windows/git/releases/)
 
+    > Donwload the Windows installer, usually named Git-2.x.x-32-bit.exe
     > During installation select the defaults with the exception of<br>
     > **Use Git from Git Bash only &rarr; Use Git from the Windows Command Prompt**<br>
     > **Use MinTTY &rarr; Use Windows default console window**
 
-05. [Nullsoft Scriptable Install System ](https://prdownloads.sourceforge.net/nsis/nsis-3.0b1-setup.exe?download)
-06. [GnuWin zLib](http://gnuwin32.sourceforge.net/downlinks/zlib.php)
+05. [Nullsoft Scriptable Install System ](https://sourceforge.net/projects/nsis/files/NSIS%203/)
+    > Download the latest installer version, usually named nsis-3.x-setup.exe
 
-    > **[There's an known bug in the gnuwin32's zlib package](https://sourceforge.net/p/gnuwin32/bugs/169/)**<br>
-    > To resolve edit `C:\program files (x86)\GnuWin32\include\zconf.h` with admin rights.<br>
-    > At line #287 and change `#if 1` to `#ifdef HAVE_UNISTD_H`
+06. Other dependencies
+    The easiest way to get all the other needed dependencies ready on your system is by using vcpkg.
+    Vcpkg is a library manager that will automatically handle the installation of the needed libraries; it can be installed following the procedure described at https://github.com/Microsoft/vcpkg :
 
-07. [OpenSSL for Windows 1.0.2r](https://slproweb.com/products/Win32OpenSSL.html)
+From a command prompt, run:
+> cd \
+> git clone https://github.com/Microsoft/vcpkg.git c:\vcpkg
+> cd vcpkg
+From a powershell prompt, then run
+> PS> .\bootstrap-vcpkg.bat
 
-    > Win32 Open-SSL (**NOT** Light version)<br>
-    > Use version 1.0.2r.  Avoid version 1.1.x as it is [not compatible with Qt right now](https://bugreports.qt.io/browse/QTBUG-52905)
+Once vcpkg is installed, you can then run it to fetch and install the needed development libraries:
+    > vcpkg install openssl protobuf liblzma zlib
 
-08. [MySql Database Server](https://dev.mysql.com/get/Downloads/MySQLInstaller/mysql-installer-web-community-5.7.21.0.msi)
+08. [MySql Database Connector](https://dev.mysql.com/downloads/installer/)
+The Mysql Database connector is only needed by servatrice to support storing the configuration on a database.
     
-09. [Powershell Version 4.0](http://social.technet.microsoft.com/wiki/contents/articles/21016.how-to-install-windows-powershell-4-0.aspx)
-
-    > If you are on Windows 7 or 8, you will need to do this step<br>
-    > Windows 8.1 and 10 have Powershell Version 4.0 built in
-
-## Compiling Protobuf
-As protobuf provides neither an installer nor the libraries needed for Cockatrice, you have to build those with Visual Studio from the protobuf sources.
-
-1. Open a Git CMD
-2. Execute the following commands from inside the shell window:<br>
-        
-        git clone https://github.com/google/protobuf C:\protobuf
-        cd C:\protobuf\cmake
-        mkdir build
-        cd build
-        cmake -G "Visual Studio 15 2017" -Dprotobuf_MSVC_STATIC_RUNTIME=0 -DCMAKE_INSTALL_PREFIX=../../../install -Dprotobuf_BUILD_TESTS=OFF ..
-
-3. Open Visual Studio and open the protobuf.sln project located under C:\protobuf\cmake\build
-4. Choose **"Release"** in the Solutions Configurations drop down along the top toolbar. Failure to do so will result in build errors.
-5. Right click and choose build for the following projects in the solutions explorer along the right.
-
-        libprotobuf, libprotobuf-lite, libprotoc, protoc
-
-
 ## Compiling Cockatrice
 01. Open Git CMD
 02. Execute the following commands from inside the shell window:
@@ -74,8 +54,10 @@ As protobuf provides neither an installer nor the libraries needed for Cockatric
 $ git clone https://github.com/Cockatrice/Cockatrice C:\Cockatrice
 $ mkdir C:\Cockatrice\build
 $ cd C:\Cockatrice\build
-$ cmake .. -DCMAKE_PREFIX_PATH="C:\Qt\5.7\msvc2015\lib\cmake;C:\protobuf\src;C:\protobuf\cmake\build\Release" -DWITH_SERVER=1
+$ cmake .. -DCMAKE_PREFIX_PATH="C:\Qt\5.x\msvc2017\lib\cmake;C:\vcpkg\installed\" -DWITH_SERVER=1
 ```
+If you get any error about missing libraries, check in what directory the needed files have been installed inside c:\vcpkg\ and add it to the `-DCMAKE_PREFIX_PATH` parameter.
+
 03. Open VS2017 and open the Cockatrice.sln project (C:\Cockatrice\build)
 04. Choose "Release" in the Solutions Configurations drop down along the top toolbar.
 05. Right click and choose build for the following projects in the solutions explorer along the right.
