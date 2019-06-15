@@ -30,22 +30,22 @@ The following instructions refers to building a 64-bit package using 64-bit libr
 05. [Nullsoft Scriptable Install System ](https://sourceforge.net/projects/nsis/files/NSIS%203/)
     > Download the latest installer version, usually named nsis-3.x-setup.exe
 
-06. Other dependencies
-    The easiest way to get all the other needed dependencies ready on your system is by using vcpkg.
-    Vcpkg is a library manager that will automatically handle the installation of the needed libraries; it can be installed following the procedure described at https://github.com/Microsoft/vcpkg :
+06. [Vcpkg](https://github.com/Microsoft/vcpkg)
 
-From a command prompt, run:
-> cd \
-> git clone https://github.com/Microsoft/vcpkg.git c:\vcpkg
-> cd vcpkg
+    > Vcpkg it's a library manager and is the easiest way to install all the other needed dependencies; to install it, follow the official instructions:
+
+> From a command prompt, run:
+> $ cd \
+> $ git clone https://github.com/Microsoft/vcpkg.git c:\vcpkg
+> $ cd vcpkg
 From a powershell prompt, then run
 > PS> .\bootstrap-vcpkg.bat
 
 Once vcpkg is installed, you can then run it to fetch and install the needed development libraries:
-    > vcpkg install openssl protobuf liblzma zlib
+    > $ vcpkg install openssl protobuf liblzma zlib
 
 08. [MySql Database Connector](https://dev.mysql.com/downloads/installer/)
-The Mysql Database connector is only needed by servatrice to support storing the configuration on a database.
+   > The Mysql Database connector is only needed by servatrice to support storing the configuration on a database.
     
 ## Compiling Cockatrice
 01. Open Git CMD
