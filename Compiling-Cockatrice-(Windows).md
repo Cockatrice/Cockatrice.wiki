@@ -38,11 +38,13 @@ $ cd \
 $ git clone https://github.com/Microsoft/vcpkg.git c:\vcpkg
 $ cd vcpkg
 ```
-    > From a powershell prompt, then run
+
+    > Then open a powershell prompt, enter the C:\vcpkg folder and run
 
 ```ps
 PS> .\bootstrap-vcpkg.bat
 ```
+
     > Once vcpkg is installed, you can then run it to fetch and install the needed development libraries:
 
 ```bat
@@ -50,7 +52,7 @@ $ vcpkg install openssl protobuf liblzma zlib
 ```
 
 08. [MySql Database Connector](https://dev.mysql.com/downloads/installer/)
-   > The Mysql Database connector is only needed by servatrice to support storing the configuration on a database.
+    > The Mysql Database connector is only needed by servatrice to support storing the configuration on a database.
     
 ## Compiling Cockatrice
 01. Open Git CMD
