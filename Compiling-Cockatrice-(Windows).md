@@ -3,6 +3,7 @@
 # Compiling On Windows
 
 The windows compiling instructions have been tested successfully using a Windows 7 SP1 and Windows 10 computer when using Visual Studio 2017 community editions.
+The following instructions refers to building a 64-bit package using 64-bit libraries (the most common configuration on new pcs). If you want to build a 32-bit package instead, ensure to install the 32-bit libraries.
 
 ## Required Software
 01. [Visual Studio 2017 Community Edition](https://go.microsoft.com/?linkid=9832280)
@@ -13,15 +14,15 @@ The windows compiling instructions have been tested successfully using a Windows
 02. [Qt libraries](https://download.qt.io/official_releases/online_installers/)
 
     > Download the windows installer, usually named qt-unified-windows-x86-online.exe
-    > You only need to install **Qt &rarr; Qt5.x &rarr; msvc2017 32-bit**
+    > You only need to install **Qt &rarr; Qt5.x &rarr; msvc2017 64-bit**
 
 03. [CMake](https://cmake.org/download/) 
-    > Download the Windows win32-x86 Installer, usually named cmake-3.x.x-win32-x86.msi
+    > Download the Windows win32-x86 Installer, usually named cmake-3.x.x-win64-x64.msi
     > Choose to add CMake to the System path for all users.
 
 04. [Git for Windows](https://github.com/git-for-windows/git/releases/)
 
-    > Donwload the Windows installer, usually named Git-2.x.x-32-bit.exe
+    > Donwload the Windows installer, usually named Git-2.x.x-64-bit.exe
     > During installation select the defaults with the exception of<br>
     > **Use Git from Git Bash only &rarr; Use Git from the Windows Command Prompt**<br>
     > **Use MinTTY &rarr; Use Windows default console window**
