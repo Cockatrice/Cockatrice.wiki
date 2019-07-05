@@ -111,7 +111,7 @@ Icons for the client *should* be created in your Gnome Menu as well.
 
 ## Debian
 
-### Debian 9 (Stretch) Quick instructions
+### Debian 9 (Stretch) Quick instructions for servers
 
 ```
 # Installs necessary packages, clones the repo, makes the build directory, cmakes, compiles, installs on Debian 9
