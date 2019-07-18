@@ -114,7 +114,7 @@ The following information will give you assistance in filling in the card fields
   * **2** → creatures (this includes all cards that have the "creature" type like "Enchantment Creature")
   * **3** → non-permanent cards (like Instants and Sorceries)
 
-* For each set this card appears in, add a correspondent <kbd>set</kbd> tag. You need to add at least one <kbd>set</kbd> tag on a card to actually exists. The minimal set declaration must contain at least the set code:
+* For each set this card appears in, add a correspondent <kbd>set</kbd> tag. You need to add at least one <kbd>set</kbd> tag on a card. The minimal set declaration must contain at least the set code:
 ```
   <set>XXX</set>
 ``` 
