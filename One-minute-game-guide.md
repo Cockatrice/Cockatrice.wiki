@@ -3,18 +3,15 @@
 To speed up the game, you'll find convenient using some key combinations:
 
 * <kbd>Ctrl</kbd> <kbd>L</kbd> = Set life total
-* <kbd>Ctrl</kbd> <kbd>s</kbd> = Shuffle your Library
 * <kbd>Ctrl</kbd> <kbd>M</kbd> = Draw your initial 7 card hand / Mulligan
-* <kbd>Ctrl</kbd> <kbd>e</kbd> = Draw # Cards
-* <kbd>Crtl</kbd> <kbd>D</kbd> = Draw card
-* <kbd>Ctrl</kbd> <kbd>w</kbd> = look at top x cards
-* <kbd>Ctrl</kbd> <kbd>W</kbd> = Scry
-* <kbd>Ctrl</kbd> <kbd>F3</kbd> = Look at sideboard during game (useful for edh)
 * <kbd>Crtl</kbd> <kbd>U</kbd> = Untap all cards
+* <kbd>Crtl</kbd> <kbd>D</kbd> = Draw card
+* <kbd>Crtl</kbd> <kbd>T</kbd> = Make token
+* <kbd>Ctrl</kbd> <kbd>W</kbd> = Scry
+* <kbd>Ctrl</kbd> <kbd>I</kbd> = Dice roll
 * <kbd>Ctrl</kbd> <kbd>R</kbd> = Remove arrows
-* <kbd>Ctrl</kbd> <kbd>u</kbd> = Untap
+* <kbd>Ctrl</kbd> <kbd>F3</kbd> = Look at sideboard during game (useful for edh)
 * <kbd>Ctrl</kbd> <kbd>F2</kbd> = Concede the game
-* <kbd>Ctrl</kbd> <kbd>p</kbd> = Set power and toughness
 
 Most players prefer that you finish your turn by clicking on the "End" phase button rather than using the pass action.
 
