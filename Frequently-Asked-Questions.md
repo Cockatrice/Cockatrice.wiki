@@ -59,13 +59,13 @@ You have to enter the email address associated with your account to verify yours
 ## How do I draft on Cockatrice?
 **Same applies to other limited formats like `Sealed`, `Chaos Draft` or `Cubes`!**
 
-Currently, drafting is not supported in client, but there is [dr4ft.com](http://dr4ft.com/) as a web-based application.
+Currently, drafting is not supported in client, but there is [dr4ft.info](http://dr4ft.info/) as a web-based application.
 
 *The huge advantage with dr4ft over other sites (like mtgen.net or magicdrafting.com for example) is that you can see your opponents `deck hash` and double check it in Cockatrice as well to make sure he's using the same deck that he actually drafted/build and isn't cheating!*
 
-Here's a guide for dr4ft.com:
+Here's a guide for dr4ft.info:
 
-1. Go to dr4ft.com<br>
+1. Go to dr4ft.info<br>
 (This draft site is most commonly used - there might be others with different UI controls!)
 
 2. Once in a draft, double click on a card to add it to your main board<br>
