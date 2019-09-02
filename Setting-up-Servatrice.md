@@ -153,11 +153,8 @@ Follow these steps:
 This script uses the `servatrice/servatrice.sql` schema file, with a header and footer to (respectively)
 create the database before running it, then populate it with the admin user after it is initialized.
 
-    echo "
-    create database servatrice;
-    use servatrice;
-    " > db_setup.sql
-    cat ./servatrice/servatrice.sql >> db_setup.sql
+    sed '1s/^\xEF\xBB\xBF//' < ./servatrice/servatrice.sql > ./db_setup.sql
+    echo -e "create database servatrice;\nuse servatrice;\n$(cat db_setup.sql)" > db_setup.sql
     echo "
     insert into servatrice.cockatrice_users (admin,name,password_sha512,active) values (1,'servatrice','jbB4kSWDmjaVzMNdU13n73SpdBCJTCJ/JYm5ZBZvfxlzbISbXir+e/aSvMz86KzOoaBfidxO0s6GVd8t00qC0TNPl+udHfECaF7MsA==',1);
     " >> db_setup.sql
