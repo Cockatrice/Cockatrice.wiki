@@ -144,7 +144,7 @@ Follow these steps:
 **1.2. Create the containers to run the MySQL database**
 
     docker create -v ./mysql-db --name servatrice-db mysql /bin/true
-    docker run --name servatrice-mysql -e MYSQL_ROOT_PASSWORD=password -p 3306:3306 --volumes-from servatrice-db -d mysql
+    docker run --name servatrice-mysql -e MYSQL_ROOT_PASSWORD=password --volumes-from servatrice-db -d mysql
 
 > Don't worry about the MySQL root password being `password`; this container is only visible internally within Docker.
 
@@ -184,13 +184,14 @@ Once you have the database going, you can look at Servatrice itself.
 Then, edit `servatrice.ini` to your pleasure. Most importantly, make sure your database settings are as below:
 
     hostname=servatrice-mysql
+    username=root
     password=password
 
 **2.3 Run Servatrice**
 
     docker run -it -d --link servatrice-mysql \
         --mount type=bind,source=$PWD/servatrice.ini,target=/tmp/servatrice.ini \
-        -p 4748:4748 \
+        -p 4748:4748 -p 4747:4747 \
         --name servatrice \
         servatrice --config /tmp/servatrice.ini --log-to-console
 
