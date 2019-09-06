@@ -119,10 +119,12 @@ Icons for the client *should* be created in your Gnome Menu as well.
 apt-get update
 apt-get upgrade
 apt-get install  build-essential cmake git qt5-default qtbase5-dev qttools5-dev-tools libqt5websockets5 libqt5websockets5-dev libqt5svg5-dev protobuf-compiler libprotoc10 libprotobuf10 libprotobuf-dev
+# If you want mysql support, also run the following as root:
+apt-get install libmysqlclient-dev libqt5sql5-mysql
 git clone https://github.com/Cockatrice/Cockatrice.git
 mkdir /root/Cockatraice/build
 cd /root/Cockatrice/build
-cmake -DWITH_SERVER=1 -DWITH_CLIENT=0 ..
+cmake -DWITH_SERVER=1 -DWITH_CLIENT=0 -DWITH_ORACLE=0 -DWITH_DBCONVERTER=0 ..
 make
 make install
 ```
@@ -132,6 +134,10 @@ Install dependencies:
 ```
 # apt install build-essential g++ cmake git
 # apt install qt5-default qtbase5-dev-tools libprotobuf-dev protobuf-compiler
+```
+[optional] MySQL support:
+```
+# apt install libmysqlclient-dev libqt5sql5-mysql
 ```
 
 > On Debian Stretch (current testing release) you'll need 3 other packages:
