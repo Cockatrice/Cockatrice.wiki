@@ -15,6 +15,7 @@ To speed up the game, you'll find convenient using some key combinations:
 * <kbd>Ctrl</kbd> <kbd>u</kbd> = Untap
 * <kbd>Ctrl</kbd> <kbd>F2</kbd> = Concede the game
 * <kbd>Ctrl</kbd> <kbd>p</kbd> = Set power and toughness
+* <kbd>F3</kbd> = Look at library
 
 #### Game Phases
 
