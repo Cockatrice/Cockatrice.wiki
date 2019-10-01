@@ -2,20 +2,17 @@
 
 To speed up the game, you'll find convenient using some key combinations:
 
-* <kbd>Ctrl</kbd> <kbd>L</kbd> = Set life total
+* <kbd>Ctrl</kbd> <kbd>l</kbd> = Set your life total
 * <kbd>Ctrl</kbd> <kbd>s</kbd> = Shuffle your Library
-* <kbd>Ctrl</kbd> <kbd>M</kbd> = Draw your initial 7 card hand / Mulligan
+* <kbd>Ctrl</kbd> <kbd>m</kbd> = Draw your initial hand / Mulligan
 * <kbd>Ctrl</kbd> <kbd>e</kbd> = Draw # Cards
-* <kbd>Crtl</kbd> <kbd>D</kbd> = Draw card
-* <kbd>Ctrl</kbd> <kbd>w</kbd> = Look at top x cards
-* <kbd>Ctrl</kbd> <kbd>W</kbd> = Scry
-* <kbd>Ctrl</kbd> <kbd>F3</kbd> = Look at sideboard during game (useful for edh)
-* <kbd>Crtl</kbd> <kbd>U</kbd> = Untap all cards
-* <kbd>Ctrl</kbd> <kbd>R</kbd> = Remove arrows
-* <kbd>Ctrl</kbd> <kbd>u</kbd> = Untap
-* <kbd>Ctrl</kbd> <kbd>F2</kbd> = Concede the game
-* <kbd>Ctrl</kbd> <kbd>p</kbd> = Set power and toughness
+* <kbd>Crtl</kbd> <kbd>d</kbd> = Draw a card
+* <kbd>Ctrl</kbd> <kbd>w</kbd> = Look at the top x cards (scry)
 * <kbd>F3</kbd> = Look at library
+* <kbd>Ctrl</kbd> <kbd>F3</kbd> = Look at sideboard during game (useful for edh)
+* <kbd>Ctrl</kbd> <kbd>u</kbd> = Untap all
+* <kbd>Ctrl</kbd> <kbd>F2</kbd> = Concede the game
+* <kbd>Ctrl</kbd> <kbd>p</kbd> = Set the power and toughness of the selected cards
 
 #### Game Phases
 
@@ -25,9 +22,8 @@ To speed up the game, you'll find convenient using some key combinations:
 * <kbd>F8</kbd> = Start Combat
 * <kbd>F9</kbd> = Main Phase 2
 * <kbd>F10</kbd> = End Phase
-* <kbd>Ctrl</kbd> <kbd>Space</kbd> <kbd>Tab</kbd> = Next Phase
+* <kbd>Ctrl</kbd> <kbd>Space</kbd> or <kbd>Tab</kbd> = Next Phase
 * <kbd>Shift</kbd> <kbd>Tab</kbd> = Next Phase Action
-* <kbd>Ctrl</kbd> <kbd>U</kbd> = Untap All Cards
 
 
 Most players prefer that you finish your turn by clicking on the "End" phase button rather than using the pass action.
@@ -36,7 +32,7 @@ Most objects on the board can be right-clicked to show you possible actions. All
 
 ### Drafting/Sealed
 
-Join a limited room, and wait until it fills. When it does, the host will post a link, click it. Set your name by typing <kbd>/nick Example</kbd> in the site's chat if you've never done so. In draft, clicking a card once will mark it for autopick when the timer runs out, clicking it again will pick it instantly.  You can click picked cards to move them between your main deck and sideboard, shift click to add cards to "junk" and add lands using the menu. When you're done with your deck, click "Make copyable text", and copy it (Ctrl+C) go to the Deck tab, and Load Deck From Clipboard (Ctrl+V). Save it, and play a best of 3 against your opponent (highlighted in red in the Players list on the drafting site) in a seperate room. After a match is concluded, if you won, play a best of 3 against any other player who has also won.
+Join a limited room, and wait until it fills. When it does, the host will post a link, click it. Set your name by typing <kbd>/nick Example</kbd> in the site's chat if you've never done so. In draft, clicking a card once will mark it for autopick when the timer runs out, clicking it again will pick it instantly. You can click picked cards to move them between your main deck and sideboard, shift click to add cards to "junk" and add lands using the menu. When you're done with your deck, click "Make copyable text", and copy it (Ctrl+C) go to the Deck tab, and Load Deck From Clipboard (Ctrl+Shift+V). Save it, and play a best of 3 against your opponent (highlighted in red in the Players list on the drafting site) in a separate room. After a match is concluded, if you've won, play a best of 3 against any other player who has also won.
 
 ### Arrow Drawing
 
@@ -47,4 +43,4 @@ You can draw arrows from one card to another card or player to indicate targetin
 * For a blue arrow, hold <kbd>Alt</kbd> while you right-click and drag.
 * For a yellow arrow, hold <kbd>Ctrl</kbd> while you right-click and drag.
 
-You can erase all your drawn arrows with <kbd>Ctrl</kbd> <kbd>R</kbd>
+You can erase all your drawn arrows with <kbd>Ctrl</kbd> <kbd>r</kbd>
