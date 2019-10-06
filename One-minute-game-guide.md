@@ -14,6 +14,8 @@ To speed up the game, you'll find convenient using some key combinations:
 * <kbd>Ctrl</kbd> <kbd>u</kbd> = Untap all
 * <kbd>Ctrl</kbd> <kbd>F2</kbd> = Concede the game
 * <kbd>Ctrl</kbd> <kbd>p</kbd> = Set the power and toughness of the selected cards
+* <kbd>Ctrl</kbd> <kbd>t</kbd> = Create a token
+* <kbd>Ctrl</kbd> <kbd>g</kbd> = Create a copy of the last token you created
 
 #### Game Phases
 
