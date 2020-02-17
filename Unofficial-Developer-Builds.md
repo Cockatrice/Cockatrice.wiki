@@ -29,6 +29,8 @@ For comparison, check the newest releases here: [Official Releases](https://gith
 *Stable releases* of Cockatrice are available in the [official AUR (Arch user repositories)](https://aur.archlinux.org/packages/cockatrice-client-git/).<br>
 *Maintained by: [FFY00](https://github.com/FFY00)*<br>
 
+(There is also a [community package](https://www.archlinux.org/packages/community/x86_64/cockatrice/) from the same maintainer)
+
 <br>
 
 ## Debian/Ubuntu ##
