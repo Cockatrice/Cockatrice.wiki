@@ -311,7 +311,7 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
 - `Kaijudo` (CCG) by *[Dead](https://github.com/DeadeyeN)*<br>
 [Website & Download](https://deadeyen.github.io/Kaijudo/)
 
-- `KeyForge` (UDCG) by *[Cards Of KeyForge](https://github.com/cardsofkeyforge)*<br>
+- `KeyForge` (UDCG) by *[Cards of KeyForge](https://github.com/cardsofkeyforge)*<br>
 [Website & Download](https://cardsofkeyforge.github.io/)
     - Only Portuguese for now
 
