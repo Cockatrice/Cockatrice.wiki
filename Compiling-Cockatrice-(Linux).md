@@ -145,7 +145,7 @@ Install dependencies:
 # apt install libmysqlclient-dev libqt5sql5-mysql
 ```
 
-> On Debian Stretch (current testing release) you'll need 3 other packages:
+> On Debian Stretch and later you'll need 3 other packages:
 > ```
 > # apt install qttools5-dev-tools {libqt5svg5,qtmultimedia5,libqt5websockets5}-dev
 > ```
@@ -161,7 +161,7 @@ $ make -j 4
 # make install
 ```
 
->NOTE: Cockatrice will require you to have a 3.10 or higher version of `cmake`. The current Debian stable repository only has version 3.0.2 of `cmake`. The rest of the packages should work on their supported version of Debian stable, so you might want to install them first and install `cmake` separately after that (recommended). 
+>NOTE: Cockatrice will require you to have a 3.10 or higher version of `cmake`. The Debian Jessie repository only has version 3.0.2 of `cmake`. The rest of the packages should work on their supported version of Debian stable, so you might want to install them first and install `cmake` separately after that (recommended). 
 >
 >You will need to enable the testing repository in order to install a `cmake` version that works with Cockatrice. Edit your `/etc/apt/sources.list` file and add the following lines.
 >```
@@ -326,7 +326,7 @@ $ make -j 4
 
 ## Ubuntu
 [Ubuntu 14.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#ubuntu-14xx) |
-[Ubuntu 16.xx,17.xx,18.xx](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#ubuntu-16xx17xx18xx)
+[Ubuntu 16.04 and later](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#ubuntu-1604-and-later)
 
 ### Ubuntu 14.xx
 These instructions have been tested on Ubuntu 14.04 LTS (Trusty Tahr).
@@ -384,20 +384,16 @@ Alternatively, you can install Cockatrice directly:
 # make install
 ```
 
->Currently the appmenu-qt5 package is broken in Ubuntu 14.xx (https://bugs.launchpad.net/appmenu-qt5/+bug/1380702),
->so you may want to remove it in order to get working hotkeys.
->```
-># apt remove appmenu-qt5
->```
-
 <br>
 
-### Ubuntu 16.xx,17.xx,18.xx
+### Ubuntu 16.04 and later
 
 These instructions have been tested on:
 * Ubuntu 16.04 LTS (Xenial Xerus)
 * Ubuntu 17.10 (Artful Aardvark)
 * Ubuntu 18.04 LTS (Bionic Beaver)
+* Ubuntu 19.04 (Disco Dingo)
+* Ubuntu 19.10 (Eoan)
 
 These versions of Ubuntu are recent enough to provide up-to-date dependencies,
 so you won't need to add any external repository. Just ensure you installed
