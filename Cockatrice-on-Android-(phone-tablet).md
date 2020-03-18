@@ -28,4 +28,23 @@ At some point you will be prompted to input your keyboard settings, this can be 
 It will then "Get" a bunch of stuff downloaded and unpacked
 Eventually you will get to this screen saying, you can run a vnc server
 
+
+Before we see what we've done, we need to download the cockatrice source code so we can compile it on our device.
+
+# Installs necessary packages, clones the repo, makes the build directory, cmakes, compiles, installs on Debian 10
+# Run the following:
+apt-get update
+apt-get upgrade
+apt-get install  build-essential cmake git lzma qt5-default qtbase5-dev qttools5-dev-tools libqt5websockets5 libqt5websockets5-dev libqt5svg5-dev protobuf-compiler libprotoc17 libprotobuf17 libprotobuf-dev
+
+Hold your breath. But not for this next part, where we build Cockatrice from the ground up for our device
+
+git clone git://github.com/Cockatrice/Cockatrice
+cd Cockatrice
+mkdir build
+cd build
+cmake -DWITH_SERVER=0 -DWITH_CLIENT=1 -DWITH_ORACLE=1 -DWITH_DBCONVERTER=1 ..
+make
+make install
+
 I'm building this in real time while updating this wiki
