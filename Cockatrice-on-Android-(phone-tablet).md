@@ -19,6 +19,6 @@ Next, you need to get Linux on your device any way you like it; for me, I used A
 For me, the next step was to startup this Linux via './start-debian.sh'
 
 If all goes well, you are greeted with the bash prompt 'root@localhost:~#'
-Now the nitty-gritty.  We need a bunch of things to make this work, but a GUI would be nice so I used LXDE, again copying code from AndroNix.  It downloads everything it needs for a GUI and at 1MB/s it takes about 5 minutes.
+Now the nitty-gritty.  We need a bunch of things to make this work, but a GUI would be nice so I used LXDE, again copying code from AndroNix.  It downloads everything it needs for a GUI and at 1MB/s it takes about 10 minutes.
 
 I'm building this in real time while updating this wiki
