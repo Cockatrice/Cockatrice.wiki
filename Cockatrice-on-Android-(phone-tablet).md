@@ -26,7 +26,7 @@ Now the nitty-gritty.  We need a bunch of things to make this work, but a GUI wo
 
 At some point you will be prompted to input your keyboard settings, this can be region specific.
 It will then "Get" a bunch of stuff downloaded and unpacked
-Eventually you will get to this screen saying, you can run a vnc server
+Eventually you will get to this screen saying, you can run a vnc server.  You put a password for the connection to the server, which we will use a VNC client for.
 
 
 Before we see what we've done, we need to download the cockatrice source code so we can compile it on our device.
