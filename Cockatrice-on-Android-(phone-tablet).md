@@ -54,5 +54,7 @@ Hold your breath.  LOL not really cause this takes like 20 mins.  But this next 
 Once you do that, it's all downhill from here bby.  At the bash prompt type
 * vncserver-start
 Now, you can switch to your VNC app you downloaded earlier.  Use 127.0.0.1:5901 as your host or whatnot.  Basically port 5901 is your connection to this Termux
+<a href="https://app.photobucket.com/u/vindicate7/p/262ee328-239c-4bfe-88b9-5222b9d1ef7e" target="_blank"> <img src="https://hosting.photobucket.com/images/ac357/vindicate7/0/vnc.png" border="0" alt="vnc"/> </a>
+
 
 I'm building this in real time while updating this wiki
