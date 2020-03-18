@@ -16,7 +16,6 @@ running cockatrice on your smartphone in no time.
 To start, download Termux, a terminal emulator or shell with which we will run our linux box on our device.
 Then download your favorite VNC viewer of choice from the Play Store
 ***
-<iframe width="480" height="360" src="https://app.photobucket.com/shared/slideshow/u/vindicate7/a/6d14d96d-994b-42f9-b85f-b3fc18631cb9"></iframe>
 
 Next, you need to get Linux on your device any way you like it; for me, I used AndroNix to download Debian.  This is where you have the freedom to choose what distro you are familiar with, but as a proof of concept, I used Debian.  AndroNix basically copies the necessary text to a clipboard, which you then run inside Termux, thus downloading the basic Debian FileSystem.  For me, at 1MB/s it took 2 mins or so.  It then decompresses the .tar.xz file into a useable file system.
 
