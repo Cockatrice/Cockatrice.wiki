@@ -33,9 +33,9 @@ Before we see what we've done, we need to download the cockatrice source code so
 
 # Installs necessary packages, clones the repo, makes the build directory, cmakes, compiles, installs on Debian 10
 # Run the following:
-apt-get update
-apt-get upgrade
-apt-get install  build-essential cmake git lzma qt5-default qtbase5-dev qttools5-dev-tools libqt5websockets5 libqt5websockets5-dev libqt5svg5-dev protobuf-compiler libprotoc17 libprotobuf17 libprotobuf-dev
+* apt-get update
+* apt-get upgrade
+* apt-get install  build-essential cmake git lzma qt5-default qtbase5-dev qttools5-dev-tools libqt5websockets5 libqt5websockets5-dev libqt5svg5-dev protobuf-compiler libprotoc17 libprotobuf17 libprotobuf-dev
 
 Hold your breath. But not for this next part, where we build Cockatrice from the ground up for our device
 
