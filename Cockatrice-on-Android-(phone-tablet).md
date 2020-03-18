@@ -36,7 +36,7 @@ Before we see what we've done, we need to download the cockatrice source code so
 * apt-get update
 * apt-get upgrade
 * apt-get install  build-essential cmake git lzma qt5-default qtbase5-dev qttools5-dev-tools libqt5websockets5 libqt5websockets5-dev libqt5svg5-dev protobuf-compiler libprotoc17 libprotobuf17 libprotobuf-dev
-![](https://drive.google.com/open?id=14X3oBRlRb2OmsA2HPC-T9VAzdIeel3sV)
+<img src=https://drive.google.com/open?id=14X3oBRlRb2OmsA2HPC-T9VAzdIeel3sV>
 Hold your breath. But not for this next part, where we build Cockatrice from the ground up for our device
 
 * git clone git://github.com/Cockatrice/Cockatrice
