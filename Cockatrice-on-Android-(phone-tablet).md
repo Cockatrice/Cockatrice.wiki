@@ -65,4 +65,4 @@ When running Oracle for the first time, try the AllSets.json.xz like recommended
 
 Now that I've taken you this far, I think you should have no problem connecting to a server and playing; albeit it takes some getting used to.
 
-You're welcome.
+You're welcome.  Feel free to email me at dslman@gmail.com
