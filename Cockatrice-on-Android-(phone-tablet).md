@@ -39,12 +39,12 @@ Before we see what we've done, we need to download the cockatrice source code so
 
 Hold your breath. But not for this next part, where we build Cockatrice from the ground up for our device
 
-git clone git://github.com/Cockatrice/Cockatrice
-cd Cockatrice
-mkdir build
-cd build
-cmake -DWITH_SERVER=0 -DWITH_CLIENT=1 -DWITH_ORACLE=1 -DWITH_DBCONVERTER=1 ..
-make
-make install
+* git clone git://github.com/Cockatrice/Cockatrice
+* cd Cockatrice
+* mkdir build
+* cd build
+* cmake -DWITH_SERVER=0 -DWITH_CLIENT=1 -DWITH_ORACLE=1 -DWITH_DBCONVERTER=1 ..
+* make
+* make install
 
 I'm building this in real time while updating this wiki
