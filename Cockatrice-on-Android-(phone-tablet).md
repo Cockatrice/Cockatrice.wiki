@@ -35,7 +35,7 @@ Before we see what we've done, we need to download the cockatrice source code so
 # Run the following:
 * apt-get update
 * apt-get upgrade
-* apt-get install  build-essential cmake git lzma qt5-default qtbase5-dev qttools5-dev-tools libqt5websockets5 libqt5websockets5-dev libqt5svg5-dev protobuf-compiler libprotoc17 libprotobuf17 libprotobuf-dev
+* apt-get install  build-essential cmake git lzma qt5-default qtbase5-dev qttools5-dev-tools qtmultimedia5-dev libqt5websockets5 libqt5websockets5-dev libqt5svg5-dev protobuf-compiler libprotoc17 libprotobuf17 libprotobuf-dev
 <a href="https://app.photobucket.com/u/vindicate7/p/7752652b-37e3-4bc8-89e8-1485a7589127" target="_blank"> <img src="https://hosting.photobucket.com/images/ac357/vindicate7/0/2020-03-18%2001_12.png" border="0" alt="2020-03-18 01_12"/> </a>
 
 
