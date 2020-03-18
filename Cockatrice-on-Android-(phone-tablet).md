@@ -51,4 +51,8 @@ Hold your breath.  LOL not really cause this takes like 20 mins.  But this next 
 
 * make install
 
+Once you do that, it's all downhill from here bby.  At the bash prompt type
+* vncserver-start
+Now, you can switch to your VNC app you downloaded earlier.  Use 127.0.0.1:5901 as your host or whatnot.  Basically port 5901 is your connection to this Termux
+
 I'm building this in real time while updating this wiki
