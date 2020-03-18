@@ -47,6 +47,8 @@ Hold your breath.  LOL not really cause this takes like 20 mins.  But this next 
 * cd build
 * cmake -DWITH_SERVER=0 -DWITH_CLIENT=1 -DWITH_ORACLE=1 -DWITH_DBCONVERTER=1 ..
 * make
+<a href="https://app.photobucket.com/u/vindicate7/p/ea472184-21f8-4109-ac12-a1b2abc87113" target="_blank"> <img src="https://hosting.photobucket.com/images/ac357/vindicate7/0/2020-03-18%2002_04.png" border="0" alt="2020-03-18 02_04"/> </a>
+
 * make install
 
 I'm building this in real time while updating this wiki
