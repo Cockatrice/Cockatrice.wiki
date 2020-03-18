@@ -60,4 +60,9 @@ Now, you can switch to your VNC app you downloaded earlier.  Use 127.0.0.1:5901 
 <a href="https://app.photobucket.com/u/vindicate7/p/7db8493c-25d5-4438-9c27-219bb7f33b33" target="_blank"> <img src="https://hosting.photobucket.com/images/ac357/vindicate7/0/debian%20screen.png" border="0" alt="debian screen"/> </a>
 
 
-I'm building this in real time while updating this wiki
+***
+When running Oracle for the first time, try the AllSets.json.xz like recommended.  If your device can parse that file, good for you.  On my device, I had to shorten the list to ModernPrintings.json myself since A)I don't play anything older than modern and B)My app would crash with the AllSets.  Your mileage may vary.  Essentially, checkout https://mtgjson.com/downloads/all-files/ and see what set you want to import into Oracle.  Maybe you just want standard, or pioneer.  There's a JSON for that.
+
+Now that I've taken you this far, I think you should have no problem connecting to a server and playing; albeit it takes some getting used to.
+
+You're welcome.
