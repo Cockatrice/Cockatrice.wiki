@@ -14,11 +14,18 @@ for what we need, which isn't much really, just some repositories and a bit of c
 running cockatrice on your smartphone in no time.
 
 To start, download Termux, a terminal emulator or shell with which we will run our linux box on our device.
+Then download your favorite VNC viewer of choice from the Play Store
+***
+
 Next, you need to get Linux on your device any way you like it; for me, I used AndroNix to download Debian.  This is where you have the freedom to choose what distro you are familiar with, but as a proof of concept, I used Debian.  AndroNix basically copies the necessary text to a clipboard, which you then run inside Termux, thus downloading the basic Debian FileSystem.  For me, at 1MB/s it took 2 mins or so.  It then decompresses the .tar.xz file into a useable file system.
 
 For me, the next step was to startup this Linux via './start-debian.sh'
 
 If all goes well, you are greeted with the bash prompt 'root@localhost:~#'
-Now the nitty-gritty.  We need a bunch of things to make this work, but a GUI would be nice so I used LXDE, again copying code from AndroNix.  It downloads everything it needs for a GUI and at 1MB/s it takes about 10 minutes.
+Now the nitty-gritty.  We need a bunch of things to make this work, but a GUI would be nice so I used LXDE, again copying code from AndroNix.  It downloads everything it needs for a GUI and at 1MB/s it takes about 15 minutes.
+
+At some point you will be prompted to input your keyboard settings, this can be region specific.
+It will then "Get" a bunch of stuff downloaded and unpacked
+Eventually you will get to this screen saying, you can run a vnc server
 
 I'm building this in real time while updating this wiki
