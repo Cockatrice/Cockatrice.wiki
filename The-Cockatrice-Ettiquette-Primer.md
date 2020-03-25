@@ -18,7 +18,7 @@
 
 <br>
 
---
+---
 
-Taken from https://www.reddit.com/r/Cockatrice/comments/fohpnx/the_cockatrice_ettiquette_primer/
+Taken from https://www.reddit.com/r/Cockatrice/comments/fohpnx/the_cockatrice_ettiquette_primer/ <br>
 See notes, updates there - this might need changes. Good starting point. Put it here as reminder.
