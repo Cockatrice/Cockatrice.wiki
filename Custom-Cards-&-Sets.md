@@ -70,13 +70,6 @@ The following information will give you assistance in filling in the set fields 
 <card>
   <name>Card name</name>
   <text>Card description and oracle text, including actions, effects, etc..</text>
-  <token>1</token>
-  <cipt>1</cipt>
-  <upsidedown>1</upsidedown>
-  <tablerow>3</tablerow>
-  <set rarity="common" uuid="12345678-abcd-1234-abcd-1234567890ab" num="42" muid="123456" picurl="http://.../image.jpg">XXX</set>
-  <related>Another card name</related>
-  <reverse-related>Another card name</reverse-related>
   <prop>
     <layout>normal</layout>
     <side>front</side>
@@ -93,6 +86,13 @@ The following information will give you assistance in filling in the set fields 
     <format-modern>legal</format-modern>
     <format-pauper>legal</format-pauper>
   </prop>
+  <set rarity="common" uuid="12345678-abcd-1234-abcd-1234567890ab" num="42" muid="123456" picurl="http://.../image.jpg">XXX</set>
+  <related>Another card name</related>
+  <reverse-related>Another card name</reverse-related>
+  <token>1</token>
+  <tablerow>3</tablerow>
+  <cipt>1</cipt>
+  <upsidedown>1</upsidedown>
 </card>
 ```
 
