@@ -254,7 +254,7 @@ You will get shown a message box that asks you if you want to enable the newly f
 
 1) Get the path for the card database on your computer at: `Settings → General → Path to card database`.
 
-2) Grab the "cards.xsd" schema file from the "doc" subdirectory of your Cockatrice installation directory. An updated copy is also available [here](https://raw.githubusercontent.com/Cockatrice/Cockatrice/master/doc/cards.xsd).
+2) Grab the "cards.xsd" schema file from the "doc" subdirectory of your Cockatrice installation directory. An updated copy is also available [here](https://github.com/Cockatrice/Cockatrice/blob/master/doc/carddatabase_v4/cards.xsd).
 
 3) You'll need `xmllint`:
 * Linux → it's available on the libxml2 package (`libxml2-utils` on ubuntu)
