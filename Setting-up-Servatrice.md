@@ -127,6 +127,16 @@ function crypt_password($password, $salt = '') {
     return $salt . base64_encode($key);
 }
 ```
+
+### Creating a Room
+When using the SQL backend, there are no rooms by default.  To create your first room, you can run the following SQL command against the Servatrice database:
+
+```
+insert into servatrice.cockatrice_rooms (name,descr,permissionlevel,privlevel,auto_join,join_message,chat_history_size) values ('General room','Play anything here.','NONE','NONE',1,'This message is only here to show that rooms can have a join message.',100);
+```
+
+You can change the permissionlevel above to be one of `'NONE'`, `'REGISTERED'`, `'MODERATOR'`, or `'ADMINISTRATOR'`.  The privlevel can be one of `'NONE'`, `'PRIVILEGED'`, `'VIP'`, `'DONATOR'`, and you can disable auto-join by setting that value to `0`.
+
 ____
 
 ### Using Docker
