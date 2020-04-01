@@ -22,3 +22,5 @@
 
 Taken from https://www.reddit.com/r/Cockatrice/comments/fohpnx/the_cockatrice_ettiquette_primer/ <br>
 See notes, updates there - this might need changes. Good starting point. Put it here as reminder.
+
+Also see https://www.reddit.com/r/Cockatrice/comments/8rke0a/etiquette_and_cockatrice_mechanics/
