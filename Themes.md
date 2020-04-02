@@ -28,7 +28,7 @@ Bundled themes **should not** be modified; new installs may overwrite changes to
 
 **Non-default themes should be placed in the following locations. Create this directory if it doesn't exist.**
 * Windows: `C:\Users\USERNAME\AppData\Local\Cockatrice\Cockatrice\themes`
-* Linux: `~/.local/share/data/Cockatrice/Cockatrice/themes`
+* Linux: `~/.local/share/Cockatrice/Cockatrice/themes`
 * Mac OSX: `~/Library/Application Support/Cockatrice/Cockatrice/themes`
 
 Copy the "Default" theme folder and paste it into the user themes directory, then replace the files inside with whatever images you wish to use.
