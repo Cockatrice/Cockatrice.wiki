@@ -45,14 +45,15 @@ Upon connection, you will be asked to enter your activation token.
 
 
 ## How to reset my account password?
-First, make sure you're using a recently downloaded version of the client.<br>
+First, make sure you're using the most recent version of the client.<br>
 If you're on **Windows**, click on the <kbd>Cockatrice</kbd> menu and then <kbd>Connect...</kbd><br>
 If you're on **Mac OS X**, click on <kbd>Actions</kbd> and then on <kbd>Connect...</kbd>
 
 
-When the dialogue appears, click <kbd>Forgot Password</kbd> at the bottom.<br>
-Double check that the popping up data are the ones you want to reset at that particular server.<br>
-You have to enter the email address associated with your account to verify yourself, you'll then get send a fresh activation token to your account email address.<br>
+When the dialogue appears, click the padlock next to the password field.<br>
+![image](https://user-images.githubusercontent.com/36401181/78371162-de7e9200-75c7-11ea-8690-261f679ffccb.png)<br>
+Double check that your information matches your account at that particular server.<br>
+You have to enter the email address associated with your account to verify yourself, you'll then receive a fresh activation token to your account's email address.<br>
 **Make sure to also check your spam folder for that mail!**
 
 
