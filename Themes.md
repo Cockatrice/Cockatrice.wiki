@@ -216,12 +216,16 @@ As an example, adding the following code will set Cockatrice to only use 14pt bo
     font: bold 14px;
 }
 ```
-You can see more examples in the [Qt documentation.](https://doc.qt.io/qt-4.8/stylesheet-examples.html)
+You can see more examples in the [Qt documentation.](https://doc.qt.io/qt-5/stylesheet-examples.html)
 
 
 ### Custom User Created Themes
 
 In this section, you can see some of the awesome themes our players have created. Please note that nothing in this section is affiliated with any of the developers who have or currently work on the project and this is a user-editable section of the wiki.
+
+* [MingoMongo's DarkMingo Theme](https://github.com/mingomongo/DarkMingo-Theme-for-Cockatrice) | [Screenshots](https://imgur.com/a/iOopO1R)
+
+* [MTGO - by Artemis](https://github.com/FilippoSalvarani/MTGO-Theme-for-Cockatrice/releases) | [Screenshots](https://imgur.com/a/xfxtQND)
 
 * [Art Forest Theme - by Complete Control](https://drive.google.com/drive/folders/1wPbM1j2_kdyMAGBQ4ALl8d8hZuiSIXHw) | [Screenshots](https://drive.google.com/drive/folders/1S7CaeNnWQSor3-K558HdTzIFJB76Rmdo)<br>
 If you do not have the MPlantin font installed (it is included in the main folder), some text might not appear as I intended.
