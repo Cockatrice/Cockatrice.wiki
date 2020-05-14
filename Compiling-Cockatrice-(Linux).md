@@ -257,9 +257,9 @@ $ make -j 4
 
 Install dependencies:
 ```
-# xbps-install clang cmake qt5-devel protobuf protobuf-devel
-# xbps-install qt5-multimedia-devel libprotobuf18 qt5-svg-devel
-# xbps-install qt5-websockets qt5-websockets-devel liblzma-devel qt5-tools-devel
+# xbps-install -Sy clang cmake qt5-devel protobuf protobuf-devel
+# xbps-install -y qt5-multimedia-devel libprotobuf18 qt5-svg-devel
+# xbps-install -y qt5-websockets qt5-websockets-devel liblzma-devel qt5-tools-devel
 ```
 
 Build:
