@@ -264,15 +264,15 @@ Install dependencies:
 
 Build:
 ```
-# git clone https://github.com/Cockatrice/Cockatrice ~/Cockatrice
-# mkdir -vp ~/Cockatrice/build
-# cmake -S ~/Cockatrice -B ~/Cockatrice/build
-# make -C ~/Cockatrice/build
+$ git clone https://github.com/Cockatrice/Cockatrice ~/Cockatrice
+$ mkdir -vp ~/Cockatrice/build
+$ cmake -S ~/Cockatrice -B ~/Cockatrice/build
+$ make -C ~/Cockatrice/build
 ```
 
 Install Cockatrice:
 ```
-$ sudo make -C ~/Cockatrice/build install
+# make -C ~/Cockatrice/build install
 ```
 
 <br>
