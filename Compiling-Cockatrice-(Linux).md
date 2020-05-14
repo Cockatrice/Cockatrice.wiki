@@ -270,7 +270,7 @@ Build:
 # make -C ~/Cockatrice/build
 ```
 
-Install:
+Install Cockatrice:
 ```
 $ sudo make -C ~/Cockatrice/build install
 ```
