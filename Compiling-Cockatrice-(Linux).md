@@ -253,6 +253,30 @@ $ make -j 4
 
 <br>
 
+## Void Linux
+
+Install dependencies:
+```
+# xbps-install clang cmake qt5-devel protobuf protobuf-devel
+# xbps-install qt5-multimedia-devel libprotobuf18 qt5-svg-devel
+# xbps-install qt5-websockets qt5-websockets-devel liblzma-devel qt5-tools-devel
+```
+
+Build:
+```
+# git clone https://github.com/Cockatrice/Cockatrice ~/Cockatrice
+# mkdir -vp ~/Cockatrice
+# cmake -S ~/Cockatrice -B ~/Cockatrice/build
+# make -C ~/Cockatrice/build
+```
+
+Install:
+```
+sudo make -C ~/Cockatrice/build install
+```
+
+<br>
+
 ## Raspberry Pi
 
 In order to install Cockatrice (or Servatrice) on the Raspberry Pi you will need to be running Raspbian Stretch. Due to the amount of memory that is required in order to compile the application you will also need to make sure you have at least 2GB of swap space configured.  If you are unfamiliar with how to increase your swap file size on the Raspberry Pi one decent article available is located at http://raspberrypimaker.com/adding-swap-to-the-raspberrypi.
