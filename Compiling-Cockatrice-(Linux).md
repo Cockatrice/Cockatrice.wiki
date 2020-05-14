@@ -257,22 +257,22 @@ $ make -j 4
 
 Install dependencies:
 ```
-# xbps-install -Sy clang cmake qt5-devel protobuf protobuf-devel
-# xbps-install -y qt5-multimedia-devel libprotobuf18 qt5-svg-devel
-# xbps-install -y qt5-websockets qt5-websockets-devel liblzma-devel qt5-tools-devel
+# xbps-install -Syu clang cmake qt5-devel protobuf protobuf-devel
+# xbps-install -yu qt5-multimedia-devel libprotobuf18 qt5-svg-devel
+# xbps-install -yu qt5-websockets qt5-websockets-devel liblzma-devel qt5-tools-devel
 ```
 
 Build:
 ```
 # git clone https://github.com/Cockatrice/Cockatrice ~/Cockatrice
-# mkdir -vp ~/Cockatrice
+# mkdir -vp ~/Cockatrice/build
 # cmake -S ~/Cockatrice -B ~/Cockatrice/build
 # make -C ~/Cockatrice/build
 ```
 
 Install:
 ```
-sudo make -C ~/Cockatrice/build install
+$ sudo make -C ~/Cockatrice/build install
 ```
 
 <br>
