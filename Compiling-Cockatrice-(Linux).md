@@ -262,7 +262,7 @@ Install dependencies:
 # xbps-install -yu qt5-websockets qt5-websockets-devel liblzma-devel qt5-tools-devel
 ```
 
-Build:
+Compile:
 ```
 $ git clone https://github.com/Cockatrice/Cockatrice ~/Cockatrice
 $ mkdir -vp ~/Cockatrice/build
