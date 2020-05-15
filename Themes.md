@@ -207,6 +207,8 @@ Zone background are tiled, so each image is repeated both horizontally and verti
 | stackzone | Background for the "stack" zone |
 | tablezone | Background for the "table" zone |
 
+Note that you can have a different tablezone image for each player, you just need to add the player's number at the end. So for example: tablezone2 will be used for the Player 2, tablezone3 will be used for Player 3 and so on. 
+
 ### The style sheet file (Advanced)
 
 Inside your theme's folder you can create a text file named "style.css" containing [css code](https://wikipedia.org/wiki/Cascading_Style_Sheets) that changes the Cockatrice visual styling.
