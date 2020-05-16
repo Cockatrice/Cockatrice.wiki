@@ -9,7 +9,7 @@
 - [[EDH Kingdoms]]
 - [[Limited Formats]]
 
-**Problems playing with Cockatrice?**
+**Problems playing?**
 - [[Troubleshooting]]
 - [[Debugging]]
 
