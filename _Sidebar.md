@@ -1,7 +1,7 @@
 **[&#8962; Welcome to Cockatrice](https://github.com/Cockatrice/Cockatrice/wiki)**
 - [[One Minute Game Guide]]
 - [[Getting Started]] (placeholder)
-- [[Release Channels]]
+- [[Frequently Asked Questions]]
 - [[Compiling Cockatrice]]
 - [[Updating Cockatrice]]
 - [[Tutorials]]
@@ -10,7 +10,6 @@
 - [[Limited Formats]]
 
 **Debugging Cockatrice**
-- [[Frequently Asked Questions]]
 - [[Troubleshooting]]
 - [[Debugging]]
 
