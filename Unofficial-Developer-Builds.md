@@ -1,7 +1,7 @@
 [&nbsp; &larr; Back to Compiling Overview](/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice)
 
 <br><pre>
-These images were NOT built by the Cockatrice core developers, and are unsupported.<br>
+These images were not built by the Cockatrice core developers, and are not supported directly.<br>
 
 They might be outdated, too. Use at your own risk!
 For comparison, check the newest releases here: [Official Releases](https://github.com/Cockatrice/Cockatrice/releases)
@@ -10,8 +10,6 @@ For comparison, check the newest releases here: [Official Releases](https://gith
 
 - **Linux**<br>
     - [Arch](#Arch)<br>
-    - [Debian/Ubuntu](#debianubuntu)<br>
-    - [Fedora](#fedora)<br>
     - [Flatpak](#flatpak)<br>
     - [Homebrew Cask on Linux](#homebrew-cask-linux)<br>
 
@@ -26,33 +24,13 @@ For comparison, check the newest releases here: [Official Releases](https://gith
 
 ## Arch ##
 
-*Stable releases* of Cockatrice are available in the [official AUR (Arch user repositories)](https://aur.archlinux.org/packages/cockatrice-client-git/).<br>
+*Stable releases* of Cockatrice are available in [community](https://www.archlinux.org/packages/community/x86_64/cockatrice/).<br>
 *Maintained by: [FFY00](https://github.com/FFY00)*<br>
 
-(There is also a [community package](https://www.archlinux.org/packages/community/x86_64/cockatrice/) from the same maintainer)
-
-<br>
-
-## Debian/Ubuntu ##
-
-Cockatrice is available as .deb package for the *latest commit to `master` branch*.<br>
-Build logs are accessible [here](https://gitlab.tetrarch.co/cockatrice/cockatrice/builds), and the current status of the build server can be checked [here](https://status.tetrarch.co/779771800).<br>
-*Hosted and provided by: [skwerlman](https://github.com/skwerlman)*
-
-OS | Release | Debug 
----|---|---
-Ubuntu 16.04 LTS | [Download](https://gitlab.tetrarch.co/cockatrice/cockatrice/builds/artifacts/master/download?job=build_rc_1604) | [Download](https://gitlab.tetrarch.co/cockatrice/cockatrice/builds/artifacts/master/download?job=build_debug_1604) 
-Ubuntu 17.10 | [Download](https://gitlab.tetrarch.co/cockatrice/cockatrice/builds/artifacts/master/download?job=build_rc_1710) | N/A 
-Debian Stretch | [Download](https://gitlab.tetrarch.co/cockatrice/cockatrice/builds/artifacts/master/download?job=build_rc_stretch) | N/A 
-
-<br>
-
-## Fedora ##
-
-*Stable releases* of Cockatrice are available in the [official Fedora repositories](https://apps.fedoraproject.org/packages/cockatrice), hosted by the [Fedora Project](https://getfedora.org/).<br>
-*Maintained by: [subpop](https://github.com/subpop)*<br>
-<br>
-They can be installed either through `dnf` or `GNOME Software`.
+Install through pacman using:
+```
+# pacman -S cockatrice
+```
 
 <br>
 
