@@ -70,7 +70,7 @@ Then read the second part of the [Homebrew Cask](#homebrew-cask-macos) section b
 ## Homebrew Cask (macOS) ##
 
 Cockatrice *stable releases* are available as Homebrew Cask binaries.<br>
-*Maintained by: N/A ([Help with maintaining this binaries!](https://github.com/Homebrew/homebrew-cask/blob/master/Casks/cockatrice.rb))*<br>
+*Maintained by: Homebrew contributors ([Help with maintaining these binaries!](https://github.com/Homebrew/homebrew-cask/blob/master/Casks/cockatrice.rb))*<br>
 <br>
 
 >1. To use Homebrew Cask, you have to install [Homebrew](https://brew.sh) first:
