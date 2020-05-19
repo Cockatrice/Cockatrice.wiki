@@ -69,7 +69,8 @@ $ cmake .. \
 -DMYSQLCLIENT_LIBRARIES=C:\Program Files\MySQL\MySQL Server 5.7\lib\libmysql.dll \
 -DWITH_SERVER=1
 ```
-If you get an error about missing libraries, make sure the paths those libraries are installed in match with the libraries in the above command. For example, you will probably have to replace `C:/Qt/5.x/...` with your actual version number.
+
+If you get an error about missing libraries, make sure the paths those libraries are installed in match with the libraries in the above command. For example, you will probably have to replace `"C:/Qt/5.x/..."` with your actual version number.
 
 03. Open VS2017 and open the Cockatrice.sln project (C:\Cockatrice\build)
 04. Choose "Release" in the Solutions Configurations drop down along the top toolbar.
