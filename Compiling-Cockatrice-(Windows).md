@@ -65,11 +65,11 @@ $ mkdir C:\Cockatrice\build
 $ cd C:\Cockatrice\build
 $ cmake .. \
 -DCMAKE_TOOLCHAIN_FILE=c:\vcpkg\scripts\buildsystems\vcpkg.cmake \
--DCMAKE_PREFIX_PATH="C:\Qt\5.x\msvc2017\lib\cmake;C:\Tools\vcpkg\installed\x64-windows\bin" \
+-DCMAKE_PREFIX_PATH="C:\Qt\5.x\msvc2017\lib\cmake;C:\vcpkg\installed\x64-windows\bin" \
 -DMYSQLCLIENT_LIBRARIES=C:\Program Files\MySQL\MySQL Server 5.7\lib\libmysql.dll \
 -DWITH_SERVER=1
 ```
-If you get any error about missing libraries, check in what directory the needed files have been installed inside c:\vcpkg\installed\ and add it to the `-DCMAKE_PREFIX_PATH` parameter.
+If you get an error about missing libraries, make sure the paths those libraries are installed in match with the libraries in the above command. For example, you will probably have to replace `C:/Qt/5.x/...` with your actual version number.
 
 03. Open VS2017 and open the Cockatrice.sln project (C:\Cockatrice\build)
 04. Choose "Release" in the Solutions Configurations drop down along the top toolbar.
