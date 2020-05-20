@@ -480,3 +480,5 @@ Alternatively, you can install Cockatrice directly:
 ```
 # make install
 ```
+
+One final note: If you're building for Linux using WSL (Windows Subsystem for Linux) you'll need to install an X Server to be able to actually run the program. One option is [Xming](https://sourceforge.net/projects/xming/).
