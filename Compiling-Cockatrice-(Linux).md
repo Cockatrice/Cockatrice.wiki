@@ -464,6 +464,14 @@ Compile Cockatrice and build a debian package:
 ```
 $ make package
 ```
+
+If you get the following error: `/usr/lib/qt5/bin/lrelease: error while loading shared libraries: libQt5Core.so.5: cannot open shared object file: No such file or directory`, you'll want to refer to [these instructions](https://github.com/dnschneid/crouton/wiki/Fix-error-while-loading-shared-libraries:-libQt5Core.so.5). The tl;dr version is to run the following command, replacing the file path with whatever path contains your libQt5Core.so.5 file:
+
+```
+sudo strip --remove-section=.note.ABI-tag /usr/lib64/libQt5Core.so.5
+```
+
+
 At last, install the package:
 ```
 # dpkg -i Cockatrice*.deb
