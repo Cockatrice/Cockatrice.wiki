@@ -12,6 +12,8 @@ Do you need a step-by-step guide to solve common issues on Cockatrice? Click one
 - [Tutorial and Gameplay](https://www.youtube.com/watch?v=k1fzBBcNtXU) <img src=https://cdn.rawgit.com/Cockatrice/Cockatrice/master/cockatrice/resources/countries/us.svg title="English" height="11"> video by "Hedron Alignment"
 
 - [How to register an account with one of the servers](https://www.youtube.com/watch?v=QPz0De1mAmE) video by "skwerlman"
+
+- [General preview](https://www.youtube.com/watch?v=To4zMbCmSa4) video by "Dark_Jester89"
 ____
 
 <br>
