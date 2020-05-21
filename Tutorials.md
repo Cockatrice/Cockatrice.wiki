@@ -14,6 +14,10 @@ Do you need a step-by-step guide to solve common issues on Cockatrice? Click one
 - [How to register an account with one of the servers](https://www.youtube.com/watch?v=QPz0De1mAmE) video by "skwerlman"
 
 - [General app preview](https://www.youtube.com/watch?v=To4zMbCmSa4) <img src=https://cdn.rawgit.com/Cockatrice/Cockatrice/master/cockatrice/resources/countries/us.svg title="English" height="11"> video by "Dark_Jester89"
+
+- [Import a deck and start your first game](https://www.youtube.com/watch?v=siZEk-jDWkI) <img src=https://cdn.rawgit.com/Cockatrice/Cockatrice/master/cockatrice/resources/countries/us.svg title="English" height="11"> video by "Dark_Jester89"
+
+
 ____
 
 <br>
