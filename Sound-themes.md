@@ -1,7 +1,20 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**
+- [Introduction](#introduction)
+- [What is a theme?](#what-is-a-theme)
+- [How to create a theme?](#how-to-create-a-theme)
+- [Customizing sounds](#customizing-sounds)
+- [List of all sounds](#list-of-all-sounds)
+- [Custom User Created Themes](#custom-user-created-themes)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ### Introduction
 
 This page explains how to customize the audio aspect of Cockatrice.
 Since september 2015 Cockatrice is able to load a sound "theme" that defines custom sound effects.
+
 
 ### What is a theme?
 
@@ -16,16 +29,19 @@ Additionally, Cockatrice loads up any theme available in the "sounds" subfolder 
 * Linux: _/home/username/.local/share/data/Cockatrice/Cockatrice/sounds_
 * Mac OSX: _/Users/username/Library/Application\ Support/Cockatrice/Cockatrice/sounds_
 
+
 ### How to create a theme?
 
 First locate the "sounds" subfolder in your user's profile directory; if the directory doesn't exists yet, just create it. 
 Then create a new folder inside the "sounds" directory and name it after you chosen theme name. This will be the base directory containing all the files that make up your theme.
+
 
 ### Customizing sounds
 
 In order to customize the sounds used by Cockatrice, just add them inside your theme respecting the correct names for each sound. If a sound for a specific event is not found in your theme, no sound will be played for that event.
 
 Sound files must be in wav format (https://wikipedia.org/wiki/WAV) at 44.1 kHz rate, 16-bit size, 1 channel (mono), PCM (Pulse Code Modulation). If you don't know what this means, it's just the most common format of wav file.
+
 
 ### List of all sounds
 
@@ -81,6 +97,12 @@ Each event handled by cockatrice is associated to a file name that will be searc
 | all_mention | A moderator sent a global mention to everyone |
 | private_message | You received a private message |
 
-**User-Created Sound Themes**
 
-[Magic Workstation Classic Sounds](https://drive.google.com/open?id=0B8qPDSdEOraAeTZ1YURyX3I1TDg)
+### Custom User Created Themes
+
+In this section, you can see some of the awesome themes our players have created.
+>Please note that nothing in this section is affiliated with any of the developers who have or currently work on the project and this is a user-editable section of the wiki!
+
+* [Magic Workstation Classic Sounds - by scootalewis](https://drive.google.com/open?id=0B8qPDSdEOraAeTZ1YURyX3I1TDg)
+
+Feel free to mix and match assets from themes - and provide your own collection to the community!
