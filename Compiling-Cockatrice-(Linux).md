@@ -6,6 +6,7 @@
 [Debian](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#debian) | 
 [Fedora](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#fedora) | 
 [Gentoo](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#gentoo) | 
+[Void Linux](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#void-linux) | 
 [Raspberry Pi](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#raspberry-pi) |
 [Sabayon](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#sabayon) | 
 [Ubuntu](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#ubuntu) 
