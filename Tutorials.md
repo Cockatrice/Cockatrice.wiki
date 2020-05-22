@@ -5,6 +5,8 @@ Do you need a step-by-step guide to solve common issues on Cockatrice? Click one
 
 - [Quick Start](https://www.youtube.com/watch?v=yqo6fMDyIao) <img src=https://cdn.rawgit.com/Cockatrice/Cockatrice/master/cockatrice/resources/countries/es.svg title="Spanish" height="11"> video guide by "Acem"
 
+- [Theme editing](https://www.youtube.com/watch?v=roQQWh63j_s) <img src=https://cdn.rawgit.com/Cockatrice/Cockatrice/master/cockatrice/resources/countries/es.svg title="Spanish" height="11"> video guide by "Acem"
+
 - [Quick Start](https://www.youtube.com/watch?v=TEPP-ynLwbY) <img src=https://cdn.rawgit.com/Cockatrice/Cockatrice/master/cockatrice/resources/countries/es.svg title="Spanish" height="11"> video guide by "SoloMagic"
 
 - [More Detailed Getting Started Guide](https://www.youtube.com/watch?v=F7RLt2Z3uMs) <img src=https://cdn.rawgit.com/Cockatrice/Cockatrice/master/cockatrice/resources/countries/us.svg title="English" height="11"> video guide by "Jasmine Dragon Games"
