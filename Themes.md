@@ -11,10 +11,12 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
+
 ### Introduction
 
 This page explains how to customize the visual aspect of Cockatrice.
 Starting in September 2015, Cockatrice has the ability to load a visual "theme" that defines a custom look (colors, fonts, sizes..) and allows the use of custom images.
+
 
 ### What is a theme?
 
@@ -33,17 +35,20 @@ Bundled themes **should not** be modified; new installs may overwrite changes to
 
 Copy the "Default" theme folder and paste it into the user themes directory, then replace the files inside with whatever images you wish to use.
 
+
 ### How to create a theme?
 
 First locate the "themes" folder inside of your user's profile directory; if the directory doesn't exist yet, you can create one in the location above. 
 
 Then create a new folder inside the "themes" directory and name it you chosen theme name. This will be the base directory containing all the files that make up your theme.
 
+
 ### Customizing images
 
 In order to customize the images used by Cockatrice, you can add your custom images inside your theme folder with the right image name. If an image is not found in your theme, the default image bundled with Cockatrice will be used, so you only need to add the images that you want to customize.
 
 You can add the image using any format that Cockatrice is able to "load" on your pc. Typically, PNGs, JPGs, or SVGs should be the more preferable formats.
+
 
 ### The long list of all image
 
