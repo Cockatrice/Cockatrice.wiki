@@ -223,7 +223,10 @@ You can see more examples in the [Qt documentation.](https://doc.qt.io/qt-5/styl
 
 ### Custom User Created Themes
 
-In this section, you can see some of the awesome themes our players have created. Please note that nothing in this section is affiliated with any of the developers who have or currently work on the project and this is a user-editable section of the wiki.
+In this section, you can see some of the awesome themes our players have created.<br>
+>Please note that nothing in this section is affiliated with any of the developers who have or currently work on the project and this is a user-editable section of the wiki!
+
+Themes vary from very simple and basic ones to more complex and elaborate designs which change the overall appearance of the app.
 
 * [DarkMingo - by MingoMongo](https://github.com/mingomongo/DarkMingo-Theme-for-Cockatrice) <kbd>Dark</kbd> | [Screenshots](https://imgur.com/a/iOopO1R)
 
@@ -236,19 +239,19 @@ In this section, you can see some of the awesome themes our players have created
 * [Art Forest - by Complete Control](https://drive.google.com/drive/folders/1wPbM1j2_kdyMAGBQ4ALl8d8hZuiSIXHw) <kbd>Dark</kbd> | [Screenshots](https://drive.google.com/drive/folders/1S7CaeNnWQSor3-K558HdTzIFJB76Rmdo)<br>
 If you do not have the MPlantin font installed (it is included in the main folder), some text might not appear as I intended.
 
-* [MtG Fabric - by Filk](https://drive.google.com/file/d/0B5Jr8335mkRTN0FhNklpaUV1bDQ/view?usp=sharing) | [Screenshots](http://i.imgur.com/hBNM8y9.jpg)<br>
+* [MtG Fabric - by Filk](https://drive.google.com/file/d/0B5Jr8335mkRTN0FhNklpaUV1bDQ) | [Screenshots](http://i.imgur.com/hBNM8y9.jpg)<br>
 Kudos to VampiricPie for the mana and phase symbols.
 
-* [Purple - by VampiricPie](https://drive.google.com/folderview?id=0B4eBMTyHqGYYZThsX2VVdTN3dDg&usp=sharing) | [Screenshots](https://www.reddit.com/r/Cockatrice/comments/3mn6d2/made_my_own_theme_for_the_new_version_phases/)
+* [Purple - by VampiricPie](https://drive.google.com/folderview?id=0B4eBMTyHqGYYZThsX2VVdTN3dDg) | [Screenshots](https://www.reddit.com/r/Cockatrice/comments/3mn6d2/made_my_own_theme_for_the_new_version_phases/)
 
-* [DarkMatter - by Fizztastic](https://drive.google.com/file/d/0B1jkgVUKX7JjLS1oRGhLMVhWSmc/) <kbd>Dark</kbd> | [Screenshots](https://imgur.com/a/al51s)
+* [DarkMatter - by Fizztastic](https://drive.google.com/file/d/0B1jkgVUKX7JjLS1oRGhLMVhWSmc) <kbd>Dark</kbd> | [Screenshots](https://imgur.com/a/al51s)
 
-* [Tabletop - by Ahzmund](https://drive.google.com/file/d/0Bz_nsOG3JWn5TWhtamg1a3lvbms/view?usp=sharing) <kbd>Dark</kbd> | [Screenshots](https://imgur.com/a/fMTbf)<br>
+* [Tabletop - by Ahzmund](https://drive.google.com/file/d/0Bz_nsOG3JWn5TWhtamg1a3lvbms) <kbd>Dark</kbd> | [Screenshots](https://imgur.com/a/fMTbf)<br>
 Special thanks to Fizztastic for his DarkMatter Theme. All contents in the img sub-folder belong to him, and I used his css style sheet as a template for my own.
 
 * [Kitchen Table - by Yami](http://www.mediafire.com/file/s9ie7bx1e1df1z4/Kitchen+Table+-+by+Yami.zip) | [Screenshots](http://i.imgur.com/oUzyrMB.jpg)
 
-* [Night - by TheRogueGrunt](https://drive.google.com/file/d/1PppH83zgw5tkrab0UE4XURzulU1XAl-v/view?usp=sharing) <kbd>Dark</kbd> | [Screenshots](https://i.imgur.com/okqnrDs.jpg)<br>
+* [Night - by TheRogueGrunt](https://drive.google.com/file/d/1PppH83zgw5tkrab0UE4XURzulU1XAl-v) <kbd>Dark</kbd> | [Screenshots](https://i.imgur.com/okqnrDs.jpg)<br>
 Made with bits and pieces of most of the other themes with a handful of new images, so kudos to those people.
 
-Feel free to mix and match assets from themes.
+Feel free to mix and match assets from themes - and provide your own designs to the community!
