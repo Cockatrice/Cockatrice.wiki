@@ -13,13 +13,11 @@
 
 
 ### Introduction
-
 This page explains how to customize the visual aspect of Cockatrice.
 Starting in September 2015, Cockatrice has the ability to load a visual "theme" that defines a custom look (colors, fonts, sizes..) and allows the use of custom images.
 
 
 ### What is a theme?
-
 A Cockatrice theme is a folder containing a style sheet (css) and custom resources (images).
 Some basic themes are already bundled with Cockatrice inside the "themes" directory, typically installed to:
 * Windows: `C:\Program Files (x86)\Cockatrice\themes`
@@ -37,21 +35,18 @@ Copy the "Default" theme folder and paste it into the user themes directory, the
 
 
 ### How to create a theme?
-
 First locate the "themes" folder inside of your user's profile directory; if the directory doesn't exist yet, you can create one in the location above. 
 
 Then create a new folder inside the "themes" directory and name it you chosen theme name. This will be the base directory containing all the files that make up your theme.
 
 
 ### Customizing images
-
 In order to customize the images used by Cockatrice, you can add your custom images inside your theme folder with the right image name. If an image is not found in your theme, the default image bundled with Cockatrice will be used, so you only need to add the images that you want to customize.
 
 You can add the image using any format that Cockatrice is able to "load" on your pc. Typically, PNGs, JPGs, or SVGs should be the more preferable formats.
 
 
 ### The long list of all image
-
 Related images are grouped in subfolders. If you can't find an image in this list we probably missed it please [have a look here.](https://github.com/Cockatrice/Cockatrice/tree/master/cockatrice/resources)
 
 **In addition, you can [view the tree structure of the themes folder here.](https://gist.github.com/ZeldaZach/68c4f5e7db06efb45729)**
@@ -215,7 +210,6 @@ Zone background are tiled, so each image is repeated both horizontally and verti
 Note that you can have a different tablezone image for each player, you just need to add the player's number at the end. So for example: tablezone2 will be used for the Player 2, tablezone3 will be used for Player 3 and so on. 
 
 ### The style sheet file (Advanced)
-
 Inside your theme's folder you can create a text file named "style.css" containing [css code](https://wikipedia.org/wiki/Cascading_Style_Sheets) that changes the Cockatrice visual styling.
 As an example, adding the following code will set Cockatrice to only use 14pt bold text:
 ```
@@ -227,8 +221,7 @@ You can see more examples in the [Qt documentation.](https://doc.qt.io/qt-5/styl
 
 
 ### Custom User Created Themes
-
-In this section, you can see some of the awesome themes our players have created.<br>
+In this section, you can see some of the awesome themes our players have created.
 >Please note that nothing in this section is affiliated with any of the developers who have or currently work on the project and this is a user-editable section of the wiki!
 
 Themes vary from very simple and basic ones to more complex and elaborate designs which change the overall appearance of the app.
