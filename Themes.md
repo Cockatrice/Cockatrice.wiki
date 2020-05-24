@@ -250,6 +250,8 @@ Special thanks to Fizztastic for his DarkMatter Theme. All contents in the img s
 * [Kitchen Table - by Yami](http://www.mediafire.com/file/s9ie7bx1e1df1z4/Kitchen+Table+-+by+Yami.zip) | [Screenshots](http://i.imgur.com/oUzyrMB.jpg)
 
 * [Night - by TheRogueGrunt](https://drive.google.com/file/d/1PppH83zgw5tkrab0UE4XURzulU1XAl-v) <kbd>Dark</kbd> | [Screenshots](https://i.imgur.com/okqnrDs.jpg)<br>
-Made with bits and pieces of most of the other themes with a handful of new images, so kudos to those people.
+
+* [Modern - by platz](https://github.com/jonschoning/cockatrice-theme-modern) | [Screenshots](https://imgur.com/a/SV5acqm)<br>
+
 
 Feel free to mix and match assets from themes - and provide your own designs to the community!
