@@ -105,4 +105,6 @@ In this section, you can see some of the awesome themes our players have created
 
 * [Magic Workstation Classic Sounds - by scootalewis](https://drive.google.com/open?id=0B8qPDSdEOraAeTZ1YURyX3I1TDg)
 
+* [Modern - by platz](https://github.com/jonschoning/cockatrice-theme-modern)
+
 Feel free to mix and match assets from themes - and provide your own collection to the community!
