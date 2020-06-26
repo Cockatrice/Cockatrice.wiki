@@ -32,7 +32,7 @@ This page will list all frequently asked questions by the players of Cockatrice 
 * [How does Cockatrice perform a shuffle? Is shuffling broken?](#how-does-cockatrice-perform-a-shuffle-is-shuffling-broken)
 * [How can I organize a tournament with Cockatrice?](#how-can-i-organize-a-tournament-with-cockatrice)
 
-## Operating System specific
+## Operating System Specific
 * [Developer cannot be verified pop up message](#developer-cannot-be-verified-pop-up-message-macos) <kbd>macOS</kbd>
 
 <br>
