@@ -1,3 +1,7 @@
+<br><pre>
+Information on updating the card and token database, can be found [here](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions-%28FAQs%29#updates-and-release-channels).
+</pre><br>
+
 As of the release of [`Cockatrice: Gatewatchers`](https://github.com/Cockatrice/Cockatrice/releases/tag/2016-02-03-Release), Cockatrice now has a built in way to download newer binaries.
 
 + Go to the <kbd>Help</kbd> menu and go to <kbd>Check for Client Updates</kbd>.<br>
