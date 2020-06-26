@@ -284,4 +284,5 @@ Make sure to announce your tournament in our [reddit](https://www.reddit.com/r/C
 
 ### Developer cannot be verified pop up message <kbd>macOS</kbd>
 See https://github.com/Cockatrice/Cockatrice/issues/3994.<br>
-Starting with macOS 10.15.x that warning is the default behavior once an app is not signed. Unfortunately, we do not have such keys.
+Starting with macOS 10.15.x that warning is the default behavior once an app is not signed. Unfortunately, we do not have such keys from apple.<br>
+As long as `cockatrice.github.io` is shown as file source and you downloaded it from there (which is our official site), you are good and can safely run the application via right click.
