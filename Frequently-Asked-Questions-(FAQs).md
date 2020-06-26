@@ -23,7 +23,6 @@ This page will list all frequently asked questions by the players of Cockatrice 
 * [How do I update my tokens to have the latest ones?](#how-do-i-update-my-tokens-to-have-the-latest-ones)
 
 ## Custom Art
-
 * [How do I add custom art for a single card?](#how-do-i-add-custom-art-for-a-single-card)
 
 ## Game Variants
@@ -32,6 +31,9 @@ This page will list all frequently asked questions by the players of Cockatrice 
 ## Technical
 * [How does Cockatrice perform a shuffle? Is shuffling broken?](#how-does-cockatrice-perform-a-shuffle-is-shuffling-broken)
 * [How can I organize a tournament with Cockatrice?](#how-can-i-organize-a-tournament-with-cockatrice)
+
+## Operating System specific
+* [Developer cannot be verified pop up message](#developer-cannot-be-verified-pop-up-message-macos) <kbd>macOS</kbd>
 
 <br>
 
@@ -272,5 +274,14 @@ See a [simple and quick answer](https://github.com/Cockatrice/Cockatrice/issues/
 
 ### How can I organize a tournament with Cockatrice? ##
 Check out the free online service [Challonge](http://challonge.com/) to have a transparent and easy to use way for planning and organizing your tournament.<br>
-Users can signup in advance and you can choose from different tournament types and many other settings to help you with presenting rules or communicating with the participants.<br><br>
+Users can signup in advance and you can choose from different tournament types and many other settings to help you with presenting rules or communicating with the participants.<br>
+<br>
 Make sure to announce your tournament in our [reddit](https://www.reddit.com/r/Cockatrice/) or in the server chat to let all community know!
+<br><br>
+
+
+## Operating System specific
+
+### Developer cannot be verified pop up message <kbd>macOS</kbd>
+See https://github.com/Cockatrice/Cockatrice/issues/3994.<br>
+Starting with macOS 10.15.x that warning is the default behavior once an app is not signed. Unfortunately, we do not have such keys.
