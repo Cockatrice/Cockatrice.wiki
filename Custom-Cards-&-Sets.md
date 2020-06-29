@@ -345,6 +345,12 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
     - XML is automatically re-compiled and uploaded every Friday at 07:00 AM (UTC)
     - banned/restricted info is present in the card's text.
 
+- `The Caster Chronicles` (CCG) by *[Dead](https://github.com/DeadeyeN)*<br>
+[Website & Download](https://deadeyen.github.io/The-Caster-Chronicles/)
+
+- `Unstable Unicorns` (CG) by *[Tyler](https://github.com/TylerBernardo)*<br>
+[Download](https://github.com/TylerBernardo/CockatriceUnstableUnicorns)
+
 <br>
 
 **Additions to particular games:**
