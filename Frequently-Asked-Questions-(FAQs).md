@@ -1,4 +1,3 @@
-# Frequently Asked Questions (FAQs)
 This page will list all frequently asked questions by the players of Cockatrice with appropriate answers
 
 ## General Gameplay
