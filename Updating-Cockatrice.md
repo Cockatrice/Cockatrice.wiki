@@ -17,4 +17,4 @@ As of the release of [`Cockatrice: Gatewatchers`](https://github.com/Cockatrice/
 + Once you close the top popup, you'll have the manual updater options popup shown.
   + <img width="411" alt="screenshot 2016-02-03 12 59 57" src="https://cloud.githubusercontent.com/assets/7460172/12791725/71105452-ca76-11e5-9323-2c826e54bab3.png">
   + Click the **Update Anyway** option to download the latest release of Cockatrice (even if it's installed already)
-  + Click **Open Downloads Page** to be taken to our BinTray binary repository
+  + Click **Open Downloads Page** to be taken to our [release page](https://github.com/Cockatrice/Cockatrice/releases) on github
