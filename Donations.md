@@ -15,16 +15,16 @@
 In any way you should contact us to get you started or provide any additional information.
 
 ### Donating Money
-If you'd still like to make a cash donation, individual server operators or developers can be donated to directly.
+If you'd like to make a cash donation, individual server operators or developers can be donated to directly.
 
 **Options that we are aware of:**
 - [Rooster Ranges infrastructure costs](http://cockatrice.us/donate)
     - Rooster Ranges provides the most popular community server for the Cockatrice project. They also host a testing server used in development.
-- Google Wallet has a "[send payment](https://www.google.com/wallet/)" feature that can be used to send to anyone with a gmail address.
-- [Daenyth's Patreon](https://www.patreon.com/Daenyth)
-    - Daenyth (Gavin Bisesi) managed the project from ~2012-2019, created roadmap definitions, and added to the code base when he had time.
 - [ZeldaZach's PayPal](https://www.paypal.me/ZachHalpern/)
     - Zach is one of the most active developers of the project and ensures the program has smooth release intervals, while maintaining proper quality assurance. Any funds sent to him will be split among all active and enfranchised developers of the Cockatrice project.
+- [Daenyth's Patreon](https://www.patreon.com/Daenyth)
+    - Daenyth (Gavin Bisesi) managed the project from ~2012-2019, created roadmap definitions, and added to the code base when he had time.
+
 
 
 ### Questions?
