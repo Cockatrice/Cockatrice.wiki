@@ -237,7 +237,7 @@ During spoilers season, you may want to use another tool to generate an addition
 
 - **update automatically**<br>
   - Newer versions of Cockatrice support token data fetching within Oracle.<br>
-Just start Oracle manually or run it out of Cockatrice ([Check here how to do so](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#how-do-i-update-my-card-database-to-have-the-latest-cards))<br>
+Just start Oracle manually or run it out of Cockatrice ([Check here how to do so](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions-%28FAQs%29#how-do-i-update-my-card-database-to-have-the-latest-cards))<br>
 Oracle will fetch new or changed card & token data and automatically includes them into your cards.xml and tokens.xml databases.
 
 - **update manually**
