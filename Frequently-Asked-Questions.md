@@ -1,1 +1,1 @@
-The FAQ page moved, please visit it [here](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions-%28FAQs%29).
+The FAQ page moved, please visit the current version [here](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions-%28FAQs%29).
