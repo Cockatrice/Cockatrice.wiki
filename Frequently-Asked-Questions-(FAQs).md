@@ -283,7 +283,10 @@ Make sure to announce your tournament in our [reddit](https://www.reddit.com/r/C
 
 ## Operating System specific
 
-### Developer cannot be verified pop up message <kbd>macOS</kbd>
-See https://github.com/Cockatrice/Cockatrice/issues/3994.<br>
-Starting with macOS 10.15.x Apple introduced the "Gatekeeper" and that warning is the default behavior once an app is not signed. Unfortunately, we do not have such keys from Apple and are unlikely to get them at all as that would require us to buy a code-signing certificate with a yearly fee.<br>
+### "Developer cannot be verified" pop up message <kbd>macOS</kbd>
+>See https://github.com/Cockatrice/Cockatrice/issues/3994.
+
+Starting with macOS 10.15.x Apple introduced their "Gatekeeper" tool, and this warning is the default behavior once an app is not signed.<br>
+Unfortunately, we do not have such keys from Apple and are unlikely to get them at all as that would require us to buy a code-signing certificate with a yearly fee.<br>
+
 As long as `cockatrice.github.io` is shown as file source and you downloaded it from there (which is our official site), you are good and can safely run the application via right click.
