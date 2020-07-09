@@ -1,0 +1,1 @@
+The FAQ page moved, please visit it [here](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions-%28FAQs%29).
