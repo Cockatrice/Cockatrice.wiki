@@ -334,7 +334,7 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
     - Currently only the first encountered print of a particular card is available, promo images coming soon.
     - banned/restricted text coming soon
 
-- `Ramen Fury` by *???*<br>
+- `Ramen Fury` (CG) by *???*<br>
 [Announcement & Information](https://www.reddit.com/r/Cockatrice/comments/i52q8w/you_can_now_play_ramen_fury_on_cockatrice/) — [Download via Discord](https://discord.gg/Y2G4Kbw)
     - Card data download can be found on the Discord server
 
