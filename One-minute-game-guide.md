@@ -8,7 +8,6 @@ To speed up the game, you'll find convenient using some key combinations:
 * <kbd>Ctrl</kbd> <kbd>e</kbd> = Draw # Cards
 * <kbd>Crtl</kbd> <kbd>d</kbd> = Draw a card
 * <kbd>Ctrl</kbd> <kbd>w</kbd> = Look at the top x cards (scry)
-* <kbd>Ctrl</kbd> <kbd>F3</kbd> = Look at sideboard
 * <kbd>Ctrl</kbd> <kbd>i</kbd> = Roll a die
 * <kbd>Ctrl</kbd> <kbd>F3</kbd> = Look at sideboard during game (useful for edh)
 * <kbd>Ctrl</kbd> <kbd>u</kbd> = Untap all
