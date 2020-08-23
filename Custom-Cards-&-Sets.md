@@ -14,7 +14,7 @@
 
 2) Your computer should now open the `CUSTOM` folder in a separate window.
 * The `CUSTOM` folder will accept **.png, .jpeg, or .jpg** image files only.
-* Example: If you'd like to use the [promo image for Polukranos, World Eater](http://new.tinygrab.com/fbab5a54fc009eeefc1d0cbd2bcc880e033a8b2c26.png), then you'd name this image `Polukranos, World Eater.png` and save it to the `CUSTOM` folder.
+* Example: If you'd like to use the [promo image for Polukranos, World Eater](https://scryfall.com/file/scryfall-cards/png/front/8/b/8b5a1182-c707-4024-9000-de57793fba0d.png), then you'd name this image `Polukranos, World Eater.png` and save it to the `CUSTOM` folder.
 
 3) Restart Cockatrice to enable the new pictures you placed into the `CUSTOM` folder.
 
