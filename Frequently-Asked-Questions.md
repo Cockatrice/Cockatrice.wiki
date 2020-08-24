@@ -220,25 +220,19 @@ Check [this wiki page](https://github.com/Cockatrice/Cockatrice/wiki/Updating-Co
 
 
 ### How do I update my card database to have the latest cards?
-You update your card database by running the `Oracle` application:
+You update your card database by running the `Oracle` application:<br>
 Inside Cockatrice, click on <kbd>Help &rarr; Check for Card Updates...</kbd> and "Oracle" will open.<br><br>
 
-During spoilers season, you may want to use another tool to generate an additional card database with unreleased cards. Check out the [custom cards wiki page](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-%26-Sets#to-add-custom-sets-follow-these-steps) for more information.
+During spoilers season, Cockatrice supports automatic pulling and updating of newly spoiled cards on each start.<br>
+You find this option in the "Card Sources" tab in settings. Just enable it.
 <br><br>
 
 
 ### How do I update my tokens to have the latest ones?
-
-- **update automatically**<br>
-  - Newer versions of Cockatrice support token data fetching within Oracle.<br>
-Just start Oracle manually or run it out of Cockatrice ([Check here how to do so](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions-%28FAQs%29#how-do-i-update-my-card-database-to-have-the-latest-cards))<br>
+Cockatrice support token data fetching within Oracle.<br>
+Just start Oracle manually or run it out of Cockatrice ([Check here how to do so](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#how-do-i-update-my-card-database-to-have-the-latest-cards))<br>
 Oracle will fetch new or changed card & token data and automatically includes them into your cards.xml and tokens.xml databases.
-
-- **update manually**
-  - Download the token XML file (`tokens.xml`) manually from [this GitHub page](https://github.com/Cockatrice/Magic-Token). ([direct link to the file](https://raw.githubusercontent.com/Cockatrice/Magic-Token/master/tokens.xml))<br>
-This file will be updated whenever new sets or products are released.
-  - Move the `tokens.xml` file to the location specified in **Settings &rarr; Paths / Token Database**, or change the path in the `Token Database` field to where you store the file.
-<br>
+<br><br>
 
 
 ## Custom Art
