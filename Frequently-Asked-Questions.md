@@ -221,9 +221,9 @@ Check [this wiki page](https://github.com/Cockatrice/Cockatrice/wiki/Updating-Co
 
 ### How do I update my card database to have the latest cards?
 You update your card database by running the `Oracle` application:<br>
-Inside Cockatrice, click on <kbd>Help &rarr; Check for Card Updates...</kbd> and "Oracle" will open.<br><br>
+Inside Cockatrice, click on <kbd>Help &rarr; Check for Card Updates...</kbd> and "Oracle" will open.<br>
 
-During spoilers season, Cockatrice supports automatic pulling and updating of newly spoiled cards on each start.<br>
+During **spoiler** season, Cockatrice supports automatic pulling and updating of newly spoiled cards on each start.<br>
 You find this option in the "Card Sources" tab in settings. Just enable it.
 <br><br>
 
