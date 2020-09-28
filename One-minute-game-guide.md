@@ -16,6 +16,7 @@ To speed up the game, you'll find convenient using some key combinations:
 * <kbd>Ctrl</kbd> <kbd>g</kbd> = Create a copy of the last token you created
 * <kbd>F2</kbd> = Concede the game
 * <kbd>F3</kbd> = Look at library
+* <kbd>Middle Mouse Button</kbd> = Display information of the card the mouse is currently hovering over
 
 
 #### Game Phases
