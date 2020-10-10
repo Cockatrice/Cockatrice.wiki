@@ -14,6 +14,7 @@ To speed up the game, you'll find convenient using some key combinations:
 * <kbd>Ctrl</kbd> <kbd>p</kbd> = Set the power and toughness of the selected cards
 * <kbd>Ctrl</kbd> <kbd>t</kbd> = Create a token
 * <kbd>Ctrl</kbd> <kbd>g</kbd> = Create a copy of the last token you created
+* <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>d</kbd> = Undo last card drawn, if no cards in hand have been moved
 * <kbd>F2</kbd> = Concede the game
 * <kbd>F3</kbd> = Look at library
 * <kbd>Middle Mouse Button</kbd> = Display information of the card the mouse is currently hovering over
