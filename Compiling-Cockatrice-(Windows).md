@@ -66,7 +66,7 @@ $ cd C:\Cockatrice\build
 $ cmake .. \
 -DCMAKE_TOOLCHAIN_FILE=c:\vcpkg\scripts\buildsystems\vcpkg.cmake \
 -DCMAKE_PREFIX_PATH="C:\Qt\5.x\msvc2017\lib\cmake;C:\vcpkg\installed\x64-windows\bin" \
--DMYSQLCLIENT_LIBRARIES=C:\Program Files\MySQL\MySQL Server 5.7\lib\libmysql.dll \
+-DMYSQLCLIENT_LIBRARIES="C:\Program Files\MySQL\MySQL Server 5.7\lib\libmysql.dll" \
 -DWITH_SERVER=1
 ```
 
