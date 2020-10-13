@@ -21,7 +21,8 @@ This page will list all frequently asked questions by the players of Cockatrice 
 * [How do I update my database to have the latest cards?](#how-do-i-update-my-card-database-to-have-the-latest-cards)
 * [How do I update my tokens to have the latest ones?](#how-do-i-update-my-tokens-to-have-the-latest-ones)
 
-## Custom Art
+## Card Art
+* [How can I change the language of displayed card images?](#how-can-i-change-the-language-of-displayed-card-images)
 * [How do I add custom art for a single card?](#how-do-i-add-custom-art-for-a-single-card)
 
 ## Game Variants
@@ -235,7 +236,13 @@ Oracle will fetch new or changed card & token data and automatically includes th
 <br><br>
 
 
-## Custom Art
+## Card Art
+
+### How can I change the language of displayed card images?
+You need to adjust your Custom Picture Download URL to use scryfall as source and include the `!sflang!` tag.
+Further details and examples can be found [here](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Picture-Download-URLs).
+
+Keep in mind that you need to delete your image cache first in order to redownload the new pictures with foreign art.
 
 ### How do I add custom art for a single card?
 Check out [this page](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets) for more assistance!
