@@ -31,7 +31,7 @@ All command lines indicated by `$` are to be run as a normal user, while `#` req
 
 > __NOTE:__ There is a binary release available in the community repo. It can be installed with `pacman -S cockatrice`
 
-> __NOTE:__ VCS AUR packages are available for both the client (`cockatrice-client-git`) and the server (`cockatrice-server-git`), however the client package is currently missing `qt5-websockets` as a dependency. Additionally, you currently cannot install both at once because both packages try to own `/usr/bin/dbconverter`
+> __NOTE:__ VCS AUR packages are available for both the client (`cockatrice-client-git`) and the server (`cockatrice-server-git`). These are maintained by [skwerlman](https://github.com/skwerlman)
 
 Install the dependencies:
 ```
