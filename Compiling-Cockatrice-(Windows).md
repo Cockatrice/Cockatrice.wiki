@@ -23,7 +23,7 @@ As an additional reference, you can check out the script we use to build the off
 
 04. [Git for Windows](https://github.com/git-for-windows/git/releases/)
 
-    > Donwload the Windows installer, usually named Git-2.x.x-64-bit.exe
+    > Download the Windows installer, usually named Git-2.x.x-64-bit.exe
     > During installation select the defaults with the exception of<br>
     > **Use Git from Git Bash only &rarr; Use Git from the Windows Command Prompt**<br>
     > **Use MinTTY &rarr; Use Windows default console window**
