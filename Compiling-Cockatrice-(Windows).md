@@ -91,6 +91,7 @@ If all goes well, each should compile successfully. Once completed there will be
 
 01. Open VS2017 and open the Cockatrice.sln project (C:\Cockatrice\build)
 02. Choose "Release" in the Solutions Configurations drop down along the top toolbar.
+    > Note: Compiling in Debug will require updating the vcpkg cmake path to point to the debug folder instead. Example: `C:\vcpkg\installed\x64-windows\debug\bin`
 03. Right click and choose build for the following projects in the solutions explorer along the right.
 
         INSTALL
