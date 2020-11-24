@@ -35,29 +35,29 @@ As an additional reference, you can check out the script we use to build the off
 
     > Vcpkg it's a library manager and is the easiest way to install all the other needed dependencies; to install it, follow the official instructions, here reported for brevity; from a command prompt, run:
 
-```bat
-$ cd \
-$ git clone https://github.com/Microsoft/vcpkg.git c:\vcpkg
-$ cd vcpkg
-```
+    ```bat
+    $ cd \
+    $ git clone https://github.com/Microsoft/vcpkg.git c:\vcpkg
+    $ cd vcpkg
+    ```
 
     > Then open a powershell prompt, enter the C:\vcpkg folder and run:
 
-```ps
-PS> .\bootstrap-vcpkg.bat
-```
+    ```ps
+    PS> .\bootstrap-vcpkg.bat
+    ```
 
     > Once vcpkg is installed, you can then run it to fetch and install the needed development libraries:
 
-```bat
-$ vcpkg install openssl protobuf liblzma zlib
-```
+    ```bat
+    $ vcpkg install openssl protobuf liblzma zlib
+    ```
 
-    > vcpkg might install the wrong version of protobuf, you need a 64 bits version if you want to build with a 64 bits QT. To force the architecture you can run the following: (for any other architecture, call "vcpkg --triplet help")
+    > Note that in most cases, vcpkg defaults to installing x86 versions for packages. If you are intending to compile for x64, run the following command instead: (for any other architecture, call "vcpkg --triplet help")
 
-```bat
-$ vcpkg --triplet x64-windows install protobuf
-```
+    ```bat
+    $ vcpkg --triplet x64-windows install openssl protobuf liblzma zlib
+    ```
 
 08. [MySql Database Connector](https://dev.mysql.com/downloads/installer/)
     > The Mysql Database connector is only needed by servatrice to support storing the configuration on a database.
