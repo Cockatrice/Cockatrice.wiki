@@ -3,7 +3,7 @@
 - [Adding Custom Cards: Cockatrice v4 format](#to-add-your-own-custom-cards-follow-these-steps)
 - [Adding Custom Cards: old Cockatrice v3 format](#custom-cards-for-old-v3-format)
 - [Adding Custom Sets](#to-add-custom-sets-follow-these-steps)
-- [How to Fix your Card Database](#i-modified-my-cardsxml-and-it-isnt-working-properly)
+- [How to Fix your Card Database](#diagnosing-problems-in-your-xml-file)
 - [Custom Card Databases by the Community](#custom-card-databases-by-the-community)
 
 ---
@@ -249,7 +249,7 @@ You will get shown a message box that asks you if you want to enable the newly f
 
 ***
 
-### I modified my `cards.xml` and it isn't working properly.
+### Diagnosing problems in your xml file
 * **The following procedure can execute a formal validation of a cards.xml card database file**
 
 1) Get the path for the card database on your computer at: `Settings → General → Path to card database`.
