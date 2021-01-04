@@ -230,3 +230,4 @@ TBD-->
 ### Additional References
 - Servatrice Web Admin UI: https://github.com/woogerboy21/servatriceadminwebui
 - Netdata Chart Plugin: https://github.com/skwerlman/netdata-cockatrice-plugin
+- SSL Websockets (NGINX): https://github.com/Cockatrice/Cockatrice/wiki/Using-NGINX-to-Wrap-Servatrice-Websockets-in-SSL
