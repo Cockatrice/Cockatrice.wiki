@@ -437,6 +437,7 @@ Install the needed prerequisites:
 # apt install qt5-default qttools5-dev qttools5-dev-tools
 # apt install qtmultimedia5-dev libqt5multimedia5-plugins libqt5svg5-dev
 # apt install libqt5sql5-mysql libqt5websockets5-dev
+# apt install liblzma-dev
 ```
 
 #### Then, grab the cockatrice source code and create a directory to host the build:
