@@ -15,7 +15,11 @@ You can search issues by using the search box above issues and searching for rel
 If you couldn't find your issue, then it's time to click on the `New Issue` button.
 
 **Step 3:**
-Write a complete ticket explaining what happened, the steps you took that led to the issue, and anything else you find relevant. Also, remember to fill in your computer's operating system (ex: Windows 10, Mac OS X 10.11, Ubuntu 14.04) and version of Cockatrice so we can better diagnose the issue and try to replicate it, should it be deemed necessary.
+You'll see a selection of possible issue types to create, we have special templates if you are reporting e.g. a *Bug* or *Feature Request*.
+Select the `Get Started` button for the appropriate option. In case nothing matches just go for the first.
+
+**Step 4:**
+Write a complete ticket explaining what happened, the steps you took that led to the issue, and anything else you find relevant. Also, remember to fill in your computer's operating system (ex: Windows 10, Mac OS X 10.11, Ubuntu 14.04) and version of Cockatrice (ex: Cockatrice 2.8.0) so we can better diagnose the issue and try to replicate it, should it be deemed necessary.
 
 <p align="center"><a href="https://i.imgur.com/pXZ10eb.png"><img src="https://i.imgur.com/pXZ10eb.png" width="600"></a></p>
 <p align="center"><a href="https://i.imgur.com/05y9e8x.png"><img src="https://i.imgur.com/05y9e8x.png" width="600"></a></p>
