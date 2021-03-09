@@ -357,6 +357,13 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
 
 <br>
 
+
+**Custom Magic sets:**
+- [Planesculptors](http://www.planesculptors.net/) holds a database of custom Magic sets made by their community
+
+<br>
+
+
 **Additions to particular games:**
 
 - `Magic: The Gathering` (CCG)<br>
