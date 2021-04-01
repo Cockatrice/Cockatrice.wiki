@@ -45,7 +45,7 @@ Fetches a card from scryfall based on its scryfall id, selecting the correct car
 Fetches from WOTC's website based on its multiverse id, lower quality.
 + `https://api.scryfall.com/cards/!setcode_lower!/!set:num!/!sflang!?format=image&face=!prop:side!`<br>
 Searches for the setcode and setnumber together with the language, fetches an image in the currently used client language.<br>
-  >The `!sflang!` property can also be manually exchanged for a [supported language code](https://scryfall.com/docs/api/languages), e.g. `en` or `ja`, to separate it from the current language setting.
+  >The `!sflang!` property can also be manually exchanged for a [supported language code](https://scryfall.com/docs/api/languages), e.g. `en` or `ja`, to separate it from the current language setting.<br>
   >example: `https://api.scryfall.com/cards/!setcode_lower!/!set:num!/fr?format=image&face=!prop:side!`
 + `https://api.scryfall.com/cards/!set:uuid!?format=image&face=!prop:side!&version=small`<br>
 Fetches a small image instead of a large one. Based on its scryfall id, selecting the correct cardface.
