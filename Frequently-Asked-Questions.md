@@ -19,11 +19,11 @@ This page will list all frequently asked questions by the players of Cockatrice 
 * [What are release channels?](#what-are-release-channels)
 * [How do I update Cockatrice application?](#how-do-i-update-cockatrice-application)
 * [How do I update my database to have the latest cards?](#how-do-i-update-my-card-database-to-have-the-latest-cards)
-* [How do I update my tokens to have the latest ones?](#how-do-i-update-my-tokens-to-have-the-latest-ones)
 
 ## Card Art
 * [How can I change the language of displayed card images?](#how-can-i-change-the-language-of-displayed-card-images)
 * [How do I add custom art for a single card?](#how-do-i-add-custom-art-for-a-single-card)
+* [Avast antivirus causes images to stop downloading](#avast-antivirus-causes-images-to-stop-downloading)
 
 ## Game Variants
 * [I want to play other game variants - am I covered?](#i-want-to-play-other-game-variants---am-i-covered)
@@ -45,21 +45,22 @@ This page will list all frequently asked questions by the players of Cockatrice 
 
 ### Are there shortcuts for Cockatrice?
 Yes! Check out [the shortcuts wiki page](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Keyboard-Shortcuts) to learn how to customize them.
-<br><br>
+<br>
 
 
 ### Where are replay files saved?
 *(This just applies to downloaded replays from the server, of course!)*
  * **Windows**: `Users/appdata/local/Cocaktrice/Cockatrice/replays`
  * **Mac**: `~/Library/Application Support/Cockatrice/Cockatrice/replays`
+ * **Linux**: `~/.local/share/Cockatrice/Cockatrice/replays`
 <br>
 
 
 ## Playing on Public Servers
 
 ### How to register an account?
-First, make sure you're using a recently downloaded version of the client.<br>
-If you're on **Windows**, click on the <kbd>Cockatrice</kbd> menu and then <kbd>Register to server...</kbd><br>
+First, make sure you're using a recently downloaded version of the [client](#how-do-i-update-cockatrice-application).<br>
+If you're on **Windows/Linux**, click on the <kbd>Cockatrice</kbd> menu and then <kbd>Register to server...</kbd><br>
 If you're on **Mac OS X**, click on <kbd>Actions</kbd> and then on <kbd>Register to server...</kbd>
 
 When the dialogue appears, fill out the desired server information.<br>
@@ -67,9 +68,9 @@ When the dialogue appears, fill out the desired server information.<br>
 
 Some servers require the activation/authentication of accounts. They'll send you an email with an activation token that you have to enter during registration.<br>
 **Make sure to also check your spam folder for that mail!**<br>
-<br>
+
 Problems with entering your activation token? [Click here!](#where-to-enter-my-account-activation-token)
-<br><br>
+<br>
 
 
 ### Where to enter my account activation token?
@@ -84,8 +85,8 @@ Upon connection, you will be asked to enter your activation token.
 
 
 ### How to reset my account password?
-First, make sure you're using the most recent version of the client.<br>
-If you're on **Windows**, click on the <kbd>Cockatrice</kbd> menu and then <kbd>Connect...</kbd><br>
+First, make sure you're using the most recent version of the [client](#how-do-i-update-cockatrice-application).<br>
+If you're on **Windows/Linux**, click on the <kbd>Cockatrice</kbd> menu and then <kbd>Connect...</kbd><br>
 If you're on **Mac OS X**, click on <kbd>Actions</kbd> and then on <kbd>Connect...</kbd>
 
 When the dialogue appears, click the padlock next to the password field.<br>
@@ -93,7 +94,7 @@ When the dialogue appears, click the padlock next to the password field.<br>
 Double check that your information matches your account at that particular server.<br>
 You have to enter the email address associated with your account to verify yourself, you'll then receive a fresh activation token to your account's email address.<br>
 **Make sure to also check your spam folder for that mail!**
-<br><br>
+<br>
 
 
 ## Multiplayer
@@ -101,9 +102,9 @@ You have to enter the email address associated with your account to verify yours
 ### How do I draft on Cockatrice?
 **Same applies to other limited formats like `Sealed`, `Chaos Draft` or `Cubes`!**
 
-Currently, drafting is not supported in client, but there is [dr4ft.info](http://dr4ft.info/) as a web-based application.
+Currently, drafting is not supported in client, instead [dr4ft.info](http://dr4ft.info/) offers a web based application you can draft in and export the deck to Cockatrice.
 
-*The huge advantage with dr4ft over other sites (like mtgen.net or magicdrafting.com for example) is that you can see your opponents `deck hash` and double check it in Cockatrice as well to make sure he's using the same deck that he actually drafted/build and isn't cheating!*
+*The advantage of dr4ft over other sites (like mtgen.net or magicdrafting.com for example) is that you can see your opponents `deck hash` and check it in Cockatrice to make sure they are using the same deck that they actually drafted/built and aren't cheating!*
 
 Here's a guide for dr4ft.info:
 
@@ -116,24 +117,22 @@ Here's a guide for dr4ft.info:
 3. You can move cards around to the sideboard from the main board by clicking on them and vice-versa.<br>
    Moving cards to "junk" is done by shift-clicking cards .
 
-4. Once your draft is complete, type a deck name in the `deckname` field
-   * [Here's where to type the deckname you'd like](http://grab.by/CLl4)
-
-5. a) Press "Make copyable text"<br>
-   b) Copy the text (Ctrl+C)<br>
-   c) In Cockatrice's Deck tab, Load deck from clipboard under Deck Editor (Ctrl+V)
+4. Export the deck:<br>
+   a) Select the "Cockatrice" tab in the "Deck Export" box<br>
+   b) Next to "Copy to clipboard" click "Copy"<br>
+   c) In Cockatrice's Deck tab, Load deck from clipboard under Deck Editor (Ctrl+Shift+v)
 
    Alternatively:<br>
-   a) Choose `cod` from the `file type` drop down menu<br>
-   b) Click **download** and save the file
+   a) Click the "Download" button<br>
+   b) Save the file on your computer
 
-6. Go into Cockatrice, and when you're prompted to select your deck, select this file
+5. Go into Cockatrice, and when selecting your deck, select the file you've saved earlier
 <br>
 
 
 ### What do the different pawn combinations mean?
 For the _default_ options based on the main repository, [check this page](https://github.com/Cockatrice/Cockatrice/wiki/Pawn-Identification-Chart) for more information.
-<br><br>
+<br>
 
 
 ### I can't see a game another player made
@@ -157,7 +156,7 @@ The ***recommended*** way to ask for a judge ruling is through the Judge channel
 3. Ask your question in the chat and wait for a response from a RA or Judge
 
 *In addition, you may also ask in the Cockatrice main chat as we have a number of players who are certified Rules Advisors or Judges.*
-<br><br>
+<br>
 
 
 ## Updates and Release Channels
@@ -178,7 +177,7 @@ You can see the full list of past stable releases [here](https://github.com/Cock
 
 <!-- pros/cons -->
 - **Pros:**
-    - More stable then development builds
+    - More stable than development builds
 
 - **Cons:**
     - Lag behind in features
@@ -204,7 +203,7 @@ These pre-releases are unnamed and have a <kbd>beta</kbd> tag in their file name
 If you want to help Cockatrice, you can become a beta tester by running on the `Beta Releases` channel. Every time you update, feel free to take a look at what changes have been made and test them out. If you find anything that seems incorrect, please [open a ticket](https://github.com/Cockatrice/Cockatrice/issues/new) so we can improve Cockatrice. You will play a key role in the Cockatrice development cycle if you are on this channel.
 
 <!-- how often does this channel update? -->
-<br><br>
+<br>
 
 
 ### How do I update Cockatrice application?
@@ -215,9 +214,9 @@ Check [this wiki page](https://github.com/Cockatrice/Cockatrice/wiki/Updating-Co
 
 >Keep in mind, that **this doesn't update your card database**, you need to [run Oracle](#how-do-i-update-my-card-database-to-have-the-latest-cards) additionally for that!
 >
->We recommend doing so after each update of Cockatrice in case the database structure changed for example. This could cause several problems, like certain features couldn't be available or Cockatrice couldn't read all card information correctly.
+>We recommend doing so after each update of Cockatrice.
 
-<br><br>
+<br>
 
 
 ### How do I update my card database to have the latest cards?
@@ -225,28 +224,25 @@ You update your card database by running the `Oracle` application:<br>
 Inside Cockatrice, click on <kbd>Help &rarr; Check for Card Updates...</kbd> and "Oracle" will open.<br>
 
 During **spoiler** season, Cockatrice supports automatic pulling and updating of newly spoiled cards on each start.<br>
-You find this option in the "Card Sources" tab in settings. Just enable it.
-<br><br>
-
-
-### How do I update my tokens to have the latest ones?
-Cockatrice support token data fetching within Oracle.<br>
-Just start Oracle manually or run it out of Cockatrice ([Check here how to do so](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#how-do-i-update-my-card-database-to-have-the-latest-cards))<br>
-Oracle will fetch new or changed card & token data and automatically includes them into your cards.xml and tokens.xml databases.
-<br><br>
+You find this option in the "Card Sources" tab in settings. Enable it by clicking the checkbox.
+<br>
 
 
 ## Card Art
 
 ### How can I change the language of displayed card images?
-You need to adjust your Custom Picture Download URL to use scryfall as source and include the `!sflang!` tag.
+You can change the url used to download card images to find cards in a different language.
+This url template will use the language cockatrice is currently using: `https://api.scryfall.com/cards/!setcode_lower!/!set:num!/!sflang!?format=image&face=!prop:side!`.
 Further details and examples can be found [here](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Picture-Download-URLs).
 
 Keep in mind that you need to delete your image cache first in order to redownload the new pictures with foreign art.
 
 ### How do I add custom art for a single card?
-Check out [this page](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets) for more assistance!
-<br><br>
+Check out [this page](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets)!
+
+### Avast antivirus causes images to stop downloading
+Some users that run Avast antivirus report that Cockatrice stops downloading images. Avast seems to prevent Cockatrice from saving downloaded images, changing Avast's settings or disabling it should help. Users have also reported that the portable install option on the Windows installer avoids this issue.
+<br>
 
 
 ## Game Variants
@@ -265,15 +261,14 @@ For MtG we know about these:
 
 ### How does Cockatrice perform a shuffle? Is shuffling broken?
 See a [simple and quick answer](https://github.com/Cockatrice/Cockatrice/issues/2945#issuecomment-350475733) or a [more technical one](https://github.com/Cockatrice/Cockatrice/issues/475#issuecomment-65662556).
-<br><br>
+<br>
 
 
 ### How can I organize a tournament with Cockatrice? ##
 Check out the free online service [Challonge](http://challonge.com/) to have a transparent and easy to use way for planning and organizing your tournament.<br>
-Users can signup in advance and you can choose from different tournament types and many other settings to help you with presenting rules or communicating with the participants.<br>
+Users can sign up in advance and you can choose from different tournament types and many other settings to help you with presenting rules or communicating with the participants.<br>
+Make sure to announce your tournament in our [subreddit](https://www.reddit.com/r/Cockatrice/), our [Discord server](https://discord.gg/3Z9yzmA), and in the server chat to let everyone know!
 <br>
-Make sure to announce your tournament in our [reddit](https://www.reddit.com/r/Cockatrice/) or in the server chat to let all community know!
-<br><br>
 
 
 ## Operating System specific
