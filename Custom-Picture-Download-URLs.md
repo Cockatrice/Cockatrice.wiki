@@ -36,12 +36,20 @@ When adding a custom download link, you'll probably need to use a few references
         + Examples: `B`, `WUB`
     + All other values like cmc, coloridentity, type, pt, and legality statuses are also available. See our documentation on writing custom card xml files for more information on these.
 
+#### Filling values
+The **!set:___!** and **!prop:___!** values support filling values with any string by adding `_fill_with_` to the end.
+The output value will replace the fill value, character by character, right aligned.
+To do this use the template reference point **!prop:[value]\_fill\_with\_[fill value]!**.
+If the output value is longer than the fill value, the template is invalidated and the next url in the list will be used instead.
+Example: `https://example.com/!set:num_fill_with_000!` will result in num=1 becoming 001 and num=99 becoming 099 while num=100 would stay the same.
+>The filling values feature is to be included in Cockatrice 2.8.1
+
 <hr>
 
 ### Example URLs:
 + `https://api.scryfall.com/cards/!set:uuid!?format=image&face=!prop:side!`<br>
 Fetches a card from scryfall based on its scryfall id, selecting the correct cardface.
-+ `http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=!cardid!`<br>
++ `https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=!cardid!`<br>
 Fetches from WOTC's website based on its multiverse id, lower quality.
 + `https://api.scryfall.com/cards/!setcode_lower!/!set:num!/!sflang!?format=image&face=!prop:side!`<br>
 Searches for the setcode and setnumber together with the language, fetches an image in the currently used client language.<br>
