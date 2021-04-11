@@ -1,5 +1,5 @@
 This page is a list of common questions from players on Cockatrice with appropriate answers.<br>
-If you have problems running Cockatrice check our [troubleshooting page](../Troubleshooting).
+If you have problems running Cockatrice check our [troubleshooting page](https://github.com/Cockatrice/Cockatrice/wiki/Troubleshooting).
 
 ## General Gameplay
 * [Are there shortcuts for Cockatrice?](#are-there-shortcuts-for-cockatrice)
