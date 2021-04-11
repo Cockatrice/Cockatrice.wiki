@@ -1,4 +1,5 @@
-This page will list all frequently asked questions by the players of Cockatrice with appropriate answers
+This page is a list of common questions from players on Cockatrice with appropriate answers.<br>
+If you have problems running Cockatrice check our [troubleshooting page](../Troubleshooting).
 
 ## General Gameplay
 * [Are there shortcuts for Cockatrice?](#are-there-shortcuts-for-cockatrice)
@@ -23,7 +24,6 @@ This page will list all frequently asked questions by the players of Cockatrice 
 ## Card Art
 * [How can I change the language of displayed card images?](#how-can-i-change-the-language-of-displayed-card-images)
 * [How do I add custom art for a single card?](#how-do-i-add-custom-art-for-a-single-card)
-* [Avast antivirus causes images to stop downloading](#avast-antivirus-causes-images-to-stop-downloading)
 
 ## Game Variants
 * [I want to play other game variants - am I covered?](#i-want-to-play-other-game-variants---am-i-covered)
@@ -240,8 +240,6 @@ Keep in mind that you need to delete your image cache first in order to redownlo
 ### How do I add custom art for a single card?
 Check out [this page](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets)!
 
-### Avast antivirus causes images to stop downloading
-Some users that run Avast antivirus report that Cockatrice stops downloading images. Avast seems to prevent Cockatrice from saving downloaded images, changing Avast's settings or disabling it should help. Users have also reported that the portable install option on the Windows installer avoids this issue.
 <br>
 
 
