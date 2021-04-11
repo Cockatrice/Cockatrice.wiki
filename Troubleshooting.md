@@ -7,6 +7,7 @@
 - ["This app can't run on your PC"](#not-a-valid-win32-application-0xc000007b)
 - ["Unspecified" or "Windows Update" error (0x80240017)](#unspecified-or-windows-update-error-0x80240017)
 - [Avast Antivirus is flagging Cockatrice as a potential threat](#avast-antivirus-is-flagging-cockatrice-as-a-potential-threat)
+* [Avast antivirus causes images to stop downloading](#avast-antivirus-causes-images-to-stop-downloading)
 - ["Unknown Error: -1" message upon login](#unknown-error--1-message-upon-server-login)
 - ["Missing Features" error upon login](#missing-features-message-upon-login)
 - ["Socket Error: xxx" error messages explained](#socket-error-xxx-error-messages-explained)
@@ -61,6 +62,10 @@ See [this question and it's replies](https://answers.microsoft.com/en-us/windows
 ## Avast Antivirus is flagging Cockatrice as a potential threat
 
 The Oracle tool incorporates the zlib libraries to handle zip files. At some point someone submitted a profile to avast that also included the zlib libraries, and now anything that uses those same libraries will show as infected, because the zlib dlls will be flagged.
+
+
+## Avast antivirus causes images to stop downloading
+Some users that run Avast antivirus report that Cockatrice stops downloading images. Avast seems to prevent Cockatrice from saving downloaded images, changing Avast's settings or disabling it should help. Users have also reported that the portable install option on the Windows installer avoids this issue.
 
 
 ## `Unknown Error: -1` message upon server login
