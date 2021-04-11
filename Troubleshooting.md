@@ -7,7 +7,7 @@
 - ["This app can't run on your PC"](#not-a-valid-win32-application-0xc000007b)
 - ["Unspecified" or "Windows Update" error (0x80240017)](#unspecified-or-windows-update-error-0x80240017)
 - [Avast Antivirus is flagging Cockatrice as a potential threat](#avast-antivirus-is-flagging-cockatrice-as-a-potential-threat)
-* [Avast antivirus causes images to stop downloading](#avast-antivirus-causes-images-to-stop-downloading)
+- [Avast antivirus causes images to stop downloading](#avast-antivirus-causes-images-to-stop-downloading)
 - ["Unknown Error: -1" message upon login](#unknown-error--1-message-upon-server-login)
 - ["Missing Features" error upon login](#missing-features-message-upon-login)
 - ["Socket Error: xxx" error messages explained](#socket-error-xxx-error-messages-explained)
