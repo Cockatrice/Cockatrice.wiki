@@ -66,6 +66,12 @@ The Oracle tool incorporates the zlib libraries to handle zip files. At some poi
 
 ## Avast antivirus causes images to stop downloading
 Some users that run Avast antivirus report that Cockatrice stops downloading images. Avast seems to prevent Cockatrice from saving downloaded images, changing Avast's settings or disabling it should help. Users have also reported that the portable install option on the Windows installer avoids this issue.
+To fix, follow these steps:
+1. Open the Avast Antivirus app.
+2. Select 'Menu' in the top right. Select 'Settings' in resulting drop-down menu.
+3. Select the 'General' tab, then select 'Exceptions'.
+4. Click 'Add Exception'. Select 'Browse' and navigate to your broadest Cockatrice folder, check off that folder, and hit 'OK'. Repeat this step for each folder location containing Cockatrice files.
+5. Reload Cockatrice, and you should be able to download card images once more.
 
 
 ## `Unknown Error: -1` message upon server login
