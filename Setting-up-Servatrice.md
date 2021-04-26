@@ -1,16 +1,16 @@
 By default, servatrice requires no database connection to allow game play.  How ever, adding a database and connecting servatrice to it increases the servers functionality.  Additional functionality when using a database includes server room / game type management, various server tab description / announcement functionality, user account management allowing for name reservations, customized user information, user banning, server side deck storage, game replay functionality, and chat logging. The various scripts and sample files included in the repository have been tested and used against the mysql/mariadb database server.  However, as long as the DB understands the basic database calls made by servatrice and a driver for the db exists you should be able to use any other type of database server.  The steps described below assume the use of the mysql database server.  If you're using a different database server you will need to translate the various commands into your database server's command syntax.
 
-- [Initial Database Configuration](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-servatrice#initial-database-configuration)
-- [Updating Servatrice Configuration to use the Database](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-servatrice#updating-servatrice-configuration-to-use-the-database)
-- [User Authentication, Registration and Management](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-servatrice#user-authentication-registration-and-management)
+- [Initial Database Configuration](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-Servatrice#initial-database-configuration)
+- [Updating Servatrice Configuration to use the Database](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-Servatrice#updating-servatrice-configuration-to-use-the-database)
+- [User Authentication, Registration and Management](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-Servatrice#user-authentication-registration-and-management)
 - [Using Docker](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-Servatrice#using-docker)
-- [Hosting servatrice on PaaS platforms like Heroku](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-Servatrice#hosting-servatrice-on-paas-platforms-like-heroku)
-- [Additional References](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-servatrice#additional-references)
-- [Additional Servatrice Configuration Options](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-servatrice#additional-servatrice-configuration-options)
+- [Hosting servatrice on PaaS platforms like Heroku](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-Servatrice#hosting-Servatrice-on-paas-platforms-like-heroku)
+- [Additional References](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-Servatrice#additional-references)
+- [Additional Servatrice Configuration Options](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-Servatrice#additional-servatrice-configuration-options)
 
 ```
 future sections (not existing yet)
-- [Server Requirements and Scaling](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-servatrice#server-requirements-and-scaling)
+- [Server Requirements and Scaling](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-Servatrice#server-requirements-and-scaling)
 
 ```
 
@@ -126,6 +126,16 @@ function crypt_password($password, $salt = '') {
      */
     return $salt . base64_encode($key);
 }
+```
+
+#### Editing values in mysql
+You can update user properties and more through mysql, log in with a privileged account or just use the server account created above on the command line like this:
+```
+mysql -u servatrice -pfoobar servatrice
+# in mysql giving a user admin(1), moderator(2) and judge(4)
+update cockatrice_users set admin=7 where name="[username]";
+# checking afterwards can be done with select
+select * from cockatrice_users where name="[username]";
 ```
 
 ### Creating a Room
