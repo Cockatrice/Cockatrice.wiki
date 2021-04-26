@@ -8,7 +8,7 @@
 
 ---
 
-### To add custom art for cards, the easiest way is to use the CUSTOM folder.
+### To add custom art for cards, the easiest way is to use the CUSTOM folder. You can also manually replace the picture file from within the target set folder.
 
 1) Go to the Deck Editor. On the top tabs, go to `Card Database → Open custom image folder`.
 
@@ -16,7 +16,9 @@
 * The `CUSTOM` folder will accept **.png, .jpeg, or .jpg** image files only.
 * Example: If you'd like to use the [promo image for Polukranos, World Eater](https://c1.scryfall.com/file/scryfall-cards/png/front/8/b/8b5a1182-c707-4024-9000-de57793fba0d.png), then you'd name this image `Polukranos, World Eater.png` and save it to the `CUSTOM` folder.
 
-3) Restart Cockatrice to enable the new pictures you placed into the `CUSTOM` folder.
+3) Download the desired card art from any source, preferable from [Scryfall](https://scryfall.com/) and save it to the folder from the previous step.
+
+4) Restart Cockatrice to enable the new pictures you placed into the `CUSTOM` folder.
 
 *Note: Split cards should be stored as `FirstcardSecondcard.jpg`; for example, **Fire // Ice** should be stored as `FireIce.jpg`.*
 
