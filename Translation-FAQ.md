@@ -9,7 +9,7 @@ Are the <kbd>ALT</kbd> Shortcuts for menus and buttons messed up for your langua
 
 **Do it/fix it yourself!**<br>
 
-You don't need to be a code monkey, just join our [Cockatrice community team on Transifex](https://www.transifex.com/projects/p/cockatrice/), check out the FAQ below and get started!<br>
+You don't need to be a code monkey, just join our [Cockatrice community team on Transifex](https://www.transifex.com/cockatrice/cockatrice/), check out the FAQ below and get started!<br>
 All effort put into translating strings will be useful for everybody using the Cockatrice application.<br>
 
 You'll be requested to login with an existing account (GitHub, GMail, LinkedIn, Facebook, Twitter) or to create a new one.<br>
