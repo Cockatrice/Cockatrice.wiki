@@ -6,6 +6,7 @@ To speed up the game, you'll find convenient using some key combinations:
 * <kbd>Ctrl</kbd> <kbd>s</kbd> = Shuffle your Library
 * <kbd>Ctrl</kbd> <kbd>m</kbd> = Draw your initial hand / Mulligan
 * <kbd>Ctrl</kbd> <kbd>e</kbd> = Draw # Cards
+* <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>m</kbd> = Mill # Cards
 * <kbd>Crtl</kbd> <kbd>d</kbd> = Draw a card
 * <kbd>Ctrl</kbd> <kbd>w</kbd> = Look at the top x cards (scry)
 * <kbd>Ctrl</kbd> <kbd>i</kbd> = Roll a die
