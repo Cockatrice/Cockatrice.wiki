@@ -293,9 +293,6 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
 - `Conspiracy: Game of Thrones` (Custom Game) by *[SchecterDjentleman37](https://www.reddit.com/user/SchecterDjentleman37)*<br>
 [Announcement & Information](https://www.reddit.com/r/Cockatrice/comments/9f2usc/conspiracy_game_of_thrones_cockatrice_drafts/) — [Website](http://www.planesculptors.net/set/conspiracy-game-of-thrones)
 
-- `Final Fantasy` (CCG) by *[peterjschroeder](https://www.reddit.com/user/peterjschroeder)*<br>
-[Announcement & Information](https://www.reddit.com/r/Cockatrice/comments/9t5inb/fftcg_opus_vii/) — [Download](https://github.com/peterjschroeder/cockatrice-custom-sets)
-
 - `Final Fantasy` (CCG) by *[attaxer](https://www.reddit.com/user/attaxer)* and *[ghorticus_ff](https://www.reddit.com/user/ghorticus_ff)*<br>
 [Announcement & Information](https://www.reddit.com/r/Cockatrice/comments/75zzrb/fftcg_opus_2_3_on_cockatrice_xpost_from_rfftcg) — [Download](https://drive.google.com/file/d/0B5UwFOWCG82WQWJabjBxRFJFeUU/view?usp=sharing)
 
