@@ -71,17 +71,25 @@ $ git clone https://github.com/Cockatrice/Cockatrice C:\Cockatrice
 $ mkdir C:\Cockatrice\build
 $ cd C:\Cockatrice\build
 $ cmake .. \
--DCMAKE_TOOLCHAIN_FILE=c:\vcpkg\scripts\buildsystems\vcpkg.cmake \
--DCMAKE_PREFIX_PATH="C:\Qt\5.x\msvc2017\lib\cmake;C:\vcpkg\installed\x64-windows\bin" \
--DMYSQLCLIENT_LIBRARIES="C:\Program Files\MySQL\MySQL Server 5.7\lib\libmysql.dll" \
--DWITH_SERVER=1
+```
+3. This will fail. Do not be alarmed. Open up the CMakeCache.txt file inside of your git clone. change: these variables
+```bat
+WITH_SERVER:BOOL=OFF to ON
+```
+4. Remove Cockatrice from the path to match your path to vcpkg. 
+```bat
+CMAKE_TOOLCHAIN_FILE:FILEPATH= C:/Cockatrice/vcpkg/scripts/buildsystems/vcpkg.cmake
+```
+5. On CMD run cmake .. \ This will fail again but you will now have the server variables loaded in to the cache. Now change the MYSQLCLIENT_LIBRARIES:FILEPATH= in the cache to the directory of your MYSQL Connector C++ libraries. Example Below
+```bat 
+MYSQLCLIENT_LIBRARIES:FILEPATH=C:\Program Files\MySQL\Connector C++ 8.0\lib64
 ```
 
 If you get an error about missing libraries, make sure the paths those libraries are installed in match with the libraries in the above command. For example, you will probably have to replace `"C:/Qt/5.x/..."` with your actual version number.
 
-03. Open VS2017 and open the Cockatrice.sln project (C:\Cockatrice\build)
-04. Choose "Release" in the Solutions Configurations drop down along the top toolbar.
-05. Right click and choose build for the following projects in the solutions explorer along the right.
+06. Open VS2017 and open the Cockatrice.sln project (C:\Cockatrice\build)
+07. Choose "Release" in the Solutions Configurations drop down along the top toolbar.
+08. Right click and choose build for the following projects in the solutions explorer along the right.
 
         PACKAGE
 
