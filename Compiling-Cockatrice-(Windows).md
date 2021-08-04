@@ -16,6 +16,7 @@ As an additional reference, you can check out the script we use to build the off
 
     > Download the windows installer, usually named qt-unified-windows-x86-online.exe
     > You only need to install **Qt &rarr; Qt5.x &rarr; msvc2017 64-bit**
+    > Set an environmental variable of QTDIR to the path of your qt library e. g.  C:\Qt\5.12.11\msvc2017_64
 
 03. [CMake](https://cmake.org/download/) 
     > Download the Windows win32-x86 Installer, usually named cmake-3.x.x-win64-x64.msi
@@ -67,7 +68,7 @@ As an additional reference, you can check out the script we use to build the off
 02. Execute the following commands from inside the shell window:
 
 ```bat
-$ git clone https://github.com/Cockatrice/Cockatrice C:\Cockatrice
+$ git clone --recurse-submodules https://github.com/Cockatrice/Cockatrice C:\Cockatrice
 $ mkdir C:\Cockatrice\build
 $ cd C:\Cockatrice\build
 $ cmake .. \
