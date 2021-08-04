@@ -48,16 +48,16 @@ As an additional reference, you can check out the script we use to build the off
     PS> .\bootstrap-vcpkg.bat
     ```
 
-    > Once vcpkg is installed, you can then run it to fetch and install the needed development libraries:
+    > Once vcpkg is installed while still in powershell, you can then run it to fetch and install the needed development libraries:
 
     ```bat
-    $ vcpkg install openssl protobuf liblzma zlib
+    PS> vcpkg install openssl protobuf liblzma zlib
     ```
 
     > Note that in most cases, vcpkg defaults to installing x86 versions for packages. If you are intending to compile for x64, run the following command instead: (for any other architecture, call "vcpkg --triplet help")
 
     ```bat
-    $ vcpkg --triplet x64-windows install openssl protobuf liblzma zlib
+    PS> vcpkg --triplet x64-windows install openssl protobuf liblzma zlib
     ```
 
 08. [MySql Database Connector](https://dev.mysql.com/downloads/installer/)
