@@ -354,6 +354,10 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
 - `Unstable Unicorns` (CG) by *[Tyler](https://github.com/TylerBernardo)*<br>
 [Download](https://github.com/TylerBernardo/CockatriceUnstableUnicorns)
 
+- `Redemption` (CCG) by *[Reth]*<br>
+[Download Forum](https://www.cactusforums.com/rtsonline-play/new-client-enabled-for-redemption-online-gaming-cockatrice/msg605096/#msg605096)
+[Download Discord](https://discord.gg/EPAFGumx)
+    - Information and download possibilities described within the above linked sources
 <br>
 
 
