@@ -97,9 +97,9 @@ MYSQLCLIENT_LIBRARIES:FILEPATH=C:\Program Files\MySQL\Connector C++ 8.0\lib64
 
 If you get an error about missing libraries, make sure the paths those libraries are installed in match with the libraries in the above command. For example, you will probably have to replace `"C:/Qt/5.x/..."` with your actual version number.
 
-06. Open VS2017 and open the Cockatrice.sln project (C:\Cockatrice\build)
-07. Choose "Release" in the Solutions Configurations drop down along the top toolbar.
-08. Right click and choose build for the following projects in the solutions explorer along the right.
+07. Open VS2017 and open the Cockatrice.sln project (C:\Cockatrice\build)
+08. Choose "Release" in the Solutions Configurations drop down along the top toolbar.
+09. Right click and choose build for the following projects in the solutions explorer along the right.
 
         PACKAGE
 
