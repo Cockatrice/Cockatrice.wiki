@@ -51,13 +51,13 @@ As an additional reference, you can check out the script we use to build the off
     > Once vcpkg is installed while still in powershell, you can then run it to fetch and install the needed development libraries:
 
     ```bat
-    PS> vcpkg install openssl protobuf liblzma zlib
+    $ vcpkg install openssl protobuf liblzma zlib
     ```
 
     > Note that in most cases, vcpkg defaults to installing x86 versions for packages. If you are intending to compile for x64, run the following command instead: (for any other architecture, call "vcpkg --triplet help")
 
     ```bat
-    PS> vcpkg --triplet x64-windows install openssl protobuf liblzma zlib
+    $ vcpkg --triplet x64-windows install openssl protobuf liblzma zlib
     ```
 
 08. [MySql Database Connector](https://dev.mysql.com/downloads/installer/)
@@ -77,11 +77,20 @@ $ cmake .. \
 ```bat
 WITH_SERVER:BOOL=OFF to ON
 ```
-4. Remove Cockatrice from the path to match your path to vcpkg. 
+4. in CMD go in to the vcpkg folder of cockatrice and run this code to enter powershell
 ```bat
-CMAKE_TOOLCHAIN_FILE:FILEPATH= C:/Cockatrice/vcpkg/scripts/buildsystems/vcpkg.cmake
+$powershell
+.\bootstrap-vcpkg.bat
 ```
-5. On CMD run cmake .. \ This will fail again but you will now have the server variables loaded in to the cache. Now change the MYSQLCLIENT_LIBRARIES:FILEPATH= in the cache to the directory of your MYSQL Connector C++ libraries. Example Below
+Exit powershell by entering exit
+
+5. In CMD run this line to install the libraries needed for this project.
+
+```bat
+ $ vcpkg --triplet x64-windows install openssl protobuf liblzma zlib
+```
+
+6. On CMD run cmake .. \ This will fail again if you have activated the server but you will now have the server variables loaded in to the cache. Now change the MYSQLCLIENT_LIBRARIES:FILEPATH= in the cache to the directory of your MYSQL Connector C++ libraries. Example Below
 ```bat 
 MYSQLCLIENT_LIBRARIES:FILEPATH=C:\Program Files\MySQL\Connector C++ 8.0\lib64
 ```
