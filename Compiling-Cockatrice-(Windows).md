@@ -82,13 +82,12 @@ WITH_SERVER:BOOL=OFF to ON
 $powershell
 .\bootstrap-vcpkg.bat
 ```
-Exit powershell by entering exit
-
-5. In CMD run this line to install the libraries needed for this project.
+5. In PS run this line to install the libraries needed for this project.
 
 ```bat
- $ vcpkg --triplet x64-windows install openssl protobuf liblzma zlib
+ PS vcpkg --triplet x64-windows install openssl protobuf liblzma zlib
 ```
+Exit PowerShell using exit.
 
 6. On CMD run cmake .. \ This will fail again if you have activated the server but you will now have the server variables loaded in to the cache. Now change the MYSQLCLIENT_LIBRARIES:FILEPATH= in the cache to the directory of your MYSQL Connector C++ libraries. Example Below
 ```bat 
