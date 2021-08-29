@@ -486,7 +486,7 @@ Alternatively, you can install Cockatrice directly:
 ### Ubuntu 21.04 (and newer)
 Since `qt5-default` is no longer a thing, you'll have to fill in the gaps manually
 ```
-sudo apt install qtbase5-dev qtchooser qt5-qmake qtbase5-dev-tools protobuf-compiler libqt5websockets5-dev qtmultimedia5-dev libqt5svg5-dev qttools5-dev
+sudo apt install qtbase5-dev qtchooser qt5-qmake qtbase5-dev-tools protobuf-compiler libqt5websockets5-dev qtmultimedia5-dev libqt5svg5-dev qttools5-dev liblzma-dev libmysqlclient-dev
 ```
 
 One final note: If you're building for Linux using WSL (Windows Subsystem for Linux) you'll need to install an X Server to be able to actually run the program. One option is [Xming](https://sourceforge.net/projects/xming/).
