@@ -358,7 +358,9 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
 [Download Forum](https://www.cactusforums.com/rtsonline-play/new-client-enabled-for-redemption-online-gaming-cockatrice/msg605096/#msg605096)<br>
 [Download Discord](https://discord.gg/EPAFGumx)
     - Information and download possibilities described within the above linked sources
-<br>
+
+- `I Cavalieri Dello Zodiaco` (CCG) by *[ARKMe](https://github.com/ARKMe)*<br>
+[Download](https://github.com/ARKMe/Cockatrice_CDZ)
 
 
 **Custom Magic sets:**
