@@ -341,9 +341,7 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
     - Card data download can be found on the Discord server
 
 - `Redemption` (CCG) by *Reth*<br>
-[Download Forum](https://www.cactusforums.com/rtsonline-play/new-client-enabled-for-redemption-online-gaming-cockatrice/msg605096/#msg605096)<br>
-[Download Discord](https://discord.gg/EPAFGumx)
-    - Information and download possibilities described within the above linked sources
+Further details and download links can be found in this [Forum](https://www.cactusforums.com/rtsonline-play/new-client-enabled-for-redemption-online-gaming-cockatrice/msg605096/#msg605096) or [Discord](https://discord.gg/EPAFGumx).
 
 - `Star Wars: The Gathering` (Custom Game) by *[SoulofZendikar](https://www.reddit.com/user/SoulofZendikar)*<br>
 [Announcement & Information](https://www.reddit.com/r/magicTCG/comments/3y674j/star_wars_the_gathering_complete_2nd_draft/) — [Website](http://www.starwarsthegathering.com/)
