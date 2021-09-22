@@ -363,9 +363,6 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
 [Download](https://github.com/ARKMe/Cockatrice_CDZ)
 
 
-**Custom Magic sets:**
-- [Planesculptors](http://www.planesculptors.net/) holds a database of custom Magic sets made by their community
-
 <br>
 
 
@@ -374,6 +371,7 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
 - `Magic: The Gathering` (CCG)<br>
     - Pre-constructed decks (based on [this](https://github.com/Asthner/MtG-Preconstructed-decks-in-the-.cod-format), which was announced [here](https://www.reddit.com/r/Cockatrice/comments/6p39bi/preconstructed_decks_collection_almost_full/))<br>
 [Website](https://github.com/mtgtrice/mtg-decks/) — [Download](https://github.com/mtgtrice/mtg-decks/archive/master.zip)
+    - [Planesculptors](http://www.planesculptors.net/) holds a database of custom Magic sets made by their community
     - [Expanded Kingdoms role cards](https://drive.google.com/open?id=1haajKeqQ_WGWO42J4UdVcHfLXJ_qXvTg) for the EDH variant.
     - [Kingdoms Role Creator](https://od.lk/fl/OV8xNzM1OTQxOV8) This will automatically create the role tokens for a normal or expanded kingdoms game. Place this prog in the customsets folder of cockatrice, run it, and follow the simple on-screen instructions. 
     - [Custom Art Repository](https://mega.nz/#F!UdYzRKRA!YD0tl9Gf4L_fFSyIrOPUYQ) Folder of custom art for 600+ MTG cards compiled by user CallMeCJ_. They are named so they can be pasted directly into the Custom Art folder and they will work. Message him on Discord @ The Batsu-sama#3012 if you would like to contribute/request a piece.
