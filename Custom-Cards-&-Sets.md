@@ -299,7 +299,7 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
 - `Final Fantasy` (CCG) by *[Japnix](https://github.com/japnix)*<br>
 [Download](https://github.com/japnix/fftrice)
 
-- `Hearthstone` (DCCG) by *Unknown Author*<br>
+- `Hearthstone` (DCCG) by *???*<br>
 [Website](https://hearthstoneport.wordpress.com/) — [Install Instructions](https://hearthstoneport.wordpress.com/userguide/)
 
 - `Hearthstone` (DCCG) by [*Qriist*](https://www.reddit.com/u/Qriist)<br>
@@ -337,11 +337,12 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
     - banned/restricted text coming soon
 
 - `Ramen Fury` (CG) by *???*<br>
-[Announcement & Information](https://www.reddit.com/r/Cockatrice/comments/i52q8w/you_can_now_play_ramen_fury_on_cockatrice/) — [Download via Discord](https://discord.gg/Y2G4Kbw)
+[Announcement & Information](https://www.reddit.com/r/Cockatrice/comments/i52q8w/you_can_now_play_ramen_fury_on_cockatrice/) — [Discord](https://discord.gg/Y2G4Kbw)
     - Card data download can be found on the Discord server
 
 - `Redemption` (CCG) by *Reth*<br>
-Further details and download links can be found in this [Forum](https://www.cactusforums.com/rtsonline-play/new-client-enabled-for-redemption-online-gaming-cockatrice/msg605096/#msg605096) or [Discord](https://discord.gg/EPAFGumx).
+[Forum](https://www.cactusforums.com/rtsonline-play/new-client-enabled-for-redemption-online-gaming-cockatrice/msg605096/#msg605096) — [Discord](https://discord.gg/EPAFGumx)
+    - Further details and download links can be found in the Forum or on Discord
 
 - `Star Wars: The Gathering` (Custom Game) by *[SoulofZendikar](https://www.reddit.com/user/SoulofZendikar)*<br>
 [Announcement & Information](https://www.reddit.com/r/magicTCG/comments/3y674j/star_wars_the_gathering_complete_2nd_draft/) — [Website](http://www.starwarsthegathering.com/)
