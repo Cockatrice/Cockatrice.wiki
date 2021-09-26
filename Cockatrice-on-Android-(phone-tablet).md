@@ -1,12 +1,12 @@
 Hello everybody, this is probably the first thing I've ever contributed to the internet, so here goes.
-Please excuse my lack of knowledge on how to format all this.
+Please excuse my lack of knowledge on how to format all this. (EDITed 9/25/21)
 
 To start with you will need:
-* A device running Android 7 or later (all I had to test on....)(update:def works on Samsung Galaxy Tab A also, Android 9)
+* A device running Android 7 or later.  What matters is that you have ARMhf/x86/ARM64 (all I had to test on....)(update:def works on Samsung Galaxy Tab A also, Android 9)
 * Active WiFi connection
 * Between 1.5 - 3GB free space to play with; you're gonna need it. Plus space to save the images for your cards
-* Patience....this will take the better part of 3 or 4 hours depending on your device CPU.
-* The ability to copy commands without typos into a Linux terminal
+* Patience....this will take the better part of 2 or 4 hours depending on your device CPU.
+* The ability to copy commands without typos into a Linux terminal (JK)
 
 Here's how this works!
 Android is essentially Linux on an ARM device.  So there's been plenty of development in the ARM space
@@ -14,16 +14,18 @@ for what we need, which isn't much really, just some repositories and a bit of c
 running cockatrice on your smartphone in no time.
 
 To start, download Termux, a terminal emulator or shell with which we will run our linux box on our device.
-Then download your favorite VNC viewer of choice from the Play Store
+Then download your favorite VNC viewer of choice from the Play Store(UPDATE: Termux available through the F-Droid store, look it up.  Dont get the one from the PLAY STORE)
 ***
 There are multiple ways to do the next step;
 Next, you need to get Linux on your device any way you like it; for me, I used AndroNix (free from the play store) to download Debian.  This is where you have the freedom to choose what distro you are familiar with, but as a proof of concept, I used Debian.  AndroNix basically copies the necessary text to a clipboard, which you then run inside Termux, thus downloading the basic Debian FileSystem (about 50MB).  For me, at 1MB/s it took 2 mins or so.  It then decompresses the .tar.xz file into a useable file system.
 
-For me, the next step was to startup this Linux via './start-debian.sh'
+For me, the next step was to startup this Linux via './start-debian.sh'(EDIT: your name to startup linux may vary wildly.  A simple LS command will show your startup scripts)
 
 If all goes well, you are greeted with the bash prompt 'root@localhost:~#'
 Now the nitty-gritty.  We need a bunch of things to make this work, but a GUI would be nice so I used LXDE, again copying code from AndroNix.  It downloads everything it needs (over 400 MB for LXDE) for a GUI and at 1MB/s it takes about 15 minutes.
 
+
+Pay attention during your install. You do not want it to timeout on something simple like keyboard selection.
 At some point you will be prompted to input your keyboard settings, this can be region specific. I put 1 for US default.
 It will then "Get" a bunch of stuff downloaded and unpacked
 Eventually you will get to this screen saying, you can run a vnc server.  You put a password for the connection to the server, which we will use a VNC client for.
@@ -33,11 +35,12 @@ Before we see what we've done, we need to download the cockatrice source code so
 
 # Installs necessary packages, clones the repo, makes the build directory, cmakes, compiles, installs on Debian 10
 # Run the following:
-* apt-get update
-* apt-get upgrade
-* apt-get install  build-essential cmake git lzma-dev qt5-default qtbase5-dev qttools5-dev-tools qtmultimedia5-dev libqt5websockets5 libqt5websockets5-dev libqt5svg5-dev protobuf-compiler libprotoc17 libprotobuf17 libprotobuf-dev
+* sudo apt-get update
+* sudo apt-get upgrade
+* sudo apt-get install  build-essential cmake git qt5-default qtbase5-dev qttools5-dev-tools qtmultimedia5-dev libqt5websockets5 libqt5websockets5-dev libqt5svg5-dev protobuf-compiler libprotoc17 libprotobuf17 libprotobuf-dev
 
-You can leave out the lzma-dev bit since i tried that and it didnt add lzma support, but there is a way to get it I just cant remember how I got it. You will get an error message during compile but Cockatrice works for me without it. 
+You can leave out the lzma-dev bit since i tried that and it didnt add lzma support, but there is a way to get it I just cant remember how I got it. You will get an error message during compile but Cockatrice works for me without it. Search for lzma packages for your distro, and get the relevant -dev ones
+
 <a href="https://app.photobucket.com/u/vindicate7/p/7752652b-37e3-4bc8-89e8-1485a7589127" target="_blank"> <img src="https://hosting.photobucket.com/images/ac357/vindicate7/0/2020-03-18%2001_12.png" border="0" alt="2020-03-18 01_12"/> </a>
 
 
