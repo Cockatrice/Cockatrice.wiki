@@ -238,7 +238,7 @@ Themes vary from very simple and basic ones to more complex and elaborate design
 * [Art Forest - by Complete Control](https://drive.google.com/drive/folders/1wPbM1j2_kdyMAGBQ4ALl8d8hZuiSIXHw) <kbd>Dark</kbd> | [Screenshots](https://drive.google.com/drive/folders/1S7CaeNnWQSor3-K558HdTzIFJB76Rmdo)<br>
 If you do not have the MPlantin font installed (it is included in the main folder), some text might not appear as I intended.
 
-* [MtG Fabric - by Filk](https://drive.google.com/file/d/0B5Jr8335mkRTN0FhNklpaUV1bDQ) | [Screenshots](http://i.imgur.com/hBNM8y9.jpg)<br>
+* [MtG Fabric - by Filk](https://drive.google.com/file/d/10nG_IXhMPxSyizZPDGOLAxqlKlAfw6b0/view?usp=sharing) | [Screenshots](http://i.imgur.com/hBNM8y9.jpg)<br>
 Kudos to VampiricPie for the mana and phase symbols.
 
 * [Purple - by VampiricPie](https://drive.google.com/folderview?id=0B4eBMTyHqGYYZThsX2VVdTN3dDg) | [Screenshots](https://www.reddit.com/r/Cockatrice/comments/3mn6d2/made_my_own_theme_for_the_new_version_phases/)
