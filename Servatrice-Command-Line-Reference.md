@@ -13,6 +13,8 @@ Specify the path to the `servatrice` config file. Defaults to `./servatrice.ini`
 ## `--log-to-console`
 Causes `servatrice` to output log information to the console, in addition to normal logging.
 
+Note that you can change the log file location in the config file.
+
 
 ## `--test-random`
 Tests `servatrice`'s PRNG. (chi^2)
