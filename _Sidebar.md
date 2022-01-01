@@ -1,15 +1,16 @@
 **[&#8962; Welcome to Cockatrice](https://github.com/Cockatrice/Cockatrice/wiki)**
 - [[One Minute Game Guide]]
 - [[Getting Started]] (placeholder)
-- [[Frequently Asked Questions]]
-- [[Compiling Cockatrice]]
-- [[Updating Cockatrice]]
 - [[Tutorials]]
 - [[Public Servers]]
 - [[EDH Kingdoms]]
 - [[Limited Formats]]
+- [[The Cockatrice Etiquette Primer]]
 
-**Problems playing?**
+**Technical**
+- [[Updating Cockatrice]]
+- [[Compiling Cockatrice]]
+- [[Frequently Asked Questions]]
 - [[Troubleshooting]]
 - [[Debugging]]
 
