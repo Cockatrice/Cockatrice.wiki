@@ -29,6 +29,7 @@
 - [SSL Websockets - NGINX](https://github.com/Cockatrice/Cockatrice/wiki/Using-NGINX-to-Wrap-Servatrice-Websockets-in-SSL)
 
 **Helping Cockatrice**
+- [Report a bug](How-To-Create-a-Github-Ticket-Regarding-Cockatrice)
 - [[Contributing Code]]
 - [[Translation FAQ]]
 - [[Translator Hall of Fame]]
