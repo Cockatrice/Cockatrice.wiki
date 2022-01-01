@@ -12,7 +12,7 @@
 
 - You can attach a card to your own or an opponent's cards in order to "exile under" something. Other cards that are removed from play but are likely to reenter later should be kept on the table but separate from the rest.
 
-- You can skip steps in the phase counter if nothing is happening in them, you can perform a default action associated with that step like drawing in the draw step by clicking that step twice or by using a keybind ( default ctrl + tab ).
+- You can skip steps in the phase counter if nothing is happening in them, you can perform a default action associated with that step like drawing in the draw step by clicking that step twice or by using a keybind ( default shift + tab ).
 
 - Importantly, when you have a combat phase of more than one unblocked creature, use the combat phase marker. Indicate who is attacking, draw arrows from the creatures to the attacked player or planeswalker when needed, then click the Declare Blockers step. This is the equivalent of saying you're done with declaring attacks. The blocker should use arrows to block. If there are no blocks, they should just change their life total to indicate that they're taking the damage. If they start taking damage and you have a before-damage trick, you can play it anyway. They will adjust accordingly.
 
@@ -20,7 +20,7 @@
 
 - You can say "wait" or "think" at any time in chat to declare that you're holding priority whilst you consider a response. If your opponent has blue open, they may say "ok" after every spell - that's them passing priority. Some players might ask you "ok?" after each spell they cast - you can just say "ok" to allow the spell to resolve.
 
-- To end your turn, click the "end" phase marker. Do not pass turn! It is the job of the next player to use the Pass Turn button to begin their own turn ( default ctrl + enter, or ctrl + tab to untap automatically ). This is to allow your opponents to perform actions before your turn ends. So if it's the end of your opponent's turn, they'll be waiting for you to pass the turn to yourself.
+- To end your turn, click the "end" phase marker. Do not pass turn! It is the job of the next player to use the Pass Turn button to begin their own turn ( default ctrl + enter, or shift + tab to untap automatically ). This is to allow your opponents to perform actions before your turn ends. So if it's the end of your opponent's turn, they'll be waiting for you to pass the turn to yourself.
 
 - Don't worry about having to undo something when your opponent responds a bit slower than you expected, this is normal just like when you play at your local game store.
 
