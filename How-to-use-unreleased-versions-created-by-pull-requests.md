@@ -1,6 +1,8 @@
 When a pull request is created, GitHub will automatically create a build job for it that when it finishes will create installable versions of cockatrice. You can download and install these versions in order to help test the changes in the pull request.
 
-1. To get to the downloads you need to go to the pull request page on GitHub, make sure you are logged in.
+1. To get to the downloads you need to go to the ticket page for the pull request on GitHub, make sure you are logged in.
+  * The difference between a pull request and an issue ticket might not be clear at first glance but if you look at the tabs up top you see which category is currently selected.
+  * If you are unsure about where to find the pull request that fixes your issue, look at the issue's subheader, it will say something like "may be fixed by #number".
 2. On the pull request page below the title, go to the "Checks" tab, it should be the third from the left.
 3. On the checks tab, click "Build Desktop" on the left, this will take you to the "Summary" page on GitHub Actions.
 4. Here you can scroll to the bottom to find the "Artifacts", select your operating system from the list and download the package.
