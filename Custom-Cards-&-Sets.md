@@ -8,7 +8,7 @@
 
 ---
 
-### To add custom art for cards, the easiest way is to use the CUSTOM folder. You can also manually replace the picture file from within the target set folder.
+### To add custom art for cards, the easiest way is to use the CUSTOM folder.
 
 1) Go to the Deck Editor. On the top tabs, go to `Card Database → Open custom image folder`.
 
