@@ -31,6 +31,7 @@ Your contribution will be highly appreciated! ❤️
 - [What are the ⏎ symbols in translations?](#q-what-are-the--symbols-in-translations)
 - [Which "You" should I go for? My language differs between informal and formal "You"!<br>(or other special characteristics related to your language)](#q-which-you-should-i-go-for-my-language-differs-between-informal-and-formal-you)
 - [How to deal with diverse gender identities in messages](#q-how-to-deal-with-diverse-gender-identities-in-messages)
+- [How to add plural forms of a string](#q-how-to-add-plural-forms-of-a-string)
 - [I don't know how to use the interface and the Web Editor in the browser...](#q-i-dont-know-how-to-use-the-interface-and-the-web-editor-in-the-browser)
 - [I want to get notified about source file updates etc. to adjust my translation strings as soon as possible.](#q-i-want-to-get-notified-about-source-file-updates-etc-to-adjust-my-translation-strings-as-soon-as-possible)
 - [How can I test my translation?](#q-how-can-i-test-my-translation)
@@ -79,10 +80,11 @@ Since April 2016 we decided to drop the support for different messages based upo
 All the messages should now use neutral pronouns when they are available ("they" for English, "hen" for Swedish etc.) but that if there's no acceptable method for it in your language, just use whatever makes sense.
 <br><br>
 
-> *under construction!*
-> #### Q: multiple identical strings / pluralization
-> **A:** -
-
+#### Q: How to add plural forms of a string
+**A:** Some strings have multiple forms, for example the string `draw %n card(s)` in English will be translated as `draw a card` and `draw %n cards`.<br>
+The editor has a button to switch between the different forms when available, please keep the different forms similar to each other and don't change the sentence structure between the forms when it isn't necessary.<br>
+In this string `%n` will be replaced with the amount, unlike `%1` it might be desirable to remove it from a translation.<br>
+Note that the source string includes parentheses, these should not be translated.
 <br><br>
 
 #### Q: I don't know how to use the interface and the Web Editor in the browser...
@@ -95,7 +97,7 @@ All the messages should now use neutral pronouns when they are available ("they"
 <br><br>
 
 #### Q: How can I test my translation?
-**normal A:** You'll have to wait for someone providing a cockatrice build that includes your updated translations. You can get the most recent development releases from our [official homepage](https://cockatrice.github.com), so it should just be a matter of waiting some time.<br>
+**normal A:** You'll have to wait for someone providing a cockatrice build that includes your updated translations. You can get the most recent development releases from our [release page](https://github.com/Cockatrice/Cockatrice/releases), so it should just be a matter of waiting some time.<br>
 We might review it first or wait for more changes to happen before we include it in the app, though.
 You could always talk to us and ask for a faster implementation!
 
@@ -104,7 +106,7 @@ You could always talk to us and ask for a faster implementation!
 
 #### Q: I'm stuck with translations and need visual support to go on!
 **A:** Drop us a line and we try to include the most recent translation you've done in a weekly build as soon as possible!<br>
-[Filing a GitHub issue](https://github.com/Cockatrice/Cockatrice/issues/new) ([How?](https://github.com/Cockatrice/Cockatrice/wiki/How-to-Create-a-GitHub-Ticket-Regarding-Cockarice)), [joining the Gitter chat](https://gitter.im/Cockatrice/Cockatrice) or writing a message to a Maintainer/Team Manager on [Transifex](https://www.transifex.com/projects/p/cockatrice/) might be best for this.
+[Filing a GitHub issue](https://github.com/Cockatrice/Cockatrice/issues/new) ([How?](https://github.com/Cockatrice/Cockatrice/wiki/How-to-Create-a-GitHub-Ticket-Regarding-Cockarice)), using the #translate-me channel on [Discord](https://discord.gg/3Z9yzmA) or writing a message to a Maintainer/Team Manager on [Transifex](https://www.transifex.com/projects/p/cockatrice/) might be best for this.
 <br><br>
 
 #### Q: How can I experience the most recent strings in the client?
@@ -112,7 +114,7 @@ You could always talk to us and ask for a faster implementation!
 To see or understand how these strings are used in the client, you have to use `Beta Releases` instead.<br>
 
 Simply change one setting in your client and you're good to go: [Release Channels](https://github.com/Cockatrice/Cockatrice/wiki/Release-Channels#development-snapshot-channel)<br>
-You can also download the newest beta manually from [here](https://github.com/Cockatrice/Cockatrice/releases) and install it into a new directory on your PC additionally. Make sure to change the your release channel for that second installation and [update](https://github.com/Cockatrice/Cockatrice/wiki/Updating-Cockatrice) that client from time to time. This way you can easily keep up and understand strings that appear on Transifex better.
+You can also download the newest beta manually from [our release page](https://github.com/Cockatrice/Cockatrice/releases) and install it into a new directory on your PC additionally. Make sure to change the your release channel for that second installation and [update](https://github.com/Cockatrice/Cockatrice/wiki/Updating-Cockatrice) that client from time to time. This way you can easily keep up and understand strings that appear on Transifex better.
 
 
 <br><br>
@@ -121,7 +123,7 @@ More information, guides and tutorials can be found here: [Transifex Documentati
 ___
 
 Feel always free to contact and join us at:<br>
-[GitHub](https://github.com/Cockatrice/Cockatrice) | [Discord Chat](https://discord.gg/3Z9yzmA) | [Gitter Chat](https://gitter.im/Cockatrice/Cockatrice) | [Reddit](https://www.reddit.com/r/Cockatrice/) | Or try to catch us on a server...
+[GitHub](https://github.com/Cockatrice/Cockatrice) | [Discord Chat](https://discord.gg/3Z9yzmA) | [Reddit](https://www.reddit.com/r/Cockatrice/) | Or try to catch us on a server...
 
 You can also write us a message on [Transifex](https://www.transifex.com/projects/p/cockatrice/) for sure.
 
