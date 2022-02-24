@@ -103,8 +103,6 @@ Each event handled by cockatrice is associated to a file name that will be searc
 In this section, you can see some of the awesome themes our players have created.
 >Please note that nothing in this section is affiliated with any of the developers who have or currently work on the project and this is a user-editable section of the wiki!
 
-* [Magic Workstation Classic Sounds - by scootalewis](https://drive.google.com/open?id=0B8qPDSdEOraAeTZ1YURyX3I1TDg)
-
 * [Modern - by platz](https://github.com/jonschoning/cockatrice-theme-modern)
 
 Feel free to mix and match assets from themes - and provide your own collection to the community!
