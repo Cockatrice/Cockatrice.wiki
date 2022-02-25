@@ -82,7 +82,24 @@ In order to compile Cockatrice you'll need to install the following tools. Instr
 ```
 
 #### FreeBsd
-To be added.
+```
+# pkg install \
+    cmake \
+    protobuf \
+    qt5-buildtools \
+    qt5-concurrent \
+    qt5-network \
+    qt5-qmake \
+    qt5-websockets \
+    qt5-widgets \
+    qt5-gui \
+    qt5-multimedia \
+    qt5-printsupport \
+    qt5-svg \
+    qt5-linguisttools \
+    qt5-sql \
+    qt5-sqldrivers-mysql
+```
 
 #### Gentoo
 ```
@@ -261,7 +278,6 @@ One final note: If you're building for Linux using WSL (Windows Subsystem for Li
 
 > TODO:
 > - trim down package requirements to minimum
-> - add dependencies for freebsd
 > - should we provide instructions for centos?
 > - instructions on how to make appimages?
 
