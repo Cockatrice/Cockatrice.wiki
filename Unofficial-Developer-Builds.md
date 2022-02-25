@@ -43,8 +43,8 @@ Install through pacman using:
 
 ## Fedora
 
-Fedora includes Cockatrice packages in its [official repositories](https://apps.fedoraproject.org/packages/cockatrice).<br>
-*Maintained by [subpop](https://github.com/subpop)).*
+Fedora includes Cockatrice packages in its [official repositories](https://packages.fedoraproject.org/pkgs/cockatrice/cockatrice/).<br>
+*Maintained by linkdupont.*
 
 They can be installed either through `dnf` or `GNOME Software`.
 
