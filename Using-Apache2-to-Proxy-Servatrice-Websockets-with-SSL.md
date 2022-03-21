@@ -40,8 +40,6 @@ Now in your new VirtualHost, add the RewriteEngine rules to rewrite upgrade conn
   RewriteEngine On
   RewriteCond %{HTTP:Upgrade} =websocket [NC]
   RewriteRule /(.*)           ws://localhost:4748/$1 [P,L]
-  RewriteCond %{HTTP:Upgrade} !=websocket [NC]
-  RewriteRule /(.*)           http://localhost:4748/$1 [P,L]
 
   ProxyPreserveHost On
   ProxyRequests Off
@@ -67,8 +65,10 @@ Aaaand done. Simply restart your servatrice and apache2 configuration for it to 
     RewriteEngine On
     RewriteCond %{HTTP:Upgrade} =websocket [NC]
     RewriteRule /(.*)           ws://localhost:4748/$1 [P,L]
-    RewriteCond %{HTTP:Upgrade} !=websocket [NC]
-    RewriteRule /(.*)           http://localhost:4748/$1 [P,L]
+
+# Disabled: We only need to rewrite WS requests to servatrice
+#    RewriteCond %{HTTP:Upgrade} !=websocket [NC]                  
+#    RewriteRule /(.*)           http://localhost:4748/$1 [P,L]
 
     ProxyPreserveHost On
     ProxyRequests Off
