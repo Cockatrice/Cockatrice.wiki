@@ -27,6 +27,7 @@
 - [Servatrice Command Line Reference](https://github.com/Cockatrice/Cockatrice/wiki/Servatrice-Command-Line-Reference) 
 - [FAQ / Troubleshooting](https://github.com/Cockatrice/Cockatrice/wiki/Servatrice-FAQ---Troubleshooting)
 - [SSL Websockets - NGINX](https://github.com/Cockatrice/Cockatrice/wiki/Using-NGINX-to-Wrap-Servatrice-Websockets-in-SSL)
+- [SSL Websockets - Apache2](https://github.com/Cockatrice/Cockatrice/wiki/Using-Apache2-to-Proxy-Servatrice-Websockets-with-SSL)
 
 **Helping Cockatrice**
 - [Report a bug](How-To-Create-a-Github-Ticket-Regarding-Cockatrice)
