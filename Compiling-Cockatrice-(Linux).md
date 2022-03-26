@@ -49,7 +49,6 @@ In order to compile Cockatrice you'll need to install the following tools. Instr
     g++ \
     git \
     liblzma-dev \
-    libmariadb-dev-compat \
     libmysqlclient-dev \
     libprotobuf-dev \
     libqt5multimedia5-plugins \
