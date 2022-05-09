@@ -24,6 +24,46 @@ Some distros already include packages for cockatrice in their repositories, see 
 ## Dependencies
 In order to compile Cockatrice you'll need to install the following tools. Instructions are split up for different package sources:
 
+### Qt6 Supported Distros
+As Qt moves towards Qt6, adoption is slow in the Linux community. If you're looking to build with Qt6, the following distros are supported:
+
+- Arch Linux
+- Fedora 36 & newer
+- Ubuntu 22.04 & newer
+
+```
+# apt install build-essential \
+        ccache \
+        clang-format \
+        cmake \
+        file \
+        g++ \
+        git \
+        libgl-dev \
+        liblzma-dev \
+        libmariadb-dev-compat \
+        libprotobuf-dev \
+        libqt6core5compat6-dev \
+        libqt6multimedia6 \
+        libqt6sql6-mysql \
+        libqt6svg6-dev \
+        libqt6websockets6-dev \
+        protobuf-compiler \
+        qt6-l10n-tools \
+        qt6-multimedia-dev \
+        qt6-tools-dev \
+        qt6-tools-dev-tools
+```
+
+
+#### Qt6 Minimum Dependencies
+- C++ compiler w/ C++17 support (GCC 8 or Newer)
+- CMake 3.16 or Newer
+- Protobuf 3.0 or Newer
+- Qt 6.2.3 or Newer with components `qt5compat`, `qtmultimedia`, and `qtwebsockets`
+
+### Qt5 Supported Distros
+
 #### Arch based systems using pacman
 (Manjaro and EndeavourOS are based on Arch)
 ```
@@ -136,12 +176,12 @@ In order to compile Cockatrice you'll need to install the following tools. Instr
     qt5-websockets-devel
 ```
 
-#### Minimum dependency requirements
-- a C++ compiler that supports c++11 (gcc 8 or higher recommended)
-- cmake 3.10 or higher
-- protobuf and protoc version 3.0 (3.14 or higher recommended)
-- Qt 5.6 (5.15 recommended, version 6.x is not compatible)
-- The Qt components websockets and multimedia
+#### Qt5 Minimum Dependencies
+- C++ compiler w/ C++17 support (GCC 8 or Newer)
+- CMake 3.10 or Newer
+- Protobuf 3.0 or Newer
+- Qt 5.6.0 or Newer with components `websockets` and `multimedia`
+
 
 Conditional requirements:
 - mysql or mariadb (only for running a server database)
