@@ -261,7 +261,7 @@ You will get shown a message box that asks you if you want to enable the newly f
 3) You'll need `xmllint`:
 * Linux → it's available on the libxml2 package (`libxml2-utils` on ubuntu)
 * OSX → it's available in the developer tools
-* Windows → you can download a binary package [here](http://xmlsoft.org/downloads.html)
+* Windows → it's available in [chocolatey](https://chocolatey.org): `choco install xsltproc`
 
 4) Run `xmllint` from a terminal (Command Prompt under Windows) with the following parameters, adjusting the paths as needed:
 ```
