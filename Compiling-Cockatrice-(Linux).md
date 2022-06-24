@@ -235,7 +235,7 @@ cmake .. -DWITH_SERVER=1 -DWITH_CLIENT=0 -DWITH_ORACLE=0 -DWITH_DBCONVERTER=0
 ### Compiling
 You can now start compiling, you can configure the amount of cpu cores used, the recommended amount is the total amount of threads available to the system minus one.
 ```
-$ cmake --build --parallel=7
+$ cmake --build . --parallel7
 ```
 
 Alternatively you can use nice to have the compiler be nicer to your system resources:
@@ -248,8 +248,7 @@ $ nice make -j
 ### Using Cpack
 On debian or fedora based systems you can create a .deb or .rpm package like this:
 ```
-$ cmake --build package -DCPACK_GENERATOR=DEB  # for debian packages
-$ cmake --build package -DCPACK_GENERATOR=RPM  # for rpm packages
+$ make package
 ```
 
 At last, install the package:
@@ -261,7 +260,7 @@ At last, install the package:
 ### Other systems
 Alternatively, you can install Cockatrice directly:
 ```
-# cmake --build install
+# make install
 ```
 > Cockatrice does not provide an uninstall target, when running install cmake will create a file named `install_manifest.txt`, in order to completely uninstall you'll want to remove all files listed there [(issue ticket)](/Cockatrice/Cockatrice/issues/430)
 
