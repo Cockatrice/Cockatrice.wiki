@@ -28,15 +28,15 @@ They might be outdated, compare their version with our recent [Official Releases
 
 ## Arch Linux
 
-*Stable releases* of Cockatrice are available in [community](https://www.archlinux.org/packages/community/x86_64/cockatrice/).<br>
+- **Stable releases** of Cockatrice are available in [community](https://www.archlinux.org/packages/community/x86_64/cockatrice/).<br>
 *Maintained by: [FFY00](https://github.com/FFY00)*<br>
 
-Install through pacman using:
-```
-# pacman -S cockatrice
-```
+    Install through pacman using:
+    ```
+    # pacman -S cockatrice
+    ```
 
-*Cutting edge* versions are also available through the Aur for the [server](https://aur.archlinux.org/packages/cockatrice-server-git/) and the [client](https://aur.archlinux.org/packages/cockatrice-client-git/).<br>
+- **Cutting edge** versions are also available through the Aur for the [server](https://aur.archlinux.org/packages/cockatrice-server-git/) and the [client](https://aur.archlinux.org/packages/cockatrice-client-git/).<br>
 *Maintained by: [Skwerlman](https://tetrarch.co)*
 
 <br>
@@ -78,7 +78,10 @@ $ brew cask install cockatrice
 <br>
 
 ## Solus
-Cockatrice is packaged in [Solus' repositories](https://dev.getsol.us/source/cockatrice/)
+Cockatrice is packaged in [Solus' repositories](https://dev.getsol.us/source/cockatrice/).<br>
+*Maintained by: ??*
+
+<br>
 
 ---
 
