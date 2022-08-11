@@ -3,8 +3,8 @@
 # Compiling On Windows
 
 The windows compiling instructions have been tested successfully using a Windows 7 SP1 and Windows 10 computer when using Visual Studio 2017 community editions.
-The following instructions refers to building a 64-bit package using 64-bit libraries (the most common configuration on new pcs). If you want to build a 32-bit package instead, ensure to install the 32-bit libraries.
-As an additional reference, you can check out the script we use to build the official packages on Appveyor: [.appveyor.yml](https://github.com/Cockatrice/Cockatrice/blob/master/.appveyor.yml)
+The following instructions refers to building a 64-bit package using 64-bit libraries (the most common configuration on new pcs). If you want to build a 32-bit package instead, ensure to install the 32-bit libraries.  
+As an additional reference, you can check out the `build-windows` section of the script we use to build the official packages on GitHub Actions: [desktop-build.yml](https://github.com/Cockatrice/Cockatrice/blob/master/.github/workflows/desktop-build.yml)
 
 ## Required Software
 01. [Visual Studio 2017 Community Edition](https://go.microsoft.com/?linkid=9832280)
