@@ -8,14 +8,14 @@ They might be outdated, compare their version with our recent [Official Releases
 
 
 - **Linux**
-    - [Arch](#Arch)
+    - [Arch Linux](#Arch Linux)
     - [Fedora](#Fedora)
     - [Flatpak](#flatpak)
     - [Homebrew Cask on Linux](#homebrew-cask-linux)
     - [Solus](#Solus)
 
-- **Bsd**
-    - [FreeBsd](#FreeBsd)
+- **BSD**
+    - [FreeBSD](#FreeBSD)
 
 - **macOS**
     - [Homebrew Cask](#homebrew-cask-macos)
@@ -26,7 +26,7 @@ They might be outdated, compare their version with our recent [Official Releases
 
 <br>
 
-## Arch
+## Arch Linux
 
 *Stable releases* of Cockatrice are available in [community](https://www.archlinux.org/packages/community/x86_64/cockatrice/).<br>
 *Maintained by: [FFY00](https://github.com/FFY00)*<br>
@@ -84,8 +84,8 @@ Cockatrice is packaged in [Solus' repositories](https://dev.getsol.us/source/coc
 
 <br>
 
-## FreeBsd
-Cockatrice is available through [FreeBsd ports](https://cgit.freebsd.org/ports/tree/games/cockatrice).<br>
+## FreeBSD
+Cockatrice is available through [FreeBSD ports](https://cgit.freebsd.org/ports/tree/games/cockatrice).<br>
 *Maintained by: [Sean Bruno](https://people.freebsd.org/~sbruno/)*<br>
 
 <br>
