@@ -8,7 +8,7 @@ They might be outdated, compare their version with our recent [Official Releases
 
 
 - **Linux**
-    - [Arch Linux](#Arch Linux)
+    - [Arch Linux](#arch-linux)
     - [Fedora](#Fedora)
     - [Flatpak](#flatpak)
     - [Homebrew Cask on Linux](#homebrew-cask-linux)
