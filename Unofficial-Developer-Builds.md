@@ -1,11 +1,10 @@
 [&nbsp; &larr; Back to Compiling Overview](/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice)
 
-<br><pre>
+<br>
+
+<pre>
 These images were not built by the Cockatrice core developers, and are not supported directly.<br>
-
-They might be outdated, compare their version with our recent [Official Releases](https://github.com/Cockatrice/Cockatrice/releases).
-</pre>
-
+They might be outdated, compare their version with our recent <a href="https://github.com/Cockatrice/Cockatrice/releases">Official Releases</a>.</pre>
 
 - **Linux**
     - [Arch Linux](#arch-linux)
