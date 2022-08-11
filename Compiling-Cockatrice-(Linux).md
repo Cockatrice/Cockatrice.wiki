@@ -1,6 +1,6 @@
 [&nbsp; &larr; Back to Compiling Overview](Compiling-Cockatrice)
 
-# Compiling On Linux / Bsd
+# Compiling On Linux / BSD
 - [Precompiled Packages](#Packages)
 - [Installing Dependencies](#Dependencies)
 - [Compiling](#Compiling)
@@ -64,8 +64,8 @@ As Qt moves towards Qt6, adoption is slow in the Linux community. If you're look
 
 ### Qt5 Supported Distros
 
-#### Arch based systems using pacman
-(Manjaro and EndeavourOS are based on Arch)
+#### Arch Linux based systems using pacman
+(Manjaro and EndeavourOS are based on Arch Linux)
 ```
 # pacman --sync --needed \
     cmake \
@@ -105,7 +105,7 @@ As Qt moves towards Qt6, adoption is slow in the Linux community. If you're look
     qttools5-dev-tools
 ```
 
-#### Fedora based systems using dnf
+#### Fedora
 ```
 # dnf install \
     @development-tools \
@@ -120,7 +120,7 @@ As Qt moves towards Qt6, adoption is slow in the Linux community. If you're look
     {zlib,sqlite}-devel
 ```
 
-#### FreeBsd
+#### FreeBSD
 ```
 # pkg install \
     cmake \
