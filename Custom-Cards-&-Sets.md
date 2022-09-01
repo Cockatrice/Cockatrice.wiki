@@ -145,6 +145,7 @@ These are the attributes that are commonly used:
 | count | The number of cards that will be created; eg. for a card that creates three equal tokens, set it to 3 ) |
 | attach | If the created card must be attached to the original card, set it to <kbd>attach</kbd> |
 | exclude | If you want the "Create all related cards" action to exclude this card from being created, set it to <kbd>exclude</kbd> |
+| persistent | If the created card should not be deleted when it leaves play, set it to <kbd>persistent</kbd> |
 
 * All the generic card properties are nested inside the <kbd>prop</kbd> tag.
 Each property is represented by a new tag that must be added inside the <kbd>prop</kbd> tag and contain a value.
