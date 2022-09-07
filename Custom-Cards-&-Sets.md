@@ -132,6 +132,8 @@ These are the attributes that are commonly used:
 | muid | The card's multiverse id. This is a special code assigned to each card in a specific game (MtG). |
 | picurl | The complete URL (including the protocol prefix, eg. http://) to a picture of this card. This url will be used to download the card picture. |
 
+> Note: if you change a picurl later Cockatrice will not detect such a change and it will not refresh the previously downloaded image, all users need to remove the stored images whenever a picurl is edited or the image is updated, the simplest way to do so is using the button at Settings>Card Sources>Delete Downloaded Images.
+
 * If the card can create or transform itself into another card (eg. create a token or flip), you can add one or more <kbd>related</kbd> tags, adding the related card name inside the tag.
 
 * Instead, if the card can be created by another card (eg. this card is a token that can be created by another card), you can add one or more <kbd>reverse-related</kbd> tags, adding the reverse-related card name inside the tag.
