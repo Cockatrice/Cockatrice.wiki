@@ -232,6 +232,11 @@ In order to compile only the server you can exclude the client components:
 cmake .. -DWITH_SERVER=1 -DWITH_CLIENT=0 -DWITH_ORACLE=0 -DWITH_DBCONVERTER=0
 ```
 
+If you have a version of Qt6 installed but would rather use Qt5 you can use this flag:
+```
+cmake .. -DFORCE_USE_QT5=1
+```
+
 ### Compiling
 You can now start compiling, you can configure the amount of cpu cores used, the recommended amount is the total amount of threads available to the system minus one.
 ```
