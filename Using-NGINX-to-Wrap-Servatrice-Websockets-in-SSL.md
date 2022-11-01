@@ -17,7 +17,7 @@ websocket_number_pools=1
 ; The TCP port number servatrice will listen on for websocket clients; default is 4748
 websocket_port=4748
 ```
-Normally, this is enough to allow a websocket connection. However, since we will be putting nginx between Servatrice and the internet, all of the IP addresses saved to the database for WS clients will be the IP of nginx instead of the IP of the users. This is bad, since it allows users to cicumvent IP bans by connecting over a websocket.
+Normally, this is enough to allow a websocket connection. However, since we will be putting nginx between Servatrice and the internet, all of the IP addresses saved to the database for WS clients will be the IP of nginx instead of the IP of the users. This is bad, since it allows users to circumvent IP bans by connecting over a websocket.
 
 To fix this and get the correct IP for each user, we have to read an HTTP header set by nginx, called `X-Real-IP`:
 ```ini
