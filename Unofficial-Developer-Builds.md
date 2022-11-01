@@ -36,7 +36,7 @@ They might be outdated, compare their version with our recent <a href="https://g
     ```
 
 - **Cutting edge** versions are also available through the Aur for the [server](https://aur.archlinux.org/packages/cockatrice-server-git/) and the [client](https://aur.archlinux.org/packages/cockatrice-client-git/).<br>
-*Maintained by: [Skwerlman](https://tetrarch.co)*
+*Maintained by: [skwerlman](https://tetrarch.co)*
 
 <br>
 
