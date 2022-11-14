@@ -362,6 +362,9 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
 - `Unstable Unicorns` (CG) by *[Tyler](https://github.com/TylerBernardo)*<br>
 [Download](https://github.com/TylerBernardo/CockatriceUnstableUnicorns)
 
+- `Vs. System` (CCG) by *[Peter J. Schroeder](https://github.com/peterjschroeder)*<br>
+[Download](https://github.com/peterjschroeder/cockatrice-custom-sets)
+
 - `Vs. System 2PCG` (CG) by *[Peter J. Schroeder](https://github.com/peterjschroeder)*<br>
 [Download](https://github.com/peterjschroeder/cockatrice-custom-sets)
 
