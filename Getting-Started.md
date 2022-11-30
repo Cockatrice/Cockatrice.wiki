@@ -17,17 +17,47 @@ Getting Started
 
 Downloading and Installing the Cockatrice Program
 -------------------------------------------------
+The latest client releases can be found [here](https://github.com/Cockatrice/Cockatrice/releases). 
 
+Cockatrice releases come in two flavors, the official, stable release (has a name) and the development beta pre-releases. Official releases are stable in the sense that they do not change; whereas beta releases are incrementally improved until enough changes accumulate to be released as a new stable. Beta releases are useful for gaining access to fixes and new features earlier and are more likely to have pre-compiled install files for more recent operating systems. 
+
+Determine which version you would like to use and download the install file for your operating system. Follow standard install instructions for your operating system. 
+
+If you can't find an install file for your system in the stable release, check the most recent beta release or compile it manually (see below). 
 
 ### Client compilation
 
 See [[Compiling Cockatrice]]
 
+### Updating Cockatrice
 
-Downloading Card Database Using "Oracle"
+See [[Updating Cockatrice]]. 
+
+Note that if you have compiled Cockatrice manually, you will not be able to update this way and must recompile each new version.
+
+
+Downloading Card Database Using Oracle
 ------------------------------------------
 
-"Cockatrice" --> "Check for card updates..."
+Within Cockatrice, navigate to Help → Check for card updates... to open the Oracle Importer. 
+
+Select your language and click Next. 
+
+![Screenshot from 2022-11-30 12-23-03](https://user-images.githubusercontent.com/71394296/204866081-fa412c35-f195-481d-bac4-6c023bd41be6.png)
+
+Leave the Download URL as is and click Next to download the most current card list.
+
+![Screenshot from 2022-11-30 12-23-13](https://user-images.githubusercontent.com/71394296/204866162-493df0ef-731c-4f6c-b80b-e3ff92fc457c.png)
+
+Click Save to save a local copy of the card list.
+
+![Screenshot from 2022-11-30 12-18-10](https://user-images.githubusercontent.com/71394296/204865322-6865ea02-0777-4fc1-ab22-89dff79522d2.png)
+
+Leave the Download URL as is and click Next to download and save the most current token list. 
+
+![Screenshot from 2022-11-30 12-18-43](https://user-images.githubusercontent.com/71394296/204865353-a2488d69-4706-44a0-9869-de65f7620db5.png)
+
+Click Finish to exit the importer.
 
 
 Editing Set Order and Preference of Card Art
