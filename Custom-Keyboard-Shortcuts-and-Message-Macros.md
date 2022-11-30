@@ -1,3 +1,5 @@
+**Custom Keyboard Shortcuts**
+
 If you're looking to change up the default shortcuts in client, you find the options to do so under Settings → Shortcuts.
 
 If there are shortcut that we don't currently offer for customization, please [open a ticket](https://github.com/Cockatrice/Cockatrice/issues) ([How?](https://github.com/Cockatrice/Cockatrice/wiki/How-to-Create-a-GitHub-Ticket-Regarding-Cockarice)) so we can address it.
@@ -12,3 +14,15 @@ To remove a shortcut, press the [[https://i.imgur.com/VpJjP1Z.png|width=30px]]"C
 To replace an existing shortcut, remove the previous shortcut before entering a new one.
 
 To restore the shortcut to its system default value, press the [[https://i.imgur.com/8irmcn3.png|width=30px]]"Restore default" button.
+
+___
+
+**In-game Message Macros**
+
+Setting Up Message Macros
+
+Message macro management can be found under Cockatrice → Settings → Chat. To set a message macro, click the green plus icon and type your message into the pop up box. To edit an existing message macro, highlight it and click the notepad icon to open the editing pop up. To delete a message macro, highlight it and click the red minus button.
+
+Using Message Macros
+
+To use a message macro in game, right click the play area, select Say, and choose a macro from the list. It will appear in the chat box as a sent message. You can also use the key combinations listed in the Say menu to send a message macro via your keyboard.
