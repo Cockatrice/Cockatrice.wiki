@@ -17,7 +17,7 @@ These steps may change! If they do not work for you, you can find the official i
 3. Install Flatpak
     - `sudo apt install flatpak`
 4. Enable the Flathub repository
-    - `flathub --user remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo`
+    - `flatpak --user remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo`
 5. Fetch updated repo information
     - `flatpak update`
 
