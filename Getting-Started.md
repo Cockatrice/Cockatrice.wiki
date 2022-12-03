@@ -236,9 +236,11 @@ top of the screen.
 
 ### Finding Your Way Around
 
-The main game screenlooks like this
+The main game screen looks like this
 
 ![image](pics/fetch7cf0.jpg)
+
+![labeled cockatrice board](https://user-images.githubusercontent.com/71394296/205411360-fe558830-fc70-4bb9-91ca-dcaafc8e34b7.png)
 
 (Please note your screen will look different due to background image
 options.)
@@ -256,8 +258,8 @@ The Stack
 
 Battlefield
 :   This is the soul part of the game table. this is where creatures,
-    enchantments, artifacts, and even plainswalkers will be placed. As
-    cards are moved from your had to the table, they will be aligned to
+    enchantments, artifacts, and planeswalkers will be placed. As
+    cards are moved from your hand to the table, they will be aligned to
     an invisible grid and moved around from there. Tap cards by double
     clicking them. Anything on this part of the table will be seen by
     all players.
@@ -269,8 +271,8 @@ Land
 
 Hand
 :   Every time you draw a card it will go here to your hand. You may
-    also drag cards from the table back to your hand. Your opponents can
-    not see what is in your hand.
+    also drag cards from the table back to your hand. Your opponents cannot
+    see what is in your hand.
 
 #### Player Info Section
 
@@ -279,7 +281,7 @@ Hand
 Player Avatar
 :   This is a $156\times 60$ pixel JPG image that can be uploaded though
     the main Cockatrice website. All players in the game room can see
-    this image. It serves nothing more than an online identity for you
+    this image. It serves as nothing more than an online identity for you
     and other players.
 
 Player Name
@@ -293,23 +295,22 @@ Life Total
 Counters
 :   These seven multicolored circles are used as counters. They can be
     seen by all players and can be changed by left or right clicking on
-    them to add or subtract a number. Players use them for various digit
-    counting but primarily used for adding and subtracting floating mana
-    produced by card effects. The bottom two white counters can be used
+    them to add or subtract a number. Players primarily use them for adding and subtracting floating mana
+    produced by card effects. The bottom white and orange counters can be used
     for other things like Poison.
 
 Library
 :   This is your deck of cards. The number in the middle reflects how
     many cards are left in your library. Double clicking the deck lets
-    you draw a card and add it to your hand, you can also drag cards off
+    you draw a card and add it to your hand. You can also drag cards off
     the top into the battlefield or to your hand. Right-clicking the
     deck brings up a menu that allows other things to happen like
-    reviling the top number of cards, shuffling, or moving cards
+    revealing the top number of cards, shuffling, or moving cards
     directly into the graveyard.
 
 Number of cards in hand
 :   The number in the middle represents how many cards are currently in
-    your hand. Other players can see this number but can not see the
+    your hand. Other players can see this number but cannot see the
     cards actually in your hand.
 
 Graveyard
@@ -320,8 +321,8 @@ Graveyard
     a menu that shows what cards are in it.
 
 Exile
-:   Cards can be dragged and dropped into exile from play or vise-versa,
-    the stack, your hand, or even your library. The number in the middle
+:   Cards can be dragged and dropped into exile from play,
+    the stack, your hand, or your library or vice-versa. The number in the middle
     represents how many cards are currently in your exile. Any player
     may right-click on the exile and bring up a menu that shows what
     cards are in it.
@@ -329,6 +330,8 @@ Exile
 #### Turn Phases
 
 ![image](pics/fetchfebd.jpg)
+
+![Screenshot from 2022-12-02 18-40-54](https://user-images.githubusercontent.com/71394296/205411436-8c86d990-2c67-42cd-b732-5daff89bf098.png)
 
 This bar located on the left most side of the screen represents the 11
 steps in a players turn. To go from one phase to the next, you can click
@@ -351,12 +354,14 @@ to the end of the current turn.
 
 ![image](pics/fetcha0de.jpg)
 
+![Screenshot from 2022-12-02 18-42-06](https://user-images.githubusercontent.com/71394296/205411477-9dec3a7a-ff95-41bd-b0fa-b4b26ec2cc93.png)
+
 Split into three sections, the Info/Chat bar lets you see a close-up
 image of the card your mouse was last over, as well as gives you the
 card info for that card. At the bottom of this bar there is a chat log
 that helps keep track of events during the game as well as lets you
-communicate with other players. if a card is placed on the table,
-pointed at, or tapped it will get noted in the chat log as well as has a
+communicate with other players. If a card is placed on the table,
+pointed at, or tapped it will get noted in the chat log with a
 link to the card that you can hover over and see an image of at the top
 of the bar.
 
