@@ -22,17 +22,33 @@ Some distros already include packages for cockatrice in their repositories, see 
 <br>
 
 ## Dependencies
-In order to compile Cockatrice you'll need to install the following tools. Instructions are split up for different package sources:
+In order to compile Cockatrice we recommend to install the following tools. Instructions are split up for different package sources:
 
-### Qt6 Supported Distros
-As Qt moves towards Qt6, adoption is slow in the Linux community. If you're looking to build with Qt6, the following distros are supported:
+### Qt6
+Newer distros will have both Qt6 and Qt5 available, we recommend using Qt6 if available. Alternatively check our requirements using [Qt5](#Qt5).
 
-- Arch Linux
-- Fedora 36 & newer
-- Ubuntu 22.04 & newer
-
+#### Arch Linux based systems using pacman
+(Manjaro and EndeavourOS are based on Arch Linux)
 ```
-# apt install build-essential \
+# pacman --sync --needed \
+    cmake \
+    git \
+    mariadb-libs \
+    protobuf \
+    qt6-base \
+    qt6-multimedia \
+    qt6-svg \
+    qt6-tools \
+    qt6-translations \
+    qt6-websockets \
+    zlib
+```
+
+#### Debian based systems using apt
+(Ubuntu 22.04 and newer)
+```
+# apt install \
+        build-essential \
         ccache \
         clang-format \
         cmake \
@@ -43,7 +59,6 @@ As Qt moves towards Qt6, adoption is slow in the Linux community. If you're look
         liblzma-dev \
         libmariadb-dev-compat \
         libprotobuf-dev \
-        libqt6core5compat6-dev \
         libqt6multimedia6 \
         libqt6sql6-mysql \
         libqt6svg6-dev \
@@ -55,14 +70,32 @@ As Qt moves towards Qt6, adoption is slow in the Linux community. If you're look
         qt6-tools-dev-tools
 ```
 
+#### Fedora
+(Fedora 36 and newer)
+```
+# dnf install \
+    @development-tools \
+    cmake \
+    desktop-file-utils \
+    gcc-c++ \
+    hicolor-icon-theme \
+    libappstream-glib \
+    mariadb-devel \
+    protobuf-devel \
+    qt6-{qttools,qtsvg,qtmultimedia,qtwebsockets}-devel \
+    wget \
+    xz-devel \
+    zlib-devel
+```
 
 #### Qt6 Minimum Dependencies
-- C++ compiler w/ C++17 support (GCC 8 or Newer)
+- C++ compiler w/ C++17 support (eg. GCC 8 or Newer)
 - CMake 3.16 or Newer
 - Protobuf 3.0 or Newer
-- Qt 6.2.3 or Newer with components `qt5compat`, `qtmultimedia`, and `qtwebsockets`
+- Qt 6.2.3 or Newer with components `qtmultimedia` and `qtwebsockets`
 
-### Qt5 Supported Distros
+### Qt5
+Qt5 is available on most distros and can be relied upon if the newer version isn't available.
 
 #### Arch Linux based systems using pacman
 (Manjaro and EndeavourOS are based on Arch Linux)
@@ -76,7 +109,7 @@ As Qt moves towards Qt6, adoption is slow in the Linux community. If you're look
     qt5-multimedia \
     qt5-svg \
     qt5-tools \
-    qt5-wwebsockets \
+    qt5-websockets \
     zlib
 ```
 
@@ -177,10 +210,10 @@ As Qt moves towards Qt6, adoption is slow in the Linux community. If you're look
 ```
 
 #### Qt5 Minimum Dependencies
-- C++ compiler w/ C++17 support (GCC 8 or Newer)
+- C++ compiler w/ C++17 support (eg. GCC 8 or Newer)
 - CMake 3.10 or Newer
 - Protobuf 3.0 or Newer
-- Qt 5.6.0 or Newer with components `websockets` and `multimedia`
+- Qt 5.8.0 or Newer with components `websockets` and `multimedia`
 
 
 Conditional requirements:
