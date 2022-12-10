@@ -71,10 +71,10 @@ The Deck Editor / Making a Deck
 
 The Cockatrice Deck Editor is a tool you can use to make decks to play
 online. The cards shown in the Deck Editor are from a database that you
-downloaded with the Oracle Tool. If you are missing cards or a new set
-has come out, you must re-run the Oracle and download set information.
+downloaded with the Oracle Tool. **If you are missing cards or a new set**
+**has come out, you must manually re-run Oracle (as explained above) and download the new set information.**
 
-![image](pics/fetch52e0.jpg)
+![Screenshot from 2022-12-10 17-42-10](https://user-images.githubusercontent.com/71394296/206878085-7ee1ee4b-82fd-4e31-b242-89ba1dc23726.png)
 
 1. Search Bar
 :   The search bar lets you type in the name of a card and the editor
@@ -236,13 +236,11 @@ top of the screen.
 
 ### Finding Your Way Around
 
-The main game screen looks like this
-
-![image](pics/fetch7cf0.jpg)
+The main game screen looks like this:
 
 ![labeled cockatrice board](https://user-images.githubusercontent.com/71394296/205411360-fe558830-fc70-4bb9-91ca-dcaafc8e34b7.png)
 
-(Please note your screen will look different due to background image
+(Please note your screen may look different due to background image
 options.)
 
 #### Main Table / Play area
@@ -276,7 +274,7 @@ Hand
 
 #### Player Info Section
 
-![image](pics/fetch0300.jpg)
+![Screenshot from 2022-12-10 17-47-24](https://user-images.githubusercontent.com/71394296/206878247-da588925-7393-4bba-812a-cd6370654934.png)
 
 Player Avatar
 :   This is a $156\times 60$ pixel JPG image that can be uploaded though
