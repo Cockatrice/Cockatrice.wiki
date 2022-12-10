@@ -81,7 +81,8 @@ downloaded with the Oracle Tool. **If you are missing cards or a new set**
     will only show cards that start with whatever you typed in. Example:
     Typing in ‘B’ will show all cards that contain the letter ‘B’ and
     typing in ‘Dark’ will show you all cards that contain ‘Dark’ and
-    so on.
+    so on. Clicking the grey 'i' button will bring up a list of commands
+    useful for narrowing down a search.
 
 2. Card Search/Filter
 :   The Card search button will bring up a new window that helps you
