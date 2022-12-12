@@ -19,7 +19,7 @@ Downloading and Installing the Cockatrice Program
 -------------------------------------------------
 The latest client releases can be found [here](https://github.com/Cockatrice/Cockatrice/releases). 
 
-Cockatrice releases come in two flavors, the official, stable release (has a name) and the development beta pre-releases. Official releases are stable in the sense that they do not change; whereas beta releases are incrementally improved until enough changes accumulate to be released as a new stable. Beta releases are useful for gaining access to fixes and new features earlier and are more likely to have pre-compiled install files for more recent operating systems. 
+Cockatrice releases come in two flavors, the official, stable release (i.e. those with a proper name) and the development beta pre-releases (marked with '-beta'). Official releases are stable in the sense that they do not change; whereas beta releases are incrementally improved until enough changes accumulate to be released as a new stable. Beta releases are useful for gaining access to fixes and new features earlier and are more likely to have pre-compiled install files for more recent operating systems, but may have less testing or polish than the latest stable release. See a fuller discussion of the different kinds of releases [here](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#what-are-release-channels).
 
 Determine which version you would like to use and download the install file for your operating system. Follow standard install instructions for your operating system. 
 
