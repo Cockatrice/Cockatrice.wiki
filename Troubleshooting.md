@@ -31,8 +31,11 @@ On Ubuntu, make sure you have both `libqt5multimedia5` and `libqt5multimedia5-pl
 
 ## I'm missing images for some cards
 
->information here was outdated. new entry needed!
+Please ensure that you have recently [updated your card database](https://github.com/Cockatrice/Cockatrice/wiki/Frequently-Asked-Questions#how-do-i-update-my-card-database-to-have-the-latest-cards) to have the most recent images available.
 
+You may also need to go to <kbd> Settings &rarr; Card Sources </kbd> then <kbd> Delete Downloaded Images </kbd> and restart your client to do a fresh download of all image files.
+
+Please also be aware that some cards (especially tokens) do not have officially printed art at all and so may not have art in Cockatrice. Check Scryfall to make sure that card art exists before reporting an issue.
 
 ## "Application failed to initiate correctly (0xc000001d)"
 
