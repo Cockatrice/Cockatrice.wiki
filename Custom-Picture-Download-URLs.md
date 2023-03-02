@@ -49,7 +49,7 @@ Example: `https://example.com/!set:num_fill_with_000!` will result in num=1 beco
 ### Example URLs:
 + `https://api.scryfall.com/cards/!set:uuid!?format=image&face=!prop:side!`<br>
 Fetches a card from scryfall based on its scryfall id, selecting the correct cardface.
-+ `https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=!cardid!`<br>
++ `https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=!set:muid!`<br>
 Fetches from WOTC's website based on its multiverse id, lower quality.
 + `https://api.scryfall.com/cards/!setcode_lower!/!set:num!/!sflang!?format=image&face=!prop:side!`<br>
 Searches for the setcode and setnumber together with the language, fetches an image in the currently used client language.<br>
