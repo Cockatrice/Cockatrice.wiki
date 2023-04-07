@@ -69,6 +69,8 @@ Newer distros will have both Qt6 and Qt5 available, we recommend using Qt6 if av
         qt6-tools-dev \
         qt6-tools-dev-tools
 ```
+Note that on Ubuntu 23.04, you should install `qt6-svg-dev` instead of `libqt6svg6-dev` and `qt6-websockets-dev` instead of `libqt6websockets6-dev` as the package names changed between 22.10 and 23.04.
+
 
 #### Fedora
 (Fedora 36 and newer)
