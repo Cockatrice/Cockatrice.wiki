@@ -44,6 +44,14 @@ If the output value is longer than the fill value, the template is invalidated a
 Example: `https://example.com/!set:num_fill_with_000!` will result in num=1 becoming 001 and num=99 becoming 099 while num=100 would stay the same.
 >The filling values feature is to be included in Cockatrice 2.8.1
 
+#### Substrings of values
+The **!set:___!** and **!prop:___!** values have the option to extract parts of their text by adding `_substr_` at the end.
+After `_substr_` add the index of the first character you want to include and amount of characters separated by another underscore, ie **!prop:[value]\_substr\_[start]\_[length]!**.
+If the requested substring would extend outside the original value, the template is invalidated and the next url in the list will be used instead.
+This means the used value in the template will always be the same length.
+Example: `https://example.com/!set:num_substr_2_2!` will result in num=123a\* becoming 3a and num=12a skipping this template.
+>The substr feature is to be included in Cockatrice 2.8.1
+
 <hr>
 
 ### Example URLs:
