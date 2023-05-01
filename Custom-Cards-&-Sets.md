@@ -316,6 +316,9 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
 - `I Cavalieri Dello Zodiaco` (CCG) by *[ARKMe](https://github.com/ARKMe)*<br>
 [Download](https://github.com/ARKMe/Cockatrice_CDZ)
 
+- `One Piece` (CCG) by *[ARKMe](https://github.com/ARKMe)*<br>
+[Download](https://github.com/ARKMe/Cockatrice_OnePiece)
+
 - `Kaijudo` (CCG) by *[Dead](https://github.com/DeadeyeN)*<br>
 [Website & Download](https://deadeyen.github.io/Kaijudo/)
 
