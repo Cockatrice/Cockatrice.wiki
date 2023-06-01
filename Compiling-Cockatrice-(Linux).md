@@ -45,7 +45,9 @@ Newer distros will have both Qt6 and Qt5 available, we recommend using Qt6 if av
 ```
 
 #### Debian based systems using apt
-(Ubuntu 22.04 and newer)
+(Ubuntu, Linux Mint, PopOS and KDE Neon are based on Debian)
+
+Debian 11, Ubuntu 22.04 and 22.10, and their derivative distros
 ```
 # apt install \
         build-essential \
@@ -69,8 +71,31 @@ Newer distros will have both Qt6 and Qt5 available, we recommend using Qt6 if av
         qt6-tools-dev \
         qt6-tools-dev-tools
 ```
-Note that on Ubuntu 23.04, you should install `qt6-svg-dev` instead of `libqt6svg6-dev` and `qt6-websockets-dev` instead of `libqt6websockets6-dev` as the package names changed between 22.10 and 23.04.
 
+Debian 12 and newer, Ubuntu 23.04 and newer, and their derivative distros
+```
+# apt install \
+        build-essential \
+        ccache \
+        clang-format \
+        cmake \
+        file \
+        g++ \
+        git \
+        libgl-dev \
+        liblzma-dev \
+        libmariadb-dev-compat \
+        libprotobuf-dev \
+        libqt6multimedia6 \
+        libqt6sql6-mysql \
+        qt6-svg-dev \
+        qt6-websockets-dev \
+        protobuf-compiler \
+        qt6-l10n-tools \
+        qt6-multimedia-dev \
+        qt6-tools-dev \
+        qt6-tools-dev-tools
+```
 
 #### Fedora
 (Fedora 36 and newer)
