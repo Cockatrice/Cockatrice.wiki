@@ -14,7 +14,7 @@ The process that I generally follow is:
 3) Go through the list of entries and add reverse-related lines
 4) Perform quality control checks on the new list
 
-I have a Python script that for the most part handles Steps 1 and 2 automatically; you can find the code and an explanation of how it works [here]. I will detail some tips for doing those steps manually as well.
+I have a Python script that for the most part handles Steps 1 and 2 automatically; you can find the code and an explanation of how it works [here](https://github.com/SlightlyCircuitous/update-token-xml). I will detail some tips for doing those steps manually as well.
 
 ### Create the entry for each token
 
