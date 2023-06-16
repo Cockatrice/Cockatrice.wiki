@@ -1,5 +1,3 @@
-Disclaimer: This is not written by any of the repository owners/listed maintainers and is not required reading for contributing to the tokens file. I just wanted to share my personal process and have something to point to when new contributors ask about helping out. 
-
 # Tips for Contributing to the Cockatrice Tokens file (tokens.xml)
 
 ## When are tokens from new sets ready to be added?
