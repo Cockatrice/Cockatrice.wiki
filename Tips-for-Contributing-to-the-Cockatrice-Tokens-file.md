@@ -1,5 +1,3 @@
-# Tips for Contributing to the Cockatrice Tokens file (tokens.xml)
-
 ## When are tokens from new sets ready to be added?
 Scryfall is the primary source of spoilers for new sets and generally post their full preview of the set 2 weeks before release. You will be able to tell as their homepage will change to say "[Name of Set] Full Preview" as a new news post under the search bar. The tokens are usually the last thing to be updated and all of them may not be available for a day or two after the full preview of the rest of the cards goes up. 
 
