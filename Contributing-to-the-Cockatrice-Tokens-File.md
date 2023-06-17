@@ -113,7 +113,7 @@ Adding in `reverse-related` tags has to be done manually as there is a lot of nu
 3) Copy the card name directly into the tag. Be careful of spacing and indentation
 4) Fill out the exclude and count attributes if needed. Refer to Reverse-related rules above. If the token creates a card/token, make a related entry.
 5) Repeat 1-4 for each token
-6) *Do an oracle search for token creation within the set to double check there are no tokens with missing entries and make entries as necessary* (e.g. `(set:mom or set:moc) o:"token" o:"create"` should pull up every card that makes a token)
+6) Do an oracle search for token creation within the set to double check there are no tokens with missing entries and make entries as necessary (e.g. `(set:mom or set:moc) o:"token" o:"create"` should pull up every card that makes a token)
 
 You may need to do more custom searches for keywords like Amass or Living Weapon as those don't always have reminder text so they won't show up in a search for 'army creature token' or 'germ creature token'. Don't forget to do emblems and other odd ones like Monarch.
 
