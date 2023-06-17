@@ -27,9 +27,9 @@ When filling out the tags (especially `name`, `type`, and `reverse-related`), pl
 
 When filling out the `name` tag, please be aware of these two rules:
 
-1) We follow WotC's rules for naming tokens. That is, any generic token (e.g. 'Goblin Token') needs to have 'Token' after its name and any specific token (e.g. 'Boo') does not. An emblem has 'Emblem' after its name.
+1) We follow WotC's rules for naming tokens. That is, any generic token (e.g. *Goblin Token*) needs to have 'Token' after its name and any specific token (e.g. *Boo*) does not. An emblem has 'Emblem' after its name.
 
-2) All token names have to be unique across Cockatrice. For generic tokens, this means adding some number of spaces after the 'Token' to differentiate it from other same name generic tokens (e.g. 'Goblin Token', 'Goblin Token ', etc. for the plethora of different goblin tokens). For specific tokens that share a name with an existing card (e.g. tokens made with Embalm or Squad) this means that they need to have '(Token)' after their name to differentiate them from their card counterparts (e.g. 'Angel of Sanctions (Token)')
+2) All token names have to be unique across Cockatrice. For generic tokens, this means adding some number of spaces after the 'Token' to differentiate it from other same name generic tokens (e.g. '*Goblin Token*', '*Goblin Token* ', etc. for the plethora of different goblin tokens). For specific tokens that share a name with an existing card (e.g. tokens made with Embalm or Squad) this means that they need to have '(Token)' after their name to differentiate them from their card counterparts (e.g. *Angel of Sanctions (Token)*)
 
 When filling out the `set` tag, please prioritize using a Scryfall large image link (this should be the link you copy if you `Copy Image Link` from the card image on Scryfall) for the picURL attribute.
 
@@ -61,9 +61,9 @@ The `count` attribute specifies how many tokens the card should make when the us
 
 Some tokens need to be attached to the card that made them. Including the `attach` attribute and setting it to "attach" (as in example 5 above) allows this to happen automatically on token creation. This is mainly useful for equipment. Setting the `attach` attribute to "transform" allows the card to transform into the token instead of creating it (e.g. Incubator Token).
 
-When making tokens from a card, there are two kinds of options available to the user. One is to make every token that the card can make (`Create All Tokens`) and the other is to make each individual kind of token (e.g. `Create 3/3 Beast Token`). For example, "Finale of Glory" can create X soldier tokens or X angel tokens depending on the value of X. Without any attributes `Create All Tokens` would create both kinds of tokens, which is not what the card does. Including the `exclude` attribute and setting it to "exclude" (as in the forth example) prevents a token from being made with `Create All Tokens`. This is useful when a card makes multiple kinds of tokens (or different quantities of the same token), but has different conditions for making them. 
+When making tokens from a card, there are two kinds of options available to the user. One is to make every token that the card can make (`Create All Tokens`) and the other is to make each individual kind of token (e.g. `Create 3/3 Beast Token`). For example, *Finale of Glory* can create X soldier tokens or X angel tokens depending on the value of X. Without any attributes `Create All Tokens` would create both kinds of tokens, which is not what the card does. Including the `exclude` attribute and setting it to "exclude" (as in the forth example) prevents a token from being made with `Create All Tokens`. This is useful when a card makes multiple kinds of tokens (or different quantities of the same token), but has different conditions for making them. 
 
-`exclude` is also useful for cards that make tokens on enter the battlefield or leave the battlefield effects (e.g. Landfall) to allow the user to choose to make one at a time or to make some set number if they have a lot of triggers at once. For example, the Insect Token made by "Scute Swarm" has these two lines: 
+`exclude` is also useful for cards that make tokens on enter the battlefield or leave the battlefield effects (e.g. Landfall) to allow the user to choose to make one at a time or to make some set number if they have a lot of triggers at once. For example, the Insect Token made by *Scute Swarm* has these two lines: 
 
 `<reverse-related>Scute Swarm</reverse-related>`
 
