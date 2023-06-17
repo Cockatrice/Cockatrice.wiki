@@ -55,7 +55,7 @@ Here are some examples:
 
 `<reverse-related attach="attach">Valkyrie's Sword</reverse-related>`
 
-As you can see, the `reverse-related` tag is made up of several parts. The name in the middle, in between the tag start and end, specifies the card that makes the token. 
+As you can see, the `reverse-related` tag is made up of several parts. The name in the middle, in between the tag start and end, specifies the card that makes the token. The words within the `<reverse-related>` tag start are called attributes and they change how the relations function.
 
 #### `count`
 
