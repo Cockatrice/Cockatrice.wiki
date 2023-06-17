@@ -32,7 +32,7 @@
 **Helping Cockatrice**
 - [Report a bug](How-To-Create-a-Github-Ticket-Regarding-Cockatrice)
 - [[Contributing Code]]
-- [[Tips for Contributing to the Cockatrice Tokens File]]
+- [[Contributing to the Cockatrice Tokens File]]
 - [[Translation FAQ]]
 - [[Translator Hall of Fame]]
 - [[Donations]]
