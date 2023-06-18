@@ -121,7 +121,7 @@ You may need to do more custom searches for keywords like Amass or Living Weapon
 
 ### Perform quality control checks on the new list
 
-1) Check token file for parsing errors using xmllint (as explained here: https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets#diagnosing-problems-in-your-xml-file). 
+1) Check token file for parsing errors using xmllint (as explained [here](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets#diagnosing-problems-in-your-xml-file)). 
 
 2) Load the file in cockatrice by replacing the tokens.xml file in your Tokens database path with your new file (renaming it tokens.xml) and open Cockatrice. Search for tokens in the new set(s) and check image links/name space collisions and make sure all the needed card info is there. 
 
