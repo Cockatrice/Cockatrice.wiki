@@ -19,7 +19,7 @@ I have a Python script that for the most part handles Steps 1 and 2 automaticall
 
 ### Create the entry for each token
 
-Get a copy of the most current tokens.xml file. This can be found either in the [Cockatrice/Magic-Token repository](https://github.com/Cockatrice/Magic-Token) or locally on a computer with Cockatrice at the path listed in `Settings -> General -> Token database`. If you use the local copy, make sure you run `Help -> Check for Card Updates...` first. 
+Get a copy of the most current tokens.xml file from the [Cockatrice/Magic-Token repository](https://github.com/Cockatrice/Magic-Token).
 
 Copy the italicized template at the top of tokens.xml for each new token entry and fill out the various tags using information from Scryfall. A full explanation of what all the tags mean can be found [here](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets#to-add-your-own-custom-cards-follow-these-steps). You can ignore the `reverse-related` and `related` tags for now; I will cover them in detail in Step 3. The `manacost` tag can safely be deleted for any token entry and you may not need all the tags depending on the complexity of the token. Please delete any empty tags to keep the entry neat. 
 
@@ -37,13 +37,13 @@ As you make entries for these tokens, you will find that some are reprints that 
 
 ### Add each new entry to the token list and add reprints as `set` tags
 
-Make a copy of the tokens.xml file and add you entries to it in alphabetical order (regular tokens are listed first and then things like emblems, states, companions, etc are listed later). Add in `set` tags for reprints as described above. As mentioned above, take note of how many other tokens share a name with any new tokens you are adding and add spaces as necessary to make the names unique.
+Add your new entries to your copy of the tokens.xml file in alphabetical order (regular tokens are listed first and then things like emblems, states, companions, etc are listed later). Add in `set` tags for reprints as described above. As mentioned above, take note of how many other tokens share a name with any new tokens you are adding and add spaces as necessary to make the names unique.
 
 ### Go through the list of new entries and link tokens to the cards that make them
 
 #### The `reverse-related` tag
 
-The `reverse-related` tag links the token entry to the card that makes the token. This allows playerss to make the specific token they need in the specific quantity they need it in from the card they are playing.  
+The `reverse-related` tag links the token entry to the card that makes the token. This allows players to make the specific token they need in the specific quantity they need it in from the card they are playing.  
 
 Here are some examples:
 
