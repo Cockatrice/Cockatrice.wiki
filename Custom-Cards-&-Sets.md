@@ -353,6 +353,9 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
 [Forum](https://www.cactusforums.com/rtsonline-play/new-client-enabled-for-redemption-online-gaming-cockatrice/msg605096/#msg605096) — [Discord](https://discord.gg/EPAFGumx)
     - Further details and download links can be found in the Forum or on Discord
 
+- `Shadowverse Evolve` (CCG) by *[Flamel31](https://github.com/Flamel31)*<br>
+[Download](https://github.com/Flamel31/Cockatrice_ShadowverseEvolve)
+
 - `Star Wars: The Gathering` (Custom Game) by *[SoulofZendikar](https://www.reddit.com/user/SoulofZendikar)*<br>
 [Announcement & Information](https://www.reddit.com/r/magicTCG/comments/3y674j/star_wars_the_gathering_complete_2nd_draft/) — [Website](http://www.starwarsthegathering.com/)
 
