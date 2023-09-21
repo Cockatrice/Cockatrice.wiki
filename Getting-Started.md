@@ -250,8 +250,7 @@ The main game screen looks like this:
 
 ![labeled cockatrice board](https://user-images.githubusercontent.com/71394296/205411360-fe558830-fc70-4bb9-91ca-dcaafc8e34b7.png)
 
-(Please note your screen may look different due to background image
-options.)
+(Please note your screen may look different due to background image options.)
 
 #### Main Table / Play area
 
@@ -374,16 +373,21 @@ of the bar.
 #### Rolling Dice
 
 At the beginning of a game players decide who is going first by rolling
-a 20 sided die. In Cockatrice we do this by pressing Ctrl-I and hitting
-enter. Hitting Ctrl-I brings up a die window and lets you select how
+a 20 sided die. In Cockatrice we do this by pressing `Ctrl + I` (Windows/Linux) or `Cmd + I` on macOS and hitting
+enter. This brings up a die window and lets you select how
 many sides you want on your die. Default is 20, and pressing enter will
 “roll” the die. This action will show up in the cat log at on the bottom
-right of the screen. You can also find this in the “game” menu at the
-top of the window, selecting “player” and clicking on “roll die…”
+right of the screen. 
 
-![image](pics/fetch7486.jpg)
+![Screenshot from 2023-09-21 12-38-57](https://github.com/Cockatrice/Cockatrice/assets/71394296/fd5cd9a9-1f61-4163-8aed-69cff9954c36)
 
-![image](pics/fetch3705.jpg)
+You can also find this in the `Game` menu at the top of the window, selecting `Player` and clicking on `Roll die…`
+
+![Screenshot from 2023-09-21 12-41-08](https://github.com/Cockatrice/Cockatrice/assets/71394296/ca614b08-0670-4e84-b3ee-da57dbd154e7)
+
+Alternatively, the `Player` menu can be accessed directly via right-clicking (Windows/Linux) or cmd-clicking/two-finger clicking (macOS) on the play area itself.
+
+![Screenshot from 2023-09-21 12-39-13](https://github.com/Cockatrice/Cockatrice/assets/71394296/ae3fb43c-b6e3-46ab-a02d-6dcdebf2410b)
 
 #### Draw Cards / Mulligan
 
@@ -399,7 +403,8 @@ re-start at seven cards. This function can be found by clicking the
 press Ctrl-M as normal, but then press Ctrl-D to draw cards until you
 have a total of seven again.
 
-![image](pics/fetchfe20.jpg)
+![Screenshot from 2023-09-21 12-44-43](https://github.com/Cockatrice/Cockatrice/assets/71394296/9013d102-8ef8-44aa-b0c9-afce0b65d87d)
+
 
 #### Tapping
 
@@ -551,10 +556,13 @@ could be you). Then other players join the game until the number of
 players reaches the number set by that game’s creator. When the game has
 no players participating in it, the game disappears. Creating a Game
 
-To Create a game, go to the “Magic” tab. Click on the “Create” button
-below the Games list. A window will appear (see below).
+To Create a game, go to the “Magic” tab. 
 
 ![Screenshot from 2023-09-21 12-19-45](https://github.com/Cockatrice/Cockatrice/assets/71394296/306fa35f-367e-4176-aca7-5624c32994d9)
+
+Click on the “Create” button below the Games list. A window will appear (see below).
+
+![Screenshot from 2023-09-21 12-37-09](https://github.com/Cockatrice/Cockatrice/assets/71394296/cfec1143-1733-4a1e-a330-1d14fc2ebfa6)
 
 Here are all of the options for creating a game:
 
