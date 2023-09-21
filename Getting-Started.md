@@ -62,8 +62,19 @@ Click Finish to exit the importer.
 
 Editing Set Order and Preference of Card Art
 --------------------------------------------
+You can manage which sets have priority under `Card Database > Manage Sets...`. This will change which card art is shown to you during games.
 
-x
+![Screenshot from 2023-09-21 12-24-33](https://github.com/Cockatrice/Cockatrice/assets/71394296/e81f932a-f31a-45f7-bcf5-462699e3f167)
+
+![Screenshot from 2023-09-21 12-26-52](https://github.com/Cockatrice/Cockatrice/assets/71394296/2424a869-e7cd-4413-b7bc-eb401614e597)
+
+To change the priority of sets, simply highlight the set you want and use the single-headed arrows to move it up or down. Use the double-headed arrows to bring it to the very top or the very bottom. You can also highlight multiple sets at a time and rearrange them as a group. Hold `Shift` to highlight continuous blocks or hold `Ctrl` (Windows/Linux) or `Cmd` (macOS) to highlight multiple individual entries.
+
+To disable a set entirely, uncheck the checkbox to the right of the name. This will prevent the art from that set from displaying; be careful not to disable all the sets that a card is in or you will have no art for it.
+
+You can use the search bar at the top to search for sets use the full set name, the three-letter set code, or by type of set (expansion, promo, commander, etc). 
+
+If you want to reset the order to the order that Cockatrice was using when first installed, use the `Default Order` button on the top right.
 
 
 The Deck Editor / Making a Deck
