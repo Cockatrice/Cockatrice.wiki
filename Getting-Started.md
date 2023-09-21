@@ -192,13 +192,13 @@ online and start slowly learning, and let other players help you.
 To start a Solo Local game, in the main Cockatrice window, click on
 “Cockatrice” on the top left, and select “Start local game…”.
 
-![image](pics/fetch2ab8.jpg)
+![Screenshot from 2023-09-21 12-14-13](https://github.com/Cockatrice/Cockatrice/assets/71394296/5701672a-a3f0-4378-9abe-2da11dc81753)
 
 This will bring up a small window that lets you select how many players
 will be in this local game you are creating. For right now, since we
 want to do a solo Solitaire game, select one player and hit “OK”.
 
-![image](pics/fetchf010.jpg)
+![Screenshot from 2023-09-21 12-14-31](https://github.com/Cockatrice/Cockatrice/assets/71394296/510cfa79-e339-4296-a97c-322c73a1aed4)
 
 ### Loading a Deck / Using Sideboard
 
@@ -208,11 +208,9 @@ labeled “Load Local Deck”. Click that button and it will bring up a
 window where you can find and select what deck you would like to play
 with.
 
-![image](pics/fetchf0d2.jpg) ![image](pics/fetch55a7.jpg)
+![Screenshot from 2023-09-21 12-16-27](https://github.com/Cockatrice/Cockatrice/assets/71394296/1cf1ecf7-0346-4741-bd78-4868896af5a6)
 
 Select a deck or a .cod file and click “Open”.
-
-![image](pics/fetch9b89.jpg)
 
 After the file has loaded you will see all of the cards in that deck
 laid out on the table. If you hover your mouse over a card, the card
