@@ -326,8 +326,6 @@ Exile
 
 #### Turn Phases
 
-![image](pics/fetchfebd.jpg)
-
 ![Screenshot from 2022-12-02 18-40-54](https://user-images.githubusercontent.com/71394296/205411436-8c86d990-2c67-42cd-b732-5daff89bf098.png)
 
 This bar located on the left most side of the screen represents the 11
@@ -348,8 +346,6 @@ This is to let other players know they are doing something in response
 to the end of the current turn.
 
 #### Info/Chat Bar
-
-![image](pics/fetcha0de.jpg)
 
 ![Screenshot from 2022-12-02 18-42-06](https://user-images.githubusercontent.com/71394296/205411477-9dec3a7a-ff95-41bd-b0fa-b4b26ec2cc93.png)
 
@@ -515,7 +511,7 @@ To connect to the Cockatrice server, launch the Cockatrice program, go
 to the “Cockatrice” menu at the top left, and select “Connect”. A window
 will appear (see image below).
 
-![image](pics/fetch23f3.jpg)
+![Screenshot from 2023-09-21 12-18-45](https://github.com/Cockatrice/Cockatrice/assets/71394296/73c7ee54-a6c5-4096-bc50-641eb9be519d)
 
 If you have registered with Cockatrice, then enter your Username in the
 “Player Name” field and your password in the “Password” field then click
@@ -544,10 +540,10 @@ could be you). Then other players join the game until the number of
 players reaches the number set by that game’s creator. When the game has
 no players participating in it, the game disappears. Creating a Game
 
-To Create a game, go to the “MTG room” tab. Click on the “Create” button
+To Create a game, go to the “Magic” tab. Click on the “Create” button
 below the Games list. A window will appear (see below).
 
-![image](pics/fetch54df.jpg)
+![Screenshot from 2023-09-21 12-19-45](https://github.com/Cockatrice/Cockatrice/assets/71394296/306fa35f-367e-4176-aca7-5624c32994d9)
 
 Here are all of the options for creating a game:
 
