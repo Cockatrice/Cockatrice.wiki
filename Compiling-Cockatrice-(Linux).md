@@ -32,7 +32,9 @@ Newer distros will have both Qt6 and Qt5 available, we recommend using Qt6 if av
 ```
 # pacman --sync --needed \
     cmake \
+    gcc \
     git \
+    make \
     mariadb-libs \
     protobuf \
     qt6-base \
