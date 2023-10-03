@@ -17,8 +17,8 @@ Once you're logged in, join the translation team of your language and start tran
 
 Your contribution will be highly appreciated! ❤️ 
 
-[How to get started as translator?](https://docs.transifex.com/getting-started/translators/)<br>
-[Directly jump into translating...](https://www.transifex.com/projects/p/cockatrice/translate/)
+[How to get started as translator?](https://help.transifex.com/en/articles/6248698-getting-started-as-a-translator)<br>
+[Directly jump into translating...](https://app.transifex.com/cockatrice/cockatrice/translate/)
 <br><br>
 
 
@@ -52,14 +52,14 @@ Your contribution will be highly appreciated! ❤️
 #### Q: What are the `%1`, `%2`, `%3` etc. in translation strings about?
 **A:** Some strings contain dynamic text, for example `"You have %1 cards."`. The `%1` is a tag that will be replaced with the actual text when needed. In this case, it's the number of cards that will be inserted automatically: `"You have 6 cards."`<br>
 So take care of the grammar and syntax of your language when inserting placeholders!<br><br>
-More details can be found here: [Placeholder](https://doc.qt.io/qt-4.8/linguist-translators.html#handling-numbered-arguments-and-plurals)
+More details can be found here: [Placeholder](hhttps://doc.qt.io/qt-6/linguist-translating-strings.html#handling-numbered-arguments-and-plural-forms)
 <br><br>
 
 #### Q: What does the `&` characters in translations stand for?
 **A:** Menus and button labels can declare a hotkey that can be pressed to activate them. A classic example is the "File" menu in many programs that can be accessed by using the <kbd>Alt+F</kbd> hotkey. In this case, the translatable string is `"&File"`. The `&` needs to be placed in front of the character that should be the hotkey ("Fil&e" will activate Alt+E hotkey).<br>
 It's some kind of science, though. You need to design it for each window separately and care about uniqueness, while still keeping consistency.<br>
 If you are not completely sure it's ok to skip the `&` and go ahead without hotkey functionality first. If you review your work later in the client and use it a bit, you'll get a better feeling.<br><br>
-More details can be found here: [Alt Key Accelerators](https://doc.qt.io/qt-4.8/linguist-translators.html#alt-key-accelerators)
+More details can be found here: [Alt Key Accelerators](https://doc.qt.io/qt-6/linguist-translating-strings.html#alt-key-shortcuts)
 <br><br>
 
 #### Q: What are the `⏎` symbols in translations?
@@ -88,7 +88,7 @@ Note that the source string includes parentheses, these should not be translated
 <br><br>
 
 #### Q: I don't know how to use the interface and the Web Editor in the browser...
-**A:** Check out the guide about the [Transifex Web Editor](https://docs.transifex.com/translation/translating-with-the-web-editor)!
+**A:** Check out the guide about the [Transifex Web Editor](https://help.transifex.com/en/articles/6318216-translating-with-the-web-editor)!
 <br><br>
 
 #### Q: I want to get notified about source file updates etc. to adjust my translation strings as soon as possible.
@@ -106,7 +106,7 @@ You could always talk to us and ask for a faster implementation!
 
 #### Q: I'm stuck with translations and need visual support to go on!
 **A:** Drop us a line and we try to include the most recent translation you've done in a weekly build as soon as possible!<br>
-[Filing a GitHub issue](https://github.com/Cockatrice/Cockatrice/issues/new) ([How?](https://github.com/Cockatrice/Cockatrice/wiki/How-to-Create-a-GitHub-Ticket-Regarding-Cockarice)), using the #translate-me channel on [Discord](https://discord.gg/3Z9yzmA) or writing a message to a Maintainer/Team Manager on [Transifex](https://www.transifex.com/projects/p/cockatrice/) might be best for this.
+[Filing a GitHub issue](https://github.com/Cockatrice/Cockatrice/issues/new) ([How?](https://github.com/Cockatrice/Cockatrice/wiki/How-to-Create-a-GitHub-Ticket-Regarding-Cockarice)), using the #translate-me channel on [Discord](https://discord.gg/3Z9yzmA) or writing a message to a Maintainer/Team Manager on [Transifex](https://www.transifex.com/cockatrice/cockatrice/) might be best for this.
 <br><br>
 
 #### Q: How can I experience the most recent strings in the client?
@@ -118,13 +118,11 @@ You can also download the newest beta manually from [our release page](https://g
 
 
 <br><br>
-More information, guides and tutorials can be found here: [Transifex Documentation](https://docs.transifex.com/).
+More information, guides and tutorials can be found here: [Transifex Documentation](https://help.transifex.com/).
 
 ___
 
 Feel always free to contact and join us at:<br>
 [GitHub](https://github.com/Cockatrice/Cockatrice) | [Discord Chat](https://discord.gg/3Z9yzmA) | [Reddit](https://www.reddit.com/r/Cockatrice/) | Or try to catch us on a server...
 
-You can also write us a message on [Transifex](https://www.transifex.com/projects/p/cockatrice/) for sure.
-
-If you want to keep track of your and/or other languages we have some [charts](https://github.com/Cockatrice/Cockatrice#translation-status-) for you!
+You can also write us a message on [Transifex](https://www.transifex.com/cockatrice/cockatrice/) for sure.
