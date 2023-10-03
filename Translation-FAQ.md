@@ -52,7 +52,7 @@ Your contribution will be highly appreciated! ❤️
 #### Q: What are the `%1`, `%2`, `%3` etc. in translation strings about?
 **A:** Some strings contain dynamic text, for example `"You have %1 cards."`. The `%1` is a tag that will be replaced with the actual text when needed. In this case, it's the number of cards that will be inserted automatically: `"You have 6 cards."`<br>
 So take care of the grammar and syntax of your language when inserting placeholders!<br><br>
-More details can be found here: [Placeholder](hhttps://doc.qt.io/qt-6/linguist-translating-strings.html#handling-numbered-arguments-and-plural-forms)
+More details can be found here: [Placeholder](https://doc.qt.io/qt-6/linguist-translating-strings.html#handling-numbered-arguments-and-plural-forms)
 <br><br>
 
 #### Q: What does the `&` characters in translations stand for?
