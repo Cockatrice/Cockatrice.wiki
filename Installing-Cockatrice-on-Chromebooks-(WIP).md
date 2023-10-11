@@ -1,5 +1,5 @@
 ## A note on installing from source
-There are several ways to install Cockatrice on a Chromebook. This article will focus on installing it using Flatpak. To install Cockatrice from source instead, follow the steps to enable Linux apps, and then follow the [Debian Buster compilation guide](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#debian-instructions).
+There are several ways to install Cockatrice on a Chromebook. This article will focus on installing it using Flatpak. To install Cockatrice from source instead, follow the steps to enable Linux apps, and then follow our [Linux compilation guide](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)) using the [dependencies for Qt5 on Debian based systems](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#qt5).
 
 ## Enabling Linux Apps
 
