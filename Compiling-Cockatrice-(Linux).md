@@ -47,9 +47,9 @@ Newer distros will have both Qt6 and Qt5 available, we recommend using Qt6 if av
 #### Debian based systems using apt
 (Ubuntu, Linux Mint, PopOS and KDE Neon are based on Debian)
 
-Ubuntu 22.04 and 22.10, and their derivative distros
 
-Note that this DOES NOT work for Debian 11 or lower.
+Ubuntu 22.04 and 22.10, and their derivative distros
+(Note that this DOES NOT work for Debian 11 or lower; use Qt5 or see note below.)
 ```
 # apt install \
         build-essential \
@@ -74,8 +74,8 @@ Note that this DOES NOT work for Debian 11 or lower.
         qt6-tools-dev-tools
 ```
 
-Debian 12 and newer, Ubuntu 23.04 and newer, and their derivative distros
 
+Debian 12 and newer, Ubuntu 23.04 and newer, and their derivative distros
 (This should work for Debian 11 if you [enable Backports](https://backports.debian.org/Instructions/).)
 ```
 # apt install \
