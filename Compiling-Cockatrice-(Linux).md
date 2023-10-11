@@ -76,7 +76,7 @@ Ubuntu 22.04 and 22.10, and their derivative distros
 
 
 Debian 12 and newer, Ubuntu 23.04 and newer, and their derivative distros
-(This should work for Debian 11 if you [enable Backports](https://backports.debian.org/Instructions/).)
+(Note that this _should_ also work for Debian 11 if you [enable Backports](https://backports.debian.org/Instructions/). Otherwise, use Qt5.)
 ```
 # apt install \
         build-essential \
