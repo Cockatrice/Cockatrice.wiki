@@ -313,6 +313,9 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
     - XML is automatically re-compiled and uploaded every Friday at 07:00 AM (UTC)
     - Some cards do not have images. They will automatically be added when the API adds them.
 
+- `Grand Archive` (TCG) by [*anoda*](https://substack.com/@anoda)<br>
+[Download](https://www.mediafire.com/file/wt9z2xkyperz7s6/Grand_Archive_Cockatrice.zip/file) — [Install Instructions](https://anoda.substack.com/p/grand-archive-on-cockatrice)
+
 - `I Cavalieri Dello Zodiaco` (CCG) by *[ARKMe](https://github.com/ARKMe)*<br>
 [Download](https://github.com/ARKMe/Cockatrice_CDZ)
 
