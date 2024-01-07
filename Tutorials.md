@@ -30,7 +30,7 @@ _Below is some discussion about future tutorial topics_
 Tutorials that we try to provide at one point:
 - How to check for card/set updates. What it means when there aren't any
 - How to use customsets
-- How to play and host a draft using Cockatrice
+- How to play and host a draft using Cockatriceand [draft.info](https://dr4ft.info)
 - A new-user intro guide to the game play screen - including shortcuts, common etiquette, and the phase bar
 - How to register an account on a server
   - We should probably have a first-run dialog pop up automatically. --Daenyth
