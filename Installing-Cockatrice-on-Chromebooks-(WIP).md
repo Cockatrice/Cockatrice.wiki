@@ -1,7 +1,8 @@
-## A note on installing from source
-There are several ways to install Cockatrice on a Chromebook. This article will focus on installing it using Flatpak. To install Cockatrice from source instead, follow the steps to enable Linux apps, and then follow our [Linux compilation guide](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)) using the [dependencies for Qt5 on Debian based systems](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#qt5).
+## Installing Cockatrice
 
-## Enabling Linux Apps
+There are many ways to install Cockatrice on a Chromebook: via Flatpak, via pre-compiled .deb, and directly from source. No matter which method you choose, you must first Enable Linux Apps in order to have a Linux environment available to work in.
+
+### Enabling Linux Apps
 
 These steps may change! If they do not work for you, you can find the official instructions [here](https://support.google.com/chromebook/answer/9145439).
 
@@ -10,7 +11,9 @@ These steps may change! If they do not work for you, you can find the official i
 3. Next to "Linux development environment," select `Turn On`.
 4. Follow the on-screen instructions. This can take some time.
 
-## Setting Up Flatpak
+### Installing via Flatpak
+
+#### Setting Up Flatpak
 
 1. Open the Launcher, and select Terminal
 2. Update your Linux environment:
@@ -22,20 +25,37 @@ These steps may change! If they do not work for you, you can find the official i
 5. Fetch updated repo information
     - `flatpak update`
 
-## Installing and launching Cockatrice
+#### Installing and launching Cockatrice
 
 1. Install the Cockatrice flatpak
     - `flatpak --user install io.github.Cockatrice.cockatrice`
 2. Open the Launcher, and select Cockatrice
 
+#### Updating Cockatrice
 
-## Updating Cockatrice
+A flatpak install of Cockatrice can be updated by running `flatpak update` in Terminal.
 
-Cockatrice can be updated with `flatpak update`
+### Installing via deb package
+
+#### Note on Compatibility
+
+As of this writing, the Linux environment used by ChromeOS is Debian 11 (Bullseye). You can check which version of Debian your environment is by running `cat /etc/os-release` in Terminal. The VERSION field should be `11 (bullseye)`. If it is a higher version of Debian, you can still use these instructions, simply use our package for the higher version, if available. If it is a lower version of Debian, try to update to at least 11 using the instructions under "Fix Problems with Linux" [here](https://support.google.com/chromebook/answer/9145439?hl=en). If you are unable to find the right package for your system or unable to upgrade past Debian 10, please use the Flatpak instructions above or the Compile from Source instructions below.
+
+#### Install instructions
+
+1. Navigate to our [Releases Page](https://github.com/Cockatrice/Cockatrice/releases) and download the `Debian11.deb` file for the latest release.
+2. Open the Launcher, and select Terminal
+3. Run `sudo apt install path/to/downloaded/file`. A common path is MyFiles/Downloads/[name of Debian11 deb], but please double check where it is on your system before running `apt install`.
+3. Open the Launcher, and select Cockatrice to open the program.
+4. When a new version of Cockatrice is released, you will have to repeat these instructions to upgrade to the newer version. This **will not** delete any deck file, custom sets, or other local files.
+
+### Installing from Source
+
+To install Cockatrice from source, follow the steps to enable Linux apps, and then follow our [Linux compilation guide](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)) using the [dependencies for Qt5 on Debian based systems](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Linux)#qt5).
 
 ## Updating your Cards List
 
-The most straight forward way to update the list of cards available in Cockatrice is via `Help -> Check for card updates...`. This runs Oracle, which will download and parse the official list of cards and tokens. However, parsing the cards file takes a fair about of RAM (about 2.5 GB at the time of this writing), which is often too strenuous for Chromebooks or other computers with low amounts of RAM. If you run a check for card updates and your updater crashes, it is likely due to low RAM. There are a few things you can do to work around this issue (listed in the order that you should try them): 
+Regardless of how you install Cockatrice, you will need to update your cards list regularly in order to have the most current cards and tokens to play with. The most straight forward way to update the list of cards available in Cockatrice is via `Help -> Check for card updates...`. This runs Oracle, which will download and parse the official list of cards and tokens. However, parsing the cards file takes a fair about of RAM (about 2.5 GB at the time of this writing), which is often too strenuous for Chromebooks or other computers with low amounts of RAM. If you run a check for card updates and your updater crashes, it is likely due to low RAM. There are a few things you can do to work around this issue (listed in the order that you should try them): 
 
 **Method 1: Free Up RAM.** Close every other program running on your computer (especially things like Chrome, Firefox, or Discord that can use a lot of RAM) and then try to run the check again. 
 
