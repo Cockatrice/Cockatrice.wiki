@@ -5,9 +5,10 @@ There are several ways to install Cockatrice on a Chromebook. This article will 
 
 These steps may change! If they do not work for you, you can find the official instructions [here](https://support.google.com/chromebook/answer/9145439).
 
-1. Open [chrome://settings](chrome://settings) in your browser
-2. Scroll down to **Linux (Beta)**
-3. Enable it, and follow the on-screen instructions. This can take some time.
+1. On your Chromebook, at the bottom right, select the time.
+2. Select `Settings` > `Advanced` >`Developers`.
+3. Next to "Linux development environment," select `Turn On`.
+4. Follow the on-screen instructions. This can take some time.
 
 ## Setting Up Flatpak
 
