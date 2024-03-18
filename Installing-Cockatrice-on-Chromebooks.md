@@ -41,15 +41,15 @@ A flatpak install of Cockatrice can be updated by running `flatpak update` in Te
 
 #### Note on Compatibility
 
-As of this writing, the Linux environment used by ChromeOS is Debian 11 (Bullseye). You can check which version of Debian your environment is by running `cat /etc/os-release` in Terminal. The VERSION field should be `11 (bullseye)`. If it is a higher version of Debian, you can still use these instructions, simply use our package for the higher version, if available. If it is a lower version of Debian, try to update to at least 11 using the instructions under "Fix Problems with Linux" [here](https://support.google.com/chromebook/answer/9145439?hl=en). If you are unable to find the right package for your system or unable to upgrade past Debian 10, please use the Flatpak instructions above or the Compile from Source instructions below.
+As of this writing, the Linux environment used by ChromeOS is either Debian 11 (Bullseye) or Debian 12 (Bookworm). You can check which version of Debian your environment is by running `cat /etc/os-release` in Terminal. It should be listed in the VERSION field. If you have a higher version of Debian, you can still use these instructions, simply use our package for the higher version, if available. If you have a lower version of Debian, try to update to at least 11 using the instructions under "Fix Problems with Linux" [here](https://support.google.com/chromebook/answer/9145439?hl=en). If you are unable to find the right package for your system or unable to upgrade past Debian 10, please use the Flatpak instructions above or the Compile from Source instructions below.
 
 #### Install instructions
 
-1. Navigate to our [Releases Page](https://github.com/Cockatrice/Cockatrice/releases) and download the `Debian11.deb` file for the latest release.
+1. Navigate to our [Releases Page](https://github.com/Cockatrice/Cockatrice/releases) and download the .deb file for the latest release that matches your version of Debian.
 2. Open the Launcher, and select Terminal
 3. Install Cockatrice
     - `sudo apt install {the full path to the downloaded file}`. 
-    - A common path is `MyFiles/Downloads/[name of Debian11 deb]`, but please ascertain where the downloaded file ended up on your system and use the appropriate file path with `apt install`.
+    - A common path is `MyFiles/Downloads/[name of the installation file]`, but please ascertain where the downloaded file ended up on your system and use the appropriate file path with `apt install`.
 3. Open the Launcher, and select Cockatrice to open the program.
 4. When a new version of Cockatrice is released, you will have to repeat these instructions to upgrade to the newer version. This **will not** delete any deck file, custom sets, or other local files.
 
