@@ -362,6 +362,9 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
 - `Star Wars: The Gathering` (Custom Game) by *[SoulofZendikar](https://www.reddit.com/user/SoulofZendikar)*<br>
 [Announcement & Information](https://www.reddit.com/r/magicTCG/comments/3y674j/star_wars_the_gathering_complete_2nd_draft/) — [Website](http://www.starwarsthegathering.com/)
 
+- `Star Wars Unlimited` (TCG) by [*anoda*](https://substack.com/@anoda)<br>
+[Download](https://www.mediafire.com/file/m0wb35w5801hb6c/Star_Wars_Unlimited_Cockatrice.zip/file) — [Install Instructions](https://anoda.substack.com/p/how-to-play-star-wars-unlimited-tcg)
+
 - `The Caster Chronicles` (CCG) by *[Dead](https://github.com/DeadeyeN)*<br>
 [Website & Download](https://deadeyen.github.io/The-Caster-Chronicles/)
 
