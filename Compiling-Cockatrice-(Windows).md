@@ -20,8 +20,8 @@ Looking to get setup on Windows? This guide should help you start with CLion! Wi
 - Qt and CMake via Python
   - ```
     python3 -m pip install aqtinstall cmake
-    aqt install-qt windows desktop 6.4.2 msvc2019_64 -m all
-    aqt install-tool windows desktop tools_openssl_x64
+    aqt install-qt windows desktop 6.5.3 msvc2019_64 -m all
+    aqt install-tool windows desktop tools_opensslv3_x64
     ```
 - [Git Bash 2.39.0](https://git-scm.com/download/win)
     - It's a good piece of software to have, regardless
