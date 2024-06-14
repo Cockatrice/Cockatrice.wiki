@@ -404,7 +404,6 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
     - [Expanded Kingdoms role cards](https://drive.google.com/open?id=1haajKeqQ_WGWO42J4UdVcHfLXJ_qXvTg) for the EDH variant.
     - [Kingdoms Role Creator](https://od.lk/fl/OV8xNzM1OTQxOV8) This will automatically create the role tokens for a normal or expanded kingdoms game. Place this prog in the customsets folder of cockatrice, run it, and follow the simple on-screen instructions. 
     - [Custom Art Repository](https://mega.nz/#F!UdYzRKRA!YD0tl9Gf4L_fFSyIrOPUYQ) Folder of custom art for 600+ MTG cards compiled by user CallMeCJ_. They are named so they can be pasted directly into the Custom Art folder and they will work. Message him on Discord @ The Batsu-sama#3012 if you would like to contribute/request a piece.
-    - [Individual Secret Lair Drops](https://github.com/SlightlyCircuitous/Custom-Sets-for-Cockatrice) has (nearly) every Secret Lair Drop as a separate .xml file to allow for prioritizing SLD art on a Drop by Drop basis and to make it easier to select art for cards with multiple SLD printings. 
 <br>
 
 *For problems and support with these games, sets, and/or decks, please contact their creators/maintainers. Also, check [here](https://github.com/Cockatrice/Cockatrice/wiki/Custom-Cards-&-Sets#to-add-custom-sets-follow-these-steps) to see how to add custom sets.*
