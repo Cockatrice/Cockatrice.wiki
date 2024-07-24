@@ -27,7 +27,7 @@ They might be outdated, compare their version with our recent <a href="https://g
 
 ## Arch Linux
 
-- **Stable releases** of Cockatrice are available in [community](https://www.archlinux.org/packages/community/x86_64/cockatrice/).<br>
+- **Stable releases** of Cockatrice are available in [extra](https://archlinux.org/packages/extra/x86_64/cockatrice/).<br>
 *Maintained by: [FFY00](https://github.com/FFY00)*<br>
 
     Install through pacman using:
