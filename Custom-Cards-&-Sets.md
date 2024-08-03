@@ -368,20 +368,11 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
 - `The Caster Chronicles` (CCG) by *[Dead](https://github.com/DeadeyeN)*<br>
 [Website & Download](https://deadeyen.github.io/The-Caster-Chronicles/)
 
-- `The Nightmare Before Christmas` (TCG) by *[Peter J. Schroeder](https://github.com/peterjschroeder)*<br>
-[Download](https://github.com/peterjschroeder/cockatrice-custom-sets)
-
 - `The Simpsons` (TCG) by *[Peter J. Schroeder](https://github.com/peterjschroeder)*<br>
 [Download](https://github.com/peterjschroeder/cockatrice-custom-sets)
 
 - `Unstable Unicorns` (CG) by *[Tyler](https://github.com/TylerBernardo)*<br>
 [Download](https://github.com/TylerBernardo/CockatriceUnstableUnicorns)
-
-- `Vampire: The Eternal Struggle` (LCG) by *[Peter J. Schroeder](https://github.com/peterjschroeder)*<br>
-[Download](https://github.com/peterjschroeder/cockatrice-custom-sets)
-
-- `Vs. System` (CCG) by *[Peter J. Schroeder](https://github.com/peterjschroeder)*<br>
-[Download](https://github.com/peterjschroeder/cockatrice-custom-sets)
 
 - `Vs. System 2PCG` (CG) by *[Peter J. Schroeder](https://github.com/peterjschroeder)*<br>
 [Download](https://github.com/peterjschroeder/cockatrice-custom-sets)
