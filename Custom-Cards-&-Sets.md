@@ -340,7 +340,7 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
     - XML is automatically re-compiled and uploaded every Friday at 07:00 AM (UTC)
 
 - `Planescape - Blood Wars` (CCG) by *[ieksobeh](https://github.com/ieksobeh)*<br>
-[Download](https://files.catbox.moe/2kp945.7z) — [Mirror](psyop.hu/bloodwars_cockatrice.7z)
+[Download](https://files.catbox.moe/2kp945.7z) — [Mirror](https://psyop.hu/bloodwars_cockatrice.7z)
 
 - `Pokémon` (CCG) by *[MrAmericanHam0](https://www.reddit.com/user/This_meme_is_dank)*<br>
 [Announcement & Information](https://www.reddit.com/r/Cockatrice/comments/7p9awk/i_have_created_the_first_6_sets_of_the_pok%C3%A9montcg/) — [Download](https://drive.google.com/open?id=1b8OpvER83h9H6e71kmUDbwbKJmm9kT0j)
