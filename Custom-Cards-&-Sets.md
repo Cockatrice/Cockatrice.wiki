@@ -377,6 +377,9 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
 - `Unstable Unicorns` (CG) by *[Tyler](https://github.com/TylerBernardo)*<br>
 [Download](https://github.com/TylerBernardo/CockatriceUnstableUnicorns)
 
+- `Vampire: The Eternal Struggle (VTES)` (TCG/LCG) by *[ieksobeh](https://github.com/ieksobeh)*<br>
+[Download](https://psyop.hu/vtes_cockatrice.7z) - [Mirror](https://files.catbox.moe/qbpbn1.7z)
+
 - `Vs. System 2PCG` (CG) by *[Peter J. Schroeder](https://github.com/peterjschroeder)*<br>
 [Download](https://github.com/peterjschroeder/cockatrice-custom-sets)
 
