@@ -299,6 +299,9 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
 - `Digimon` (TCG) by *[Peter J. Schroeder](https://github.com/peterjschroeder)*<br>
 [Download](https://github.com/peterjschroeder/cockatrice-custom-sets)
 
+- `Fire Emblem 0 (Cipher)` by [*LunaticCat*](https://github.com/LunyaticCat)<br>
+[Download](https://raw.githubusercontent.com/LunyaticCat/cipher-cockatrice-converter/main/cipher.zip)
+
 - `Final Fantasy` (CCG) by *[attaxer](https://www.reddit.com/user/attaxer)* and *[ghorticus_ff](https://www.reddit.com/user/ghorticus_ff)*<br>
 [Announcement & Information](https://www.reddit.com/r/Cockatrice/comments/75zzrb/fftcg_opus_2_3_on_cockatrice_xpost_from_rfftcg) — [Download](https://drive.google.com/file/d/0B5UwFOWCG82WQWJabjBxRFJFeUU/view?usp=sharing)
 
@@ -389,13 +392,9 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
     - banned/restricted info is present in the card's text.
     - NOT MAINTAINED SINCE 2022
 
-
 - `Yu-Gi-Oh!` (TCG) by [*LunaticCat*](https://github.com/LunyaticCat)<br>
-[Download](https://raw.githubusercontent.com/LunyaticCat/ygoCockatriceDeckCreator/main/ygopro_cockatrice.xml)
+[Download](https://raw.githubusercontent.com/LunyaticCat/ygoCockatriceDeckCreator/main/ygopro_cockatrice.zip)
     - XML is automatically re-compiled and uploaded every first day of the month.
-
-- `Fire Emblem 0 (Cipher)` by [*LunaticCat*](https://github.com/LunyaticCat)<br>
-[Download](https://raw.githubusercontent.com/LunyaticCat/cipher-cockatrice-converter/main/output_cards.xml)
 <br>
 
 
