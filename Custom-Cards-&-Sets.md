@@ -387,8 +387,15 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
 [Download](https://od.lk/fl/OV8xNzM1OTQxOV8)
     - XML is automatically re-compiled and uploaded every Friday at 07:00 AM (UTC)
     - banned/restricted info is present in the card's text.
+    - NOT MAINTAINED SINCE 2022
 
 
+- `Yu-Gi-Oh!` (TCG) by [*LunaticCat*](https://github.com/LunyaticCat)<br>
+[Download](https://raw.githubusercontent.com/LunyaticCat/ygoCockatriceDeckCreator/main/ygopro_cockatrice.xml)
+    - XML is automatically re-compiled and uploaded every first day of the month.
+
+- `Fire Emblem 0 (Cipher)` by [*LunaticCat*](https://github.com/LunyaticCat)<br>
+[Download](https://raw.githubusercontent.com/LunyaticCat/cipher-cockatrice-converter/main/output_cards.xml)
 <br>
 
 
