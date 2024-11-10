@@ -103,21 +103,21 @@ The first tag gives the player the option to make exactly one insect token and t
 
 #### The `related` tag
 
-One other tag to note here is `related`. This tag lets you specify a token that is *created by* the token entry instead of creating it. This is useful for the occasional tokens that make other tokens (usually when they die) like the Boar token that makes a Food token when it dies. `related` can also have attributes like `count`. `related` and `reverse-related` are redundant with each other; you do not need to add both to set up a relationship (and, in fact, this will make a mess of the token UI).
+One other tag to note here is `related`. This tag lets you specify a token that is *created by* the token entry instead of creating it. This is preferred for the occasional tokens that make other tokens (like the Boar token that makes a Food token when it dies), or for emblems that make tokens (Like the emblem created by Kaito, Cunning Infiltrator). `related` can also have attributes like `count`. `related` and `reverse-related` are redundant with each other; you do not need to add both to set up a relationship (and, in fact, this will make a mess of the token UI). When using `related`, be sure to include any spaces after the token name when filling out the tag or you may link the incorrect token.
 
 #### Suggested workflow for adding `reverse-related` tags
 
 Adding in `reverse-related` tags has to be done manually as there is a lot of nuance to it that is not easily automated. Here is the process that I follow to ensure I do it systematically.
 
-1) Do an oracle search for token name within the set to find all the cards that make it. Make sure to also search for the commander set if applicable as cards in commander often make tokens in the base set and vice versa. I like to use this format: `(set:[set three letter code] or set:[commander three letter code) o:"[token type]"` to make sure I cast a wide net. For example, `(set:mom or set:moc) o:"incubator token"` finds all the cards in March of the Machines and the commander set that make incubators. You may need to specify color or power an toughness if you have similar tokens to look for. Also, be aware that o:"" searches for exact text so make sure it is formatted exactly as it is on the cards that make the token. 
+1) Do an oracle search for token name within the set to find all the cards that make it. Make sure to also search for the commander set if applicable as cards in the commander set often make tokens in the base set and vice versa. I like to use this format: `(set:[set three letter code] or set:[commander three letter code) o:"[token type]"` to make sure I cast a wide net. For example, `(set:mom or set:moc) o:"incubator token"` finds all the cards in March of the Machines and the commander set that make incubators. You may need to specify color or power an toughness if you have similar tokens to look for. Also, be aware that o:"" searches for exact text so make sure it is formatted exactly as it is on the cards that make the token.
 
-2) Copy enough lines of reverse-related for every entry that is needed. For reprinted tokens, you may not need to add all the cards in the search as they may be reprinted cards that already are related.
+2) Copy enough lines of reverse-related for every entry that is needed. For reprinted tokens, you may not need to add all the cards in the search as they may be reprinted cards that are already reverse-related.
 3) Copy the card name directly into the tag. Be careful of spacing and indentation
 4) Fill out the exclude and count attributes if needed. Refer to Reverse-related rules above. If the token creates a card/token, make a related entry.
 5) Repeat 1-4 for each token
 6) Do an oracle search for token creation within the set to double check there are no tokens with missing entries and make entries as necessary (e.g. `(set:mom or set:moc) o:"token" o:"create"` should pull up every card that makes a token)
 
-You may need to do more custom searches for keywords like Amass or Living Weapon as those don't always have reminder text so they won't show up in a search for 'army creature token' or 'germ creature token'. Don't forget to do emblems and other odd ones like Monarch.
+You may need to do more custom searches for keywords like Amass or Living Weapon as those won't show up in a search for 'army creature token' or 'germ creature token'. Don't forget to do emblems and state reminders like Monarch or City's Blessing.
 
 ### Perform quality control checks on the new list
 
