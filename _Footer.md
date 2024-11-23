@@ -1,1 +1,1 @@
-Feel free to contact and connect with us on [Discord](https://discord.gg/3Z9yzmA), [Gitter](https://gitter.im/Cockatrice/Cockatrice) and [Reddit](https://www.reddit.com/r/Cockatrice/)!
+Feel free to contact and connect with us on [Discord](https://discord.gg/3Z9yzmA) and [Reddit](https://www.reddit.com/r/Cockatrice/)!
