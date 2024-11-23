@@ -1,4 +1,4 @@
-**[Welcome to Cockatrice](https://github.com/Cockatrice/Cockatrice/wiki)**
+**[Welcome to the Cockatrice Wiki](https://github.com/Cockatrice/Cockatrice/wiki)**
 - [[One Minute Game Guide]]
 - [[Getting Started]] (placeholder)
 - [[Tutorials]]
