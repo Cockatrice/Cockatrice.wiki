@@ -119,6 +119,14 @@ Debian 12 and newer, Ubuntu 23.04 and newer, and their derivative distros
     zlib-devel
 ```
 
+
+#### Gentoo
+```
+# emerge -av \
+    protobuf \
+    qt{base,tools,svg,multimedia,websockets}:6
+```
+
 #### Qt6 Minimum Dependencies
 - C++ compiler w/ C++17 support (eg. GCC 8 or Newer)
 - CMake 3.16 or Newer
