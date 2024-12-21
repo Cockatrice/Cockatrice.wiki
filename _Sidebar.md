@@ -23,6 +23,7 @@
 
 **Servatrice Server**
 - [[Setting up Servatrice]]
+- [[Installing Servatrice on Kubernetes]]
 - [Server Maintenance](https://github.com/Cockatrice/Cockatrice/wiki/Servatrice-Server-Maintenance)
 - [Servatrice Command Line Reference](https://github.com/Cockatrice/Cockatrice/wiki/Servatrice-Command-Line-Reference) 
 - [FAQ / Troubleshooting](https://github.com/Cockatrice/Cockatrice/wiki/Servatrice-FAQ---Troubleshooting)
