@@ -8,10 +8,10 @@ Looking to get setup on Windows? This guide should help you start with CLion! Wi
 
 ### Software
 - [Visual Studio 2022 Community Edition](https://visualstudio.microsoft.com/free-developer-offers/)
-    - Select "Desktop Development with C++" and then tick all boxes in the summary section (Windows 10/11 SDKs optional)
-- [Jetbrains CLion 2022.3](https://www.jetbrains.com/clion/)
+    - Select "Desktop Development with C++" and then tick all boxes in the Installation Details section (Windows 10/11 SDKs optional)
+- [Jetbrains CLion 2022.3 (or newer)](https://www.jetbrains.com/clion/)
     - This is a paid software, but you can do this completely in Visual Studio, if necessary
-- [Python 3.11](https://www.python.org/downloads/)
+- [Python 3.11 (or newer)](https://www.python.org/downloads/)
     - Download the installer
     - Tick `Add python.exe to PATH`
     - Custom Installation > Next
@@ -20,19 +20,19 @@ Looking to get setup on Windows? This guide should help you start with CLion! Wi
 - Qt and CMake via Python
   - ```
     python3 -m pip install aqtinstall cmake
-    aqt install-qt windows desktop 6.5.3 msvc2019_64 -m all
+    aqt install-qt windows desktop 6.6.3 msvc2019_64 -m all
     aqt install-tool windows desktop tools_opensslv3_x64
     ```
-- [Git Bash 2.39.0](https://git-scm.com/download/win)
+- [Git Bash 2.39.0 (or newer)](https://git-scm.com/download/win)
     - It's a good piece of software to have, regardless
-- [Nullsoft Scriptable Install System (NSIS) 3.08](https://sourceforge.net/projects/nsis/files/latest/download)
+- [Nullsoft Scriptable Install System (NSIS) 3.08 (or newer)](https://sourceforge.net/projects/nsis/files/latest/download)
     - This is how we can package our software for distribution, if necessary
 
 ### Development Environment Configurations
 - Add Qt6 to your PATH Environment Variable
     - `Windows Start > Edit System Environment Variables > Environment variables... > PATH > Edit...`
         - Add the absolute path of your Qt6 binary directory
-            - Ex: `C:\Users\Zach\Documents\Development\Qt\6.4.2\msvc2019_64\bin`
+            - Ex: `C:\Users\Zach\Documents\Development\Qt\6.6.3\msvc2019_64\bin`
 - Establish VCPKG repository
   - `Windows Start > Git Bash`
     - ```
