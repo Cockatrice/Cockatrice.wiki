@@ -71,13 +71,7 @@ To use this version, run `Help > Check for card updates...` as normal and stop w
 
 ![Screenshot from 2023-10-10 13-40-35](https://github.com/Cockatrice/Cockatrice/assets/71394296/ba4647e4-1157-4966-8380-35635c34b061)
 
-Delete the URL in `Download URL:` and replace it with either
-
- `https://github.com/SlightlyCircuitous/image-storage/raw/main/cards.zip` (Cockatrice 2.10.0 and later) or
-
- `https://github.com/SlightlyCircuitous/image-storage/raw/main/cards_legacy.zip` (Cockatrice 2.9.0 and earlier - note that this will not have sets released after 1/13/25 as major changes between versions preclude generating cards.xml in 2.10.0 and using it in 2.9.0.)
-
-to point it to a zip file containing cards.xml:
+Delete the URL in `Download URL:` and replace it with either `https://github.com/SlightlyCircuitous/image-storage/raw/main/cards.zip` to point it to a zip file containing cards.xml (please note that this will only work with Cockatrice 2.10.0 or later due to major changes in how the client handles cards.xml):
 
 ![Screenshot from 2023-10-10 13-02-20](https://github.com/Cockatrice/Cockatrice/assets/71394296/656c861a-607c-43b8-82a7-d1681b8ccbc7)
 
