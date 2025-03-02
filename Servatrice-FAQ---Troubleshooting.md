@@ -23,7 +23,7 @@ ___
 
 6. You may want to create a batch file to start servatrice with your favorite parameters, or even register it as a service to have it start automatically;
 
-7. You may also want to adapt your windows firewall / router settings to expose TCP port 4747 to the internet to make internet users able to connect.
+7. You may also want to adapt your windows firewall/router settings to expose port 4748 to the internet to make internet users able to connect via websocket connection.
 
 <br><br>
 
