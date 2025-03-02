@@ -232,7 +232,7 @@ Then, edit `servatrice.ini` to your pleasure. Most importantly, make sure your d
 ```
     docker run -it -d --link servatrice-mysql \
         --mount type=bind,source=$PWD/servatrice.ini,target=/tmp/servatrice.ini \
-        -p 4748:4748 -p 4747:4747 \
+        -p 4748:4748 \
         --name servatrice \
         servatrice --config /tmp/servatrice.ini --log-to-console
 ```
