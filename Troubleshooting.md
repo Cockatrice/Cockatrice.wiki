@@ -17,6 +17,7 @@
 - [I have problems with the Interface, some parts/widgets are missing!](#how-to-reset-the-interface-to-default-view)
 - [How do I uninstall Cockatrice and all settings (Mac OS X)](#how-do-i-uninstall-cockatrice-and-all-settings-mac-os-x)
 - [I have problems with updating Cockatrice](#cockatrice-fails-to-update)
+- [I downloaded a macOS 13+ version of Cockatrice but my mac says it's incompatible with this version](#cockatrice-macOS-14-version-is-incompatible)
 - [I own a very old PC and need a 32bit copy of Cockatrice - Where can I download it?](#where-can-i-download-a-32bit-version-of-cockatrice)
 - [I own a very old PC with Windows XP - Where can I download a compatible version?](#where-can-i-download-cockatrice-for-windows-xp)
 
@@ -171,6 +172,11 @@ Once this is installed, you can update your client in the future through the nor
 `Help → Check for Client Updates`
 
 > **Note:** The updater only works on Windows and macOS due to generally different update policies on Linux.<br>
+
+
+## Cockatrice macOS >= 14 version is incompatible
+
+MacOS 14+ builds are only supported on the new Apple Silicon macs. If you're on an Intel mac, you need to use the macOS 13 version.
 
 
 ## Where can I download a 32bit version of Cockatrice?
