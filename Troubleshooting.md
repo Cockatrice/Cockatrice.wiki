@@ -10,6 +10,7 @@
 - [Avast antivirus causes images to stop downloading](#avast-antivirus-causes-images-to-stop-downloading)
 - ["Unknown Error: -1" message upon login](#unknown-error--1-message-upon-server-login)
 - ["Missing Features" error upon login](#missing-features-message-upon-login)
+- ["Socket Error: Connection Refused" when connecting to Rooster Ranges](#socket-error-connection-refused-when-connecting-to-rooster-ranges)
 - ["Socket Error: xxx" error messages explained](#socket-error-xxx-error-messages-explained)
 - [Cockatrice crashes when I try to save or load a deck](#cockatrice-crashes-when-i-try-to-save-or-load-a-deck)
 - [Cockatrice can't load my gtk theme](#cockatrice-cant-load-my-gtk-theme)
@@ -17,7 +18,7 @@
 - [I have problems with the Interface, some parts/widgets are missing!](#how-to-reset-the-interface-to-default-view)
 - [How do I uninstall Cockatrice and all settings (Mac OS X)](#how-do-i-uninstall-cockatrice-and-all-settings-mac-os-x)
 - [I have problems with updating Cockatrice](#cockatrice-fails-to-update)
-- [I downloaded a macOS 13+ version of Cockatrice but my mac says it's incompatible with this version](#cockatrice-macos--14-version-is-incompatible)
+- [I downloaded a macOS 13+ version of Cockatrice but my mac says it's incompatible](#cockatrice-macos--14-version-is-incompatible)
 - [I own a very old PC and need a 32bit copy of Cockatrice - Where can I download it?](#where-can-i-download-a-32bit-version-of-cockatrice)
 - [I own a very old PC with Windows XP - Where can I download a compatible version?](#where-can-i-download-cockatrice-for-windows-xp)
 
@@ -93,6 +94,10 @@ This will no longer occur in the next release of Cockatrice.
 ## `Missing Features` message upon login
 
 The owner of the server you are trying to connect with is requiring a set of features your client does not have.  In order to connect you will need to upgrade your client. To upgrade, download the most recent client.  Close the current client you have and backup your deck files.  Run the installer for the new client and install the client as you did when originally installing the application.
+
+## `Socket Error: Connection Refused` when connecting to Rooster Ranges
+
+Make sure you are using port 443. Coinciding with the release of 2.10, Rooster Ranges deprecated all other ports from service.
 
 
 ## `Socket Error: xxx` error messages explained
