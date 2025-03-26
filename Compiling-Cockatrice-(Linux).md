@@ -92,13 +92,13 @@ Debian 12 and newer, Ubuntu 23.04 and newer, and their derivative distros
         libprotobuf-dev \
         libqt6multimedia6 \
         libqt6sql6-mysql \
-        qt6-svg-dev \
-        qt6-websockets-dev \
         protobuf-compiler \
         qt6-l10n-tools \
         qt6-multimedia-dev \
+        qt6-svg-dev \
         qt6-tools-dev \
         qt6-tools-dev-tools
+        qt6-websockets-dev \
 ```
 
 #### Fedora
