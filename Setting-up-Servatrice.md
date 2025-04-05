@@ -182,6 +182,7 @@ Follow these steps:
     git clone <repo_url>
     cd Cockatrice
 ```
+
 **1.2. Create the containers to run the MySQL database**
 ```
     docker create -v ./mysql-db --name servatrice-db mysql /bin/true
@@ -228,6 +229,7 @@ Then, edit `servatrice.ini` to your pleasure. Most importantly, make sure your d
     username=root
     password=password
 ```
+
 **2.3 Run Servatrice**
 ```
     docker run -it -d --link servatrice-mysql \
@@ -237,6 +239,31 @@ Then, edit `servatrice.ini` to your pleasure. Most importantly, make sure your d
         servatrice --config /tmp/servatrice.ini --log-to-console
 ```
 That's it!
+
+#### Docker Compose
+
+There is also a docker-compose file available which will configure and run both a MySQL server and Servatrice.
+The docker-compose setup scripts can be found in the [`servatrice/docker`](https://github.com/Cockatrice/Cockatrice/tree/master/servatrice/docker) folder and vary only slightly from the default sql and server .ini files. The setup scripts can either be modified in place, or docker-compose can mount alternative files into the images if you prefer.
+
+To run Servatrice via docker-compose, first install docker-compose following the [install instructions](https://docs.docker.com/compose/install/).br
+Once installed, run the following from the root of the repository:
+```bash
+docker-compose build    # Build the Servatrice image using the same Dockerfile as above.
+docker-compose up       # Setup and run both the MySQL server and Servatrice.
+```
+
+>[!NOTE]
+>Similar to the above Docker setup, this will expose port 4748 for websocket connections.
+
+>[!NOTE]
+>The first time running the docker-compose setup, the MySQL server will take a little time to run the initial setup scripts. Due to this, the Servatrice instance may fail the first few attempts to connect to the database. Servatrice is set to `restart: always` in the docker-compose.yml, which will allow it to continue attempting to start up. Once the MySQL scripts have completed, Servatrice should then connect automatically on the next attempt.
+
+#### Docker Compose in Windows
+
+A out of box working docker-compose file has been added to help setup in Windows.
+
+Docker in Windows requires additional steps in form of using Docker Desktop to allow resource sharing from the drive the volumes are mapped from, as well as potential workarounds needed to get file sharing working in Windows. This [StackOverflow discussion sheds some light on it](https://stackoverflow.com/questions/42203488/settings-to-windows-firewall-to-allow-docker-for-windows-to-share-drive)
+
 
 ### Hosting servatrice on PaaS platforms like Heroku
 
