@@ -31,7 +31,7 @@
 - [SSL Websockets - Apache2](https://github.com/Cockatrice/Cockatrice/wiki/Using-Apache2-to-Proxy-Servatrice-Websockets-with-SSL)
 
 **Helping Cockatrice**
-- [Report a bug](How-To-Create-a-Github-Ticket-Regarding-Cockatrice)
+- [Report a Bug](How-To-Create-a-Github-Ticket-Regarding-Cockatrice)
 - [[Contributing Code]]
 - [[Contributing to the Cockatrice Tokens File]]
 - [[Translation FAQ]]
