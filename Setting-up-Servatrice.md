@@ -4,6 +4,7 @@ By default, servatrice requires no database connection to allow game play.  How 
 - [Updating Servatrice Configuration to use the Database](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-Servatrice#updating-servatrice-configuration-to-use-the-database)
 - [User Authentication, Registration and Management](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-Servatrice#user-authentication-registration-and-management)
 - [Using Docker](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-Servatrice#using-docker)
+- [Using Docker Compose](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-Servatrice#using-docker-compose)
 - [Hosting servatrice on PaaS platforms like Heroku](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-Servatrice#hosting-Servatrice-on-paas-platforms-like-heroku)
 - [Additional References](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-Servatrice#additional-references)
 - [Additional Servatrice Configuration Options](https://github.com/Cockatrice/Cockatrice/wiki/Setting-up-Servatrice#additional-servatrice-configuration-options)
@@ -147,28 +148,6 @@ insert into servatrice.cockatrice_rooms (name,descr,permissionlevel,privlevel,au
 
 You can change the permissionlevel above to be one of `'NONE'`, `'REGISTERED'`, `'MODERATOR'`, or `'ADMINISTRATOR'`.  The privlevel can be one of `'NONE'`, `'PRIVILEGED'`, `'VIP'`, `'DONATOR'`, and you can disable auto-join by setting that value to `0`.
 
-____
-### Using Docker Compose
-#### 1. Clone the Cockatrice repository locally
-```
-    git clone <repo_url>
-    cd Cockatrice
-```
-#### 2. Run the docker-compose.yml
-Depending on the version and type of install of docker you have (see [here](https://forums.docker.com/t/docker-compose-vs-docker-compose/137884) and [here](https://docs.docker.com/compose/install/standalone/)) then run either of the following depending on your install:  
-
-**2a. with docker-compose**
-```
-docker-compose build    # Build the Servatrice image using the same Dockerfile as above.
-docker-compose up       # Setup and run both the MySQL server and Servatrice.
-```
-**2b. with docker compose**
-```
-docker compose build    # Build the Servatrice image using the same Dockerfile as above.
-docker compose up       # Setup and run both the MySQL server and Servatrice.
-```
-#### 3. Tweaks and Longevity
-Once you're sure it is running correctly you can utilize the `-d` flag after the `up` command to detach from the container when starting it.   Additionally, adjusting the `Cockatrice/servatrice/docker/servatrice-docker.ini` can be done in order to add additional settings changes the same as the regular servatrice.ini file. You can find an example in `Cockatrice/servatrice.ini.example`. Don't forget to restart the Servatrice container if you do!  
 
 ### Using Docker
 
@@ -245,7 +224,7 @@ That's it!
 There is also a docker-compose file available which will configure and run both a MySQL server and Servatrice.
 The docker-compose setup scripts can be found in the [`servatrice/docker`](https://github.com/Cockatrice/Cockatrice/tree/master/servatrice/docker) folder and vary only slightly from the default sql and server .ini files. The setup scripts can either be modified in place, or docker-compose can mount alternative files into the images if you prefer.
 
-To run Servatrice via docker-compose, first install docker-compose following the [install instructions](https://docs.docker.com/compose/install/).br
+To run Servatrice via docker-compose, first install docker-compose following the [install instructions](https://docs.docker.com/compose/install/).<br>
 Once installed, run the following from the root of the repository:
 ```bash
 docker-compose build    # Build the Servatrice image using the same Dockerfile as above.
@@ -263,6 +242,29 @@ docker-compose up       # Setup and run both the MySQL server and Servatrice.
 A out of box working docker-compose file has been added to help setup in Windows.
 
 Docker in Windows requires additional steps in form of using Docker Desktop to allow resource sharing from the drive the volumes are mapped from, as well as potential workarounds needed to get file sharing working in Windows. This [StackOverflow discussion sheds some light on it](https://stackoverflow.com/questions/42203488/settings-to-windows-firewall-to-allow-docker-for-windows-to-share-drive)
+
+
+### Using Docker Compose
+#### 1. Clone the Cockatrice repository locally
+```
+    git clone <repo_url>
+    cd Cockatrice
+```
+#### 2. Run the docker-compose.yml
+Depending on the version and type of install of docker you have (see [here](https://forums.docker.com/t/docker-compose-vs-docker-compose/137884) and [here](https://docs.docker.com/compose/install/standalone/)) then run either of the following depending on your install:  
+
+**2a. with docker-compose**
+```
+docker-compose build    # Build the Servatrice image using the same Dockerfile as above.
+docker-compose up       # Setup and run both the MySQL server and Servatrice.
+```
+**2b. with docker compose**
+```
+docker compose build    # Build the Servatrice image using the same Dockerfile as above.
+docker compose up       # Setup and run both the MySQL server and Servatrice.
+```
+#### 3. Tweaks and Longevity
+Once you're sure it is running correctly you can utilize the `-d` flag after the `up` command to detach from the container when starting it.   Additionally, adjusting the `Cockatrice/servatrice/docker/servatrice-docker.ini` can be done in order to add additional settings changes the same as the regular servatrice.ini file. You can find an example in `Cockatrice/servatrice.ini.example`. Don't forget to restart the Servatrice container if you do!  
 
 
 ### Hosting servatrice on PaaS platforms like Heroku
