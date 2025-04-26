@@ -299,6 +299,9 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
 - `Digimon` (TCG) by *[Peter J. Schroeder](https://github.com/peterjschroeder)*<br>
 [Download](https://github.com/peterjschroeder/cockatrice-custom-sets)
 
+- `Disney Lorcana` (TCG) by *[LorcanaJSON](https://lorcanajson.org)*<br>
+[Download](https://lorcanajson.org/#downloads-cockatrice)
+
 - `Fire Emblem 0 (Cipher)` by [*LunaticCat*](https://github.com/LunyaticCat)<br>
 [Download](https://raw.githubusercontent.com/LunyaticCat/cipher-cockatrice-converter/main/cipher.zip)
 
