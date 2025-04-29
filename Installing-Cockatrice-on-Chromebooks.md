@@ -9,8 +9,8 @@ Please note that Cockatrice is not officially supported on ChromeOS and may beha
 These steps may change! If they do not work for you, you can find the official instructions [here](https://support.google.com/chromebook/answer/9145439).
 
 1. On your Chromebook, at the bottom right, select the time.
-2. Select `Settings` > `Advanced` >`Developers`.
-3. Next to "Linux development environment," select `Turn On`.
+2. Select `Settings` > `About ChromeOS` >`Developers`.
+3. Next to "Linux development environment," select `Set up`.
 4. Follow the on-screen instructions. This can take some time.
 
 ### Installing via Flatpak
