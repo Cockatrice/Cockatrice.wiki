@@ -97,8 +97,8 @@ Debian 12 and newer, Ubuntu 23.04 and newer, and their derivative distros
         qt6-multimedia-dev \
         qt6-svg-dev \
         qt6-tools-dev \
-        qt6-tools-dev-tools
-        qt6-websockets-dev \
+        qt6-tools-dev-tools \
+        qt6-websockets-dev
 ```
 
 #### Fedora
