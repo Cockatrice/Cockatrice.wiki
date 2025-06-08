@@ -124,5 +124,3 @@ ___
 
 Feel always free to contact and join us at:<br>
 [GitHub](https://github.com/Cockatrice/Cockatrice) | [Discord Chat](https://discord.gg/3Z9yzmA) | [Reddit](https://www.reddit.com/r/Cockatrice/) | Or try to catch us on a server...
-
-You can also write us a message on [Transifex](https://explore.transifex.com/cockatrice/cockatrice/) for sure.
