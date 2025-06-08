@@ -5,7 +5,7 @@ _This is a page to show our appreciation and recognize all of the hard working i
 <br>
 
 >This page is highly outdated... come back later.<br>
-To see a complete list of all 300+ contributors click [here](https://www.transifex.com/cockatrice/collaborators/)! (login to transifex required)
+To see a complete list of all 300+ contributors click [here](https://app.transifex.com/cockatrice/collaborators/)! (login to transifex required)
 
 <br>
 
