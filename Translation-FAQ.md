@@ -9,7 +9,7 @@ Are the <kbd>ALT</kbd> Shortcuts for menus and buttons messed up for your langua
 
 **Do it/fix it yourself!**<br>
 
-You don't need to be a code monkey, just join our [Cockatrice community team on Transifex](https://www.transifex.com/cockatrice/cockatrice/), check out the FAQ below and get started!<br>
+You don't need to be a code monkey, just join our [Cockatrice community team on Transifex](https://explore.transifex.com/cockatrice/cockatrice/), check out the FAQ below and get started!<br>
 All effort put into translating strings will be useful for everybody using the Cockatrice application.<br>
 
 You'll be requested to login with an existing account (GitHub, GMail, LinkedIn, Facebook, Twitter) or to create a new one.<br>
@@ -106,7 +106,7 @@ You could always talk to us and ask for a faster implementation!
 
 #### Q: I'm stuck with translations and need visual support to go on!
 **A:** Drop us a line and we try to include the most recent translation you've done in a weekly build as soon as possible!<br>
-[Filing a GitHub issue](https://github.com/Cockatrice/Cockatrice/issues/new) ([How?](https://github.com/Cockatrice/Cockatrice/wiki/How-to-Create-a-GitHub-Ticket-Regarding-Cockarice)), using the #translate-me channel on [Discord](https://discord.gg/3Z9yzmA) or writing a message to a Maintainer/Team Manager on [Transifex](https://www.transifex.com/cockatrice/cockatrice/) might be best for this.
+[Filing a GitHub issue](https://github.com/Cockatrice/Cockatrice/issues/new) ([How?](https://github.com/Cockatrice/Cockatrice/wiki/How-to-Create-a-GitHub-Ticket-Regarding-Cockarice)), using the #translate-me channel on [Discord](https://discord.gg/3Z9yzmA) or writing a message to a Maintainer/Team Manager on [Transifex](https://explore.transifex.com/cockatrice/cockatrice/) might be best for this.
 <br><br>
 
 #### Q: How can I experience the most recent strings in the client?
@@ -125,4 +125,4 @@ ___
 Feel always free to contact and join us at:<br>
 [GitHub](https://github.com/Cockatrice/Cockatrice) | [Discord Chat](https://discord.gg/3Z9yzmA) | [Reddit](https://www.reddit.com/r/Cockatrice/) | Or try to catch us on a server...
 
-You can also write us a message on [Transifex](https://www.transifex.com/cockatrice/cockatrice/) for sure.
+You can also write us a message on [Transifex](https://explore.transifex.com/cockatrice/cockatrice/) for sure.
