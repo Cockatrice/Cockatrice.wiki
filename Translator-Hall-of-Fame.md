@@ -14,6 +14,7 @@ To see a complete list of all 300+ contributors click [here](https://app.transif
 ## French
 + Arnaud Faes
 + Yannick Hammer
++ Lilian Besson
 
 ## German
 + Max-Wilhelm Bruker
