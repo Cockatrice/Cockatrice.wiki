@@ -231,12 +231,12 @@ Themes vary from very simple and basic ones to more complex and elaborate design
 
 * [MTGO - by Artemis](https://github.com/FilippoSalvarani/MTGO-Theme-for-Cockatrice/releases) <kbd>Dark</kbd> | [Screenshots](https://imgur.com/a/xfxtQND)
 
-* [Minimal - by TauTau](https://cdn.discordapp.com/attachments/690997747402146051/692452288102400022/Minimal.zip) | [Screenshots](https://cdn.discordapp.com/attachments/690997747402146051/692449680281436164/Screen_Shot_2020-03-25_at_3.06.45_PM.png)
+* ~~[Minimal - by TauTau](https://cdn.discordapp.com/attachments/690997747402146051/692452288102400022/Minimal.zip) | [Screenshots](https://cdn.discordapp.com/attachments/690997747402146051/692449680281436164/Screen_Shot_2020-03-25_at_3.06.45_PM.png)~~ Links broken
 
 * [Crexalbo - by thnkr](https://drive.google.com/open?id=0B7QIdjQdQmYdTkZQZW13ZkgyQkU) <kbd>Dark</kbd> | No Screenshots yet
 
-* [Art Forest - by Complete Control](https://drive.google.com/drive/folders/1wPbM1j2_kdyMAGBQ4ALl8d8hZuiSIXHw) <kbd>Dark</kbd> | [Screenshots](https://drive.google.com/drive/folders/1S7CaeNnWQSor3-K558HdTzIFJB76Rmdo)<br>
-If you do not have the MPlantin font installed (it is included in the main folder), some text might not appear as I intended.
+* ~~[Art Forest - by Complete Control](https://drive.google.com/drive/folders/1wPbM1j2_kdyMAGBQ4ALl8d8hZuiSIXHw) <kbd>Dark</kbd> | [Screenshots](https://drive.google.com/drive/folders/1S7CaeNnWQSor3-K558HdTzIFJB76Rmdo)<br>
+If you do not have the MPlantin font installed (it is included in the main folder), some text might not appear as I intended.~~ Links broken
 
 * [MtG Fabric - by Filk](https://drive.google.com/file/d/10nG_IXhMPxSyizZPDGOLAxqlKlAfw6b0/view?usp=sharing) | [Screenshots](http://i.imgur.com/hBNM8y9.jpg)<br>
 Kudos to VampiricPie for the mana and phase symbols.
