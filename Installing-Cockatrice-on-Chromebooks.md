@@ -15,7 +15,7 @@ These steps may change! If they do not work for you, you can find the official i
 
 ### Installing via Flatpak
 
-#### Setting Up Flatpak
+#### Setting up Flatpak
 
 1. Open the Launcher, and select Terminal
 2. Update your Linux environment:
@@ -27,7 +27,7 @@ These steps may change! If they do not work for you, you can find the official i
 5. Fetch updated repo information
     - `flatpak update`
 
-#### Installing and launching Cockatrice
+#### Installing and Launching Cockatrice
 
 1. Install the Cockatrice flatpak
     - `flatpak --user install io.github.Cockatrice.cockatrice`
@@ -37,15 +37,15 @@ These steps may change! If they do not work for you, you can find the official i
 
 A flatpak install of Cockatrice can be updated by running `flatpak update` in Terminal.
 
-### Installing via deb package
+### Installing via deb Package
 
 #### Note on Compatibility
 
 As of this writing, the Linux environment used by ChromeOS is either Debian 11 (Bullseye) or Debian 12 (Bookworm). You can check which version of Debian your environment is by running `cat /etc/os-release` in Terminal. It should be listed in the VERSION field. If you have a higher version of Debian, you can still use these instructions, simply use our package for the higher version, if available. If you have a lower version of Debian, try to update to at least 11 using the instructions under "Fix Problems with Linux" [here](https://support.google.com/chromebook/answer/9145439?hl=en). If you are unable to find the right package for your system or unable to upgrade past Debian 10, please use the Flatpak instructions above or the Compile from Source instructions below.
 
-#### Install instructions
+#### Installation Instructions
 
-1. Navigate to our [Releases Page](https://github.com/Cockatrice/Cockatrice/releases) and download the .deb file for the latest release that matches your version of Debian.
+1. Download the .deb file for the [latest release](https://github.com/Cockatrice/Cockatrice/releases/latest) that matches your version of Debian.
 2. Open the Launcher, and select Terminal
 3. Install Cockatrice
     - `sudo apt install {the full path to the downloaded file}`. 
