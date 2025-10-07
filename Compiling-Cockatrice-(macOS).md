@@ -16,6 +16,8 @@ Hi! If you're new to Terminal and perhaps here just to get a version of Cockatri
 
 ## Compiling
 
+### Option 1: using dependencies from homebrew (recommended)
+
 1) To compile Cockatrice on macOS you need to first **install the dependencies manager**, [Homebrew](http://brew.sh/).
 
 2) Install the dependencies, this may take a long time.
@@ -23,8 +25,6 @@ Hi! If you're new to Terminal and perhaps here just to get a version of Cockatri
         - _User Comment_: If you are compiling on a version of macOS that is older than what Cockatrice currently supports, you will likely run into errors installing these packages as Homebrew won't support it either. For High Sierra at least, I used the command Homebrew recommends i.e. **`brew install --build-from-source [the package you want]`** and used it for protobuf, qt5, git, and their respective dependency packages you'll be told about when trying to install them. Also, if you're not able to automatically download Xcode Command Line Tools when prompted, go [here](https://developer.apple.com/download/more/) (you will need an Apple account) and download the newest version that supports your OS. For High Sierra, "Command Line Tools (macOS 10.13) for Xcode 10.1" worked fine for me. Expect all these packages to take several hours to install in total and an 1hr+ build time in step 5. 
     - Cockatrice & Servatrice: **`brew install cmake protobuf qt@5 git libgcrypt --with-mysql`**
         - Note that this requires compiling mysql, which can take a long time. It may be easier to use the servatrice docker container instead.
-
-
 
 3) Download the Cockatrice source code:
 ```bash
@@ -49,7 +49,42 @@ open Cockatrice *.dmg
 
 You can then install the application from the dmg as normal. If you want to share the dmg around, you can find it in ~/Users/username/Cockatrice/build/.
  
-- Note: The created dmg and it's binaries should be compatible with all versions of MacOS higher than the minimum supported OS of the version of cmake you used. 
+- Note: The created dmg and it's binaries should be compatible with all versions of MacOS higher than the minimum supported OS of the version of cmake you used.
+
+### Option 2: using dependencies from vcpkg (advanced, used in Github actions, recommended for macOS versions <= 13):
+
+Homebrew only treats older macOS version as first class citizens while they are officially supported by Apple, afterward the support level will gradually decay over time. If you have installed an OS version that is not supported anymore by Apple, then we recommend using vcpkg for most dependencies.
+The exception is Qt, which we recommend installing via aqtinstall instead.
+
+1) Install aqtinstall:
+```bash
+pip3 install -U --upgrade aqtinstall
+```
+
+2) Install qt via aqtinstall:
+```bash
+mkdir <desired install path>
+cd <desired install path>
+aqt install-qt mac desktop 6.9.2 clang_64 -m qtimageformats qtmultimedia qtwebsockets
+```
+This will take a couple of minutes or more, depending on your internet speed.
+Take note of the desired path, you will use it later :)
+
+3) Download the Cockatrice source code with the vcpkg git submodule (notice `--recurse-submodules`):
+```bash
+cd ~
+git clone --recurse-submodules https://github.com/Cockatrice/Cockatrice
+cd Cockatrice
+```
+
+4) Build with -DUSE_VCPKG=1
+```bash
+mkdir build
+cd build
+cmake .. -DWITH_SERVER=0 -DUSE_VCPKG=1 -DQTDIR=<path from step 2>/6.9.2/macos  # Use -DWITH_SERVER=1 to include servatrice.
+make -j
+open cockatrice/cockatrice.app
+```
 
 # Advanced
 ## About using Qt's official packages
