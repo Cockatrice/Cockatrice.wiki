@@ -82,8 +82,8 @@ cd Cockatrice
 mkdir build
 cd build
 cmake .. -DWITH_SERVER=0 -DUSE_VCPKG=1 -DQTDIR=<path from step 2>/6.9.2/macos  # Use -DWITH_SERVER=1 to include servatrice.
-make -j
-open cockatrice/cockatrice.app
+make package -j
+open Cockatrice*.dmg
 ```
 
 # Advanced
