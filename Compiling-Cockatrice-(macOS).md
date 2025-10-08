@@ -81,6 +81,7 @@ cd Cockatrice
 ```bash
 mkdir build
 cd build
+export MACOS_CERTIFICATE_NAME=- # in order to be able to run locally, we need to use an adhoc signature, which is done by passing "-"
 cmake .. -DWITH_SERVER=0 -DUSE_VCPKG=1 -DQTDIR=<path from step 2>/6.9.2/macos  # Use -DWITH_SERVER=1 to include servatrice.
 make package -j
 open Cockatrice*.dmg
