@@ -40,3 +40,9 @@ After properly creating your room(s), they show up in the SQL database. You stil
 Servatrice does a lot of calculations with random numbers, which can decrease the amount of entropy available to the system. If your system has low entropy (less than 1000), you'll want to install [`rng-tools`](https://wiki.archlinux.org/index.php/Rng-tools), which uses your motherboard's [TPM](https://en.wikipedia.org/wiki/Trusted_Platform_Module) to generate new entropy. If your motherboard doesn't have a TPM (it probably has one if it's from 2006 or later) you can install [`haveged`](https://wiki.archlinux.org/index.php/Haveged).
 
 You can check the amount of entropy available with `cat /proc/sys/kernel/random/entropy_avail`
+
+### My games are not preserved when a player disconnects from the server
+
+This happens because Servatrice does not preserve game state for anonymous players. If an anonymous player disconnects, that player cannot rejoin the game. To solve this, simply register all players into Servatrice before starting a new game! This way, even if a player timeouts during a game session, he can re-join at a later time in order to continue playing.
+
+This requires that Servatrice utilize a database (MySQL, currently) in order to allow player registrations. Follow the installation instructions for Servatrice with MySQL in order to properly configure this.
