@@ -20,7 +20,11 @@
 
 4) Restart Cockatrice to enable the new pictures you placed into the `CUSTOM` folder.
 
-*Note: Split cards should be stored as `FirstcardSecondcard.jpg`; for example, **Fire // Ice** should be stored as `FireIce.jpg`.*
+*Notes on Special Card Names:*
+
+*Split cards should be stored as `FirstcardSecondcard.jpg`; for example, **Fire // Ice** should be stored as `FireIce.jpg`.*
+
+_Tokens with the same name should be differentiated with differing numbers of spaces between the card name and the file extension (for example `elemental.jpg` and `elemental .jpg`). To see how many spaces a specific token needs, search for that token in the deck editor, select the name cell for that token, use `ctrl + c` / `cmd + c` to copy the name, and then paste this in the name of the image file. On Windows, you will need to disable hiding file extensions in order to preserve the spaces in the file name._
 
 ***
 
