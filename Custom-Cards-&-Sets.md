@@ -149,9 +149,11 @@ These are the attributes that are commonly used:
 | Attribute name | Description |
 |:--- |:---:|
 | count | The number of cards that will be created; eg. for a card that creates three equal tokens, set it to 3 ) |
-| attach | If the created card must be attached to the original card, set it to <kbd>attach</kbd> |
+| attach | If the created card must be attached to the original card, set it to <kbd>attach</kbd>. If the created card transforms from the orginal card, set it to <kbd>transform</kbd>.|
 | exclude | If you want the "Create all related cards" action to exclude this card from being created, set it to <kbd>exclude</kbd> |
 | persistent | If the created card should not be deleted when it leaves play, set it to <kbd>persistent</kbd> |
+
+These attributes should be included within the `related` or `reverse related` tag label and should be specified as strings with `""`. e.g. `<reverse-related count="3" exclude="exclude">Name of card that makes it</reverse-related>`
 
 * All the generic card properties are nested inside the <kbd>prop</kbd> tag.
 Each property is represented by a new tag that must be added inside the <kbd>prop</kbd> tag and contain a value.
