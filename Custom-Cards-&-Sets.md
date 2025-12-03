@@ -406,6 +406,10 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
     - XML is automatically re-compiled and uploaded every first day of the month.
 <br>
 
+- `Vibes` (TCG) by [*CFBerryhill*](https://github.com/CFBerryhill)<br>
+[Download](https://downgit.github.io/#/home?url=https://github.com/CFBerryhill/vibes_tcg_cockatrice)
+    - cards up to s2
+<br>
 
 **Additions to particular games:**
 
