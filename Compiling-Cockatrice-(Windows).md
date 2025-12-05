@@ -10,7 +10,7 @@ Looking to get setup on Windows? This guide should help you start with CLion! Wi
 - [Visual Studio 2022 Community Edition](https://visualstudio.microsoft.com/free-developer-offers/)
     - Select "Desktop Development with C++" and then tick all boxes in the Installation Details section (Windows 10/11 SDKs optional)
 - [Jetbrains CLion 2022.3 (or newer)](https://www.jetbrains.com/clion/)
-    - This is a paid software, but you can do this completely in Visual Studio, if necessary
+    - This is free software, but you can do this completely in Visual Studio, if necessary
 - [Python 3.11 (or newer)](https://www.python.org/downloads/)
     - Download the installer
     - Tick `Add python.exe to PATH`
