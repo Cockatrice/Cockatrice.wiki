@@ -245,7 +245,7 @@ Kudos to VampiricPie for the mana and phase symbols.
 
 * [DarkMatter - by Fizztastic](https://drive.google.com/file/d/0B1jkgVUKX7JjLS1oRGhLMVhWSmc) <kbd>Dark</kbd> | [Screenshots](https://imgur.com/a/al51s)
 
-* [Tabletop - by Ahzmund](https://drive.google.com/file/d/0Bz_nsOG3JWn5TWhtamg1a3lvbms) <kbd>Dark</kbd> | [Screenshots](https://imgur.com/a/fMTbf)<br>
+* [Tabletop - by Ahzmund](https://github.com/mainman879/Tabletop-Cockatrice-Theme-by-Ahzmund) <kbd>Dark</kbd> | [Screenshots](https://github.com/mainman879/Tabletop-Cockatrice-Theme-by-Ahzmund/tree/main/screenshots)<br>
 Special thanks to Fizztastic for his DarkMatter Theme. All contents in the img sub-folder belong to him, and I used his css style sheet as a template for my own.
 
 * [Kitchen Table - by Yami](http://www.mediafire.com/file/s9ie7bx1e1df1z4/Kitchen+Table+-+by+Yami.zip) | [Screenshots](http://i.imgur.com/oUzyrMB.jpg)
