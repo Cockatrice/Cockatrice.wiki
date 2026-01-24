@@ -191,7 +191,7 @@ Qt5 is available on most distros and can be relied upon if the newer version isn
     protobuf-devel \
     qt5-{qttools,qtsvg,qtmultimedia,qtwebsockets}-devel \
     wget \
-    {zlib,sqlite}-devel
+    zlib-devel
 ```
 
 #### FreeBSD
