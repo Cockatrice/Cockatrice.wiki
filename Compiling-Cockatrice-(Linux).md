@@ -135,6 +135,11 @@ Debian 12 and newer, Ubuntu 23.04 and newer, and their derivative distros
 - Protobuf 3.0 or Newer
 - Qt 6.2.3 or Newer with components `qtmultimedia` and `qtwebsockets`
 
+Conditional requirements:
+- mysql or mariadb (only for running a server database)
+- if using mysql the qt sql connector for C++ is required
+- liblzma (recommended for oracle)
+
 ### Qt5
 Qt5 is available on most distros and can be relied upon if the newer version isn't available.
 
