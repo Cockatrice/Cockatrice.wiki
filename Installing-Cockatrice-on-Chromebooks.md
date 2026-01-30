@@ -49,7 +49,7 @@ As of this writing, the Linux environment used by ChromeOS is either Debian 11 (
 2. Open the Launcher, and select Terminal
 3. Install Cockatrice
     - `sudo apt install {the full path to the downloaded file}`. 
-    - A common path is `MyFiles/Downloads/[name of the installation file]`, but please ascertain where the downloaded file ended up on your system and use the appropriate file path with `apt install`.
+    - You can use `find . -type f -name {name of download file}` to find the file path to use, if you don't know it already.
 3. Open the Launcher, and select Cockatrice to open the program.
 4. When a new version of Cockatrice is released, you will have to repeat these instructions to upgrade to the newer version. This **will not** delete any deck file, custom sets, or other local files.
 
