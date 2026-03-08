@@ -1,4 +1,4 @@
-# Supported Versions:
+# Supported Versions
 
 We provide pre-built packages for Windows 10 or later.
 
