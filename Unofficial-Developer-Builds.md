@@ -2,9 +2,11 @@
 
 <br>
 
-<pre>
-These images were not built by the Cockatrice core developers, and are not supported directly.<br>
-They might be outdated, compare their version with our recent <a href="https://github.com/Cockatrice/Cockatrice/releases">Official Releases</a>.</pre>
+> [!WARNING]  
+> These images were not built by the Cockatrice core developers, and are not supported directly.<br>
+They might be outdated, compare their version with our recent <a href="https://github.com/Cockatrice/Cockatrice/releases">Official Releases</a>.
+
+<br>
 
 - **Linux**
     - [Arch Linux](#arch-linux)
