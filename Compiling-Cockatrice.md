@@ -8,15 +8,20 @@ OS-Specific instructions are available at their respective pages:
 
 <br>
 
-We also have installation instructions for some unsupported operating systems:
+We also have installation instructions for some *unsupported* operating systems:
 
 - [Android](Cockatrice-on-Android-(phone-tablet))
 - [Chrome OS](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice-on-Chromebooks)
 
 <br>
 
-**Official** ready-to-install binaries are hosted on [GitHub Releases](/Cockatrice/Cockatrice/releases), both [stable](/Cockatrice/Cockatrice/releases/latest) and [beta](/Cockatrice/Cockatrice/releases) versions are available here.<br>
-These are provided for several big operating systems, make sure the package matches the version of your operating system.<br>
-Please check the [release notes](/Cockatrice/Cockatrice/releases/latest) and our [official website](https://cockatrice.github.io) for more information.
+> [!NOTE]
+> **Official** ready-to-install binaries are hosted on [GitHub Releases](/Cockatrice/Cockatrice/releases):<br>
+> - Latest [stable](/Cockatrice/Cockatrice/releases/latest) release
+> - All releases, including [Beta](/Cockatrice/Cockatrice/releases) versions
+>
+>Both are provided for several main operating systems, make sure to select the right package.<br>
+>Please check the [latest release notes](/Cockatrice/Cockatrice/releases/latest) and our [official website](https://cockatrice.github.io) for more information.
 
-**Unofficial** installation sources as an alternative to our packages are listed on our [[Unofficial Developer Builds]] page.
+> [!NOTE]
+>**Unofficial** installation sources as an alternative to our packages are listed on our [[Unofficial Developer Builds]] page.
