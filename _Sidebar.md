@@ -8,7 +8,7 @@
 - [[The Cockatrice Etiquette Primer]]
 
 **Technical**
-- [[Installing Cockatrice ‐ DRAFT]]
+- [[Installing Cockatrice]]
 - [[Updating Cockatrice]]
 - [[Compiling Cockatrice]]
 - [[Frequently Asked Questions]]
