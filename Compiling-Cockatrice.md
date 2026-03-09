@@ -11,7 +11,6 @@ OS-Specific instructions are available at their respective pages:
 We also have installation instructions for some *unsupported* operating systems:
 
 - [Android](Cockatrice-on-Android-(phone-tablet))
-- [Chrome OS](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice-on-Chromebooks)
 
 <br>
 
