@@ -4,7 +4,6 @@ Specific instructions for supported operating systems are available at their res
 * [macOS](https://github.com/Cockatrice/Cockatrice/wiki/Installing-on-macOS-%5BDRAFT%5D) - Draft
 * [Windows](https://github.com/Cockatrice/Cockatrice/wiki/Installing-on-Windows-%5BDraft%5D) - Draft
 
-We also have installation instructions for some unsupported operating systems:
+Not officially supported:
 
-* [Android](https://github.com/Cockatrice/Cockatrice/wiki/Cockatrice-on-Android-(phone-tablet))
 * [Chrome OS](https://github.com/Cockatrice/Cockatrice/wiki/Installing-Cockatrice-on-Chromebooks)
