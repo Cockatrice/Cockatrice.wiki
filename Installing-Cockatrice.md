@@ -1,6 +1,6 @@
 Specific instructions for supported operating systems are available at their respective pages:
 
-* [Linux](https://github.com/Cockatrice/Cockatrice/wiki/Installing-on-Linux-%5BDRAFT%5D)- Draft
+* [Linux](https://github.com/Cockatrice/Cockatrice/wiki/Installing-on-Linux-%5BDRAFT%5D) - Draft
 * [macOS](https://github.com/Cockatrice/Cockatrice/wiki/Installing-on-macOS-%5BDRAFT%5D) - Draft
 * [Windows](https://github.com/Cockatrice/Cockatrice/wiki/Installing-on-Windows-%5BDraft%5D) - Draft
 
