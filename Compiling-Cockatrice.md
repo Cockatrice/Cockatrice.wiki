@@ -8,7 +8,7 @@ OS-Specific instructions are available at their respective pages:
 
 <br>
 
-We also have installation instructions for some *unsupported* operating systems:
+Not officially supported:
 
 - [Android](Cockatrice-on-Android-(phone-tablet))
 
