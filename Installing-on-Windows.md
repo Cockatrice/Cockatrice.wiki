@@ -18,6 +18,6 @@ Once downloaded, open the file. Windows Defender will warn you that it prevented
 
 Once the installer starts, click `Next` then read through the license and click `I Agree`. 
 
-On the next screen, you have two options. Choose `Normal Installation` to install Cockatrice in the same way you would install any other program. Choose 'Portable Mode' if you would like to install Cockatrice in its own, self-contained folder. This is useful if you want to be able to move Cockatrice around from computer to computer. 
+On the next screen, you have two options: `Normal Installation` or `Portable Mode`. Choose `Normal Installation` to install Cockatrice in the same way you would install any other program. Choose `Portable Mode` if you would like to install Cockatrice in its own, self-contained folder. This is useful if you want to be able to move Cockatrice around from computer to computer. If you don't know which one you want, choose `Normal Installation`.
 
 Click `Next` with your choice selected. If you chose `Normal Installation`, select the components you would like to install and click `Next`. Choose the location you would like to install Cockatrice in and then click `Install`. Click `Finish` after the install completes to exit the installer.
