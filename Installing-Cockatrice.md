@@ -2,7 +2,7 @@ Specific instructions for supported operating systems are available at their res
 
 * [Linux](https://github.com/Cockatrice/Cockatrice/wiki/Installing-on-Linux)
 * [macOS](https://github.com/Cockatrice/Cockatrice/wiki/Installing-on-macOS-%5BDRAFT%5D) - Draft
-* [Windows](https://github.com/Cockatrice/Cockatrice/wiki/Installing-on-Windows-%5BDraft%5D) - Draft
+* [Windows](https://github.com/Cockatrice/Cockatrice/wiki/Installing-on-Windows)
 
 Not officially supported:
 
