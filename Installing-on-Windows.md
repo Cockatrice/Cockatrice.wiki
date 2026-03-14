@@ -4,7 +4,7 @@ We provide pre-built packages for Windows 10 or later.
 
 The final version to support Windows 7/8 was 2.10.3 (2026-2-22).
 
-If you are using an unsupported version of Windows, please update your OS or see our guide on [compiling Cockatrice on Windows](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Windows)) to create an installer that works for your system.
+If you are using an unsupported version of Windows, please see our guide on [compiling Cockatrice on Windows](https://github.com/Cockatrice/Cockatrice/wiki/Compiling-Cockatrice-(Windows)) to create an installer that works for your system.
 
 # Installation Guide
 
