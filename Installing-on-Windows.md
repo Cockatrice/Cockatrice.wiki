@@ -21,3 +21,6 @@ Once the installer starts, click `Next` then read through the license and click 
 On the next screen, you have two options: `Normal Installation` or `Portable Mode`. Choose `Normal Installation` to install Cockatrice in the same way you would install any other program. Choose `Portable Mode` if you would like to install Cockatrice in its own, self-contained folder. This is useful if you want to be able to move Cockatrice around from computer to computer. If you don't know which one you want, choose `Normal Installation`.
 
 Click `Next` with your choice selected. If you chose `Normal Installation`, select the components you would like to install and click `Next`. Choose the location you would like to install Cockatrice in and then click `Install`. Click `Finish` after the install completes to exit the installer.
+
+### Missing redistributable on portable versions
+When installing on a freshly installed system using the portable version, you might run into an issue where the redistributable isn't installed. To remedy this find the redistributable installer in the folder you installed portable cockatrice and run it, note that this requires administrator unlike installing portable cockatrice.
