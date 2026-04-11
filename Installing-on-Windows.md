@@ -23,4 +23,6 @@ On the next screen, you have two options: `Normal Installation` or `Portable Mod
 Click `Next` with your choice selected. If you chose `Normal Installation`, select the components you would like to install and click `Next`. Choose the location you would like to install Cockatrice in and then click `Install`. Click `Finish` after the install completes to exit the installer.
 
 ### Missing redistributable on portable versions
-When installing on a freshly installed system using the portable version, you might run into an issue where the redistributable isn't installed. To remedy this find the redistributable installer in the folder you installed portable cockatrice and run it, note that this requires administrator unlike installing portable cockatrice.
+<img width="428" height="178" alt="image" src="https://github.com/user-attachments/assets/0f1d5bde-e62c-412e-b097-526c0997cbe0" />
+
+When installing on a freshly installed system using the portable version, you might run into an issue where the redistributable isn't installed. To remedy this find the redistributable installer `vc_redist.x64` in the folder you installed portable cockatrice and run it, note that this requires administrator unlike installing portable cockatrice.
