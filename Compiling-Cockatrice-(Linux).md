@@ -27,6 +27,17 @@ In order to compile Cockatrice we recommend to install the following tools. Inst
 ### Qt6
 Newer distros will have both Qt6 and Qt5 available, we recommend using Qt6 if available. Alternatively check our requirements using [Qt5](#Qt5).
 
+#### Qt6 Minimum Dependencies
+- C++ compiler w/ C++17 support (eg. GCC 8 or Newer)
+- CMake 3.16 or Newer
+- Protobuf 3.0 or Newer
+- Qt 6.4.2 or Newer with components `qtmultimedia` and `qtwebsockets`
+
+Conditional requirements:
+- mysql or mariadb (only for running a server database)
+- if using mysql the qt sql connector for C++ is required
+- liblzma (recommended for oracle)
+
 #### Arch Linux based systems using pacman
 (Manjaro and EndeavourOS are based on Arch Linux)
 ```
@@ -47,36 +58,8 @@ Newer distros will have both Qt6 and Qt5 available, we recommend using Qt6 if av
 ```
 
 #### Debian based systems using apt
-(Ubuntu, Linux Mint, PopOS and KDE Neon are based on Debian)
+(Ubuntu, Linux Mint, Pop!_OS, and KDE Neon are based on Debian)
 
-
-Ubuntu 22.04 and 22.10, and their derivative distros
-```
-# apt install \
-        build-essential \
-        ccache \
-        clang-format \
-        cmake \
-        file \
-        g++ \
-        git \
-        libgl-dev \
-        liblzma-dev \
-        libmariadb-dev-compat \
-        libprotobuf-dev \
-        libqt6multimedia6 \
-        libqt6sql6-mysql \
-        libqt6svg6-dev \
-        libqt6websockets6-dev \
-        protobuf-compiler \
-        qt6-l10n-tools \
-        qt6-multimedia-dev \
-        qt6-tools-dev \
-        qt6-tools-dev-tools
-```
-
-
-Debian 12 and newer, Ubuntu 23.04 and newer, and their derivative distros
 ```
 # apt install \
         build-essential \
@@ -127,19 +110,19 @@ Debian 12 and newer, Ubuntu 23.04 and newer, and their derivative distros
     qt{base,tools,svg,multimedia,websockets}:6
 ```
 
-#### Qt6 Minimum Dependencies
+### Qt5
+Qt5 is available on most distros and can be relied upon if the newer version isn't available.
+
+#### Qt5 Minimum Dependencies
 - C++ compiler w/ C++17 support (eg. GCC 8 or Newer)
-- CMake 3.16 or Newer
+- CMake 3.10 or Newer
 - Protobuf 3.0 or Newer
-- Qt 6.2.3 or Newer with components `qtmultimedia` and `qtwebsockets`
+- Qt 5.15.2 or Newer with components `websockets` and `multimedia`
 
 Conditional requirements:
 - mysql or mariadb (only for running a server database)
 - if using mysql the qt sql connector for C++ is required
 - liblzma (recommended for oracle)
-
-### Qt5
-Qt5 is available on most distros and can be relied upon if the newer version isn't available.
 
 #### Arch Linux based systems using pacman
 (Manjaro and EndeavourOS are based on Arch Linux)
@@ -252,18 +235,6 @@ Qt5 is available on most distros and can be relied upon if the newer version isn
     qt5-websockets \
     qt5-websockets-devel
 ```
-
-#### Qt5 Minimum Dependencies
-- C++ compiler w/ C++17 support (eg. GCC 8 or Newer)
-- CMake 3.10 or Newer
-- Protobuf 3.0 or Newer
-- Qt 5.8.0 or Newer with components `websockets` and `multimedia`
-
-
-Conditional requirements:
-- mysql or mariadb (only for running a server database)
-- if using mysql the qt sql connector for C++ is required
-- liblzma (recommended for oracle)
 
 > In case your os is not listed you can try to find these components yourself.
 > Make sure the packages you install meet our version requirements.
