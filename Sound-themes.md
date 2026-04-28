@@ -107,5 +107,7 @@ In this section, you can see some of the awesome themes our players have created
 
 * [Magic Workstation Classic Sounds - by scootalewis](https://github.com/Cockatrice/Cockatrice/files/8136804/workstation.zip)
 
+* [Simple Sounds - by Viri](https://github.com/TTViri/cockatrice-simple-sounds/releases/tag/1.0)
+
 
 Feel free to mix and match assets from themes - and provide your own collection to the community!
