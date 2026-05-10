@@ -2,7 +2,7 @@
 
 We are packaged in Arch's main community repo. You can use `sudo pacman -S cockatrice` to install Cockatrice on Arch-based distros.
 
-We provide pre-built packages for Debian, Ubuntu, and Fedora (and, therefore, most distos derived from those distros). We endeavor to provide support for LTS versions of these distros for the life of their standard support periods.
+We provide pre-built packages for Debian, Ubuntu, and Fedora (and, therefore, most distros derived from those distros). We endeavor to provide support for LTS versions of these distros for the life of their standard support periods.
 
 Our latest stable release is [packaged on Flathub](https://flathub.org/en/apps/io.github.Cockatrice.cockatrice) and can be installed via Flatpak.
 
