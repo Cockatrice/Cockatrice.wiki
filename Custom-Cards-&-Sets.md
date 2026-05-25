@@ -14,9 +14,19 @@
 
 2) Your computer should now open the `CUSTOM` folder in a separate window.
 * The `CUSTOM` folder will accept **.png, .jpeg, or .jpg** image files only.
-* Example: If you'd like to use the [promo image for Polukranos, World Eater](https://c1.scryfall.com/file/scryfall-cards/png/front/8/b/8b5a1182-c707-4024-9000-de57793fba0d.png), then you'd name this image `Polukranos, World Eater.png` and save it to the `CUSTOM` folder.
 
-3) Download the desired card art from any source, preferable from [Scryfall](https://scryfall.com/) and save it to the folder from the previous step.
+3) Download the desired card art from any source, preferable from [Scryfall](https://scryfall.com/) and save it to the folder from the previous step. You must use a file name in one of the following formats:
+
+| File Name Format | Meaning | Example |
+|:--:|:---:|:--:|
+| `Name` | Overrides all printings with this card name | Polukranos, World Eater.png |
+| `Name_Set` | Overrides all printings in this set with this card name | Polukranos, World Eater_DDL.png |
+| `Name_Set_Collector` or `Set_Collector_Name` | Override a specific printing in this set with this card name and collector number | Polukranos, World Eater_DDL_43.png | 
+| `Name_ProviderId` | Override a specific printing with this unique provider ID | Polukranos, World Eater_8b5a1182-c707-4024-9000-de57793fba0d.png | 
+| `Set_Folder_Name_ProviderId` | |
+| `Set_Folder_Name_Set_Collector` | |
+
+You may use `_` or `-` as a separator.
 
 4) Restart Cockatrice to enable the new pictures you placed into the `CUSTOM` folder.
 
