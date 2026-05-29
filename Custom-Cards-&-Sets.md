@@ -318,6 +318,9 @@ As long as they are designed correctly, Cockatrice lists them as a individual se
 - `Disney Lorcana` (TCG) by *[LorcanaJSON](https://lorcanajson.org)*<br>
 [Download](https://lorcanajson.org/#downloads-cockatrice)
 
+- `Duel Masters` (TCG+OCG) by *[Dabu](https://gitea.com/dabu)*<br>
+[Download](https://gitea.com/dabu/duelmasters-cockatrice)
+
 - `Fire Emblem 0 (Cipher)` by [*LunaticCat*](https://github.com/LunyaticCat)<br>
 [Download](https://raw.githubusercontent.com/LunyaticCat/cipher-cockatrice-converter/main/cipher.zip)
 
