@@ -2,20 +2,21 @@
 
 To speed up the game, you'll find convenient using some key combinations:
 
-* <kbd>Ctrl</kbd> <kbd>l</kbd> = Set your life total
-* <kbd>Ctrl</kbd> <kbd>s</kbd> = Shuffle your Library
-* <kbd>Ctrl</kbd> <kbd>m</kbd> = Draw your initial hand / Mulligan
-* <kbd>Ctrl</kbd> <kbd>e</kbd> = Draw # Cards
-* <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>m</kbd> = Mill # Cards
-* <kbd>Crtl</kbd> <kbd>d</kbd> = Draw a card
-* <kbd>Ctrl</kbd> <kbd>w</kbd> = Look at the top x cards (scry)
-* <kbd>Ctrl</kbd> <kbd>i</kbd> = Roll a die
+* <kbd>Ctrl</kbd> <kbd>L</kbd> = Set your life total
+* <kbd>Ctrl</kbd> <kbd>S</kbd> = Shuffle your Library
+* <kbd>Ctrl</kbd> <kbd>M</kbd> = Draw your initial hand / Mulligan
+* <kbd>Ctrl</kbd> <kbd>D</kbd> = Draw a card (Use this instead of Drag & Drop so you can undo if possible)
+* <kbd>Ctrl</kbd> <kbd>E</kbd> = Draw # Cards
+* <kbd>Alt</kbd> <kbd>Y</kbd> = Mill 1 Card
+* <kbd>Alt</kbd> <kbd>M</kbd> = Mill # Cards
+* <kbd>Ctrl</kbd> <kbd>W</kbd> = Look at the top x cards (scry)
+* <kbd>Ctrl</kbd> <kbd>I</kbd> = Roll a die
 * <kbd>Ctrl</kbd> <kbd>F3</kbd> = Look at sideboard during game (useful for edh)
-* <kbd>Ctrl</kbd> <kbd>u</kbd> = Untap all
-* <kbd>Ctrl</kbd> <kbd>p</kbd> = Set the power and toughness of the selected cards
-* <kbd>Ctrl</kbd> <kbd>t</kbd> = Create a token
-* <kbd>Ctrl</kbd> <kbd>g</kbd> = Create a copy of the last token you created
-* <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>d</kbd> = Undo last card drawn, if no cards in hand have been moved
+* <kbd>Ctrl</kbd> <kbd>U</kbd> = Untap all
+* <kbd>Ctrl</kbd> <kbd>P</kbd> = Set the power and toughness of the selected cards
+* <kbd>Ctrl</kbd> <kbd>T</kbd> = Create a token
+* <kbd>Ctrl</kbd> <kbd>G</kbd> = Create a copy of the last token you created
+* <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>D</kbd> = Undo last card drawn, if no cards in hand have been moved
 * <kbd>F2</kbd> = Concede the game
 * <kbd>F3</kbd> = Look at library
 * <kbd>Middle Mouse Button</kbd> = Display information of the card the mouse is currently hovering over
@@ -50,4 +51,4 @@ You can draw arrows from one card to another card or player to indicate targetin
 * For a blue arrow, hold <kbd>Alt</kbd> while you right-click and drag.
 * For a yellow arrow, hold <kbd>Ctrl</kbd> while you right-click and drag.
 
-You can erase all your drawn arrows with <kbd>Ctrl</kbd> <kbd>r</kbd>
+You can erase all your drawn arrows with <kbd>Ctrl</kbd> <kbd>R</kbd>
