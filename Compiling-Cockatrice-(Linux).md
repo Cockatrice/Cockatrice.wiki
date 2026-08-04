@@ -22,12 +22,9 @@ Some distros already include packages for cockatrice in their repositories, see 
 <br>
 
 ## Dependencies
-In order to compile Cockatrice we recommend to install the following tools. Instructions are split up for different package sources:
+In order to compile Cockatrice we recommend installing the following tools. Please ensure you meet the general minimum requirements and have the correct dependencies installed for your distribution.
 
-### Qt6
-Newer distros will have both Qt6 and Qt5 available, we recommend using Qt6 if available. Alternatively check our requirements using [Qt5](#Qt5).
-
-#### Qt6 Minimum Dependencies
+### Minimum Requirements
 - C++ compiler w/ C++17 support (eg. GCC 8 or Newer)
 - CMake 3.16 or Newer
 - Protobuf 3.0 or Newer
@@ -38,7 +35,9 @@ Conditional requirements:
 - if using mysql the qt sql connector for C++ is required
 - liblzma (recommended for oracle)
 
-#### Arch Linux based systems using pacman
+### Dependency Lists by distribution
+
+#### Arch Linux and Arch-based distros
 (Manjaro and EndeavourOS are based on Arch Linux)
 ```
 # pacman --sync --needed \
@@ -57,7 +56,7 @@ Conditional requirements:
     zlib
 ```
 
-#### Debian based systems using apt
+#### Debian and Debian-based distros
 (Ubuntu, Linux Mint, Pop!_OS, and KDE Neon are based on Debian)
 
 ```
@@ -110,133 +109,7 @@ Conditional requirements:
     qt{base,tools,svg,multimedia,websockets}:6
 ```
 
-### Qt5
-Qt5 is available on most distros and can be relied upon if the newer version isn't available.
-
-#### Qt5 Minimum Dependencies
-- C++ compiler w/ C++17 support (eg. GCC 8 or Newer)
-- CMake 3.10 or Newer
-- Protobuf 3.0 or Newer
-- Qt 5.15.2 or Newer with components `websockets` and `multimedia`
-
-Conditional requirements:
-- mysql or mariadb (only for running a server database)
-- if using mysql the qt sql connector for C++ is required
-- liblzma (recommended for oracle)
-
-#### Arch Linux based systems using pacman
-(Manjaro and EndeavourOS are based on Arch Linux)
-```
-# pacman --sync --needed \
-    cmake \
-    git \
-    mariadb-libs \
-    protobuf \
-    qt5-base \
-    qt5-multimedia \
-    qt5-svg \
-    qt5-tools \
-    qt5-websockets \
-    zlib
-```
-
-#### Debian based systems using apt
-(Ubuntu, Linux Mint, PopOS and KDE Neon are based on Debian)
-```
-# apt install \
-    build-essential \
-    cmake \
-    g++ \
-    git \
-    liblzma-dev \
-    libmysqlclient-dev \
-    libprotobuf-dev \
-    libqt5multimedia5-plugins \
-    libqt5sql5-mysql \
-    libqt5svg5-dev \
-    libqt5websockets5-dev \
-    protobuf-compiler \
-    qt5-qmake \
-    qtbase5-dev \
-    qtbase5-dev-tools \
-    qtchooser \
-    qtmultimedia5-dev \
-    qttools5-dev \
-    qttools5-dev-tools
-```
-
-#### Fedora
-```
-# dnf install \
-    @development-tools \
-    cmake \
-    desktop-file-utils \
-    gcc-c++ \
-    hicolor-icon-theme \
-    libappstream-glib \
-    protobuf-devel \
-    qt5-{qttools,qtsvg,qtmultimedia,qtwebsockets}-devel \
-    wget \
-    zlib-devel
-```
-
-#### FreeBSD
-```
-# pkg install \
-    cmake \
-    protobuf \
-    qt5-buildtools \
-    qt5-concurrent \
-    qt5-network \
-    qt5-qmake \
-    qt5-websockets \
-    qt5-widgets \
-    qt5-gui \
-    qt5-multimedia \
-    qt5-printsupport \
-    qt5-svg \
-    qt5-linguisttools \
-    qt5-sql \
-    qt5-sqldrivers-mysql
-```
-
-#### Gentoo
-```
-# emerge -av \
-    protobuf \
-    qt{svg,multimedia,websockets,sql}:5
-```
-
-#### Sabayon
-```
-# equo i -av \
-    dev-libs/protobuf \
-    dev-qt/qt{core,multimedia,websockets,sql}:5 \
-    dev-util/cmake \
-    sys-devel/gcc
-```
-
-#### Void Linux
-```
-# xbps-install \
-    cmake \
-    liblzma \
-    liblzma-devel \
-    protobuf \
-    protobuf-devel \
-    qt5 \
-    qt5-devel \
-    qt5-multimedia \
-    qt5-multimedia-devel \
-    qt5-svg \
-    qt5-svg-devel \
-    qt5-tools \
-    qt5-tools-devel \
-    qt5-websockets \
-    qt5-websockets-devel
-```
-
-> In case your os is not listed you can try to find these components yourself.
+> In case your distribution is not listed above you can try to find these components yourself.
 > Make sure the packages you install meet our version requirements.
 > You might have to compile these components from their sources if no suitable
 > packages are available, please refer to their respective documentation for
@@ -278,11 +151,6 @@ $ cmake .. -DWITH_SERVER=1 -DCMAKE_BUILD_TYPE=Debug -DTEST=1
 In order to compile only the server you can exclude the client components:
 ```
 $ cmake .. -DWITH_SERVER=1 -DWITH_CLIENT=0 -DWITH_ORACLE=0
-```
-
-If you have a version of Qt6 installed but would rather use Qt5 you can use this flag:
-```
-$ cmake .. -DFORCE_USE_QT5=1
 ```
 
 ### Compiling
