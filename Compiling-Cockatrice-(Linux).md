@@ -192,13 +192,6 @@ Alternatively, you can install Cockatrice directly:
 ### Warnings in debug builds
 If you're using an older version of protobuf you might have warnings in protobuf be caught as errors in your debug build, add this flag to cmake to prevent this from stopping the build: ` -DWARNING_AS_ERROR=0 `
 
-### Error with shared libraries on Ubuntu
-If you get the following error: `/usr/lib/qt5/bin/lrelease: error while loading shared libraries: libQt5Core.so.5: cannot open shared object file: No such file or directory`, you'll want to refer to [these instructions](https://github.com/dnschneid/crouton/wiki/Fix-error-while-loading-shared-libraries:-libQt5Core.so.5). The tl;dr version is to run the following command, replacing the file path with whatever path contains your libQt5Core.so.5 file:
-
-```
-sudo strip --remove-section=.note.ABI-tag /usr/lib64/libQt5Core.so.5
-```
-
 ### Debug logging on Fedora
 Some of the debug logging functionality (`qDebug()` output) of the Debug builds (`-DCMAKE_BUILD_TYPE=Debug`) may not work immediately with Fedora.  Qt logging is turned off system-wide, but can be enabled by creating a `qtlogging.ini` file at `~/.config/QtProject/qtlogging.ini`, and adding the following rules into it:
 ```
