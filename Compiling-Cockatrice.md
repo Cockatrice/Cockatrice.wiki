@@ -2,7 +2,7 @@
 
 OS-Specific instructions are available at their respective pages:
 
-- [**Linux and BSD**](Compiling-Cockatrice-(Linux))
+- [**Linux**](Compiling-Cockatrice-(Linux))
 - [**macOS**](Compiling-Cockatrice-(macOS))
 - [**Windows**](Compiling-Cockatrice-(Windows))
 
