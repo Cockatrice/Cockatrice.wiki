@@ -83,8 +83,8 @@ Conditional requirements:
         qt6-websockets-dev
 ```
 
-#### Fedora
-(Fedora 36 and newer)
+#### Fedora and Fedora-based distros
+(RHEL, Asahi Linux, and Nobara are based on Fedora)
 ```
 # dnf install \
     @development-tools \
