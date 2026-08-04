@@ -35,7 +35,7 @@ Conditional requirements:
 - if using mysql the qt sql connector for C++ is required
 - liblzma (recommended for oracle)
 
-### Dependency Lists by distribution
+### Dependency Lists by Distribution
 
 #### Arch Linux and Arch-based distros
 (Manjaro and EndeavourOS are based on Arch Linux)
