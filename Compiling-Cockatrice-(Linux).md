@@ -1,6 +1,6 @@
 [&nbsp; &larr; Back to Compiling Overview](Compiling-Cockatrice)
 
-# Compiling On Linux / BSD
+# Compiling On Linux
 - [Precompiled Packages](#Packages)
 - [Installing Dependencies](#Dependencies)
 - [Compiling](#Compiling)
