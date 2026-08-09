@@ -38,21 +38,7 @@ Before we see what we've done, we need to download the cockatrice source code so
 * `sudo apt-get update`
 * `sudo apt-get upgrade`
 ```
-sudo apt-get install \ 
-    build-essential \
-    cmake \
-    git \
-    qt5-default \
-    qtbase5-dev \
-    qttools5-dev-tools \
-    qtmultimedia5-dev \ 
-    libqt5websockets5 \
-    libqt5websockets5-dev \
-    libqt5svg5-dev \
-    protobuf-compiler \
-    libprotoc17 \
-    libprotobuf17 \
-    libprotobuf-dev
+sudo apt-get install build-essential cmake git qt5-default qtbase5-dev qttools5-dev-tools qtmultimedia5-dev libqt5websockets5 libqt5websockets5-dev libqt5svg5-dev protobuf-compiler libprotoc17 libprotobuf17 libprotobuf-dev
 ```
 You can leave out the lzma-dev bit since i tried that and it didnt add lzma support, but there is a way to get it I just cant remember how I got it. You will get an error message during compile but Cockatrice works for me without it. Search for lzma packages for your distro, and get the relevant -dev ones
 
