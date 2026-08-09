@@ -35,10 +35,25 @@ Before we see what we've done, we need to download the cockatrice source code so
 
 # Installs necessary packages, clones the repo, makes the build directory, cmakes, compiles, installs on Debian 10
 # Run the following:
-* sudo apt-get update
-* sudo apt-get upgrade
-* sudo apt-get install  build-essential cmake git qt5-default qtbase5-dev qttools5-dev-tools qtmultimedia5-dev libqt5websockets5 libqt5websockets5-dev libqt5svg5-dev protobuf-compiler libprotoc17 libprotobuf17 libprotobuf-dev
-
+* `sudo apt-get update`
+* `sudo apt-get upgrade`
+```
+sudo apt-get install \ 
+    build-essential \
+    cmake \
+    git \
+    qt5-default \
+    qtbase5-dev \
+    qttools5-dev-tools \
+    qtmultimedia5-dev \ 
+    libqt5websockets5 \
+    libqt5websockets5-dev \
+    libqt5svg5-dev \
+    protobuf-compiler \
+    libprotoc17 \
+    libprotobuf17 \
+    libprotobuf-dev
+```
 You can leave out the lzma-dev bit since i tried that and it didnt add lzma support, but there is a way to get it I just cant remember how I got it. You will get an error message during compile but Cockatrice works for me without it. Search for lzma packages for your distro, and get the relevant -dev ones
 
 <a href="https://app.photobucket.com/u/vindicate7/p/7752652b-37e3-4bc8-89e8-1485a7589127" target="_blank"> <img src="https://hosting.photobucket.com/images/ac357/vindicate7/0/2020-03-18%2001_12.png" border="0" alt="2020-03-18 01_12"/> </a>
@@ -46,18 +61,19 @@ You can leave out the lzma-dev bit since i tried that and it didnt add lzma supp
 
 Hold your breath.  LOL not really cause this takes like 20 mins.  But this next part, where we build Cockatrice from the ground up for our device, can take well over an hour; go ahead and start making dinner at this point.
 
-* git clone git://github.com/Cockatrice/Cockatrice
-* cd Cockatrice
-* mkdir build
-* cd build
-* cmake -DWITH_SERVER=0 -DWITH_CLIENT=1 -DWITH_ORACLE=1 -DWITH_DBCONVERTER=1 ..
-* make
+* `git clone git://github.com/Cockatrice/Cockatrice`
+* `cd Cockatrice`
+* `mkdir build`
+* `cd build`
+* `cmake -DWITH_SERVER=0 -DWITH_CLIENT=1 -DWITH_ORACLE=1 -DWITH_DBCONVERTER=1 ..`
+* `make`
+
 <a href="https://app.photobucket.com/u/vindicate7/p/ea472184-21f8-4109-ac12-a1b2abc87113" target="_blank"> <img src="https://hosting.photobucket.com/images/ac357/vindicate7/0/2020-03-18%2002_04.png" border="0" alt="2020-03-18 02_04"/> </a>
 
-* make install
+* `make install`
 
 Once you do that, it's all downhill from here bby.  At the bash prompt type
-* vncserver-start (if your vnc server isnt already up) 
+* `vncserver-start` (if your vnc server isnt already up) 
 Now, you can switch to your VNC app you downloaded earlier.  Use 127.0.0.1:5901 as your host or whatnot.  Basically port 5901 is your connection to this Termux
 ***
 
