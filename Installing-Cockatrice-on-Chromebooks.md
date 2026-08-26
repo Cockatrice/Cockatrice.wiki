@@ -41,7 +41,9 @@ A flatpak install of Cockatrice can be updated by running `flatpak update` in Te
 
 #### Note on Compatibility
 
-As of this writing, the Linux environment used by ChromeOS is either Debian 11 (Bullseye) or Debian 12 (Bookworm). You can check which version of Debian your environment is by running `cat /etc/os-release` in Terminal. It should be listed in the VERSION field. If you have a higher version of Debian, you can still use these instructions, simply use our package for the higher version, if available. If you have a lower version of Debian, try to update to at least 11 using the instructions under "Fix Problems with Linux" [here](https://support.google.com/chromebook/answer/9145439?hl=en). If you are unable to find the right package for your system or unable to upgrade past Debian 10, please use the Flatpak instructions above or the Compile from Source instructions below.
+As of this writing, the Linux environment used by ChromeOS is either Debian 12 (Bookworm) or Debian 13 (Trixie). You can check which version of Debian your environment is by running `cat /etc/os-release` in Terminal. It should be listed in the VERSION field. If you have a higher version of Debian, you can still use these instructions, simply use our package for the higher version, if available. If you have a lower version of Debian, try to update to at least 12 using the instructions under "Fix Problems with Linux" [here](https://support.google.com/chromebook/answer/9145439?hl=en). If you are unable to find the right package for your system or to version we support, please use the Flatpak instructions above or the Compile from Source instructions below.
+
+The Debian packages we provide are for x64 processors only. If your Chromebook uses an ARM processor, please use the Flatpak instructions above or the Compile from Source instructions below. You can check which processor type you have by running `uname -m` in Terminal. ARM processors should return a value containing `arm` or `aarch` while x64 processors should return `x86_64`.
 
 #### Installation Instructions
 
