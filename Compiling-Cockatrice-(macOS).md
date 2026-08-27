@@ -21,9 +21,9 @@ Hi! If you're new to Terminal and perhaps here just to get a version of Cockatri
 1) To compile Cockatrice on macOS you need to first **install the dependencies manager**, [Homebrew](http://brew.sh/).
 
 2) Install the dependencies, this may take a long time.
-    - Just Cockatrice: **`brew install cmake protobuf qt@5 git`**
-        - _User Comment_: If you are compiling on a version of macOS that is older than what Cockatrice currently supports, you will likely run into errors installing these packages as Homebrew won't support it either. For High Sierra at least, I used the command Homebrew recommends i.e. **`brew install --build-from-source [the package you want]`** and used it for protobuf, qt5, git, and their respective dependency packages you'll be told about when trying to install them. Also, if you're not able to automatically download Xcode Command Line Tools when prompted, go [here](https://developer.apple.com/download/more/) (you will need an Apple account) and download the newest version that supports your OS. For High Sierra, "Command Line Tools (macOS 10.13) for Xcode 10.1" worked fine for me. Expect all these packages to take several hours to install in total and an 1hr+ build time in step 5. 
-    - Cockatrice & Servatrice: **`brew install cmake protobuf qt@5 git libgcrypt --with-mysql`**
+    - Just Cockatrice: **`brew install cmake protobuf qt@6 git`**
+        - _User Comment_: If you are compiling on a version of macOS that is older than what Cockatrice currently supports, you will likely run into errors installing these packages as Homebrew won't support it either. For High Sierra at least, I used the command Homebrew recommends i.e. **`brew install --build-from-source [the package you want]`** and used it for protobuf, qt6, git, and their respective dependency packages you'll be told about when trying to install them. Also, if you're not able to automatically download Xcode Command Line Tools when prompted, go [here](https://developer.apple.com/download/more/) (you will need an Apple account) and download the newest version that supports your OS. For High Sierra, "Command Line Tools (macOS 10.13) for Xcode 10.1" worked fine for me. Expect all these packages to take several hours to install in total and an 1hr+ build time in step 5. 
+    - Cockatrice & Servatrice: **`brew install cmake protobuf qt@6 git libgcrypt --with-mysql`**
         - Note that this requires compiling mysql, which can take a long time. It may be easier to use the servatrice docker container instead.
 
 3) Download the Cockatrice source code:
@@ -34,14 +34,14 @@ cd Cockatrice
 ```
 
 4) Determine the location of Qt on your system.
-    - **`ls /usr/local/Cellar/qt@5/`** will give you a number (5.9.2, 5.12.2, etc.)
+    - **`ls /usr/local/Cellar/qt@6/`** will give you a number (6.4, 6.6.3 etc.)
 
 5) Make the installer and open it
 ```bash
 mkdir build
 cd build
-QT5_DIR="/usr/local/Cellar/qt@5/NUMBER_FOUND_IN_STEP_4"
-cmake .. -DWITH_SERVER=0 -DCMAKE_PREFIX_PATH=$QT5_DIR/  # Use -DWITH_SERVER=1 to include servatrice.
+QT6_DIR="/usr/local/Cellar/qt@6/NUMBER_FOUND_IN_STEP_4"
+cmake .. -DWITH_SERVER=0 -DCMAKE_PREFIX_PATH=$QT6_DIR/  # Use -DWITH_SERVER=1 to include servatrice.
 make -j
 make package
 open Cockatrice *.dmg
@@ -96,7 +96,7 @@ Example: if you installed MariaDB using Homebrew, you can fix the plugin running
 install_name_tool -change \
     /opt/local/lib/mysql55/mysql/libmysqlclient.18.dylib \
     /usr/local/lib/libmysqlclient.18.dylib \
-    /Users/foo/Qt/5.5/clang_64/plugins/sqldrivers/libqsqlmysql.dylib 
+    /Users/foo/Qt/6.x/clang_64/plugins/sqldrivers/libqsqlmysql.dylib 
 ```
 
 This command will fix the `qsqlmysql` plugin pointing it from the old, hardcoded path in `/opt/` to the correct path in `/usr/local/`.
