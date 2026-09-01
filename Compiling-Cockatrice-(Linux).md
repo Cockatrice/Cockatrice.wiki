@@ -48,7 +48,9 @@ Conditional requirements:
     mariadb-libs \
     protobuf \
     qt6-base \
+    qt6-declarative \
     qt6-multimedia \
+    qt6-shadertools \
     qt6-svg \
     qt6-tools \
     qt6-translations \
@@ -77,7 +79,9 @@ Conditional requirements:
         protobuf-compiler \
         qt6-l10n-tools \
         qt6-multimedia-dev \
+        qt6-declarative-dev \
         qt6-svg-dev \
+        qt6-shadertools-dev \
         qt6-tools-dev \
         qt6-tools-dev-tools \
         qt6-websockets-dev
@@ -95,7 +99,7 @@ Conditional requirements:
     libappstream-glib \
     mariadb-devel \
     protobuf-devel \
-    qt6-{qttools,qtsvg,qtmultimedia,qtwebsockets}-devel \
+    qt6-{qtdeclarative,qtshadertools,qttools,qtsvg,qtmultimedia,qtwebsockets}-devel \
     wget \
     xz-devel \
     zlib-devel
