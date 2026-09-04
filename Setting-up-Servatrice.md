@@ -192,6 +192,7 @@ This creates a MySQL container mounted to the config directory we created, disab
 > Don't worry about the MySQL root password being `password`; this container is only visible internally within Docker.
 
 **1.5 Create and run a quick SQL script to set up the database schema**
+
 Create the database before running it, then populate it with the admin user after it is initialized. This should be ran directly in Cockatrices directory.
 ```
     sed '1s/^\xEF\xBB\xBF//' < ./servatrice/servatrice.sql > db_setup.sql
