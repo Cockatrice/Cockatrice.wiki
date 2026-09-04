@@ -161,32 +161,52 @@ Follow these steps:
     git clone <repo_url>
     cd Cockatrice
 ```
-
-**1.2. Create the containers to run the MySQL database**
+**1.2. Create the container to run the MySQL database**
+> [!NOTE] 
+> The following instructions have been tested and work on Ubuntu 24.04.4 LTS. I cannot guarantee the efficacy of this method or accuracy of commands for other distributions.
 ```
     docker create -v ./mysql-db --name servatrice-db mysql /bin/true
-    docker run --name servatrice-mysql -e MYSQL_ROOT_PASSWORD=password --volumes-from servatrice-db -d mysql
 ```
+
+**1.3 Database setup**
+
+Create a directory for the mysql config file
+`mkdir mysql-conf`
+
+Create a file named `my.conf` in this directory, containing: 
+```
+[mysqld]
+sql_mode = " "
+```
+This disables strict mode on the MySQL database, which causes errors
+
+**1.4. Mount the SQL Server to this directory**
+```
+docker run --name servatrice-mysql \
+    -e MYSQL_ROOT_PASSWORD=password \
+    --volumes-from servatrice-db \
+    -v $(pwd)/mysql-conf/my.cnf:/etc/mysql/conf.d/my.cnf \
+    -d mysql
+```
+This creates a MySQL container mounted to the config directory we created, disabling strict mode 
 > Don't worry about the MySQL root password being `password`; this container is only visible internally within Docker.
 
-**1.3. Create and run a quick SQL script to set up the database schema**
-
-This script uses the `servatrice/servatrice.sql` schema file, with a header and footer to (respectively)
-create the database before running it, then populate it with the admin user after it is initialized.
+**1.5 Create and run a quick SQL script to set up the database schema**
+Create the database before running it, then populate it with the admin user after it is initialized. This should be ran directly in Cockatrices directory.
 ```
-    sed '1s/^\xEF\xBB\xBF//' < ./servatrice/servatrice.sql > ./db_setup.sql
+    sed '1s/^\xEF\xBB\xBF//' < ./servatrice/servatrice.sql > db_setup.sql
     echo -e "create database servatrice;\nuse servatrice;\n$(cat db_setup.sql)" > db_setup.sql
     echo "
-    insert into servatrice.cockatrice_users (admin,name,password_sha512,active) values (1,'servatrice','jbB4kSWDmjaVzMNdU13n73SpdBCJTCJ/JYm5ZBZvfxlzbISbXir+e/aSvMz86KzOoaBfidxO0s6GVd8t00qC0TNPl+udHfECaF7MsA==',1);
+    insert into servatrice.cockatrice_users (admin,name,password_sha512,active)
+    values (1,'servatrice','jbB4kSWDmjaVzMNdU13n73SpdBCJTCJ/JYm5ZBZvfxlzbISbXir+e/aSvMz86KzOoaBfidxO0s6GVd8t00qC0TNPl+udHfECaF7MsA==',1);
     " >> db_setup.sql
 ```
-Then, run it using this command:
+
+Then, run it using the following command:
+
 ```
-    docker run -i --link servatrice-mysql:mysql --rm mysql \
-        bash -c 'mysql -h"$MYSQL_PORT_3306_TCP_ADDR" -P"$MYSQL_PORT_3306_TCP_PORT" -uroot -p"$MYSQL_ENV_MYSQL_ROOT_PASSWORD" --wait' \
-        < db_setup.sql
+    docker exec -i servatrice-mysql mysql -uroot -ppassword < db_setup.sql
 ```
-If it fails with MySQL status 111, wait a few seconds. The MySQL server may have still been starting up.
 
 #### 2. Servatrice server build and setup
 
@@ -218,6 +238,7 @@ Then, edit `servatrice.ini` to your pleasure. Most importantly, make sure your d
         servatrice --config /tmp/servatrice.ini --log-to-console
 ```
 That's it!
+
 
 #### Docker Compose
 
@@ -291,3 +312,7 @@ TBD-->
 - Servatrice Web Admin UI: https://github.com/woogerboy21/servatriceadminwebui
 - Netdata Chart Plugin: https://github.com/skwerlman/netdata-cockatrice-plugin
 - SSL Websockets (NGINX): https://github.com/Cockatrice/Cockatrice/wiki/Using-NGINX-to-Wrap-Servatrice-Websockets-in-SSL
+
+***
+
+***
